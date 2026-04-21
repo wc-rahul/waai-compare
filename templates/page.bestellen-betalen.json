@@ -1,0 +1,60 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-page",
+  "sections": {
+    "1a547266-992c-4d90-a747-75412ef9d869": {
+      "type": "header-submenu",
+      "settings": {
+        "menu": "header-submenu"
+      }
+    },
+    "banner": {
+      "type": "blog-banner",
+      "disabled": true,
+      "settings": {
+        "enable_section": true,
+        "enable_banner": true,
+        "image": "shopify://shop_images/warranty-desk.png",
+        "mobile_image": "shopify://shop_images/warranty-mob.png",
+        "desktop_fix_height": true,
+        "desktop_height": 400,
+        "mobile_fix_height": true,
+        "mobile_height": 300,
+        "ovarlay": "",
+        "margin_bottom": 0,
+        "caption_position": "above_image",
+        "title": "Cookie beleid",
+        "paragraph": "",
+        "caption_color": "#ffffff",
+        "text_alignment": "left",
+        "horizontal_alignment": "left",
+        "vertical_alignment": "bottom",
+        "mobile_text_alignment": "center",
+        "mobile_horizontal_alignment": "center",
+        "mobile_vertical_alignment": "middle"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "text_alignment": "left",
+        "question_title_select": "h5",
+        "faq_title": "",
+        "ship_title": ""
+      }
+    }
+  },
+  "order": [
+    "1a547266-992c-4d90-a747-75412ef9d869",
+    "banner",
+    "main"
+  ]
+}

@@ -1,0 +1,57 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-cart",
+  "sections": {
+    "cart-items": {
+      "type": "cart-section",
+      "settings": {
+        "enable_cart_title": true,
+        "cart_title": "Winkelwagen",
+        "text_alignment": "left",
+        "enable_product_image": true,
+        "enable_quantity": true,
+        "enable_payment": true,
+        "shopping_text": "Continue Shopping",
+        "shopping_url": "shopify://collections/shoes",
+        "title": "Aanbevolen voor jou",
+        "product_list": [
+          "blush-armband-2190ygo-14k-geelgoud",
+          "blush-armband-2189ygo-14k-geelgoud",
+          "blush-ring-1105rgo-rose-goud-14krt",
+          "blush-ring-1112wzi-wit-goud-14krt-met-zirconia"
+        ],
+        "tab_1_title": "Bezorging",
+        "tab_1_desc": "<p>Bestel op Maandag t/m vrijdag voor 15:00 voor bezorging de volgende dag in Nederland en een dag later in Belgie. Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
+        "tab_2_title": "Returns",
+        "tab_2_desc": "<p>Returns</p><p>In Nederland bezorgen wij met PostNL</p><p>Bestel op zondag t/m donderdag voor 14:00 met PostNL. Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>"
+      }
+    },
+    "1649131814b5945492": {
+      "type": "product-carousel",
+      "disabled": true,
+      "settings": {
+        "title": "<p>You might also like</p>",
+        "btn": "",
+        "btn_url": "",
+        "heading_selector": "h2",
+        "collection": "aanschuifringen",
+        "loop_infinite": true,
+        "amount_of_products": 6,
+        "desktop_grid": 4,
+        "mob_grid": "two_column"
+      }
+    }
+  },
+  "order": [
+    "cart-items",
+    "1649131814b5945492"
+  ]
+}

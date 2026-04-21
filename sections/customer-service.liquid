@@ -1,0 +1,84 @@
+{{ 'customer-service.css' | asset_url | stylesheet_tag }}
+<div class="service_main container offset-4 offset-r-3 {% if section.settings.en_border %} border-bottom {% endif %}">
+  <div class="ser_cls">
+    {% if section.settings.title != blank %}
+      <h3 class="ser_title">{{ section.settings.title }}</h3>
+    {% endif %}
+    {% if section.settings.cnt != blank %}
+      <p class="ser_cnt">{{ section.settings.cnt }}</p>
+    {% endif %}
+    {% if section.settings.url != blank %}
+      <div class="btn_block">
+        <a href="{{ section.settings.url }}" class="btn">{{ section.settings.btn }}</a>
+      </div>
+    {% endif %}
+    <div class="ser_blocks">
+      {% for block in section.blocks %}
+        <div class="ser_detail">
+          {% if block.settings.title != blank %}
+            <div class="inf_title">{{ block.settings.title }}</div>
+          {% endif %}
+          {% if block.settings.cnt != blank %}
+            <div class="inf_txt">{{ block.settings.cnt }}</div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% schema %}
+  {
+    "name": "Customer service",
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Title"
+      },
+      {
+        "type": "textarea",
+        "id": "cnt",
+        "label": "Content"
+      },
+      {
+        "type": "text",
+        "id": "btn",
+        "label": "Button"
+      },
+      {
+        "type": "url",
+        "id": "url",
+        "label": "URL"
+      },
+      {
+        "type": "checkbox",
+        "id": "en_border",
+        "label": "Border bottom ",
+        "default": false
+      }
+    ],
+    "blocks":[
+      {
+        "name": "Contact",
+        "type": "contact",
+        "settings": [
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Title"
+          },
+          {
+            "type": "richtext",
+            "id": "cnt",
+            "label": "Content"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      { 
+        "name": "Customer service"
+      }
+    ]
+  }
+{% endschema %}

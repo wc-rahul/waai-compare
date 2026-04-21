@@ -1,0 +1,282 @@
+.form-error{color:#f00;}
+.hide-form{display:none!important;}
+.account-wrap{display:flex;flex-wrap:wrap;}
+/* .account-left{width:30%;padding-right:20px;} */
+/* .account-right{width:70%;padding-right:20px;} */
+.order-row{display:flex;flex-wrap:wrap;}
+.order-row > div{width:14.28%;flex:0 0 auto;padding-right:10px;}
+.cart-discount svg{width:10px;height:10px;}
+.personal-part{width:100%;max-width:300px}
+/* .address-part{width:70%;flex:0 0 auto;padding-right:15px;} */
+/* .outer-wrap{display:flex;flex-wrap:wrap;} */
+.customer-field input[type="checkbox"]{vertical-align:middle;margin:0;}
+.customer-field label{vertical-align:middle;}
+.address-list{width:calc(33.33% - 40px*2/3);padding:20px;background:var(--color-bgwhite)}
+.address-list-outer{display:flex;flex-wrap:wrap;gap:40px}
+.address-edit-form{display:none;}
+.address-edit-form.active-form{display:block;}
+#address_form_new,.address-edit-form{display:none;}
+.active-open-form#address_form_new{display:block;}
+.order-details{border-collapse: collapse;}
+
+/* changes */
+
+.customer.login,.customer.register{background:var(--color-lcreme)}
+.main-login .left-img img,.main-reg .left-img img{width:100%}
+.main-login .left-img,.main-reg .left-img{position:relative}
+.main-login .left-img .image-text,.main-reg .left-img .image-text{position: absolute;top: 50%;left: 0px;transform: translateY(-50%);color: var(--color-bgwhite);text-align: center;width: 100%;padding: 0 20px;}
+.main-login .left-login,.main-reg .left-reg{padding-right:16px}
+.acco-reg-text,.acc-log-text{margin-top:15px}
+.acco-reg-text a,a.back-login{font-style:italic;text-decoration:underline}
+.right-login-inner,.right-reg-inner{max-width:413px;width:100%}
+.main-login-form,.main-reg-form{margin-top:30px}
+.main-login-form .customer-field,.main-reg-form .customer-field{margin-top:20px}
+.main-login-form .customer-field:first-child{margin-top:0}
+.submit-btn,.main-rec-form,.rec-pass-btn{margin-top:30px}
+a.enable-forgot,.back-to-store a{margin-top:15px;font-size:10px;line-height:18px;color:var(--color-sgrey);font-style:italic;text-decoration:underline}
+
+.recover-form{height:calc(100vh - 100px);display: flex;flex-direction: column;justify-content: center;max-width: 413px;width: 100%;margin: 0 auto;text-align: left;}
+.rec-text{margin-top:15px}
+
+.personal-part .personal-title{margin-bottom:30px}
+.personal-part .personal-form label{margin:20px 0 5px;display:block;font-size:9px}
+.personal-form input{color:var(--color-gblack)}
+
+.main-login .left-img img:last-child {display: none;}
+.main-login .left-img img:first-child,
+.main-login .left-img img:only-child {display: block;}
+
+/* account pages */
+.main-account,.main-address{background:var(--color-lcreme)}
+.main-account .account-wrap,.main-address .account-wrap{padding:60px 0 220px 0;}
+.main-login .login-form.right-login,.main-reg .right-reg{padding-right:40px}
+.main-address .account-wrap{padding-bottom:167px}
+.left-nav{margin-top:15px}
+.left-nav li{padding:5px 0;width:max-content}
+.left-nav li a{color:var(--color-sgrey);width:max-content}
+.left-nav li.active a{color:var(--color-gblack);font-style:italic}
+.log-out-btn, .delete-account-message {margin-top:20px}
+.delete-account-button {margin-top: 15px; font-size: 10px; line-height: 18px; color: var(--color-sgrey);font-style: italic;text-decoration: underline;}
+
+.main-address .account-right,.main-account .account-right{padding-top:50px}
+.address-part .add-title{margin-bottom:30px}
+.add-top .add-number span{margin-left:5px}
+.add-top .add-number,.add-top,.def-add{font-size:9px}
+.address-list .singal-add{margin-top:15px}
+.singal-add-btn{margin-top:34px}
+.singal-add-btn button{font-size:10px;line-height:180%;color:var(--color-sgrey);text-decoration:underline;font-style:italic;margin-right:10px;}
+.singal-add-btn button:last-child{margin-right:0}
+.new-add-btn{margin-top:30px}
+.main-def-add .def-add-check{height: 11px;width: 11px;border: 1px solid var(--color-taupe);border-radius: 50%;display: block;margin-right:5px;position:relative}
+.active.main-def-add .def-add-check::before{position: absolute;content: "";width: 7px;height: 7px;background: var(--color-taupe);border-radius: 50%;left: 1px;top: 1px;}
+
+.order .order-wrap{margin-top:20px}
+.order-top-bar *{font-family:var(--font-secondary);font-size:12px}
+.order .order-wrap .order-row{padding:10px 0}
+.no-order-text{line-height:150%;margin-top:30px}
+.no-order-btn{margin-top:30px;width:44%}
+.mob-singal-row .order-number{text-decoration:underline;text-decoration-skip-ink: none;}
+.mob-singal-row .order-status{text-decoration:underline}
+
+
+.new-add-title,.edit-add-title{margin-bottom:30px}
+.main-add-add .customer-field,.address-edit-form .customer-field{margin-top:20px}
+.main-add-add .customer-field label,.address-edit-form .customer-field label{margin-bottom:5px;display:inline-block}
+.main-add-add .customer-field.check-box label,.address-edit-form .customer-field.check-box label{margin-bottom:0}
+.add-add-btn{margin-top:30px;gap:10px}
+.add-add-btn a.cancal-btn{background:var(--color-creme)}
+#address_form_new,.address-edit-form form{max-width:300px;width:100%}
+
+
+/* account pages */
+
+.customer-field.check-box input[type=checkbox]{
+  position: absolute;
+  appearance: none;
+  -webkit-appearance: none;
+}
+.customer-field.check-box .cust-check{
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  border: 1px solid var(--color-taupe);
+  margin-right: 5px;
+}
+.customer-field.check-box label{
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor:pointer
+}
+.customer-field.check-box .cust-check-inner{
+  height: 8px;
+  width: 8px;
+  background: var(--color-taupe);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 2px;
+  transform: translateY(-50%);
+  opacity:0;
+  visibility:hidden;
+  transition:.33s
+}
+.customer-field.check-box input[type=checkbox]:checked~.cust-check-inner{
+  opacity:1;
+  visibility:visible;
+}
+
+.add-account-success{padding:6px 15px;text-align:center;background:var(--color-creme);margin:0 -40px;position:absolute;width:100%;top:0;opacity:0;visibility:hidden;}
+.add-account-success.active{opacity:1;visibility:visible;}
+
+.empty-add-text{display:none}
+.empty-add-text.active{display:block}
+
+
+/* changes */
+
+/*  order page  */
+
+.order-main-page{padding-top:50px;padding-bottom:50px}
+.order-main-page .order-top{text-align:center}
+.order-main-page .order-top a.btn{margin-top:15px}
+.order-main-page .account-bottom{display:none}
+.order-main-page .order-bottom{max-width: 800px;width: 100%;margin: 50px auto 0;text-align: left;}
+.order-main-page .order-bottom table{margin:0 auto;max-width:800px;width:100%;border:transparent}
+.account-right .customer-order-main-info h3{padding-bottom: 1rem;}
+.customer-order-main-info > h3:nth-child(1) { margin-bottom: 1rem; }
+.qty-mobile {display:none}
+.back-to-order-btn{ display: none; justify-content: center; align-items: center; margin-top: 2rem;}
+.no-image-product { width: 95px; height: 95px; background: var(--color-creme);}
+
+/*  order page-grid  */
+.order-details-grid {
+  display: grid;
+  grid-template-columns: 4fr 2fr 1fr 1fr;
+  gap: 20px;
+  background-color: var(--color-bgwhite);
+  margin: 2rem 5rem 0 0;
+  padding: 1.5rem;
+  max-width: 75%;
+}
+.title-part{
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding-left: 1rem;
+}
+.title-part .second-title, .property-title{font-size: 10px; color: var(--color-sgrey); line-height: 150%;}
+
+.grid-item.customer-order-item {
+  display: flex;
+  flex-direction: row;
+}
+.grid-item.customer-order-item .customer-order-item-image {
+width: 95px;
+}
+.customer-order-item-image img { min-width: 95px; min-height: 95px;}
+
+.grid-header {
+  display: contents;
+}
+
+.grid-header > span {
+  color: var(--color-sgrey);
+}
+
+.grid-row {
+  display: contents;
+}
+
+/*  order page  */
+
+
+@media(max-width:1199px){
+  .address-list{width:calc(50% - 20px)}
+}
+
+
+@media(max-width:991px){
+  /* .account-right{width:100%;padding-right:0;} */
+  /* .account-left{width:100%;padding-right:0;} */
+  /* .account-sider,.order,.account-page-active{display:none;} */
+  .account-page-active.active .order,.account-page-active.active{display:block;}
+
+  .main-login .login-form.right-login,.main-reg .right-reg{padding-left:40px}
+  .right-login-inner, .right-reg-inner{max-width:100%}
+  .main-login .left-login, .main-reg .left-reg{padding-right:0}
+  .address-list-outer{gap:20px}
+  .address-list{width:calc(50% - 10px)}
+  .order-row>div{width:20%}
+}
+@media(max-width:767px){
+  .personal-part,.address-part{width:100%;}
+  .address-list{width:100%;}
+
+  .main-login .left-img img:first-child {display: none;}
+  .main-login .left-img img:last-child,.main-login .left-img img:only-child {display: block;}
+  .main-login .login-form.right-login,.main-reg .right-reg{padding:60px 15px 100px}
+  .recover-form{justify-content:start;max-width:100%;padding:60px 15px}
+
+  .main-account .account-wrap, .main-address .account-wrap{padding:40px 0 125px}
+  .left-nav{display:flex;flex-wrap:nowrap;overflow-x:auto;column-gap:30px;margin-top:22px}
+  .left-nav li{padding:19px 0}
+  .log-out-btn{margin-top:10px}
+  .main-address .account-right, .main-account .account-right{padding-top:40px}
+  .personal-part{max-width:100%}
+  #address_form_new,.address-edit-form form{max-width:100%;}
+
+  .left-nav li.active{order:1}
+  .left-nav li{order:2}
+  
+}
+
+
+@media(max-width:575px){
+  .order .order-wrap .order-row.order-top-bar{display:none}
+  .order-row{display: flex; /* flex-direction: column; */}
+  .order-row>div{width:50%}
+  .order-row .mob-singal-row:nth-child(odd) {width:70%}
+  .order-row .mob-singal-row:nth-child(even) {width:30%}
+  .mob-singal-row{padding-top:10px;padding-bottom:10px}
+  .order .order-wrap .order-row{border-bottom:1px solid var(--color-creme)}
+  .order .order-wrap .order-row:last-child{border-bottom:none}
+  .account-right .order a.no-order-btn{width:100%}
+  .new-add-btn .add-address.btn{width:100%}
+  .grid-header {display: none;}
+  .customer-order-qty, .customer-order-price {display: none;}
+  .qty-mobile {display:unset}
+  .order-details-grid{grid-template-columns: 3fr 1fr; max-width: unset; margin: 1rem -15px 0 -15px; padding: 1rem; }
+  .back-to-order-btn{ display: flex}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

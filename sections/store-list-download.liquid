@@ -1,0 +1,49 @@
+{%- liquid
+  assign sheet_url = section.settings.google_sheet_url
+  assign csv_url = ''
+  
+  if sheet_url != blank
+    # Extract sheet ID from /d/{ID}/
+    assign sheet_id = sheet_url | split: '/d/' | last | split: '/' | first
+    
+    # Extract gid from URL (check both ?gid= and #gid=)
+    assign gid = ''
+    if sheet_url contains '?gid='
+      assign gid = sheet_url | split: '?gid=' | last | split: '&' | first | split: '#' | first
+    elsif sheet_url contains '#gid='
+      assign gid = sheet_url | split: '#gid=' | last | split: '&' | first
+    endif
+    
+    # Construct CSV export URL
+    if sheet_id != blank and gid != blank
+      assign csv_url = 'https://docs.google.com/spreadsheets/d/' | append: sheet_id | append: '/export?format=csv&gid=' | append: gid
+    endif
+  endif
+-%}
+
+<div class="store-list-section" style="max-width: 1200px; margin: 60px auto; padding: 0 20px;">
+  <div style="text-align: center;">
+    {%- if csv_url != blank -%}
+      <a href="{{ csv_url }}" 
+         class="button" 
+         download="blush-dealers-list.csv"
+         style="display: inline-block; padding: 15px 30px; background-color: #454545; color: #fff; text-decoration: none; border-radius: 4px; font-weight: 500;">
+        {{ 'store_locator.download_list' | t }}
+      </a>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Store List Download",
+  "settings": [
+    {
+      "type": "url",
+      "id": "google_sheet_url",
+      "label": "Google Sheet link",
+      "info": "Paste the link here. Ex: https://docs.google.com/spreadsheets/d/17syOqFher8WVTNHuKuvbSR8hNlGi2Z4RTxZw7ozHcbs/edit?gid=153796036#gid=153796036"
+    }
+  ]
+}
+{% endschema %}

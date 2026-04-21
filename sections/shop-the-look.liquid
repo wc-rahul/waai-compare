@@ -1,0 +1,82 @@
+{% if product.metafields.custom.shop_de_look_selecteer_producten.value != blank %}
+{{ 'shop-the-look.css' | asset_url | stylesheet_tag }}
+
+<section class="section-shop-the-look section-id-{{section.id}} container">
+  <div class="main-shop-the-look row align_center {% if product.metafields.custom.shop_de_look_selecteer_producten.value > 2 %}sticky{% endif %}">
+    <div class="left-side col-6 col-md-12 offset-1">
+       {% if section.settings.title != blank %}<h3 class="main-tilte block_991">{{ section.settings.title }}</h3>{% endif %}
+        {{ product.metafields.custom.shop_de_look_bannerafbeelding.value | image_url: width: auto | image_tag:loading: 'lazy',class: image_class}}
+    </div>
+    <div class="right-side col-6 col-md-12 offset-1 offset-r-1">
+      {% if section.settings.title != blank %}<h3 class="main-tilte none_991">{{ section.settings.title }}</h3>{% endif %}
+      <ul class="product-list row">
+        {% assign product_meta = product.metafields.custom.shop_de_look_selecteer_producten.value  %}
+        {% for s_product in product_meta limit:4  %}
+
+        {% for var in s_product.variants %}
+          {% assign var_title = var.title  %}
+        {% endfor %}
+        
+          <li class="singal-product-list col-6 col-sm-12 ">
+            <div class="product-image">
+              {{ s_product.featured_image | image_url: width: auto | image_tag:loading: 'lazy',class: image_class}}
+              <div class="add-to-cart none_767">
+          {% comment %}
+          option to directly add the product to the cart if it only has 1 variant 
+                {% if var_title == 'Default Title'  %}
+                  <a data-id="{{ s_product.selected_or_first_available_variant.id }}" class="btn btn_grey {% if s_product.available %} not-var {% endif %} w-100">{% if s_product.available %}{{ 'products.product.add' | t }}{% else %}{{ 'products.product.sold_out' | t }}{% endif %}</a>
+                {% else %}
+                  <a href="{{ s_product.url }}" class="btn btn_grey var w-100">{{ 'products.product.view' | t }}</a>
+                {% endif %}
+          {% endcomment %}
+                  <a href="{{ s_product.url }}" class="btn btn_grey var w-100">{{ 'products.product.view' | t }}</a>
+
+              </div>
+            </div>
+            <div class="product-info">
+              {% assign pro_first = s_product.title | split: '-' | first %}
+              <p class="title">{{ pro_first }}</p>
+              <p class="price">{{ s_product.price | money }}</p>
+              <div class="add-to-cart block_767">
+                {% if var_title == 'Default Title'  %}
+                  <a href="{{ s_product.url }}" class="btn btn_grey not-var w-100">{{ 'products.product.view' | t }}</a>
+                {% else %}
+                  <a href="{{ s_product.url }}" class="btn btn_grey var w-100">{{ 'products.product.view' | t }}</a>
+                {% endif %}
+              </div>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+{% endif %}
+
+
+
+{% schema %}
+  {
+    "name": "shop the look",
+    "settings": [
+      {
+        "type":"text",
+        "id":"title",
+        "label":"title"
+      }
+    ],
+    "presets":[
+      {
+        "name":"shop the look"
+      }
+    ]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

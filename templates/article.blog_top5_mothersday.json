@@ -1,0 +1,315 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_teaxND": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/Blush_blog_moederdag_1_fc77de31-2d2c-455f-99f7-aaf526b49d68.webp",
+        "image_position": "right",
+        "image_url": "",
+        "heading": "<p>Onze <em>top 5 cadeaus</em> voor Moederdag</p>",
+        "text": "<p>Op<em> Moederdag</em> vieren we de liefde voor alle moeders. Dat doen we met een knuffel, een kaartje, een bloemetje of met een mooi <em>cadeau</em>. Wil je dit jaar<em> jouw mam, oma</em> of een <em>andere moede</em>r een sprankelende verrassing geven? Dan hebben we een paar<em> leuke suggesties</em> voor je. </p>"
+      }
+    },
+    "text_block_LdVgma": {
+      "type": "text-block",
+      "disabled": true,
+      "name": "blog_Text block",
+      "settings": {
+        "content": "<p>Binnenkort is het Moederdag. Een dag ter ere van moeders bestond al in het oude Griekenland en ook in andere culturen wordt haar bijzondere rol al eeuwenlang geëerd. De manier waarop wij in Nederland tegenwoordig Moederdag vieren is afkomstig uit Amerika waar, na diverse campagnes door verschillende vrouwen, president Woodrow Wilson in 1914 besloot dat voortaan elke tweede zondag van mei Moederdag moest worden.</p>",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "text_block_bRXfDE": {
+      "type": "text-block",
+      "disabled": true,
+      "settings": {
+        "content": "<p>1. Klassiek, ovalen 14k geelgouden medaillon<br/><br/>Tip: Aan de binnenzijde zit een zilveren plaatje dat je bij een van onze verkooppunten kunt laten graveren met bijvoorbeeld ‘je 1ste moederdag’ of de naam/namen van je kindje(s).<br/><br/><a href=\"https://blush-jewels.com/collections/lockets\"><em>Shop medaillons</em></a></p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_with_text_block_gWyPa6": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/FOTO9_596_v2.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>1. Ovalen 14k gouden medaillon</em><br/><br/>Tip: Aan de binnenzijde zit een zilveren plaatje dat je bij een van onze verkooppunten kunt laten graveren met bijvoorbeeld ‘je 1ste moederdag’ of de naam/namen van je kindje(s).<br/><br/><a href=\"https://blush-jewels.com/collections/lockets\"><em>Shop medaillons</em></a></p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_PzNmby": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/FOTO21_446.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>2. Tijdloze 14k gouden oorstekers</em></p><p><br/>Tip: Een lief gebaar hoeft niet veel te kosten (verkrijgbaar in verschillende formaten).<br/><br/><a href=\"/collections/earstuds\" title=\"Shop Oorstekers\"><em>Shop oorstekers</em></a></p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_BE6UyX": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/FOTO5_103.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>3. Oorbedelset</em><br/><br/>Tip: Maak een prachtige moederdagcadeauset door zelf oorbedels, oorhangers en voorhangers te combineren tot een onvergetelijk, persoonlijk geschenk.<br/><br/><a href=\"https://blush-jewels.com/pages/all-earcharm-sets\" target=\"_blank\" title=\"Shop oorbedelsets\"><em>Shop oorbedelsets</em></a></p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_GhBcRi": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/parel.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>4. Klassieke 14k gouden pareloorstekers</em><br/><br/>Tip: Deze tijdloze klassiekers (verkrijgbaar in verschillende formaten) matchen ook prachtig met ander parelsieraden.<br/><br/><a href=\"/collections/earrings?pf_t_materiaal=Parel\" target=\"_blank\" title=\"Shop Parel oorstekers\"><em>Shop parel oorstekers</em></a></p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_DhCrCV": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Blush_Mexico_000000070004.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>5. Elegante 14k geelgouden armband</em><br/><br/>Tip: ‘Closed forever’ heten de schakels die deze stijlvolle armband verbinden. Als dat geen prachtig manier is om de band met een moeder te onderstrepen… <br/><br/><a href=\"https://blush-jewels.com/collections/bracelets\" target=\"_blank\" title=\"Shop Armbanden\"><em>Shop armbanden</em></a></p>",
+        "text_position": "center"
+      }
+    },
+    "image_block_6g9KwW": {
+      "type": "image-block",
+      "disabled": true,
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/6080YGO.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Blush_blog_moederdag_locket.png",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://collections/medaillons"
+      }
+    },
+    "text_block_zeccPM": {
+      "type": "text-block",
+      "disabled": true,
+      "settings": {
+        "content": "<p>2. Sierlijke, tijdloze 14k gouden</p><p><br/>Tip: Een lief gebaar hoeft niet veel te kosten (verkrijgbaar in verschillende formaten).<br/><br/><a href=\"/collections/earstuds\" title=\"Shop Oorstekers\"><em>Shop oorstekers</em></a></p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_NVywFj": {
+      "type": "image-block",
+      "disabled": true,
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/7193YZI_b3d2ff76-951b-47e9-af68-079c672e5716.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Blush_blog_moederdag_oorstekers.png",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://collections/oorknopjes"
+      }
+    },
+    "text_block_xPRmRz": {
+      "type": "text-block",
+      "disabled": true,
+      "settings": {
+        "content": "<p>3. Oorbedelset<br/><br/>Tip: Maak een prachtige moederdagcadeauset door zelf oorbedels, oorhangers en voorhangers te combineren tot een onvergetelijk, persoonlijk geschenk.<br/><br/><a href=\"https://blush-jewels.com/pages/all-earcharm-sets\" target=\"_blank\" title=\"Shop oorbedelsets\"><em>Shop oorbedelsets</em></a></p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_GKEagG": {
+      "type": "image-block",
+      "disabled": true,
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/800LAPM.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Blush_blog_moederdag_oorbedels.png",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://pages/alle-oorbedel-sets"
+      }
+    },
+    "text_block_8qz89f": {
+      "type": "text-block",
+      "disabled": true,
+      "settings": {
+        "content": "<p>4. Subtiele, klassieke, pareloorstekers<br/><br/>Tip: Deze tijdloze klassiekers (verkrijgbaar in verschillende formaten) matchen ook prachtig met ander parelsieraden.<br/><br/><a href=\"/collections/earrings?pf_t_materiaal=Parel\" target=\"_blank\" title=\"Shop Parel oorstekers\"><em>Shop parel oorstekers</em></a></p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_jLc7eT": {
+      "type": "image-block",
+      "disabled": true,
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/7049YPW_4372dc87-df06-4ba8-8305-e40a9bc87a78.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Blush_blog_moederdag_parel_oorbellen.png",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://collections/parel-oorbellen"
+      }
+    },
+    "text_block_WVgQx4": {
+      "type": "text-block",
+      "disabled": true,
+      "settings": {
+        "content": "<p>5. Elegante 14k geelgouden armband<br/><br/>Tip: ‘Closed forever’ heten de schakels die deze stijlvolle armband verbinden. Als dat geen prachtig manier is om de band met een moeder te onderstrepen… <br/><br/><a href=\"https://blush-jewels.com/collections/bracelets\" target=\"_blank\" title=\"Shop Armbanden\"><em>Shop armbanden</em></a></p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_jmTdR7": {
+      "type": "image-block",
+      "disabled": true,
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/Armbanden_28b84b0c-b055-4153-b009-a73f187519bf.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Blush_blog_moederdag_armbanden.png",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://collections/armbanden"
+      }
+    },
+    "text_block_k94wmG": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>We hopen je met onze suggesties te hebben geïnspireerd. En op <span style=\"text-decoration:underline\">blush-jewels.com</span> vind je natuurlijk nog veel meer mooie sieraden, voor allerlei mooie momenten. Het belooft een schitterende Moederdag te worden. Hoera voor alle moeders!</p>",
+        "padding_top": 20,
+        "padding_bottom": 60
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_teaxND",
+    "text_block_LdVgma",
+    "text_block_bRXfDE",
+    "image_with_text_block_gWyPa6",
+    "image_with_text_block_PzNmby",
+    "image_with_text_block_BE6UyX",
+    "image_with_text_block_GhBcRi",
+    "image_with_text_block_DhCrCV",
+    "image_block_6g9KwW",
+    "text_block_zeccPM",
+    "image_block_NVywFj",
+    "text_block_xPRmRz",
+    "image_block_GKEagG",
+    "text_block_8qz89f",
+    "image_block_jLc7eT",
+    "text_block_WVgQx4",
+    "image_block_jmTdR7",
+    "text_block_k94wmG",
+    "featured_blog_neX9NU"
+  ]
+}

@@ -1,0 +1,5 @@
+.mt_title {font-style: italic;margin-bottom: 30px;}
+.mt_desc {max-width: 785px;}
+.mt_desc p {font-family:var(--font-primary);font-size: 24px;line-height: 140%;}
+/* media query */
+@media screen and (max-width:991px){.medtxt_col{text-align: center;}.mt_desc{margin: 0 auto;}.mt_desc p{font-size: 18px;}}

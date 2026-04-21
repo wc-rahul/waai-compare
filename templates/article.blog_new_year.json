@@ -1,0 +1,171 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_teaxND": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/studio_18-772_f0942a7e-a7a8-4ec5-afab-8b66cd1b4226.webp",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Geef dit jaar een cadeau om van te blozen</p>",
+        "text": "<p>Het is weer bijna zover, de feestdagen staan voor de deur. Een tijd waarbij we heerlijk bij elkaar komen om samen mooie momenten te beleven. In groot gezelschap of klein en intiem, ieder viert de feestdagen op zijn of haar eigen manier. In je mooiste pak, met lekker eten en veel gezelligheid. Kaarsjes aan, glinsterende glitters op je kleding en pakjes uit de schoorsteen of onder de boom. Geef dit jaar een cadeau om van te blozen, want met een mooi sieraad geef je een statement vanuit je hart.</p>"
+      }
+    },
+    "text_block_bRXfDE": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><strong>Onder de boom<br/><br/></strong>Komt de Kerstman jullie dit jaar verwennen? Dit jaar pak je uit met een klein pakje onder de boom – een klein pakje met een groots effect. Want de kleine pakjes onder de boom, daar kunnen de meest bijzondere cadeau's inzitten.<br/><br/>Wat dacht je van dit <a href=\"/collections/new-necklaces/products/blush-collier-3122wzi-14k-witgoud-met-zirkonia\"><em><strong>schitterende collier</strong></em></a> met drie kleine hangertjes – het ideale cadeau om te geven en de wangen te doen blozen. Gemaakt van witgoud met drie speelse hangers waarvan een met zirkonia, een collier dat past bij de stijl van elke vrouw. Subtiel, elegant en stoer. </p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_6g9KwW": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/3122WZI-9065WZI-7232WGO-7197WZI_3cc32a52-c5dc-469c-9558-09da0669e4e7.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/3122WZI.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://products/blush-collier-3122wzi-14k-witgoud-met-zirkonia"
+      }
+    },
+    "text_block_zeccPM": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><strong>Simpel statement<br/><br/></strong>Zijn de feestdagen bij jullie momenten om in je lekkere wollen comfy kleren bij elkaar te zitten en de panty’s juist in de kast te laten? Geef je geliefden dan iets waar ze het warm van gaan krijgen en dat het huispak een instant upgrade geeft.<br/><br/>Zoals een<em> </em><a href=\"/collections/new-rings/products/blush-products-zegelring-1219yon-14k-geelgoud-met-onyx\"><em><strong>zegelring</strong></em></a> waarmee je de liefde voor die bijzondere vrouw in je leven meteen officieus bezegeld. </p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_NVywFj": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/1219YON_model_shot.webp",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/1219YON_03.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://products/zegelring-1219yon-14k-geelgoud-met-onyx"
+      }
+    },
+    "text_block_xPRmRz": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><strong>Schitterend aan tafel</strong> <br/><br/>Gaan jullie dit jaar juist wel in de mooiste feestkleding aan tafel? Dan is een sierlijke accessoire de perfecte toevoeging aan de feestelijke outfit.<br/><br/>Wat dacht je van <a href=\"/products/blush-collier-3126yzi-14k-geelgoud-met-zirkonia\" title=\"Ketting 3126YZI - 14k Geelgoud met zirkonia\"><em>dit prachtige collier</em></a> met twee innig verstrengelde ringen. Als het teken van oneindigheid staat deze ketting symbool voor de oneindige liefde die je voelt voor de ontvanger. In 14 karaat goud met zirkonia’s die nog meer zullen schitteren bij gezellig kaarslicht of de feestelijke verlichting in de boom. </p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_GKEagG": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/3126YZI_77c88ca1-88de-4cf9-89e8-717fd9a70131.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/3126YZI.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://products/blush-collier-3126yzi-14k-geelgoud-met-zirkonia"
+      }
+    },
+    "text_block_8qz89f": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><strong>Het dessert: arm candy<br/><br/></strong>Sluit je feestmaaltijd af met een dessert dat niet de magen maar juist de harten vult – met liefde. Zeker na een diner aan een grote tafel met de lekkerste hapjes, volle borden en veel gangen, is een luchtig dessert een fijne afsluiter. Dus laat dit jaar het dessert het stralende pronkstuk zijn van de avond en geef een sieraad.<br/><br/>Een delicate <a href=\"/collections/new-bracelets/products/blush-armband-2187yzi-14k-geelgoud-met-zirkonia\"><em><strong>armband</strong></em></a> dat prijkt om de pols van een geliefde is de perfecte kers op de spreekwoordelijke taart.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_jLc7eT": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/2187YZI_02637d1d-f3be-4e59-8288-87ce7bcf1b7c.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/2187YZI.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://products/blush-armband-2187yzi-14k-geelgoud-met-zirkonia"
+      }
+    },
+    "text_block_k94wmG": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Hoe je de feestdagen dan ook gaat vieren, vier het met geliefde familie en vrienden en pak uit voor elkaar! Ga los in de keuken, trek iets aan waarin jij je mooi voelt en verwen de mensen om je heen. De feestdagen zijn het ultieme moment van het jaar om diegene die je liefhebt te laten schitteren, stralen en blozen.</p>",
+        "padding_top": 20,
+        "padding_bottom": 60
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_teaxND",
+    "text_block_bRXfDE",
+    "image_block_6g9KwW",
+    "text_block_zeccPM",
+    "image_block_NVywFj",
+    "text_block_xPRmRz",
+    "image_block_GKEagG",
+    "text_block_8qz89f",
+    "image_block_jLc7eT",
+    "text_block_k94wmG",
+    "featured_blog_neX9NU"
+  ]
+}

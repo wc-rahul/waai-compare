@@ -1,0 +1,199 @@
+{{ 'collection-highlight.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+
+.main-collection-highlight .bottom-image img:last-child {
+  display: none;
+}
+.main-collection-highlight .bottom-image img:first-child,
+.main-collection-highlight .bottom-image img:only-child {
+  display: block;
+}
+
+@media (max-width: 767px) {
+  .main-collection-highlight .bottom-image img:first-child {
+    display: none;
+  }
+  .main-collection-highlight .bottom-image img:last-child,
+  .main-collection-highlight .bottom-image img:only-child {
+    display: block;
+  }
+}
+
+{% comment %}
+.parallax-1 {
+  background-image: url({{section.settings.img | img_url:'master' }});
+  min-height:500px
+}
+    
+@media(max-width:575px){
+  .parallax-1{min-height:400px}
+}
+{% endcomment %}
+
+{% endstyle %}
+
+{% comment %} {% assign product_types = section.settings.product_type | split: ',' %}
+{% assign display_section = false %}
+{% assign default_section = false %}
+
+{% if product_types.size > 0 %}
+  {% for type in product_types %}
+    {% if type == product.type %}
+      {% assign display_section = true %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% if display_section == false %}
+  {% if section.settings.product_type == blank %}
+    {% assign default_section = true %}
+  {% endif %}
+{% endif %}
+
+{% if display_section or default_section %}
+  <section class="section-collection-highlight section-id-{{section.id}} container">
+    <div class="main-collection-highlight ">
+      <div class="collection-top">
+        {% if section.settings.title != blank %}<p class="sub-title italic">{{ section.settings.title }}</p>{% endif %}
+        {% if section.settings.description != blank %}<h3 class="title">{{ section.settings.description }}</h3>{% endif %}
+      </div>
+      <div class="bottom-image">
+        {% if section.settings.img != blank %}
+          {{ section.settings.img | image_url: width: 2000 | image_tag:loading: lazy_load,class:'none_767',width: auto,height: auto,sizes: '100vw',widths: '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840',alt: block.settings.slide_image.alt| escape}}
+        {% endif %}
+        {% if section.settings.mob_img != blank %}
+          {{ section.settings.mob_img | image_url: width: 2000 | image_tag:loading: lazy_load,class:'block_767',width: auto,height: auto,sizes: '100vw',widths: '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840',alt: block.settings.slide_image.alt| escape}}
+        {% endif %}
+        <div class="banner-text">
+          <a href="{{ section.settings.btn_url }}" class="btn btn_p_outline">{{ section.settings.btn_text }}</a>
+        </div>
+      </div>
+    </div>
+  </section> {% endcomment %}
+
+{% assign default_block = nil %}
+{% assign block_rendered = false %}
+
+{% for block in section.blocks %}
+  {% assign product_types = block.settings.product_type | split: ',' %}
+  {% assign block_matched = false %}
+  
+  {% for type in product_types %}
+    {% if type == product.type %}
+      {% assign block_matched = true %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+  
+  
+  {% if block_matched %}
+    <section class="section-collection-highlight section-id-{{section.id}} container">
+      <div class="main-collection-highlight ">
+        <div class="collection-top">
+          {% if block.settings.title != blank %}<p class="sub-title italic">{{ block.settings.title }}</p>{% endif %}
+          {% if block.settings.description != blank %}<h3 class="title">{{ block.settings.description }}</h3>{% endif %}
+        </div>
+        <div class="bottom-image">
+          {% if block.settings.img != blank %}
+            {{ block.settings.img | image_url: width: 2000 | image_tag:loading: lazy_load,class:'none_767',width: auto,height: auto,sizes: '100vw',widths: '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840',alt: block.settings.slide_image.alt| escape}}
+          {% endif %}
+          {% if block.settings.mob_img != blank %}
+            {{ block.settings.mob_img | image_url: width: 2000 | image_tag:loading: lazy_load,class:'block_767',width: auto,height: auto,sizes: '100vw',widths: '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840',alt: block.settings.slide_image.alt| escape}}
+          {% endif %}
+          <div class="banner-text">
+            <a href="{{ block.settings.btn_url }}" class="btn btn_p_outline">{{ block.settings.btn_text }}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    {% assign block_rendered = true %}
+    {% break %}
+  {% elsif block.settings.product_type == '' %}
+    {% assign default_block = block %}
+  {% endif %}
+{% endfor %}
+
+{% if block_rendered == false and default_block != nil %}
+  <section class="section-collection-highlight section-id-{{section.id}} container">
+    <div class="main-collection-highlight ">
+      <div class="collection-top">
+        {% if default_block.settings.title != blank %}<p class="sub-title italic">{{ default_block.settings.title }}</p>{% endif %}
+        {% if default_block.settings.description != blank %}<h3 class="title">{{ default_block.settings.description }}</h3>{% endif %}
+      </div>
+      <div class="bottom-image">
+        {% if default_block.settings.img != blank %}
+          {{ default_block.settings.img | image_url: width: 2000 | image_tag:loading: lazy_load,class:'none_767',width: auto,height: auto,sizes: '100vw',widths: '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840',alt: default_block.settings.slide_image.alt| escape}}
+        {% endif %}
+        {% if default_block.settings.mob_img != blank %}
+          {{ default_block.settings.mob_img | image_url: width: 2000 | image_tag:loading: lazy_load,class:'block_767',width: auto,height: auto,sizes: '100vw',widths: '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840',alt: default_block.settings.slide_image.alt| escape}}
+        {% endif %}
+        <div class="banner-text">
+          <a href="{{ default_block.settings.btn_url }}" class="btn btn_p_outline">{{ default_block.settings.btn_text }}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endif %}
+
+{% schema %}
+  {
+    "name": "Collection Highlight",
+    "blocks": [
+      {
+        "type": "content_block",
+        "name": "Content Block",
+        "settings": [
+          {
+            "type": "text",
+            "id": "product_type",
+            "label": "Product Type",
+            "info": "Leave empty for the default block."
+          },
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Title"
+          },
+          {
+            "type": "richtext",
+            "id": "description",
+            "label": "Description"
+          },
+          {
+            "type": "image_picker",
+            "id": "img",
+            "label": "Image"
+          },
+          {
+            "type": "image_picker",
+            "id": "mob_img",
+            "label": "Mobile Image"
+          },
+          {
+            "type": "text",
+            "id": "btn_text",
+            "label": "Button Text"
+          },
+          {
+            "type": "url",
+            "id": "btn_url",
+            "label": "Button URL"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Default Collection Highlight"
+      }
+    ]
+  }
+  {% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

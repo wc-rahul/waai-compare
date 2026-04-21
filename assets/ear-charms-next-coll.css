@@ -1,0 +1,8 @@
+.section-ear-charms-next-coll{text-align:center;}
+.ear-charms-next-coll{display:inline-grid;text-align:center;gap:13px;}
+@media(min-width:992px){
+  .section-ear-charms-next-coll{padding:150px 0;border-bottom:1px solid var(--color-creme);}
+}
+@media(max-width:991px){
+  .section-ear-charms-next-coll{padding:94px 0;}
+}

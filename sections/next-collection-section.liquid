@@ -1,0 +1,46 @@
+{% style %}
+
+.section-next-collection{padding-top:135px;padding-bottom:150px}
+.section-next-collection p{line-height:180%}
+.section-next-collection a.btn{margin-top:13px}
+
+  @media(max-width:767px){
+    .section-next-collection {padding-top: 101px;padding-bottom: 101px;}
+  }
+  
+{% endstyle %}
+
+
+{% if collection.metafields.custom.next_collection.value != blank %}
+<section class="section-next-collection section-id-{{section.id}} container">
+  <div class="next_collection_section text-center">
+    <p>{{ section.settings.text }}</p>
+    {% if collection.metafields.custom.next_collection.value != blank %}<a class="btn btn_s_outline" href="{{ collection.metafields.custom.next_collection.value.url }}">{{ collection.metafields.custom.next_collection.value.title }}</a>{% endif %}
+  </div>
+</section>
+{% endif %}
+
+
+{% schema %}
+  {
+    "name": "next collection section",
+    "settings": [
+      {
+        "type":"text",
+        "id":"text",
+        "label":"heading text"
+      }
+    ],
+    "presets":[
+      {
+        "name":"next collection section"
+      }
+    ]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

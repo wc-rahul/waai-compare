@@ -1,0 +1,4 @@
+<div id="cart-notification-product" class="cart-notification-product row space_between align_center">
+    <p class="product-title">{{ 'products.product.cart_notification' | t }}</p>
+    <button type="submit" id="checkout" class="cart-checkout-button btn btn_grey" name="checkout"{% if cart == empty %} disabled{% endif %} form="cart">{{ 'sections.cart.checkout' | t }}</button>
+</div>

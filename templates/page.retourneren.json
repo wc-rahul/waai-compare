@@ -1,0 +1,119 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-page",
+  "sections": {
+    "92c1413a-f943-4ccd-99f5-19c13d8e7955": {
+      "type": "header-submenu",
+      "settings": {
+        "menu": "header-submenu"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "blocks": {
+        "397ff9ad-507e-4eba-a128-5024e6227c4e": {
+          "type": "faq",
+          "settings": {
+            "question": "Kan ik de artikelen terugsturen met een zelfgekozen vervoerder?",
+            "answer": "<p>Via ons retour portaal is het mogelijk om gratis de producten retour te sturen met meerdere vervoerders. Indien u ervoor kiest om via een zelfgekozen vervoerder de producten retour te sturen, bent u zelf verantwoordelijk voor de kosten van de retourzending en draagt u ook het risico voor de verzending. </p>"
+          }
+        },
+        "365a1f5a-6063-4c3e-aa8f-28bf9714d466": {
+          "type": "faq",
+          "settings": {
+            "question": "Hoe snel word ik terugbetaald na retourneren?",
+            "answer": "<p>Op het moment dat wij uw retourzending in goede orde hebben ontvangen, krijgt u van ons een ontvangstbevestiging. Wij betalen het gehele aankoopbedrag (inclusief eventuele verzend- en betaalkosten) zo snel mogelijk, maar uiterlijk binnen 14 dagen terug na ontvangst van de herroeping-mededeling. Wij mogen echter wel wachten met terugbetaling totdat we de producten hebben ontvangen, of tot het moment dat u aangetoond heeft deze te hebben opgestuurd.</p><p>Het aankoopbedrag wordt terugbetaald met hetzelfde betaalmiddel als waarmee u de aankoop heeft gedaan (voor zover technische mogelijk).</p>"
+          }
+        },
+        "bab948e4-aec3-4166-ac33-a21987c0523e": {
+          "type": "faq",
+          "settings": {
+            "question": "Binnen welke termijn kan ik een artikel retourneren?",
+            "answer": "<p>U heeft het recht om binnen een termijn van 30 de overeenkomst te herroepen.</p><p>De herroepingstermijn verstrijkt 30 dagen na de dag waarop u of een door u aangewezen derde, die niet de vervoerder is, het goed fysiek in bezit krijgt. Om de herroepingstermijn na te leven volstaat het om uw mededeling betreffende uw uitoefening van het herroepingsrecht te verzenden voordat de herroepingstermijn is verstreken.</p><p>U dient de goederen onverwijld, doch in ieder geval niet later dan 30 dagen na de dag waarop u het besluit de overeenkomst te herroepen aan ons heeft medegedeeld, aan ons terug te zenden of te overhandigen. U bent op tijd als u de goederen terugstuurt voordat de termijn van 30 dagen is verstreken.</p>"
+          }
+        },
+        "49568cfa-76bf-4fa9-877a-e9135459a24f": {
+          "type": "faq",
+          "settings": {
+            "question": "Kan ik gebruikmaken van het herroepingsrecht?",
+            "answer": "<p>Indien u gebruik maakt van uw herroepingsrecht, zal het product in de originele staat en verpakking aan ons geretourneerd worden (indien redelijkerwijs mogelijk).</p><p>U bent alleen aansprakelijk voor de waardevermindering van de goederen die het gevolg zijn van het gebruik van de goederen, dat verder gaat dan nodig is om de aard, de kenmerken en de werking van de goederen vast te stellen. Wij zullen ook een waardevermindering in rekening brengen wanneer accessoires ontbreken.</p><p>U kunt <a href=\"https://cdn.shopify.com/s/files/1/0036/5805/5791/files/Modelformulier_voor_herroeping.doc?2911\"><em><strong>hier</strong></em></a> het Europees modelformulier voor herroeping printen.</p>"
+          }
+        },
+        "662da9a3-2921-49a9-bd57-cc25105e1d19": {
+          "type": "faq",
+          "settings": {
+            "question": "Wat is het retouradres?",
+            "answer": "<p>Elements Logistics Bv.<br/>Lemelerbergweg 42,<br/>1101 AM Amsterdam</p>",
+            "image": "shopify://shop_images/story.png"
+          }
+        },
+        "faq_cM7WpV": {
+          "type": "faq",
+          "settings": {
+            "question": "Waar kan ik terecht met een klacht?",
+            "answer": "<p>Indien je een klacht hebt over onze producten of onze service, dan kun je contact met ons opnemen via het <a href=\"/pages/neem-contact-op\">contactformulier</a>. Je krijgt van ons binnen 14 dagen na ontvangst van jouw klacht een inhoudelijke reactie. Indien je niet tevreden bent met de afhandeling van uw klacht dan kun je deze ook voorleggen aan de Geschillencommissie Thuiswinkel (www.sgc.nl).</p>"
+          }
+        }
+      },
+      "block_order": [
+        "397ff9ad-507e-4eba-a128-5024e6227c4e",
+        "365a1f5a-6063-4c3e-aa8f-28bf9714d466",
+        "bab948e4-aec3-4166-ac33-a21987c0523e",
+        "49568cfa-76bf-4fa9-877a-e9135459a24f",
+        "662da9a3-2921-49a9-bd57-cc25105e1d19",
+        "faq_cM7WpV"
+      ],
+      "settings": {
+        "hide_page_title": false,
+        "text_alignment": "left",
+        "question_title_select": "h6",
+        "faq_title": "Veelgestelde vragen",
+        "ship_title": ""
+      }
+    },
+    "bafb7baa-033a-4dc4-aad0-68db6f1e15aa": {
+      "type": "customer-service",
+      "blocks": {
+        "d9539a18-80f3-4ec4-8d1b-bc652ee48448": {
+          "type": "contact",
+          "settings": {
+            "title": "Telefoon",
+            "cnt": "<p><a href=\"tel:310203428040\" title=\"+31 (020) 3428040\">+31 (020) 3428040</a></p>"
+          }
+        },
+        "e44ddcdb-84c1-4ac2-ad4d-c10e14e08b40": {
+          "type": "contact",
+          "disabled": true,
+          "settings": {
+            "title": "Email",
+            "cnt": "<p><a href=\"mailto:info@blush-jewels.com\" title=\"info@blush-jewels.com\">info@blush-jewels.com</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "d9539a18-80f3-4ec4-8d1b-bc652ee48448",
+        "e44ddcdb-84c1-4ac2-ad4d-c10e14e08b40"
+      ],
+      "settings": {
+        "title": "Klantenservice",
+        "cnt": "Heb je een vraag? Bekijk dan onze veelgestelde vragen of neem contact met ons op. Onze klantenservice is geopend van 9.00 uur tot 18.00 uur.",
+        "btn": "Neem contact op",
+        "url": "shopify://pages/neem-contact-op",
+        "en_border": false
+      }
+    }
+  },
+  "order": [
+    "92c1413a-f943-4ccd-99f5-19c13d8e7955",
+    "main",
+    "bafb7baa-033a-4dc4-aad0-68db6f1e15aa"
+  ]
+}

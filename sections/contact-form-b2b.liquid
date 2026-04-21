@@ -1,0 +1,163 @@
+{{ 'link-underline.css' | asset_url | stylesheet_tag }}
+{{ 'contact.css' | asset_url | stylesheet_tag }}
+<section class="section-contact-form-b2b section-{{section.id}} container">
+  <div class="contact-main row gap-40">
+    <div class="cn-lft-cls col-4 col-sm-12 col">
+      {% for block in section.blocks %}
+        {%- case block.type -%}
+          {%- when 'address' -%}
+            <div class="cn-adrs">
+              {% if block.settings.title != blank %}
+                <h3 class="adrs-title">{{ block.settings.title }}</h3>
+              {% endif %}
+              {% if block.settings.desc != blank %}
+                <div class="adrs-cnt">{{ block.settings.desc }}</div>
+              {% endif %}
+            </div>
+        {% endcase %}
+      {% endfor %}
+    </div>
+    <div class="cn-rgt-cls col-8 col-sm-12 col">
+
+      <div class="cn-form-inner">
+        {%- if section.settings.enable_title -%}
+          <div class="text-{{section.settings.text_alignment}}">
+            <h1>
+              {%- if section.settings.title != blank -%}
+                {{ section.settings.title }}
+              {%- else -%}
+                {{ page.title }}
+              {%- endif -%}
+            </h1>
+          </div>
+        {%- endif -%}
+        {% if section.settings.desc != blank %}
+          <div class="cn-desc">{{ section.settings.desc }}</div>
+        {% endif %}
+        {%- if section.settings.enable_page_content -%}
+          <div>{{ page.content }}</div>
+        {%- endif -%}
+
+        <div class="contact-form">
+          {% if section.settings.enable_klaviyo %}
+            {% if localization.language.iso_code == 'nl' and section.settings.klaviyo_nl != blank %}
+              {{ section.settings.klaviyo_nl }}
+            {% elsif localization.language.iso_code == 'fr' and section.settings.klaviyo_fr != blank %}
+              {{ section.settings.klaviyo_fr }}
+            {% elsif localization.language.iso_code == 'de' and section.settings.klaviyo_de != blank %}
+              {{ section.settings.klaviyo_de }}
+            {% else %}
+              {{ section.settings.klaviyo_en }}
+            {% endif %}
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+	"name": "Contact Form B2B",
+	"settings": [
+		{
+			"type":"checkbox",
+			"id":"enable_title",
+			"label":"t:sections.contact-form.settings.enable_title.label",
+			"default":true
+		},
+		{
+			"type":"text",
+			"id":"title",
+			"label":"t:sections.contact-form.settings.title.label",
+			"info":"t:sections.contact-form.settings.title.info"
+		},
+		{
+			"type":"richtext",
+			"id":"desc",
+			"label":"Description"
+		},
+		{
+            "type":"select",
+            "id":"text_alignment",
+            "label":"t:sections.all.text_alignment.name",
+            "options":[
+                {
+                  "label":"t:sections.all.text_alignment.left.label",
+                  "value":"left"
+                },
+                {
+                  "label":"t:sections.all.text_alignment.center.label",
+                  "value":"center"
+                },
+                {
+                  "label":"t:sections.all.text_alignment.right.label",
+                  "value":"right"
+                }
+            ]
+        },
+		{
+			"type":"checkbox",
+			"id":"enable_page_content",
+			"label":"t:sections.contact-form.settings.enable_page_content.label"
+		},
+    {
+      "type": "checkbox",
+      "id": "enable_klaviyo",
+      "label": "Enable Klaviyo Contact Form",
+      "info": "Enable Klaviyo Contact Form, if not enabled, the default contact form will be used.",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Klaviyo Contact Form"
+    },
+    {
+      "type": "html",
+      "id": "klaviyo_en",
+      "label": "Klaviyo Contact Form EN",
+      "default": "<div class='klaviyo-form-Uiiauk'></div>"
+    },
+    {
+      "type": "html",
+      "id": "klaviyo_fr",
+      "label": "Klaviyo Contact Form FR",
+      "default": "<div class='klaviyo-form-U44prf'></div>"
+    },
+    {
+      "type": "html",
+      "id": "klaviyo_de",
+      "label": "Klaviyo Contact Form DE",
+      "default": "<div class='klaviyo-form-ScEfGY'></div>"
+    },
+    {
+      "type": "html",
+      "id": "klaviyo_nl",
+      "label": "Klaviyo Contact Form NL",
+      "default": "<div class='klaviyo-form-VqXKen'></div>"
+    }
+  	],
+	"blocks":[
+        {
+          "name": "Address",
+          "type": "address",
+          "settings": [
+    		{
+    			"type":"text",
+    			"id":"title",
+    			"label":"title"
+    		},
+    		{
+    			"type":"richtext",
+    			"id":"desc",
+    			"label":"Description"
+    		}
+          ]
+        }
+	],
+  "presets": [
+    {
+      "name": "Contact Form B2B"
+    }
+  ]
+}
+{% endschema %}

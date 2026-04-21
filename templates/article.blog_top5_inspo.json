@@ -1,0 +1,78 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_teaxND": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/Banner_Aanzoek_blog.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Onze top 5 aanzoek inspiratie</p>",
+        "text": "<p>Er komt een moment waarop je zeker weet: <em>je wilt je geliefde voor altijd bij je hebben.</em> Maar hoe maak je van dit aanzoek een echt moment van connectie?</p>"
+      }
+    },
+    "text_block_bRXfDE": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Bij Blush geloven we dat <em>connectie</em> de essentie van ons leven is; het geeft ons geluk en betekenis. Een aanzoek doen is een bijzondere mijlpaal waarin <em>de connectie met je partner wordt gevierd</em>. En de <em>verlovingsring</em> is niet alleen een symbool van je gevoelens, maar ook de belofte van een leven samen.</p><p><br/></p><p>Wij willen je inspireren om van jouw aanzoek een <em>moment van connectie</em> te maken. Of het nu een intiem gebaar is of een groots avontuur, het wordt extra bijzonder als het persoonlijk en betekenisvol is. Of je nu een aanzoek plant of graag zelf gevraagd wilt worden, deze <em>aanzoek ideeën</em> zijn bedoeld om samen een uniek moment van connectie te vieren. </p><p><br/></p><p><em>Op grote hoogte</em><br/>Hoe bijzonder is het om je geliefde de vraag te stellen terwijl jullie <em>samen hoog in de lucht zweven</em>, het landschap onder jullie voeten voorbijgaat? Een moment dat altijd gekoesterd zal worden.</p><p><br/></p><p><em>Herinneringenbox</em><br/>Vul een doos met herinneringen van jullie samen: foto’s, kleine souvenirs en persoonlijke briefjes. Sluit af met een handgeschreven brief waarin je vraagt om een leven samen te delen. Een aanzoek dat op een prachtige manier <em>het verleden eert en de toekomst samen viert.</em></p><p><br/></p><p><em>In de rust van het water</em><br/>Huur een privébootje en breng een middag door <em>op het water, ver weg van de bewoonde wereld.</em> Terwijl de zon ondergaat en de rust van het water jullie omringt, ga je op één knie.</p><p><br/></p><p><em>Persoonlijke plek</em><br/>Elke relatie heeft <em>die ene plek met een speciale betekenis.</em> Het kan een stad zijn waar jullie een mooie herinnering delen of een geheim plekje in de natuur. Breng je partner naar deze plek en stel daar de grote vraag.</p><p><br/></p><p><em>Photo Booth</em><br/>Vraag je geliefde om samen een paar foto’s te maken in een photobooth en stel de vraag op het moment dat de foto’s worden gemaakt. Zo leg je de reactie voor altijd vast op beeld, een <em>uniek moment dat voor altijd gekoesterd kan worden</em>.</p><p><br/></p><p>Of je nu kiest voor een intiem gebaar of een groots avontuur, het draait om de liefde, het moment van connectie en <em>de ring die jullie toekomst samen symboliseert</em>. </p>",
+        "padding_top": 20,
+        "padding_bottom": 60
+      }
+    },
+    "image_block_NAjFNK": {
+      "type": "image-block",
+      "name": "blog_2 image collage",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/Look3_emerald_cut__0348.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Look1_Solitaire_0198.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_teaxND",
+    "text_block_bRXfDE",
+    "image_block_NAjFNK",
+    "featured_blog_neX9NU"
+  ]
+}

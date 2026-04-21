@@ -1,0 +1,199 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_teaxND": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/Blush_blog_zettingen_cover.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Stenen<em> ‘zetten’</em>, </p><p>wat is dat eigenlijk?</p>",
+        "text": "<p>Deze <em>zettingen </em>kom je tegen bij Blush.<br/>In veel van de gouden sieraden van Blush  zitten <em>‘stenen’</em>. Dat kunnen diamanten zijn, <em>zirkonia’s </em>of<em> halfedelstenen</em> zoals <em>kwarts, agaat, onyx</em> of <em>mother of pearl.</em> Wij gebruiken nooit lijm om stenen vast te zetten maar altijd een zogenaamde <em>‘zetting’</em>: een techniek om een steen (of meerdere) in een sieraad vast te zetten. </p>"
+      }
+    },
+    "text_block_bRXfDE": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Elke zetting heeft een <em>specifieke uitstraling </em>en dus invloed op de manier waarop de stenen tot hun recht komen. Hieronder zetten we voor je op een rij<em> welke types zettingen</em> we gebruiken.</p><p><br/></p><p><em>Pavé-zetting</em><em><strong><br/></strong></em><strong><br/></strong>De <em>pavé-zetting</em> is een van de meest gebruikte <em>zetvormen </em>voor kleine steentjes.<em> </em>De steentjes kunnen dicht <em>naast elkaar gezet</em> worden, waardoor het lijkt alsof de vele kleine steentjes een <em>grote vormen</em>. Hierdoor komen de steentjes prachtig tot hun recht en kunnen volop schitteren.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_6g9KwW": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/1201WZI_194d7407-5bd1-496e-84db-86d11a7c9678.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/1201WZI_cbc1aa9e-b16e-4832-84f0-2ce153878656.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://products/blush-ring-1201wzi-wit-goud-14krt"
+      }
+    },
+    "text_block_zeccPM": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><em>Chaton-zetting</em><strong><br/><br/></strong>De <em>chaton-zetting</em>, <em>(of klauwzetting)</em> is één van de meest gebruikte zettingen. De steen wordt met <em>4 of 6 draadpootjes vastgezet</em> en staat op een zogenaamde rusting waardoor hij nog steviger staat. Door de <em>open pavé-zetting </em>kan het licht volledig door de steen heen vallen waardoor hij optimaal kan sprankelen.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_NVywFj": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/7197WZI_1195WGO_1217WZI_1196WGO_1220WGO_1200WZI_2166WZI_3122WZI.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/1200WZI_1bbff371-4663-410d-a9a4-c50b2e889763.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://products/blush-ring-1200wzi-wit-goud-14krt"
+      }
+    },
+    "text_block_xPRmRz": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><em>Illusiezetting</em><br/><br/>De <em>illusiezetting</em> lijkt op de chaton-zetting, alleen is in de illusiezetting sprake van <em>meerdere steentjes</em> die met <em>draadpootjes zijn vastgeze</em>t en die samen de <em>‘illusie’</em> van een grotere steen geven.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_GKEagG": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/1611BDI_4efb9486-cfb8-45c2-b7d6-965d3bfaff4f.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/1611BDI_abf5bb7d-64bf-4f6b-9d20-a5af09e6d077.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://products/blush-ring-1611bdi-geel-en-wit-goud-14k-met-diamant"
+      }
+    },
+    "text_block_8qz89f": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><em>Railzetting</em><strong><br/><br/></strong>Bij een <em>rail zetting</em> wordt er <em>een gleuf</em> in een ring of ander sieraad gemaakt waar de stenen in worden <em>geschoven</em>. Vooral bij rechthoekige stenen werkt dit heel mooi: de stenen sluiten <em>naadloos </em>bij elkaar aan.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_jLc7eT": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/1138YZI-1111YZI_e7144516-580e-4355-8720-328e15ffd082.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/1138YZI_2a431e39-0881-4460-bc3d-2d05805dd543.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://products/blush-ring-1138yzi-geel-goud-14krt-met-zirconia"
+      }
+    },
+    "text_block_gTXRbP": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><em>Gladomzetting</em><strong><br/><br/></strong>Om een <em>gladomzetting</em> te maken wordt er een <em>gaatje of meerdere gaatjes geboord</em> in het sieraad, zo groot dat de steen er precies in past. Dit geeft een <em>strakke</em> en <em>moderne uitstraling. </em></p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_fkz8eR": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/1198YZI3.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/1198YZI_ff9ce637-dee6-48e0-a417-576d7b3e91fe.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": "shopify://products/blush-ring-1198yzi-geel-goud-14krt"
+      }
+    },
+    "text_block_k94wmG": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>De ene <em>zetting </em>heeft een <em>meer klassieke </em>uitstraling, de andere oogt<em> speels </em>of<em> modern. </em>De reden waarom je voor een bepaalde ring, armband, oorbel of collier valt kan heel verschillend zijn, maar <em>het type zetting</em> zal je keuze zeker beïnvloeden.</p>",
+        "padding_top": 20,
+        "padding_bottom": 60
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_teaxND",
+    "text_block_bRXfDE",
+    "image_block_6g9KwW",
+    "text_block_zeccPM",
+    "image_block_NVywFj",
+    "text_block_xPRmRz",
+    "image_block_GKEagG",
+    "text_block_8qz89f",
+    "image_block_jLc7eT",
+    "text_block_gTXRbP",
+    "image_block_fkz8eR",
+    "text_block_k94wmG",
+    "featured_blog_neX9NU"
+  ]
+}

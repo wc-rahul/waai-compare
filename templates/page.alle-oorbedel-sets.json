@@ -1,0 +1,179 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "overview-banner",
+      "settings": {
+        "img": "shopify://shop_images/2025.11.17_Blush_Banners_Website-oorbedelsetmininatuursteen_desktop_0f30bcb0-6c5b-4ec3-a5db-76b855dc86f7.jpg",
+        "desktop_fix_height": true,
+        "desktop_height": 480,
+        "mobile_fix_height": true,
+        "mobile_height": 400,
+        "title": "Ontdek onze oorbedelsets",
+        "cnt": "<p>Stel je eigen set oorbedels met oorringen samen om eindeloos mee te combineren.</p>"
+      }
+    },
+    "cae370a4-3dfd-43d7-af28-c3cde34d1f62": {
+      "type": "overview-page",
+      "blocks": {
+        "1b7a1c4e-8b09-490b-b653-0c7e63311cd0": {
+          "type": "image",
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/9064YGO-7231YGO-7243YGO_97413bc9-71b1-4ceb-b474-8449b07abb7b.jpg",
+            "video": "",
+            "title": "Fijn gouden oorbedels",
+            "cnt": "<p>De meest subtiele oorbedels in onze collectie. De fijne gouden oorbedels voegen een delicaat accent toe aan iedere outfit en kunnen goed gecombineerd worden met oorstekers voor een moderne look.</p>",
+            "btn": "ontdek fijn gouden bedels",
+            "url": "shopify://pages/fijne-gouden-oorbedels-set"
+          }
+        },
+        "57d1c638-e190-4eb1-a1ec-d46a87a49492": {
+          "type": "image",
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/9023YPW_model_83611615-377c-4087-a91a-f3208166c143.jpg",
+            "video": "",
+            "title": "Medium gouden oorbedels met stenen",
+            "cnt": "<p>Deze oorbedel geven een sprankelende uitstraling aan je sieraden. Gemaakt met zirkonia stenen en parels.</p>",
+            "btn": "Ontdek de medium gouden oorbedels",
+            "url": "shopify://pages/medium-gouden-oorbedels-sets"
+          }
+        },
+        "e9415e7e-32aa-43a8-87f1-9390e044825c": {
+          "type": "image",
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/800MOPM.jpg",
+            "video": "",
+            "title": "Mini natuurlijke stenen oorbedels",
+            "cnt": "<p>Facet geslepen natuursteen, gecombineerd met een 14k gouden oorring, een klassieke combinatie. De stenen oorbedel sets zijn verkrijgbaar in mini, medium of grote uitvoering.</p>",
+            "btn": "Ontdek de mini natuurstenen oorbedels",
+            "url": "shopify://pages/mini-natuurstenen-oorbedelsets"
+          }
+        },
+        "0357abf4-fe03-491a-adf2-327f3df24e2d": {
+          "type": "image",
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/810GRAO_model.jpg",
+            "video": "",
+            "title": "Medium natuurstenen oorbedels",
+            "cnt": "<p>Een 14k gouden oorring gecombineerd met de medium natuurstenen bedels, zorgen voor een bijzondere toevoeging voor iedere outfit.</p>",
+            "btn": "Ontdek medium natuurstenen oorbedels",
+            "url": "shopify://pages/medium-natuurstenen-oorbedelsets"
+          }
+        },
+        "6ff636ce-942d-4ad1-9474-61727ebca978": {
+          "type": "image",
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/820BONL_7273YGO_9054YGO.jpg",
+            "video": "",
+            "title": "Grote natuurstenen oorbedels",
+            "cnt": "<p>Een bijzonder statement piece, deze grote natuurstenen oorbedels, kunnen gecombineerd worden met zowel onze 14k gouden oorringen en met een gouden voorhanger voor een extra sprankelend effect.</p>",
+            "btn": "Ontdek de grote natuurstenen oorbedels",
+            "url": "shopify://pages/grote-natuurstenen-oorbedelsets"
+          }
+        },
+        "image_NnJfdj": {
+          "type": "image",
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/image_3_b0aca35d-e7d9-432c-ab9a-f6209eb3e61d.jpg",
+            "video": "",
+            "title": "Medium lab diamonds oorbedels",
+            "cnt": "<p>Klassieke oorbedelsets met een lab diamant en een klassieke geelgouden creool. Tijdloze lab diamanten laten deze oorbedelsets sprankelen.</p>",
+            "btn": "Ontdek medium lab diamonds oorbelbedels",
+            "url": "shopify://pages/medium-gouden-oorbedels-met-lab-diamonds"
+          }
+        },
+        "image_ckjTyC": {
+          "type": "image",
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/Large_lab_charms.jpg",
+            "video": "",
+            "title": "Grote lab diamonds oorbedels",
+            "cnt": "<p>Statement lab diamanten oorbedels met een gouden creool. Ethische diamanten gezet in gerecycled goud.</p>",
+            "btn": "Ontdek grote lab diamonds oorbelbedels",
+            "url": "shopify://pages/grote-gouden-oorbedels-met-lab-diamonds"
+          }
+        }
+      },
+      "block_order": [
+        "1b7a1c4e-8b09-490b-b653-0c7e63311cd0",
+        "57d1c638-e190-4eb1-a1ec-d46a87a49492",
+        "e9415e7e-32aa-43a8-87f1-9390e044825c",
+        "0357abf4-fe03-491a-adf2-327f3df24e2d",
+        "6ff636ce-942d-4ad1-9474-61727ebca978",
+        "image_NnJfdj",
+        "image_ckjTyC"
+      ],
+      "settings": {
+        "alignment": "left"
+      }
+    },
+    "d7b92fb2-da66-4682-abca-091392972bee": {
+      "type": "previously-viewed",
+      "settings": {
+        "title": "Eerder bekeken"
+      }
+    },
+    "00e475af-31eb-4e3d-bb6b-775bae023532": {
+      "type": "shipping-info",
+      "blocks": {
+        "e0da5503-bfa5-4983-b5e2-2b9568b3a453": {
+          "type": "text",
+          "settings": {
+            "title": "Gratis verzending",
+            "sub_title": "Altijd",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "b2047271-02ac-4b9a-ae2c-3f529c64ae47": {
+          "type": "text",
+          "settings": {
+            "title": "Morgen bezorgd",
+            "sub_title": "Vandaag besteld",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "6e768cfd-58e7-48ee-8961-fef6caa8d8d5": {
+          "type": "text",
+          "settings": {
+            "title": "30 dagen gratis retour",
+            "sub_title": "Tot",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        }
+      },
+      "block_order": [
+        "e0da5503-bfa5-4983-b5e2-2b9568b3a453",
+        "b2047271-02ac-4b9a-ae2c-3f529c64ae47",
+        "6e768cfd-58e7-48ee-8961-fef6caa8d8d5"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "banner",
+    "cae370a4-3dfd-43d7-af28-c3cde34d1f62",
+    "d7b92fb2-da66-4682-abca-091392972bee",
+    "00e475af-31eb-4e3d-bb6b-775bae023532"
+  ]
+}

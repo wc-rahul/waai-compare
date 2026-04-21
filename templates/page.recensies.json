@@ -1,0 +1,66 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-page",
+  "sections": {
+    "92c1413a-f943-4ccd-99f5-19c13d8e7955": {
+      "type": "header-submenu",
+      "settings": {
+        "menu": "header-submenu"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "hide_page_title": false,
+        "text_alignment": "left",
+        "question_title_select": "h6",
+        "faq_title": "Veelgestelde vragen",
+        "ship_title": ""
+      }
+    },
+    "bafb7baa-033a-4dc4-aad0-68db6f1e15aa": {
+      "type": "customer-service",
+      "blocks": {
+        "d9539a18-80f3-4ec4-8d1b-bc652ee48448": {
+          "type": "contact",
+          "settings": {
+            "title": "Telefoon",
+            "cnt": "<p><a href=\"tel:310203428040\" title=\"+31 (020) 3428040\">+31 (020) 3428040</a></p>"
+          }
+        },
+        "e44ddcdb-84c1-4ac2-ad4d-c10e14e08b40": {
+          "type": "contact",
+          "disabled": true,
+          "settings": {
+            "title": "Email",
+            "cnt": "<p><a href=\"mailto:info@blush-jewels.com\" title=\"info@blush-jewels.com\">info@blush-jewels.com</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "d9539a18-80f3-4ec4-8d1b-bc652ee48448",
+        "e44ddcdb-84c1-4ac2-ad4d-c10e14e08b40"
+      ],
+      "settings": {
+        "title": "Klantenservice",
+        "cnt": "Heb je een vraag? Bekijk dan onze veelgestelde vragen of neem contact met ons op. Onze klantenservice is geopend van 9.00 uur tot 18.00 uur.",
+        "btn": "Neem contact op",
+        "url": "shopify://pages/neem-contact-op",
+        "en_border": false
+      }
+    }
+  },
+  "order": [
+    "92c1413a-f943-4ccd-99f5-19c13d8e7955",
+    "main",
+    "bafb7baa-033a-4dc4-aad0-68db6f1e15aa"
+  ]
+}

@@ -1,0 +1,36 @@
+  {% if settings.enable_apple_1  %}
+    <li>{% render 'apple' %}</li>
+  {% endif %}
+  {% if settings.enable_paypal_1 %}
+    <li>{{- 'paypal' | payment_type_svg_tag: class: 'icon' -}}</li>
+  {% endif %}
+  {%- if settings.enable_ideal_1 -%}
+    <li>{{- 'ideal' | payment_type_svg_tag: class: 'icon' -}}</li>
+  {%- endif -%}
+  {%- if settings.enable_mastercard_1 -%}
+    <li>{{- 'master' | payment_type_svg_tag: class: 'icon' -}}</li>
+  {%- endif -%}
+  {%- if settings.enable_maestro_1 -%}
+    <li>{{- 'maestro' | payment_type_svg_tag: class: 'icon' -}}</li>
+  {%- endif -%}
+  {%- if settings.enable_klarna_1 -%}
+  <li>{{- 'klarna' | payment_type_svg_tag: class: 'icon' -}}</li>
+  {%- endif -%}
+  {%- if settings.enable_fort_1 -%}
+  <li>{% render 'fort' %}</li>
+  {%- endif -%}
+  {%- if settings.enable_bancontact_1 -%}
+  <li>{{- 'bancontact' | payment_type_svg_tag: class: 'icon' -}}</li>
+  {%- endif -%}
+  {%- if settings.enable_visa_1 -%}
+  <li>{{- 'visa' | payment_type_svg_tag: class: 'icon' -}}</li>
+  {%- endif -%}
+  {%- if settings.enable_american_express_1 -%}
+  <li>{{- 'american_express' | payment_type_svg_tag: class: 'icon' -}}</li>
+  {%- endif -%}
+  {%- if settings.enable_afterpay_1 -%}
+  <li>{{- 'afterpay' | payment_type_svg_tag: class: 'icon' -}}</li>
+  {%- endif -%}
+  {%- if settings.enable_discover_1 -%}
+  <li>{{- 'discover' | payment_type_svg_tag: class: 'icon' -}}</li>
+  {%- endif -%}

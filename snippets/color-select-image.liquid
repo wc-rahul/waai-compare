@@ -1,0 +1,97 @@
+{% comment %} product.metafields.custom.selecteer_uw_kleurenafbeelding.value == selPro.metafields.custom.selecteer_uw_kleurenafbeelding.value {% endcomment %}
+
+{% unless template contains 'product.01052024_product_template' or template contains 'product.price_product_template' %}
+<div class="mobile-top-section block_991">
+  <div class="row space_between align_center">
+    {% assign pro_first = product.title | split: '-' | first %}
+    {% assign pro_last = product.title | split: '-' | last %}
+    <p class="title-first">{{ pro_first }}</p>
+    <h5 class="product-main-price" {{ block.shopify_attributes }} id="price-{{ section.id }}">
+    {%- assign price = product.selected_or_first_available_variant.price -%}
+    {%- assign compare_price = product.selected_or_first_available_variant.compare_at_price -%}
+      <span class="price-regular">{{price | money}}</span>
+      {%- if compare_price > price -%}
+      <span class="price-compare">{{compare_price | money}}</span>
+      {%- endif -%}
+    </h5>
+  </div>
+</div>
+{% endunless %}
+
+{% assign available_products = 0 %}
+{% for product_color in product.metafields.custom.selecteer_uw_kleurproducten.value %}
+  <!-- {{ product_color.title }} -->
+  {% if product_color.title != product.title %}
+    {% assign available_products = available_products | plus: 1 %}
+  {% endif %}
+{% endfor %}
+
+{% if product.metafields.custom.selecteer_uw_kleurproducten != blank and available_products > 0 %}
+  <div class="pro-color-var">
+    {% comment %}<p class="var-label">{{ 'products.product.color_label' | t }}</p>{% endcomment %}
+    {% comment %}{% if template contains 'product.01052024_product_template' or template contains 'product.05082024_product_template' %}<p class="var-label block_991 d-none">{{ 'products.product.color_label' | t }}</p>{% endif %}{% endcomment %}
+
+    {% if product.metafields.custom.kleurenproductlabel.value != blank %}
+      <span class="color-var-label">{{ product.metafields.custom.kleurenproductlabel.value }}</span>
+    {% endif %}
+    <ul class="color-select-img row">
+        {% comment %}
+          {% if product.metafields.custom.selecteer_uw_kleurenafbeelding.value != blank %}
+          <li class="active">
+            <img src="{{ product.metafields.custom.selecteer_uw_kleurenafbeelding.value | img_url:'master' }}" alt="{{ product.metafields.custom.selecteer_uw_kleurenafbeelding.alt }}" loading="lazy">
+          </li>
+          {% endif %}
+        {% endcomment %}
+  
+          {% comment %}
+        <li class="active">
+          {% if product.metafields.custom.selecteer_uw_kleurenafbeelding.value != blank %}
+            <img src="{{ product.metafields.custom.selecteer_uw_kleurenafbeelding.value | img_url:'master' }}" alt="{{ product.metafields.custom.selecteer_uw_kleurenafbeelding.alt }}" loading="lazy">
+          {% else %}
+            <img src="{{ product.featured_image | img_url: 'master'}}" alt="{{ product.featured_image.alt }}" loading="lazy" {% if img_zoom %}class=""{% endif %}>
+          {% endif %}
+        </li>
+        {% endcomment %}
+  
+        {% for selPro in product.metafields.custom.selecteer_uw_kleurproducten.value %}
+
+            <li data-text="{{ selPro.metafields.custom.kleurenproductlabel }}" class="{% unless selPro.available %}opacity{% endunless %} {% if product.title == selPro.title %}active{% endif %}">
+            
+              {% unless product.title == selPro.title %}
+                <a href="{{ selPro.url }}" class="swatch-link">
+                {% if selPro.metafields.custom.selecteer_uw_kleurenafbeelding != blank %}
+                    <img src="{{ selPro.metafields.custom.selecteer_uw_kleurenafbeelding.value | img_url:'master' }}" alt="{{ selPro.metafields.custom.selecteer_uw_kleurenafbeelding.value.alt }}" loading="lazy">
+                {% else %}
+                    <img src="{{ selPro.featured_image | img_url: 'master'}}" alt="{{ product.featured_image.alt }}" loading="lazy" {% if img_zoom %}class=""{% endif %}>
+                {% endif %}
+                </a>
+              {% else %}
+
+                    {% if product.metafields.custom.selecteer_uw_kleurenafbeelding.value != blank %}
+                      <img src="{{ product.metafields.custom.selecteer_uw_kleurenafbeelding.value | img_url:'master' }}" alt="{{ product.metafields.custom.selecteer_uw_kleurenafbeelding.alt }}" loading="lazy">
+                    {% else %}
+                      <img src="{{ product.featured_image | img_url: 'master'}}" alt="{{ product.featured_image.alt }}" loading="lazy" {% if img_zoom %}class=""{% endif %}>
+                    {% endif %}
+                
+              {% endunless %}
+            
+            </li>
+
+        {% endfor %}
+  
+      </ul>
+  </div>
+  
+{% comment %}
+  {% else %}
+  
+    <div class="pro-color-var">
+      <ul class="color-select-img row">
+        <li class="active">
+          <img src="{{ product.featured_image | img_url: 'master'}}" alt="{{ product.featured_image.alt }}" loading="lazy" {% if img_zoom %}class=""{% endif %}>
+        </li>
+      </ul>
+    </div>
+{% endcomment %}  
+  
+{% endif %}

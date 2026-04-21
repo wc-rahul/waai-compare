@@ -1,0 +1,640 @@
+{{ 'announcement-bar.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'announcement-bar.js' | asset_url  }}" defer="defer"></script>
+
+{% style %}
+  
+#shopify-section-announcement-bar{position:fixed;top:0;left:0;width:100%;z-index:99;}
+.open-menu #shopify-section-announcement-bar{z-index:98;}
+#shopify-section-announcement-bar.active{z-index:100}
+  
+.section-announcement-bar{background-color:var(--color-creme)}
+.main_announcement_bar{padding:14px 0 12px 0;}
+.main_announcement_bar{display: flex;justify-content: center;column-gap: 40px;}
+/* .main_announcement_bar .singal_announcement_bar{display:none;} */
+.main_announcement_bar .singal_announcement_bar{display:block; line-height:0}
+/* .main_announcement_bar .singal_announcement_bar:nth-child(-n+3){display:block;line-height:0} */
+.singal_announcement_bar svg{margin-right:10px}
+.singal_announcement_bar span,.singal_announcement_bar a{font-family:var(--font-tertiary);font-size:9px;line-height:150%;font-weight:400}
+ul.right_menu{text-align:right;padding: 0 40px;}
+.left_lan { padding-left: 40px; font-family:var(--font-tertiary);font-size:9px;line-height:150%;font-weight:400}
+.right_menu li{display:inline-block;margin-right:20px}
+.right_menu li:last-child{margin-right:0}
+.right_menu li a{font-size:10px;line-height:18px}
+
+.slider-wrapper {line-height: 40px;}
+.slider {height: 40px;overflow: hidden;}
+/* .slider div {height: 40px;color: #000;text-align: center;margin-bottom: 40px;box-sizing: border-box;} */
+/* .slider-text-1 {animation: slide 15s linear infinite;} */
+.slider-text svg{margin-right:10px}
+.slider-text span,.slider-text a{font-family:var(--font-tertiary);font-size:9px;line-height:150%;font-weight:400}
+.slider-wrapper {line-height: 40px;overflow: hidden;height: 40px;}
+selector.ls-sw-languages.ls-sw-languages-6290099789.ls-sw-dropdown.ls-sw-closed[data-id="6290099789"]  > .active::after {
+  -webkit-transform: rotate(135deg);
+  -moz-transform: rotate(135deg);
+  -ms-transform: rotate(135deg);
+  -o-transform: rotate(135deg);
+  transform: rotate(135deg);
+  top: calc(50% - 7px);
+}
+selector[data-type="languages"][data-id="6290099789"] > .active, .ls-sw-languages-6290099789 > .active{
+  background-color: var(--color-creme) !important;
+}
+selector[data-type="languages"][data-id="6290099789"] > ul a, .ls-sw-languages-6290099789 > ul a,
+selector[data-type="languages"][data-id="6290099789"] > .active a, .ls-sw-languages-6290099789 > .active a{color: var(--color-gblack) !important; font-size: 10px;-webkit-text-fill-color:  var(--color-gblack) !important;}
+.ls-sw-languages.ls-sw-languages-6290099789.ls-sw-dropdown .active::after {
+border-width: 1px 1px 0 0;
+}
+.ls-sw-languages.ls-sw-languages-6290099789.ls-sw-dropdown > .active a, .ls-sw-languages.ls-sw-languages-6290099789.ls-sw-dropdown > ul a {
+  font-family: var(--font-secondary);
+}
+selector.ls-sw-languages.ls-sw-languages-6290099789.ls-sw-dropdown.ls-sw-opened[data-id="6290099789"]  > .active::after {
+  -webkit-transform: rotate(-45deg);
+-moz-transform: rotate(-45deg);
+-ms-transform: rotate(-45deg);
+-o-transform: rotate(-45deg);
+transform: rotate(-45deg);
+top: calc(50% - 2px);
+}
+
+
+selector[data-type="languages"][data-id="6290099789"], .ls-sw-languages-6290099789{display:inline-block!important}
+  
+/* @keyframes slide {
+  0% {
+    margin-top: 0px;
+  }
+  5% {
+    margin-top: -80px;
+  }
+  33% {
+    margin-top: -80px;
+  }
+  38% {
+    margin-top: -160px;
+  }
+  66% {
+    margin-top: -160px;
+  }
+  71% {
+    margin-top: 0px;
+  }
+  100% {
+    margin-top: 0px;
+  }
+} */
+
+@media(max-width:991px){
+  .announcement_bar_flex .left_lan,.announcement_bar_flex .right_menu{display:none}
+  .ls-sw-dropdown ul{position:unset}
+}
+
+.announce-center {
+    text-align: center;
+    overflow: hidden;
+    height:40px
+}
+  .announce-centerinr {
+    height: 40px;
+}
+  .announce-slide {
+    height: 40px;
+    line-height:40px
+}
+
+.rating-announcement {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rating-announcement .rating-block-flex {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.rating-announcement .star-rating {
+  margin-left: 8px;
+}
+
+.rating-announcement .star-rating svg {
+  margin-right: 0;
+}
+
+.rating-announcement span {white-space: nowrap}
+
+{% endstyle %}
+
+
+<section class="section-announcement-bar section-id-{{section.id}}">
+  {% if section.settings.enable_animation %}
+    <div class="announcement_bar_flex row align_center">
+      <div class="left_lan col-2">
+        {% comment %} <selector data-type="languages" data-id="6290099789"></selector> {% endcomment %}
+      </div>
+      <div class="announce-center col-8 col-md-12 content">
+
+
+
+{% comment %}    
+        <div class="announce-centerinr">
+          <ul class="announce-sliders">
+
+            {% for block in section.blocks %}
+              
+              {% case block.settings.zone_restriction %}
+                {% when 'none' %}
+                  {% assign show_content = true %} 
+                {% when 'exclude' %}
+                  {% assign show_content = true %} 
+              	{% assign zones = block.settings.zones | split: "," %}
+                	{% for zone in zones%}
+                	  {% if zone == localization.country.iso_code %}
+                		{% assign show_content = false %}
+                		{% break %} 
+                	  {% endif %}
+                  {% endfor %}      
+                {% when 'include' %} 
+                  {% assign show_content = false %} 
+              	{% assign zones = block.settings.zones | split: "," %}
+                	{% for zone in zones%}
+                	  {% if zone == localization.country.iso_code %}
+                		{% assign show_content = true %}
+                		{% break %} 
+                	  {% endif %}
+                  {% endfor %}
+              {% endcase %}  
+                
+              {% if show_content %}
+              {% if block.settings.content != blank %}
+              <li class="announce-slide slider-text">
+                <a class="" href="{% if block.settings.link != blank %}{{block.settings.link}}{% else %}#{% endif %}" class="">
+                    {% render 'check' %}
+            		{{block.settings.content}}
+                </a>
+              </li>
+                
+              {% endif %}
+              {% endif %}
+            {% endfor %}
+
+          </ul>
+        </div>
+{% endcomment %}
+    
+    
+      </div>
+      <ul class="col-2 right_menu">
+        <li><a href="{{ section.settings.url_1 }}">{{ section.settings.text_1 }}</a></li>
+        <li><a class="service-btn">{{ section.settings.text_2 }}</a></li>
+      </ul>
+    </div>
+  {% else %}
+    <div class="announcement_bar_flex row align_center">
+      <div class="left_lan col-2">
+        {% comment %} <selector data-type="languages" data-id="6290099789"></selector> {% endcomment %}
+      </div>
+      <div class="announce-centerinr col-8 col-md-12 none_991">
+        <div class="main_announcement_bar">
+          {% comment %}
+            <div class="singal_announcement_bar">{% render 'check' %}{{- section.settings.title | replace : "p>","span>" -}}</div>
+            <div class="singal_announcement_bar">{% render 'check' %}{{- section.settings.title_2 | replace : "p>","span>" -}}</div>
+            <div class="singal_announcement_bar">{% render 'check' %}{{- section.settings.title_3 | replace : "p>","span>" -}}</div>
+          {% endcomment %}
+
+          {% for block in section.blocks %}
+              {% case block.settings.zone_restriction %}
+                {% when 'none' %}
+                  {% assign show_content = true %} 
+                {% when 'exclude' %}
+                  {% assign show_content = true %} 
+              	{% assign zones = block.settings.zones | split: "," %}
+                	{% for zone in zones%}
+                	  {% if zone == localization.country.iso_code %}
+                		{% assign show_content = false %}
+                		{% break %} 
+                	  {% endif %}
+                  {% endfor %}      
+                {% when 'include' %} 
+                  {% assign show_content = false %} 
+              	{% assign zones = block.settings.zones | split: "," %}
+                	{% for zone in zones%}
+                	  {% if zone == localization.country.iso_code %}
+                		{% assign show_content = true %}
+                		{% break %} 
+                	  {% endif %}
+                  {% endfor %}
+              {% endcase %}  
+                
+              {% if show_content %}
+                {% if block.type == 'text' %}
+                  <div class="singal_announcement_bar">
+                    <a class="" href="{% if block.settings.link != blank %}{{block.settings.link}}{% else %}#{% endif %}" class="">
+                        {% render 'check' %}
+                		{{block.settings.content}}
+                    </a>
+                  </div>
+                {% endif %}
+              {% endif %}  
+              {% if block.type == 'rating' %}
+                  <div class="singal_announcement_bar rating-announcement">
+                    {% if block.settings.link != blank %}
+                    <a href="{{ block.settings.link }}" class="rating-block-flex">
+                      {% else %}
+                    <span class="rating-block-flex">
+                    {% endif %}
+                      {% render 'check' %}
+                      <span>{{ block.settings.rating_text }}</span>
+                      {% render 'dynamic-stars', rating: block.settings.rating_score %}
+                    {% if block.settings.link != blank %}
+                    </a>
+                    {% else %}
+                    </span>
+                    {% endif %}
+                  </div>
+                {% endif %}
+            {% endfor %}
+    
+        </div>
+      </div>
+
+    <ul class="horizontal-announcement-bar">
+
+        {% assign showcount = 0 %}      
+        {% for block in section.blocks %}
+          
+          {% case block.settings.zone_restriction %}
+            {% when 'none' %}
+              {% assign show_content = true %} 
+            {% when 'exclude' %}
+              {% assign show_content = true %} 
+            {% assign zones = block.settings.zones | split: "," %}
+                {% for zone in zones%}
+                  {% if zone == localization.country.iso_code %}
+                    {% assign show_content = false %}
+                    {% break %} 
+                  {% endif %}
+              {% endfor %}      
+            {% when 'include' %} 
+              {% assign show_content = false %} 
+            {% assign zones = block.settings.zones | split: "," %}
+                {% for zone in zones%}
+                  {% if zone == localization.country.iso_code %}
+                    {% assign show_content = true %}
+                    {% break %} 
+                  {% endif %}
+              {% endfor %}
+          {% endcase %}  
+            
+          {% if show_content %} 
+          {% if block.settings.content != blank or block.type == 'rating' %}
+          <li class="horizontal-announcement announce-index-{{ showcount }}"> 
+            <!-- style="animation-delay: (gap x showcount) - 6 ;" -->
+            <a class="{% if block.type == 'rating' %} rating-block-flex{% endif %}" href="{% if block.settings.link != blank %}{{block.settings.link}}{% else %}#{% endif %}" >
+                {% if block.type == 'rating' %}
+                  {% render 'check' %}
+                  <span>{{ block.settings.rating_text }}</span>
+                  {% render 'dynamic-stars', rating: block.settings.rating_score %}
+                {% else %}
+                  {% render 'check' %}
+                  {{block.settings.content}}
+                {% endif %}
+            </a>
+          {% assign showcount = showcount | plus: 1 %}   
+          </li>
+            
+          {% endif %}
+          {% endif %}
+        {% endfor %} 
+
+    <style>
+
+{% assign percentage = 100 | divided_by: showcount | round %}
+{% assign gap = section.settings.speed %}      
+{% assign loadpoint = gap | times: -2 %}    
+    
+@keyframes horizontal-loop {
+  0%   {transform: translateX(100vw);visibility:visible;}
+{% if showcount > 1 %}  
+  {{ percentage | times: 2 }}% {transform: translateX(-70vw);visibility:visible;}
+{% endif %}
+  100% {transform: translateX(-70vw);visibility:visible;}
+}
+
+.horizontal-announcement {
+  animation: horizontal-loop;
+  animation-duration: {{ gap | times: showcount }}s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+{% for index in (1..showcount) %}
+ .announce-index-{{forloop.index0}} {
+  animation-delay: {{ gap | times: forloop.index | plus: loadpoint }}s; 
+} 
+{% endfor %}
+  
+</style>    
+
+    </ul>
+      
+{% comment %}     
+      <div class="announce-center col-8 col-md-12 content block_991">
+        <div class="announce-centerinr-new">
+          
+          <ul class="announce-sliders-new">
+
+            {% for block in section.blocks %}
+              {% case block.settings.zone_restriction %}
+                {% when 'none' %}
+                  {% assign show_content = true %} 
+                {% when 'exclude' %}
+                  {% assign show_content = true %} 
+              	{% assign zones = block.settings.zones | split: "," %}
+                	{% for zone in zones%}
+                	  {% if zone == localization.country.iso_code %}
+                		{% assign show_content = false %}
+                		{% break %} 
+                	  {% endif %}
+                  {% endfor %}      
+                {% when 'include' %} 
+                  {% assign show_content = false %} 
+              	{% assign zones = block.settings.zones | split: "," %}
+                	{% for zone in zones%}
+                	  {% if zone == localization.country.iso_code %}
+                		{% assign show_content = true %}
+                		{% break %} 
+                	  {% endif %}
+                  {% endfor %}
+              {% endcase %}  
+                
+              {% if show_content %}
+              {% if block.settings.content != blank %}
+              <li class="announce-slide slider-text">
+                <a class="" href="{% if block.settings.link != blank %}{{block.settings.link}}{% else %}#{% endif %}" class="">
+                    {% render 'check' %}
+            		{{block.settings.content}}
+                </a>
+              </li>
+              {% endif %}
+              {% endif %}
+            {% endfor %}
+
+    
+          </ul>
+        </div>
+      </div>
+{% endcomment %}
+      
+      <ul class="col-2 right_menu">
+        <li><a href="{{ section.settings.url_1 }}">{{ section.settings.text_1 }}</a></li>
+        <li><a class="service-btn">{{ section.settings.text_2 }}</a></li>
+      </ul>
+      
+    </div>
+  {% endif %}
+
+  <div class="main-service">
+    <div class="service-top">
+      <p class="row space_between align_center">{{ 'services.service.service_title' | t }}
+        <span class="service-close">{% render 'close-icon' %}</span>
+      </p>
+    </div>
+    <div class="service-time">
+      <span>{{ 'services.service.service_desc' | t }}</span>
+    </div>
+    <div class="service-bottom">
+      {%- for block in section.blocks -%}
+        {%- render 'service-navigation' , block:block -%}
+      {%- endfor -%}
+    </div>
+  </div>
+  
+</section>
+
+
+{% schema %}
+  {
+    "name": "t:sections.announcement-bar.name",
+	"settings": [
+        {
+          "type": "checkbox",
+          "id": "enable_animation",
+          "label": "Enable mobile animation"
+        },
+        {
+          "type": "range",
+          "id": "speed",
+          "min": 4,
+          "max": 64,
+          "step": 1,
+          "label": "Animation cycle duration",
+          "default": 16
+        },    
+        {
+          "type":"text",
+          "id":"text_1",
+          "label":"right side menu 1"
+        },
+        {
+          "type":"url",
+          "id":"url_1",
+          "label":"menu 1 url"
+        },
+        {
+          "type":"text",
+          "id":"text_2",
+          "label":"right side menu 2"
+        },
+        {
+          "type":"url",
+          "id":"url_2",
+          "label":"menu 2 url"
+        },
+        {
+          "type":"header",
+          "content":"service information"
+        }
+	],
+    "blocks":[
+        {
+            "type": "text",
+            "name": "Announcement",
+            "settings": [
+          {
+            "type": "text",
+            "id": "content",
+            "label": "English Text",
+            "default": "Announce something here"
+          },
+          {
+            "type": "select",
+            "id": "zone_restriction",
+            "label": "Zone restriction",
+            "options": [
+              {
+                "value": "none",
+                "label": "None"
+              },
+              {
+                "value": "exclude",
+                "label": "Hide on selected zones"
+              },
+              {
+                "value": "include",
+                "label": "Show only on selected zones"
+              }
+            ],
+            "default": "none"
+          },
+          {
+            "type": "text",
+            "id": "zones",
+            "label": "Restricted zones (iso code)"
+          },
+          {
+            "type": "paragraph",
+            "content": "If you'd only like to display this message in certain locations you can add (CAPITALIZED) iso codes here split by ','"
+          },
+          {
+            "type": "url",
+            "id": "link",
+            "label": "Link"
+          }
+        ]
+      },
+      {
+        "type": "rating",
+        "name": "Star Rating",
+        "settings": [
+          {
+            "type": "text",
+            "id": "rating_text",
+            "label": "Rating Text",
+            "default": "Beoordeeld met een 4.5"
+          },
+          {
+            "type": "range",
+            "id": "rating_score",
+            "min": 0,
+            "max": 5,
+            "step": 0.1,
+            "label": "Rating Score (0-5)",
+            "default": 4.5
+          },
+          {
+            "type": "url",
+            "id": "link",
+            "label": "Link"
+          }
+        ]
+      },
+      {
+        "type":"service",
+        "name":"service",
+        "limit":1,
+        "settings":[
+          {
+            "type": "link_list",
+            "id": "nav",
+            "label": "top navigation"
+          },
+          {
+            "type": "text",
+            "id": "title",
+            "label": "top title"
+          },
+          {
+            "type": "richtext",
+            "id": "desc",
+            "label": "Description"
+          },
+          {
+            "type":"text",
+            "id":"btn",
+            "label":"butto label"
+          },
+          {
+            "type":"url",
+            "id":"btn_link",
+            "label":"butto link"
+          },
+          {
+            "type":"text",
+            "id":"faq_main_title",
+            "label":"faq main title"
+          },
+          {
+            "type":"html",
+            "id":"svg",
+            "label":"faq svg icon code"
+          },
+          {
+            "type":"text",
+            "id":"faq_btn",
+            "label":"faq button label"
+          },
+          {
+            "type":"url",
+            "id":"faq_btn_url",
+            "label":"faq button url"
+          },
+          {
+            "type":"text",
+            "id":"faq_title",
+            "label":"faq title"
+          },
+          {
+            "type":"url",
+            "id":"faq_url",
+            "label":"faq url"
+          },
+          {
+            "type":"text",
+            "id":"faq_title_2",
+            "label":"faq title 2"
+          },
+          {
+            "type":"url",
+            "id":"faq_url_2",
+            "label":"faq url 2"
+          },
+          {
+            "type":"text",
+            "id":"faq_title_3",
+            "label":"faq title 3"
+          },
+          {
+            "type":"url",
+            "id":"faq_url_3",
+            "label":"faq url 3"
+          },
+          {
+            "type":"text",
+            "id":"faq_title_4",
+            "label":"faq title 4"
+          },
+          {
+            "type":"url",
+            "id":"faq_url_4",
+            "label":"faq url 4"
+          },
+          {
+            "type":"text",
+            "id":"faq_title_5",
+            "label":"faq title 5"
+          },
+          {
+            "type":"url",
+            "id":"faq_url_5",
+            "label":"faq url 5"
+          }
+        ]
+      }
+    ],
+	"presets":[
+		{
+			"name":"t:sections.announcement-bar.presets.name"
+		}
+	]
+  }
+{% endschema %}

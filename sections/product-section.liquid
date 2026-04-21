@@ -1,0 +1,1568 @@
+{{ 'product.css' | asset_url | stylesheet_tag }}
+{{ 'accordion.css' | asset_url | stylesheet_tag }}
+{{ 'product-grid.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'product.js' | asset_url }}" defer="defer"></script>
+<script src="{{ 'accordion.js' | asset_url }}" defer="defer"></script>
+{%- if section.settings.enable_zoom -%}
+  <script src="{{ 'product-zoom.js' | asset_url }}" defer="defer"></script>
+{%- endif -%}
+
+<style>
+@supports (font: -apple-system-body) and (-webkit-appearance: none) {
+  .media-grid .media-grid-column {
+    cursor: url('{{ 'cursor-zoom@1x.svg' | asset_url }}') 4 4, pointer;
+    cursor: -webkit-image-set(
+      url('{{ 'cursor-zoom@1x.svg' | asset_url }}') 1x,
+      url('{{ 'cursor-zoom@2x.svg' | asset_url }}') 2x
+    ) 4 4, pointer;
+  }
+
+  .zoom-popup .zoom-slider .zoom-inner {
+    cursor: url('{{ 'cursor-close@1x.svg' | asset_url }}') 4 4, pointer;
+    cursor: -webkit-image-set(
+      url('{{ 'cursor-close@1x.svg' | asset_url }}') 1x,
+      url('{{ 'cursor-close@2x.svg' | asset_url }}') 2x
+    ) 4 4, pointer;
+  }
+}
+</style>
+
+<section
+  class="section-product {% unless template == 'product.05082024_product_template'  %} container {% endunless %} section-id-{{section.id}} {%- if template == 'product.05082024_product_template' -%} section_05082024_product_template {%- endif -%}"
+  id="product-top"
+>
+
+  <div class="breadcrumb-wrapper">
+    <nav class="breadcrumb" role="navigation" aria-label="breadcrumbs">
+      <a href="{{ routes.root_url }}">Home</a>
+      <span class="breadcrumb__separator">/</span>
+      {% comment %} collection title injected here - see product.js {% endcomment %}
+      <span class="breadcrumb__current">{{ product.title }}</span>
+    </nav>
+  </div>
+
+
+  <div class="product-wrap row {% if section.settings.media_layout == "media-grid" %} media-grid-row {% endif %}">
+    {%- comment -%}<!-----------------Product Media------------------------------->{%- endcomment -%}
+    <div class="product-media {% if section.settings.media_layout == "media-grid" %} media-grid col-8{% else %}col-6{% endif %} col-md-12 offset-1">
+      {% unless template contains 'product.more-variant-product' %}
+        {%- unless section.settings.media_layout == 'media-grid' -%}
+        <div class="product-dot">
+          <div class="inner-dot">
+            {%- for media in product.media -%}
+              <span class="dot {% if forloop.first %} active {% endif %}"></span>
+            {% endfor %}
+          </div>
+        </div>
+        {% endunless %}
+      {% endunless %}
+      <div class="inner-media">
+        {%- if section.settings.media_layout == 'media-grid' -%}
+          <div class="none_991">{%- render 'product-media-grid', section: section -%}</div>
+          <div class="block_991">{%- render 'product-media-slider', section: section -%}</div>
+        {%- else -%}
+          {%- render 'product-media-slider', section: section -%}
+        {%- endif -%}
+      </div>
+    </div>
+    {%- comment -%}<!-----------------Product Info------------------------------->{%- endcomment -%}
+    <div class="product-info {% if section.settings.media_layout == "media-grid" %}col-4{% else %}col-6{% endif %} col-md-12 offset-1 offset-r-1 {{ request.host }}">
+      {%- capture contentForQuerystring -%}{{ content_for_header }}{%- endcapture -%}
+      {%- assign pageUrl = contentForQuerystring
+        | split: '"pageurl":"'
+        | last
+        | split: '"'
+        | first
+        | split: '.myshopify.com'
+        | last
+        | replace: '\/', '/'
+        | replace: '%20', ' '
+        | replace: '\u0026', '&'
+      -%}
+      {%- assign pageQuerystring = pageUrl | split: '?' | last -%}
+      <div class="{% if section.settings.sticky_info %}sticky-info{% endif %}" {{ template }}>
+        {%- assign acco_count = 0 -%}
+        {%- assign selector_cls = section.settings.choose_size_selector -%}
+        {%- assign variant_type = section.settings.variant_type -%}
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when '@app' -%}
+              {% render block %}
+            {%- when 'title' -%}
+              {%- render 'product-title' -%}
+            {%- when 'price' -%}
+              {% unless template contains 'product.price_product_template' %}
+                {%- render 'product-price-snippet' -%}
+              {% endunless %}
+              {% unless template contains 'product.01052024_product_template'
+                or template contains 'product.05082024_product_template' or template contains 'product.price_product_template'
+              %}
+                <div class="mobile-trigger-btn block_991">
+                  {% render 'mobile-trigger-add-to-cart' %}
+                </div>
+              {% endunless %}
+              <div class=" {% if template contains 'product.01052024_product_template' or template contains 'product.05082024_product_template' or template contains 'product.price_product_template' %} no-fix {% else %} active-fix {% endif %} one-tab-bg">
+                <div
+                  class=" {% if template contains 'product.01052024_product_template' or template contains 'product.05082024_product_template' or template contains 'product.price_product_template' %} no-fix {% else %} active-fix {% endif %} one-tab"
+                >
+            {%- when 'color_variant' -%}
+              {%- render 'color-select-image' -%}
+            {%- when 'variant-selector' -%}
+              {%- render 'product-variant-selector',
+                choose_selector: selector_cls,
+                block: block,
+                variant_type: variant_type,
+                pageQuerystring: pageQuerystring
+              -%}
+            {%- when 'add-cart' -%}
+              {%- render 'product-add-to-cart',
+                block: block,
+                product: product,
+                choose_selector: selector_cls,
+                variant_type: variant_type,
+                pageQuerystring: pageQuerystring
+              -%}
+              
+              </div>
+              </div>
+
+                <div class="usps-text-wrapper">
+  {%- for block in section.blocks -%}
+    {%- case block.type -%}
+      {%- when 'USPs' -%}
+        {% case block.settings.zone_restriction %}
+          {% when 'none' %}
+            {% assign show_content = true %}
+          {% when 'exclude' %}
+            {% assign show_content = true %}
+            {% assign zones = block.settings.zones | split: "," %}
+            {% for zone in zones %}
+              {% if zone == localization.country.iso_code %}
+                {% assign show_content = false %}
+                {% break %}
+              {% endif %}
+            {% endfor %}
+          {% when 'include' %}
+            {% assign show_content = false %}
+            {% assign zones = block.settings.zones | split: "," %}
+            {% for zone in zones %}
+              {% if zone == localization.country.iso_code %}
+                {% assign show_content = true %}
+                {% break %}
+              {% endif %}
+            {% endfor %}
+        {% endcase %}
+
+        {% if show_content %}
+          {% if block.settings.svg != blank or block.settings.usp != blank %}
+            {% if block.settings.link != blank %}
+              {% if block.settings.ring %}
+                {% if product.type == "Ringen" %}
+                <a href="{{ block.settings.link }}" class="usp-text">
+                  {{ block.settings.svg }}
+                  {{ block.settings.usp }}
+                </a>
+                {% endif %}
+              {% else %}
+                <a href="{{ block.settings.link }}" class="usp-text">
+                  {{ block.settings.svg }}
+                  {{ block.settings.usp }}
+                </a>
+              {% endif %}
+            {% else %}
+              {% if block.settings.ring %}
+                {% if product.type == "Ringen" %}
+                <div class="usp-text">
+                  {{ block.settings.svg }}
+                  {{ block.settings.usp }}
+                </div>
+                {% endif %}
+              {% else %}
+              <div class="usp-text">
+                {{ block.settings.svg }}
+                {{ block.settings.usp }}
+              </div>
+              {% endif %}
+            {% endif %}
+          {% endif %}
+        {% endif %}
+
+    {%- endcase -%}
+  {% endfor %}
+  </div>
+            {%- when 'simple-content' -%}
+              {%- render 'simple-content-product', block: block -%}
+            {%- when 'html' -%}
+              {%- render 'custom-html', block: block -%}
+            {%- when 'accordian-tab' -%}
+              {%- assign acco_count = acco_count | plus: 1 -%}
+              {%- render 'accordian-tab-small', block: block, acco_count: acco_count -%}
+            {%- when 'color-selector' -%}
+              {%- render 'product-color-selector', block: block -%}
+          {%- endcase -%}
+        {%- endfor -%}
+
+        <div class="zoom-popup">
+          <div class="zoom-slider swiper">
+            <div class="zoom-inner swiper-wrapper">
+              {%- for media in product.media -%}
+                <div class="media-grid-inner swiper-slide" data-id="{{ media.id }}">
+                  {%- case media.media_type -%}
+                    {%- when 'image' -%}
+                      <img
+                        src="{{ media | img_url: 'master'}}"
+                        alt="{{ media.alt }}"
+                        loading="lazy"
+                        style="object-position: {{ media.presentation.focal_point }};"
+                        {% if img_zoom %}
+                          class="product-image-zoom"
+                        {% endif %}
+                      >
+                    {%- when 'external_video' -%}
+                      {%- assign video_class = 'js-' | append: media.host -%}
+                      {%- if media.host == 'youtube' -%}
+                        {{-
+                          media
+                          | external_video_url: autoplay: true, mute: true, loop: true, playlist: media.external_id
+                          | external_video_tag: class: video_class, loading: 'lazy'
+                        -}}
+                      {%- else -%}
+                        {{-
+                          media
+                          | external_video_url: autoplay: true, muted: true, loop: true
+                          | external_video_tag: class: video_class, loading: 'lazy'
+                        -}}
+                      {%- endif -%}
+                    {%- when 'video' -%}
+                      {{- media | video_tag: autoplay: true, mute: true, loop: true, playsinline: true, loading: 'lazy' -}}
+                    {%- when 'model' -%}
+                      {{- media | model_viewer_tag -}}
+                    {%- else -%}
+                      {{- media | media_tag -}}
+                  {%- endcase -%}
+                </div>
+              {%- endfor -%}
+            </div>
+            <div class="swiper-button-next">{% render 'slider-arrow' %}</div>
+            <div class="swiper-button-prev">{% render 'slider-arrow' %}</div>
+            <div class="swiper-pagination"></div>
+            <div class="zoom-popup-colse">{% render 'slider-close' %}</div>
+          </div>
+        </div>
+
+        {% comment %}
+          <div class="block_991">
+              {%- render 'color-select-image' -%}
+              {%- render 'product-variant-selector', choose_selector:selector_cls , block:block ,variant_type:variant_type ,pageQuerystring:pageQuerystring -%}
+              {%- render 'product-add-to-cart' , block:block , product:product ,choose_selector:selector_cls , variant_type:variant_type ,pageQuerystring:pageQuerystring -%}
+          </div>
+        {% endcomment %}
+
+        <ul class="accordian-top row">
+          {% for block in section.blocks %}
+            {% case block.settings.zone_restriction %}
+              {% when 'none' %}
+                {% assign show_content = true %}
+              {% when 'exclude' %}
+                {% assign show_content = true %}
+                {% assign zones = block.settings.zones | split: ',' %}
+                {% for zone in zones %}
+                  {% if zone == localization.country.iso_code %}
+                    {% assign show_content = false %}
+                    {% break %}
+                  {% endif %}
+                {% endfor %}
+              {% when 'include' %}
+                {% assign show_content = false %}
+                {% assign zones = block.settings.zones | split: ',' %}
+                {% for zone in zones %}
+                  {% if zone == localization.country.iso_code %}
+                    {% assign show_content = true %}
+                    {% break %}
+                  {% endif %}
+                {% endfor %}
+            {% endcase %}
+
+            {% if show_content %}
+              {%- if block.type == 'product-tab' -%}
+                <li
+                  data-handle="{{ block.settings.tab-title | handle }}"
+                  class="{% if block.settings.activeTab %}active{% endif %}"
+                >
+                {% if block.settings.localization_tab %}
+                  {{ block.settings['tab-title'] }} {{ localization.country.name }}
+                {% else %}
+                  {{ block.settings['tab-title'] }}
+                {% endif %}
+                </li>
+              {% endif %}
+            {% endif %}
+          {% endfor %}
+        </ul>
+        <ul class="accordian-bottom">
+          {% assign count = 0 %}
+          {% for block in section.blocks %}
+            {% case block.settings.zone_restriction %}
+              {% when 'none' %}
+                {% assign show_content = true %}
+              {% when 'exclude' %}
+                {% assign show_content = true %}
+                {% assign zones = block.settings.zones | split: ',' %}
+                {% for zone in zones %}
+                  {% if zone == localization.country.iso_code %}
+                    {% assign show_content = false %}
+                    {% break %}
+                  {% endif %}
+                {% endfor %}
+              {% when 'include' %}
+                {% assign show_content = false %}
+                {% assign zones = block.settings.zones | split: ',' %}
+                {% for zone in zones %}
+                  {% if zone == localization.country.iso_code %}
+                    {% assign show_content = true %}
+                    {% break %}
+                  {% endif %}
+                {% endfor %}
+            {% endcase %}
+
+            {% if show_content %}
+              {%- if block.type == 'product-tab' -%}
+                {% assign count = count | plus: 1 %}
+                {% if count == 1 %}
+                  <li class="{{ block.settings.tab-title | handle }} hide-tab {% if block.settings.activeTab %}active{% endif %} mob-tab">
+                    {% comment %} <h5 class="block_991">
+                      {% if block.settings.localization_tab %}
+                        {{ block.settings['tab-title'] }} {{ localization.country.name }}
+                      {% else %}
+                        {{ block.settings['tab-title'] }}
+                      {% endif %}
+                      <span class="plus">+</span>
+                      <span class="minus">-</span>
+                    </h5> {% endcomment %}
+                    <div class="tab-desc">{{ product.description }}</div>
+                  </li>
+                {% elsif count == 2 %}
+                  <li class="{{ block.settings.tab-title | handle }} hide-tab {% if block.settings.activeTab %}active{% endif %} mob-tab">
+                    {% comment %} <h5 class="block_991">
+                      {% if block.settings.localization_tab %}
+                        {{ block.settings['tab-title'] }} {{ localization.country.name }}
+                      {% else %}
+                        {{ block.settings['tab-title'] }}
+                      {% endif %}
+                      <span class="plus">+</span>
+                      <span class="minus">-</span>
+                    </h5> {% endcomment %}
+                    <ul class="tab-desc product-meta">
+                      {% if product.metafields.my_fields.type_goud.value != blank %}
+                        <li>
+                          Type goud: <span>{{ product.metafields.my_fields.type_goud.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.custom.type_schakel_multi.value != blank %}
+                        <li>
+                          Type Schakel: <span>{{ product.metafields.custom.type_schakel_multi.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.custom.sluiting_multi.value != blank %}
+                        <li>
+                          Sluiting: <span>{{ product.metafields.custom.sluiting_multi.value | join: ' , ' }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.custom.type_zetting_multi.value != blank %}
+                        <li>
+                          Type zetting:
+                          <span>{{ product.metafields.custom.type_zetting_multi.value | join: ' , ' }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.custom.type_steen_multi.value != blank %}
+                        <li>
+                          Type steen: <span>{{ product.metafields.custom.type_steen_multi.value | join: ', ' }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.steen_grootte.value != blank %}
+                        <li>
+                          Steen grootte: <span>{{ product.metafields.my_fields.steen_grootte.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.parel_grootte.value != blank %}
+                        <li>
+                          Parel grootte: <span>{{ product.metafields.my_fields.parel_grootte.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.custom.steenkleur_multi.value != blank %}
+                        <li>
+                          Steenkleur: <span>{{ product.metafields.custom.steenkleur_multi.value | join: ' , ' }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.karaatgewicht_diamant.value != blank %}
+                        <li>
+                          Gewicht Diamant (in ct):
+                          <span>{{ product.metafields.my_fields.karaatgewicht_diamant.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.kwaliteit_diamant.value != blank %}
+                        <li>
+                          Diamant kwaliteit: <span>{{ product.metafields.my_fields.kwaliteit_diamant.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.custom.overige_materialen_multi.value != blank %}
+                        <li>
+                          Overige materialen:
+                          <span>{{ product.metafields.custom.overige_materialen_multi.value | join: ' , ' }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.grootte_hanger.value != blank %}
+                        <li>
+                          Grootte hanger: <span>{{ product.metafields.my_fields.grootte_hanger.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.grootte_applique_detail.value != blank %}
+                        <li>
+                          Grootte detail/applique:
+                          <span>{{ product.metafields.my_fields.grootte_applique_detail.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.diameter.value != blank %}
+                        <li>
+                          Diameter: <span>{{ product.metafields.my_fields.diameter.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.lengte.value != blank %}
+                        <li>
+                          Lengte: <span>{{ product.metafields.my_fields.lengte.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.breedte.value != blank %}
+                        <li>
+                          Breedte: <span>{{ product.metafields.my_fields.breedte.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.dikte.value != blank %}
+                        <li>
+                          Dikte: <span>{{ product.metafields.my_fields.dikte.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.oogje.value != blank %}
+                        <li>
+                          Oogje: <span>{{ product.metafields.my_fields.oogje.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.omvang.value != blank %}
+                        <li>
+                          Omvang: <span>{{ product.metafields.my_fields.omvang.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.lengte_collier.value != blank %}
+                        <li>
+                          Lengte collier: <span>{{ product.metafields.my_fields.lengte_collier.value }}</span>
+                        </li>
+                      {% endif %}
+                      {% if product.metafields.my_fields.hoogte.value != blank %}
+                        <li>
+                          Hoogte: <span>{{ product.metafields.my_fields.hoogte.value }}</span>
+                        </li>
+                      {% endif %}
+                    </ul>
+                  </li>
+                {% else %}
+                  <li class="{{ block.settings.tab-title | handle }} hide-tab {% if block.settings.activeTab %}active{% endif %} mob-tab">
+                    {% comment %} <h5 class="block_991">
+                      {% if block.settings.localization_tab %}
+                        {{ block.settings['tab-title'] }} {{ localization.country.name }}
+                      {% else %}
+                        {{ block.settings['tab-title'] }}
+                      {% endif %}
+                      <span class="plus">+</span>
+                      <span class="minus">-</span>
+                    </h5> {% endcomment %}
+                    <div class="tab-desc">
+
+                      {% if block.settings.localization_tab %}
+                        {% assign show_shipping_cost = false %}
+                        {% include 'shipping-setting' with setting_type: 'shipping_cost', range: 4 %}
+                        {% if show_setting %}
+                          {% assign show_shipping_cost = true %}
+                          {% assign shipping_cost = setting_value %}
+                        {% endif %}
+                        
+                        {% assign show_shipping_time = false %}
+                        {% include 'shipping-setting' with setting_type: 'shipping_time', range: 10 %}
+                        {% if show_setting %}
+                          {% assign show_shipping_time = true %}
+                          {% assign shipping_time = setting_value %}
+                        {% endif %}
+                        
+                        {% assign show_packaging = false %}
+                        {% include 'shipping-setting' with setting_type: 'packaging', range: 3 %}
+                        {% if show_setting %}
+                          {% assign show_packaging = true %}
+                          {% assign packaging = setting_value %}
+                        {% endif %}
+
+                      {% if show_shipping_cost %}
+                        <ul class="shipping-cost">
+                          <p>Verzendkosten</p>
+                          <div>
+                            {{ shipping_cost }}
+                          </div>
+                        </ul>
+                      {% endif %}
+                      {% if show_shipping_time %}
+                        <ul class="shipping-time">
+                          <p>Levertijd</p>
+                          <div>
+                            {{ shipping_time }}
+                          </div>
+                        </ul>
+                      {% endif %}
+                      {% if show_packaging %}
+                        <ul class="packaging">
+                          <p>Verpakking</p>
+                          <div>
+                            {{ packaging }}
+                          </div>
+                        </ul>
+                      {% endif %}
+                      {% else %}
+                        {{ block.settings['tab-desc'] }}
+                      {% endif %}
+                    </div>
+                  </li>
+                {% endif %}
+              {% endif %}
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  {% if section.settings.sizechart == 'pop-up' %}
+    {%- if product.variants.size > 1 -%}
+      <div class="product-size-chart">
+        <div class="main-size-chart">
+          <div class="inner-size-chart">
+            <span class="size-popup-close">{%- render 'close-icon' -%}</span>
+            <div class="size-top">
+              <span>{{ section.settings.size_chart_title }}</span>
+              <div class="select-dropdown">
+                <div class="select">
+                  <div class="selectBtn" data-type="firstOption">EU</div>
+                  <div class="selectDropdown">
+                    {% if section.settings.size_chart_eu != blank %}
+                      <div class="option" data-type="firstOption">EU</div>
+                    {% endif %}
+                    {% if section.settings.size_chart_uk != blank %}
+                      <div class="option" data-type="secondOption">UK</div>
+                    {% endif %}
+                    {% if section.settings.size_chart_us != blank %}
+                      <div class="option" data-type="thirdOption">US</div>
+                    {% endif %}
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="size-bottom">
+              <div class="size-table">
+                {% if section.settings.size_chart_eu != blank %}
+                  <div class="firstOption singal-size-table">{{ section.settings.size_chart_eu }}</div>
+                {% endif %}
+                {% if section.settings.size_chart_uk != blank %}
+                  <div class="secondOption singal-size-table">{{ section.settings.size_chart_uk }}</div>
+                {% endif %}
+                {% if section.settings.size_chart_us != blank %}
+                  <div class="thirdOption singal-size-table">{{ section.settings.size_chart_us }}</div>
+                {% endif %}
+              </div>
+              {{ section.settings.size_bottom }}
+            </div>
+          </div>
+        </div>
+      </div>
+    {% endif %}
+  {% endif %}
+</section>
+{%- liquid
+  if product.selected_or_first_available_variant.featured_media
+    assign seo_media = product.selected_or_first_available_variant.featured_media
+  else
+    assign seo_media = product.featured_media
+  endif
+-%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": {{ product.title | json }},
+  "url": {{ request.origin | append: product.url | json }},
+  {%- if product.images.size > 0 -%}
+    "image": [
+      {%- for image in product.images limit: 10 -%}
+        {%- assign image_size = image.width | append: 'x' -%}
+        {{ image | image_url: width: image.width | prepend: "https:" | json }}{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+    ],
+  {%- endif -%}
+  "description": {{ product.description | strip_html | json }},
+  {%- if product.selected_or_first_available_variant.sku != blank -%}
+    "sku": {{ product.selected_or_first_available_variant.sku | json }},
+    "mpn": {{ product.selected_or_first_available_variant.sku | json }},
+  {%- endif -%}
+  {%- if product.selected_or_first_available_variant.barcode != blank -%}
+    "gtin13": {{ product.selected_or_first_available_variant.barcode | json }},
+  {%- endif -%}
+  "brand": {
+    "@id": "{{ request.origin }}/#organization"
+  },
+  {%- if product.type != blank -%}
+    "category": {{ product.type | json }},
+  {%- endif -%}
+  {%- if product.metafields.my_fields.type_goud.value != blank -%}
+    "material": {{ product.metafields.my_fields.type_goud.value | json }},
+    "color": {{ product.metafields.my_fields.type_goud.value | json }},
+  {%- endif -%}
+  {%- assign has_additional_properties = false -%}
+  {%- if product.type != blank or product.metafields.my_fields.type_goud.value != blank or product.metafields.custom.type_steen_multi.value != blank or product.metafields.custom.type_zetting_multi.value != blank -%}
+    {%- assign has_additional_properties = true -%}
+  {%- endif -%}
+  {%- if has_additional_properties -%}
+    "additionalProperty": [
+      {%- assign property_count = 0 -%}
+      {%- if product.type != blank -%}
+        {%- if property_count > 0 -%},{%- endif -%}
+        {
+          "@type": "PropertyValue",
+          "name": "Product Type",
+          "value": {{ product.type | json }}
+        }
+        {%- assign property_count = property_count | plus: 1 -%}
+      {%- endif -%}
+      {%- if product.metafields.my_fields.type_goud.value != blank -%}
+        {%- if property_count > 0 -%},{%- endif -%}
+        {
+          "@type": "PropertyValue",
+          "name": "Metal",
+          "value": {{ product.metafields.my_fields.type_goud.value | json }}
+        }
+        {%- assign property_count = property_count | plus: 1 -%}
+      {%- endif -%}
+      {%- if product.metafields.custom.type_steen_multi.value != blank -%}
+        {%- if property_count > 0 -%},{%- endif -%}
+        {
+          "@type": "PropertyValue",
+          "name": "Stone Type",
+          "value": {{ product.metafields.custom.type_steen_multi.value | join: ', ' | json }}
+        }
+        {%- assign property_count = property_count | plus: 1 -%}
+      {%- endif -%}
+      {%- if product.metafields.custom.type_zetting_multi.value != blank -%}
+        {%- if property_count > 0 -%},{%- endif -%}
+        {
+          "@type": "PropertyValue",
+          "name": "Setting Type",
+          "value": {{ product.metafields.custom.type_zetting_multi.value | join: ', ' | json }}
+        }
+        {%- assign property_count = property_count | plus: 1 -%}
+      {%- endif -%}
+      {%- unless product.gift_card? or product.type == "Accessoires" -%}
+        {%- if property_count > 0 -%},{%- endif -%}
+        {
+          "@type": "PropertyValue",
+          "name": "Metal Purity",
+          "value": "0.585"
+        }
+        {%- assign property_count = property_count | plus: 1 -%}
+      {%- endunless -%}
+    ],
+  {%- endif -%}
+  "offers": [
+    {%- for variant in product.variants -%}
+      {
+        "@type": "Offer",
+        {%- if variant.sku != blank -%}
+          "sku": {{ variant.sku | json }},
+        {%- endif -%}
+        {%- if variant.barcode != blank -%}
+          "gtin13": {{ variant.barcode | json }},
+        {%- endif -%}
+        "availability": "https://schema.org/{% if variant.available %}InStock{% else %}OutOfStock{% endif %}",
+        "price": {{ variant.price | divided_by: 100.00 | json }},
+        "priceCurrency": {{ cart.currency.iso_code | json }},
+        "url": {{ request.origin | append: variant.url | json }},
+        "itemCondition": "https://schema.org/NewCondition",
+        {%- comment -%} Add size if this variant has a size option {%- endcomment -%}
+        {%- for option in product.options -%}
+          {%- assign option_name_downcase = option | downcase -%}
+          {%- if option_name_downcase contains 'size' or option_name_downcase contains 'maat' -%}
+            {%- assign size_value = variant.options[forloop.index0] -%}
+            {%- if size_value != blank -%}
+              "size": {{ size_value | json }},
+            {%- endif -%}
+          {%- endif -%}
+        {%- endfor -%}
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "url": "{{ request.origin }}/pages/{{pages['return-policy'].handle}}"
+        },
+        "shippingDetails": [
+          {
+            "@type": "OfferShippingDetails",
+            "shippingDestination": [
+              {"@type": "DefinedRegion", "addressCountry": "BE"},
+              {"@type": "DefinedRegion", "addressCountry": "LU"},
+              {"@type": "DefinedRegion", "addressCountry": "NL"}
+            ],
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 1,
+                "maxValue": 2,
+                "unitCode": "DAY"
+              }
+            }
+          },
+          {
+            "@type": "OfferShippingDetails",
+            "shippingDestination": [
+              {"@type": "DefinedRegion", "addressCountry": "DK"},
+              {"@type": "DefinedRegion", "addressCountry": "DE"}
+            ],
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 2,
+                "maxValue": 3,
+                "unitCode": "DAY"
+              }
+            }
+          },
+          {
+            "@type": "OfferShippingDetails",
+            "shippingDestination": [
+              {"@type": "DefinedRegion", "addressCountry": "FR"},
+              {"@type": "DefinedRegion", "addressCountry": "IE"},
+              {"@type": "DefinedRegion", "addressCountry": "PL"},
+              {"@type": "DefinedRegion", "addressCountry": "SI"}
+            ],
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 2,
+                "maxValue": 4,
+                "unitCode": "DAY"
+              }
+            }
+          },
+          {
+            "@type": "OfferShippingDetails",
+            "shippingDestination": [
+              {"@type": "DefinedRegion", "addressCountry": "IT"},
+              {"@type": "DefinedRegion", "addressCountry": "SE"}
+            ],
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 2,
+                "maxValue": 5,
+                "unitCode": "DAY"
+              }
+            }
+          },
+          {
+            "@type": "OfferShippingDetails",
+            "shippingDestination": [
+              {"@type": "DefinedRegion", "addressCountry": "AT"},
+              {"@type": "DefinedRegion", "addressCountry": "PT"},
+              {"@type": "DefinedRegion", "addressCountry": "ES"}
+            ],
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 3,
+                "maxValue": 5,
+                "unitCode": "DAY"
+              }
+            }
+          },
+          {
+            "@type": "OfferShippingDetails",
+            "shippingDestination": [
+              {"@type": "DefinedRegion", "addressCountry": "FI"},
+              {"@type": "DefinedRegion", "addressCountry": "GR"},
+              {"@type": "DefinedRegion", "addressCountry": "HU"},
+              {"@type": "DefinedRegion", "addressCountry": "LV"},
+              {"@type": "DefinedRegion", "addressCountry": "MT"},
+              {"@type": "DefinedRegion", "addressCountry": "RO"},
+              {"@type": "DefinedRegion", "addressCountry": "SK"},
+              {"@type": "DefinedRegion", "addressCountry": "CZ"}
+            ],
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 3,
+                "maxValue": 6,
+                "unitCode": "DAY"
+              }
+            }
+          },
+          {
+            "@type": "OfferShippingDetails",
+            "shippingDestination": [
+              {"@type": "DefinedRegion", "addressCountry": "BG"},
+              {"@type": "DefinedRegion", "addressCountry": "CY"},
+              {"@type": "DefinedRegion", "addressCountry": "EE"},
+              {"@type": "DefinedRegion", "addressCountry": "LT"}
+            ],
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 4,
+                "maxValue": 6,
+                "unitCode": "DAY"
+              }
+            }
+          },
+          {
+            "@type": "OfferShippingDetails",
+            "shippingDestination": [
+              {"@type": "DefinedRegion", "addressCountry": "HR"}
+            ],
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "transitTime": {
+                "@type": "QuantitativeValue",
+                "minValue": 5,
+                "maxValue": 8,
+                "unitCode": "DAY"
+              }
+            }
+          }
+        ]
+      }{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}
+  ]
+}
+</script>
+
+{%- comment -%} BreadcrumbList Schema {%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "{{ request.origin }}"
+    }
+    {%- if collection -%}
+      ,{
+        "@type": "ListItem",
+        "position": 2,
+        "name": {{ collection.title | json }},
+        "item": "{{ request.origin }}{{ collection.url }}"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": {{ product.title | json }},
+        "item": "{{ request.origin }}{{ product.url }}"
+      }
+    {%- else -%}
+      ,{
+        "@type": "ListItem",
+        "position": 2,
+        "name": {{ product.title | json }},
+        "item": "{{ request.origin }}{{ product.url }}"
+      }
+    {%- endif -%}
+  ]
+}
+</script>
+
+{%- capture ProdVendor -%}
+  {{ product.vendor | json}}
+{%- endcapture -%}
+
+{%- capture producttitlefirst -%}
+  {% assign pro_first = product.title %}
+{%- endcapture -%}
+{%- capture producttitlelast -%}
+  {% if product.metafields.custom.sku_frontend != blank %}
+    {% assign pro_last = product.metafields.custom.sku_frontend.value %}
+  {% else %}
+    {% assign pro_last = product.variants[0].sku | split: "/" | first %}
+  {% endif %}
+{%- endcapture -%}
+
+{%- capture ProdVariant -%}
+  {%- assign first_variant = product.selected_or_first_available_variant -%}
+  {%- if settings.show_size_Selector -%}
+    {%- if product.available and product.variants.size > 1 -%}      
+      {%- assign detail_selector = false -%}
+      {%- if settings.size_selector == 'go_to_detail' -%}
+    	{%- assign detail_selector = true -%}    
+      {%- endif -%}
+      {%- for option in product.options -%}
+        {%- assign optionname = option | downcase -%}
+        {%- if optionname contains 'size' or optionname contains 'Size' -%}
+          <div class="grid-variant-outer {% unless settings.show_quickbuy_mobile %}hide-variant-mobile{% endunless %}">
+            <div class="grid-error"></div>
+            <ul class="grid-size-variants list--inline {% unless detail_selector %}direct-cart-list{% endunless %}">
+            {%- assign optionindex = forloop.index0 -%}
+            {%- assign values = '' -%}
+            {%- for variant in product.variants -%}
+              {%- assign value = variant.options[optionindex] -%}
+              {%- unless values contains value  -%}
+                  {%- assign values = values | join:',' -%}
+                  {%- assign values = values | append:',' | append:value -%}
+                  {%- assign values = values | split:',' -%}
+                  {%- if variant.available -%}
+                  <li data-id="{{variant.id}}" class="variant-grid">
+                    {%- if detail_selector -%}
+                    <a href="{{ variant.url }}" data-id="{{variant | json}}">{{- value -}}</a>
+                    {%- else -%}
+                    {{- value -}}
+              		{%- endif -%}
+              	  </li>
+                  {%- endif -%}
+              {%- endunless -%}
+            {%- endfor -%}
+            </ul>
+          </div>
+        {%- endif -%}
+      {%- endfor -%}
+    {%- else -%}
+    <div class="grid-variant-outer {% unless settings.show_quickbuy_mobile %}hide-variant-mobile{% endunless %}">
+      <div class="grid-error"></div>
+      <a href="javascript:void(0)" data-id="{{first_variant.id}}" class="variant-grid quick-add btn w-100">add to bag</a>   
+    </div>
+    {%- endif -%}
+  {%- endif -%}
+{%- endcapture -%}
+
+<script>
+  function setRecentlyViewedProducts() {
+
+    const productData = {
+      {% if product.title contains '"' %}
+        productTitle: '{{ product.title }}',
+      {% else %}
+        productTitlefirst: "{{ pro_first }}",
+        productTitlelast: "{{ pro_last }}",
+      {% endif %}
+      productImg: '{{ product.featured_media | img_url:'master' }}',
+      productWidth: '{{ product.featured_media.width }}',
+      productHeight: '{{ product.featured_media.height }}',
+      productHoverImg: '{{ product.media[1] | img_url:'master' }}',
+      productHoverWidth: '{{ product.media[1].width }}',
+      productHoverHeight: '{{ product.media[1].height }}',
+      productHoverImageAltText: '{{product.media[1].alt | escape }}',
+      productPrice: '{{ product.price | money }}',
+      productVendor: {{ ProdVendor }},
+      productVariant : '{{ProdVariant | strip_newlines}}',
+      productComparePrice: '{{  product.selected_or_first_available_variant.compare_at_price | money }}',
+      productDescription: '{{ product.metafields.custom.product_sort_description }}',
+      productVid:'{{product.selected_or_first_available_variant.id}}',
+      productId:'{{product.id}}',
+      productUrl: '{{ product.url }}',
+      productImageAltText: '{{product.featured_media.alt | escape }}',
+      productHandle: '{{product.handle}}'
+    };
+
+    const productList = [];
+    let jsonResp, jsonRespArr, jsonRespArrStr;
+    const numberOfProducts = 8;
+    productList.push(productData);
+    const currProductPageTitle = productData.productUrl;
+    const productDataString = JSON.stringify(productList);
+    const localData = localStorage.getItem("RecentlyViewedProduct");
+
+
+
+    if (localData === null) {
+      localStorage.setItem("RecentlyViewedProduct", productDataString);
+      console.log('setItem--', productDataString);
+    } else if (localData) {
+      console.log('getItem--');
+      const oldProductData = localStorage.getItem("RecentlyViewedProduct");
+      const countProductData = (oldProductData.match(/productUrl/g) || []).length;
+      const sameProduct = oldProductData.includes(currProductPageTitle);
+      if (countProductData < 8 && sameProduct == false) {
+        jsonResp = JSON.parse(oldProductData);
+        jsonRespArr = jsonResp.concat(productList);
+        jsonRespArrStr = JSON.stringify(jsonRespArr);
+        localStorage.setItem("RecentlyViewedProduct", jsonRespArrStr);
+
+        console.log('IF--',jsonRespArrStr);
+      } else if (countProductData >= 8 && sameProduct == false) {
+        jsonResp = JSON.parse(oldProductData);
+        jsonResp.shift();
+        jsonRespArr = jsonResp.concat(productList);
+        jsonRespArr = JSON.stringify(jsonRespArr);
+        localStorage.setItem("RecentlyViewedProduct", jsonRespArr);
+        console.log('Else--', countProductData);
+      }
+    }
+  }
+  const localViewed = localStorage.RecentlyViewedProduct;
+
+  document.addEventListener("DOMContentLoaded", function (event) {
+    setRecentlyViewedProducts();
+  });
+
+
+  document.addEventListener("DOMContentLoaded", function() {
+      var colorSelectItems = document.querySelectorAll(".color-select-img li");
+      colorSelectItems.forEach(function(item) {
+          item.addEventListener("mouseenter", function() {
+              var text = item.getAttribute('data-text');
+              document.querySelector('.pro-color-var .color-var-label').textContent = text;
+          });
+          item.addEventListener("mouseleave", function() {
+              var activeItem = item.closest('.color-select-img').querySelector('li.active');
+              var text2 = activeItem.getAttribute('data-text');
+              document.querySelector('.pro-color-var .color-var-label').textContent = text2;
+          });
+      });
+  });
+
+  document.addEventListener('DOMContentLoaded', function() {
+    const swatchContainer = document.querySelector('.color-select-img');
+    const swatchLinks = document.querySelectorAll('.swatch-link');
+
+    if (window.innerWidth <= 768) { // Check if the device is mobile
+      // Restore scroll position
+      const savedScrollPos = sessionStorage.getItem('swatchScrollPos');
+      if (savedScrollPos) {
+        swatchContainer.scrollLeft = savedScrollPos;
+      }
+
+      // Save scroll position on swatch click
+      swatchLinks.forEach(link => {
+        link.addEventListener('click', function() {
+          sessionStorage.setItem('swatchScrollPos', swatchContainer.scrollLeft);
+        });
+      });
+    }
+  });
+</script>
+
+{% schema %}
+ {
+   "name": "t:sections.product-section.name",
+   "settings": [
+	{
+		"type":"header",
+		"content":"t:sections.product-section.settings.header_media.content"
+	},
+	{
+		"type":"checkbox",
+		"id":"enable_zoom",
+		"label":"Enable Zoom",
+		"default":true
+	},
+	{
+		"type":"select",
+		"id":"media_ratio",
+		"label":"t:sections.product-section.settings.media_ratio.name",
+		"options":[
+			{
+				"label":"t:sections.product-section.settings.media_ratio.option__1.label",
+				"value":"1/1"
+			},
+			{
+				"label":"t:sections.product-section.settings.media_ratio.option__2.label",
+				"value":"2/3"
+			},
+			{
+				"label":"t:sections.product-section.settings.media_ratio.option__3.label",
+				"value":"3/4"
+			},
+			{
+				"label":"t:sections.product-section.settings.media_ratio.option__4.label",
+				"value":"100vh"
+			}
+		]
+	},
+	{
+		"type":"select",
+		"id":"media_column",
+		"label":"t:sections.product-section.settings.media_column.name",
+		"options":[
+			{
+				"value":"1",
+				"label":"t:sections.product-section.settings.media_column.option__1.label"
+			},
+			{
+				"value":"2",
+				"label":"t:sections.product-section.settings.media_column.option__2.label"
+			}
+		]
+	},
+	{
+		"type":"select",
+		"id":"media_layout",
+		"label":"t:sections.product-section.settings.media_layout.name",
+		"options":[
+			{
+				"label":"t:sections.product-section.settings.media_layout.option__1.label",
+				"value":"media-grid"
+			},
+			{
+				"label":"t:sections.product-section.settings.media_layout.option__2.label",
+				"value":"media-slider"
+			}
+		]
+	},
+	{
+		"type":"paragraph",
+		"content":"t:sections.product-section.settings.paragraph.label"
+	},
+	{
+		"type":"select",
+		"id":"media_slider",
+		"label":"t:sections.product-section.settings.slider_layout.name",
+		"options":[
+			{
+				"label":"t:sections.product-section.settings.slider_layout.option__1.label",
+				"value":"thumbnail"
+			},
+			{
+				"label":"t:sections.product-section.settings.slider_layout.option__2.label",
+				"value":"circles"
+			},
+			{
+				"label":"t:sections.product-section.settings.slider_layout.option__3.label",
+				"value":"none"
+			}
+		]
+	},
+       {
+		"type":"header",
+		"content":"product size chart"
+	},
+       {
+         "type": "select",
+         "id": "sizechart",
+         "label": "Size chart",
+         "options": [
+           {
+             "value": "none",
+             "label": "None"
+           },
+           {
+             "value": "pop-up",
+             "label": "Pop up"
+           },
+           {
+             "value": "link",
+             "label": "Link"
+           }
+         ],
+         "default": "link"
+       },
+       {
+         "type": "url",
+         "id": "size_link",
+         "label": "Size chart page link"
+       },
+       {
+         "type": "html",
+         "id": "size_chart_eu",
+         "label": "size chart html (EU)"
+       },
+       {
+         "type": "html",
+         "id": "size_chart_uk",
+         "label": "size chart html (UK)"
+       },
+       {
+         "type": "html",
+         "id": "size_chart_us",
+         "label": "size chart html (US)"
+       },
+       {
+         "type":"text",
+         "id":"size_chart_title",
+         "label":"size chart title"
+       },
+       {
+         "type":"richtext",
+         "id":"size_bottom",
+         "label":"size chart bottom print text"
+       },
+	{
+		"type":"header",
+		"content":"t:sections.product-section.settings.product_info.content"
+	},
+	{
+		"type":"checkbox",
+		"id":"sticky_info",
+		"label":"t:sections.product-section.settings.sticky_info.label",
+		"default":true
+	},
+	{
+           "type":"checkbox",
+           "id":"choose_size_selector",
+           "label":"t:sections.product-section.settings.enbale_choose_button.label",
+           "default":true
+       },
+       {
+           "type":"select",
+           "id":"variant_type",
+           "label":"t:sections.product-section.settings.variant_type.name",
+           "options":[
+             {
+               "label":"t:sections.product-section.settings.variant_type.option__1.label",
+               "value":"dropdown"
+             },
+             {
+               "label":"t:sections.product-section.settings.variant_type.option__2.label",
+               "value":"row"
+             }
+          ]
+       },
+     {
+       "type": "header",
+       "content": "Tooltip"
+     },
+     {
+       "type": "inline_richtext",
+       "id":"labgrown",
+       "label": "Labgrown"
+     },
+     {
+      "type": "header",
+      "content": "Drop a hint"
+     },
+     {
+      "type": "checkbox",
+      "id": "enable_drop_hint",
+      "label": "Enable drop a hint",
+      "default": true
+     },
+     {
+      "type": "header",
+      "content": "Modal content"
+     },
+     {
+      "type": "text",
+      "id": "drop_hint_title",
+      "label": "Title",
+      "default": "Drop a hint"
+     },
+     {
+      "type": "richtext",
+      "id": "drop_hint_desc",
+      "label": "Description"
+    },
+     {
+      "type": "header",
+      "content": "Whatsapp and Email content"
+     },
+    {
+      "type": "text",
+      "id": "email_subject",
+      "label": "Email subject",
+      "default": "Check out this product: "
+    },
+    {
+      "type": "text",
+      "id": "custom_message",
+      "label": "Body custom message",
+      "default": "I thought you might like this:",
+      "info": "Content before Product title, price and link"
+    }
+],
+"blocks":[
+	{
+         "type": "@app"
+       },
+	{
+         "type": "title",
+         "name": "t:sections.product-section.blocks.product_title.name",
+         "limit": 1
+       },
+	{
+         "type": "price",
+         "name": "t:sections.product-section.blocks.product_price.name",
+         "limit": 1
+       },
+       {
+         "type": "color_variant",
+         "name": "color variant",
+         "limit": 1
+       },
+	{
+		"type":"simple-content",
+		"name":"t:sections.product-section.blocks.simple_content.name",
+		"settings":[
+			{
+				"type":"select",
+				"id":"select",
+				"label":"t:sections.product-section.blocks.simple_content.settings.selector.name",
+				"options":[
+					{
+						"label":"t:sections.product-section.blocks.simple_content.settings.selector.option__1.label",
+						"value":"description"
+					},
+					{
+						"label":"t:sections.product-section.blocks.simple_content.settings.selector.option__2.label",
+						"value":"payment_icon"
+					},
+					{
+						"label":"t:sections.product-section.blocks.simple_content.settings.selector.option__3.label",
+						"value":"text"
+					},
+					{
+						"label":"t:sections.product-section.blocks.simple_content.settings.selector.option__4.label",
+						"value":"image"
+					}
+				]
+			},
+			{
+				"type":"richtext",
+				"id":"text_selector",
+				"label":"t:sections.product-section.blocks.simple_content.settings.text_selector.label"
+			},
+			{
+				"type":"image_picker",
+				"id":"image",
+				"label":"t:sections.product-section.blocks.simple_content.settings.image_selector.label"
+			}
+		]
+	},
+	{
+		"type":"html",
+		"name":"t:sections.product-section.blocks.html.name",
+		"settings":[
+			{
+				"type":"html",
+				"id":"html",
+				"label":"t:sections.product-section.blocks.html.settings.label"
+			}
+		]
+	},
+	{
+		"type":"accordian-tab",
+		"name":"t:sections.product-section.blocks.accordian_tab.name",
+		"settings":[
+			{
+				"type":"select",
+				"id":"select",
+				"label":"t:sections.product-section.blocks.accordian_tab.settings.selector.name",
+				"options":[
+					{
+						"label":"t:sections.product-section.blocks.accordian_tab.settings.selector.option__1.label",
+						"value":"description"
+					},
+					{
+						"label":"t:sections.product-section.blocks.accordian_tab.settings.selector.option__2.label",
+						"value":"payment_icon"
+					},
+					{
+						"label":"t:sections.product-section.blocks.accordian_tab.settings.selector.option__3.label",
+						"value":"text"
+					},
+					{
+						"label":"t:sections.product-section.blocks.accordian_tab.settings.selector.option__4.label",
+						"value":"image"
+					}
+				]
+			},
+			{
+				"type":"text",
+				"id":"selector_title",
+				"label":"Selector Accordian Title"
+			},
+			{
+				"type":"richtext",
+				"id":"text_selector",
+				"label":"t:sections.product-section.blocks.accordian_tab.settings.text_selector.label"
+			},
+			{
+				"type":"image_picker",
+				"id":"image",
+				"label":"t:sections.product-section.blocks.accordian_tab.settings.image_selector.label"
+			}
+		]
+	},
+	{
+		"type":"product-tab",
+		"name":"product tab",
+		"settings":[
+               {
+                 "type":"checkbox",
+                 "id":"activeTab",
+                 "label":"Active this tab"
+               },
+               {
+                 "type":"checkbox",
+                 "id":"localization_tab",
+                 "label":"Check if this tab is for localization"
+               },
+			{
+                 "type":"text",
+                 "id":"tab-title",
+                 "label":"Title"
+               },
+               {
+                 "type":"richtext",
+                 "id":"tab-desc",
+                 "label":"Description",
+                 "info": "For Shipping tab, leave it empty and add the shipping details in the Settings > Shipping tab on product page"
+               },
+               {
+                 "type": "select",
+                 "id": "zone_restriction",
+                 "label": "Zone restriction",
+                 "options": [
+                   {
+                     "value": "none",
+                     "label": "None"
+                   },
+                   {
+                     "value": "exclude",
+                     "label": "Hide on selected zones"
+                   },
+                   {
+                     "value": "include",
+                     "label": "Show only on selected zones"
+                   }
+                 ],
+                 "default": "none"
+               },
+               {
+                 "type": "text",
+                 "id": "zones",
+                 "label": "Restricted zones (iso code)"
+               },
+               {
+                 "type": "paragraph",
+                 "content": "If you'd only like to display this message in certain locations you can add (CAPITALIZED) iso codes here split by ','"
+               }
+		]
+	},
+	{
+		"type":"variant-selector",
+		"name":"t:sections.product-section.blocks.variant_selector.name",
+		"limit":1,
+		"settings":[
+			{
+				"type":"checkbox",
+				"id":"display_variant_label",
+				"label":"t:sections.product-section.blocks.variant_selector.settings.enable_variant_label.label"
+			}
+		]
+	},
+  {
+		"type":"promo-text",
+		"name":"Promo text",
+		"settings":[
+			{
+				"type":"checkbox",
+				"id":"enable_promo_text",
+				"label":"Enable promo text"
+			},
+      {
+        "type": "text",
+        "id": "promo_title",
+        "label": "Promo title"
+      },
+      {
+        "type": "text",
+        "id": "promo_subtitle",
+        "label": "Promo subtitle"
+      },
+      {
+        "type": "color",
+        "id": "promo_text_background",
+        "label": "Promo text background color",
+        "default": "#F5EDC7"
+      },
+      {
+        "type": "color",
+        "id": "promo_text_color",
+        "label": "Promo text color",
+        "default": "#454545"
+      }
+		]
+	},
+	{
+		"type":"color-selector",
+		"name":"t:sections.product-section.blocks.color_selector.name",
+		"limit":1
+	},
+	{
+		"type":"add-cart",
+		"name":"t:sections.product-section.blocks.add_to_cart.name",
+		"limit":1
+	},
+  {
+    "type":"USPs",
+    "name":"USPs",
+    "settings":[
+      {
+        "type":"text",
+        "id":"usp",
+        "label":"USPs Text"
+      },
+      {
+        "type": "url",
+        "id": "link",
+        "label": "Link"
+      },
+      {
+      "type":"html",
+      "id":"svg",
+      "label":"SVG"
+      },
+      {
+        "type": "select",
+        "id": "zone_restriction",
+        "label": "Zone restriction",
+        "options": [
+          {
+            "value": "none",
+            "label": "None"
+          },
+          {
+            "value": "exclude",
+            "label": "Hide on selected zones"
+          },
+          {
+            "value": "include",
+            "label": "Show only on selected zones"
+          }
+        ],
+        "default": "none"
+      },
+      {
+        "type": "text",
+        "id": "zones",
+        "label": "Restricted zones (iso code)"
+      },
+      {
+        "type": "paragraph",
+        "content": "If you'd only like to display this message in certain locations you can add (CAPITALIZED) iso codes here split by ','"
+      },
+      {
+        "type": "checkbox",
+        "id": "ring",
+        "label": "Only for type 'Ringen'"
+      }
+    ]
+  }
+]
+ }
+{% endschema %}

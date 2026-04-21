@@ -1,0 +1,85 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_teaxND": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/Blush_Natural_Diamonds_n2_117.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Natuurlijke<em> diamanten:</em> alles wat je moet weten</p>",
+        "text": "<p>Diamanten: tijdloos, elegant en onweerstaanbaar. Maar wat maakt een diamant “natuurlijk” en hoe kies je de juiste voor jou? Wij helpen je graag de wereld van diamanten te ontdekken en begeleiden je bij het maken van een weloverwogen keuze.</p>"
+      }
+    },
+    "text_block_bRXfDE": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><em>Wat is een natuurlijke diamant?</em></p><p>Een natuurlijke diamant is een edelsteen die miljarden jaren geleden diep in de aarde werd gevormd, onder enorme druk en hitte. In tegenstelling tot lab-grown diamanten, die in een gecontroleerde omgeving in enkele weken worden gecreëerd, zijn beide diamanten uniek, maar hebben ze een andere ontstaansgeschiedenis.</p><p>Natuurlijke diamanten zijn zeldzaam, mooi en dragen de magie van de natuur. Bij het kopen van een sieraad met een natuurlijke diamant investeer je niet alleen in tijdloze schoonheid, maar ook in een stukje geschiedenis.</p><p> </p><p><em>De 4 C’s: Color (Kleur), Cut (Slijpsel), Clarity (Zuiverheid) en Carat (Karaat)</em><br/>Bij het kiezen van een diamant spelen de 4 C’s een belangrijke rol:</p><p> </p><p><em>Kleur: </em>Natuurlijke diamanten variëren van kleurloos tot tinten geel, bruin en zelfs blauw of roze. De meest gewaardeerde diamanten zijn die het dichtst bij kleurloos, omdat deze zeldzamer en dus duurder zijn.</p><p> </p><p><em>Slijpsel:</em> Het slijpsel bepaalt hoe goed de diamant licht reflecteert. Diamanten die goed geslepen zijn, schitteren intens, terwijl slecht geslepen diamanten dof kunnen lijken.</p><p> </p><p><em>Zuiverheid: </em>Zuiverheid verwijst naar interne of externe imperfecties (insluitsels). Hoe minder imperfecties een diamant bevat, hoe waardevoller deze is. Een diamant zonder enige zichtbare imperfecties wordt \"Flawless\" genoemd, wat het hoogste niveau van zuiverheid is.</p><p> </p><p><em>Karaat: </em>Het karaatgewicht is een maateenheid voor het gewicht van een diamant en een van de belangrijkste factoren bij het bepalen van de waarde ervan. Eén karaat komt overeen met 0,2 gram, wat vergelijkbaar is met het gewicht van een paperclip.</p>",
+        "padding_top": 20,
+        "padding_bottom": 60
+      }
+    },
+    "large_image_block_dkmiDy": {
+      "type": "large-image-block",
+      "name": "Large image block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "image": "shopify://shop_images/Blush_Natural_Diamonds_n2_185.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "pad_around": 50,
+        "pad_mob_around": 20
+      }
+    },
+    "text_block_63d6VD": {
+      "type": "text-block",
+      "name": "blog_Text block",
+      "settings": {
+        "content": "<p><em>Natuurlijk vs. Lab-Grown: Wat is het verschil?</em></p><p>Beide diamanten zijn chemisch identiek, maar hun oorsprong verschilt. Natuurlijke diamanten ontstaan over miljarden jaren in de aardkorst, terwijl lab-grown diamanten in enkele weken worden gecreëerd. Beide bieden schittering en schoonheid, maar een natuurlijke diamant draagt de magie van eeuwenoude geschiedenis, terwijl lab-grown diamanten een meer duurzame en ethische keuze is. </p><p> </p><p><em>De schittering die een leven lang duurt</em></p><p>De schoonheid van een diamant ligt in zijn tijdloze aantrekkingskracht. Het licht, de schittering en het verhaal erachter maken je diamant een symbool van jouw levensverhaal. Of het nu een verlovingsring, een verjaardagsgeschenk of iets voor jezelf is, een diamant is een cadeau dat je generaties lang kunt koesteren.</p>",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_teaxND",
+    "text_block_bRXfDE",
+    "large_image_block_dkmiDy",
+    "text_block_63d6VD",
+    "featured_blog_neX9NU"
+  ]
+}

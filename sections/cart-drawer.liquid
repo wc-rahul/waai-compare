@@ -1,0 +1,243 @@
+<div class="cart-drawer" id="cart-drawer">
+  {% comment %}<button class="cart-drawer-close">{%- render 'icon-close' -%}</button>{% endcomment %}
+  <form action="{{ routes.cart_url }}" method="post" id="cart">
+  <div class="drawer-header">
+    <div class="header-top row space_between align_center">
+      <p class="cart-title">{{'sections.cart.title' | t}} {% if cart.item_count > 0 %}({{cart.item_count}}){% endif %}</p>
+      <div class="cart-drawer-close">{%- render 'icon-close' -%}</div>
+    </div>
+
+      {% assign show_free = false %}
+      {% assign zones = settings.free_zones | split: "," %}
+      
+      {% for zone in zones%}
+        {% if zone == localization.country.iso_code %}
+          {% assign show_free = true %}
+          {% break %} 
+        {% endif %}
+      {% endfor %}  
+
+      {% if show_free and settings.free_shipping %}
+        <div class="header-bottom">
+          <p class="">{{ settings.free_shipping }}</p>
+        </div>
+      {% elsif settings.reg_shipping %}
+        <div class="header-bottom">
+          <p class="">{{ settings.reg_shipping }}</p>
+        </div>
+      {% endif %}
+  </div>
+  {%- if cart.item_count > 0 -%}
+  <div class="drawer-middle">
+    {%- for item in cart.items -%}
+    <div class="item-row">
+      <div class="item-left">
+        <a href="{{item.url}}" class="item-image">
+          {%- if item.image -%}
+          <img src="{{ item.image | image_url: width: 300 }}" alt="{{ item.image.alt | escape }}" loading="lazy" />
+          {%- else -%}
+          {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+          {%- endif -%}
+        </a>
+      </div>
+      <div class="item-right">
+        <div>
+          {% if item.product.metafields.custom.sku_frontend != blank %}
+            {% assign pro_last = item.product.metafields.custom.sku_frontend.value %}
+          {% else %}
+            {% assign pro_last = item.product.variants[0].sku | split: "/" | first %}
+          {% endif %}
+            <div class="row space_between align_center">
+              <p class="title-first"><a href="{{item.url}}">{{ item.product.title }}</a></p>
+              <p class="price">
+                {%- if item.original_price != item.final_price -%}
+                  {% if shop.currency == 'EUR' and localization.country.iso_code != "DE" and localization.country.iso_code != "AT" %}
+                    {% if item.final_price > 0 %}{{- item.final_price | money_without_currency -}}{% endif %}<span class="cart-compare"><del>{{- item.original_price | money_without_currency -}}</del>{% if item.final_price == 0 %} {{ 'sections.cart.free' | t}}{% endif %}</span>
+                  {% else %}
+                    {{- item.final_price | money -}}<span class="cart-compare">{{- item.original_price | money -}}</span>
+                  {% endif %}
+                {%- else -%}
+                  {% if shop.currency == 'EUR' and localization.country.iso_code != "DE" and localization.country.iso_code != "AT" %}
+                    {{- item.original_price | money_without_currency -}}
+                  {% else %}
+                    {{- item.original_price | money -}}
+                  {% endif %}
+                {%- endif -%}
+              </p>
+            </div>
+            <p class="title-last">{{ pro_last }}</p>
+          <div>
+          {%- if item.product.has_only_default_variant == false or item.properties.size != 0 or item.selling_plan_allocation != nil -%}
+            {%- if item.product.has_only_default_variant == false -%}
+            {%- for option in item.options_with_values -%}
+            <div class="drawer-var">{{- option.name -}}:{{- option.value -}}</div>
+            {%- endfor -%}
+            {%- endif -%}
+          {%- endif -%}
+          </div>
+          {% comment %}
+          <p>
+            {%- if item.original_price != item.final_price -%}
+            {{- item.final_price | money -}}<span class="cart-compare">{{- item.original_price | money -}}</span>                     
+            {%- else -%}                      
+            {{- item.original_price | money -}}
+            {%- endif -%}
+          </p>
+          {% endcomment %}
+        </div>
+        <div class="item_qty">
+          <div class="main_qty">
+              <div class="item_minus btn_qty {% if item.quantity < 2 %}disabled{% endif %}" data-line="{{ item.id }}"data-line-item="{{ forloop.index }}">
+                  <a>-</a>
+              </div>
+              <div class="center_qty">
+                <input type="text" value="{{ item.quantity }}"class="cart_qty" readonly >
+              </div>
+              <div class="item_plus btn_qty" data-line="{{ item.id }}" data-line-item="{{ forloop.index }}">
+                  <a>+</a>
+              </div>
+          </div>
+          <div class="main-item-remove"><a href="javascript:void(0)" class="item-remove" data-line="{{forloop.index}}">{% render 'icon-remove' %}</a></div>
+        </div>
+      </div>
+    </div>
+    {%- endfor -%}
+  </div>
+  {% if settings.upsell-title != blank and settings.upsell_product != blank %}
+    <div class="drawer-upsell">
+      <p class="upsell-title">{{ settings.upsell-title }}</p>
+      <ul class="main-upsell">
+        {% for product in settings.upsell_product %}
+          <li class="singal-upsell row">
+            <div class="left-upsell">
+              {{ product.featured_image | image_url: width: auto | image_tag:loading: 'lazy',class: image_class}}
+            </div>
+            <div class="right-upsell">
+              <div class="row space_between align_center">
+                <div class="info">
+                  <p class="title">{{ product.title }}</p>
+                  <p class="price">
+                    {% if shop.currency == 'EUR' and localization.country.iso_code != "DE" and localization.country.iso_code != "AT" %}
+                      {{ product.price | money_without_currency }}
+                    {% else %}
+                      {{ product.price | money }}
+                    {% endif %}
+                  </p>
+                </div>
+                <div class="add-btn" data-id="{{ product.selected_or_first_available_variant.id }}">
+                  {% render 'add-to-cart-plus' %}
+                </div>
+              </div>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endif %}
+    
+  <div class="drawer-footer">
+    <div class="drawer-total row space_between align_center"><span class="total">{{'sections.cart.headings.total' | t}}</span><span class="price">{{ cart.total_price | money_without_currency }}</span></div>
+    <button type="submit" id="checkout" class="cart-checkout-button btn btn_black w-100" name="checkout"{% if cart == empty %} disabled{% endif %} form="cart">{{ 'sections.cart.checkout' | t }}
+      {% render 'add-to-cart-arrow' %}
+    </button>
+    {% comment %}
+    {%- if settings.cart_button_label != blank -%}
+      <a href="{{ routes.cart_url }}" class="button button-full">{{settings.cart_button_label}}</a>
+    {%- endif -%}
+    {% endcomment %}
+
+
+    {% unless settings.enable_country_icon %}
+      {%- if settings.enable_payment -%}
+        <div class="cart_payment">
+          {%- render 'payments' -%}
+        </div>
+      {%- endif -%}
+    {% endunless %}
+
+    {%- if settings.enable_country_icon -%}
+
+      <div class="cart_payment">
+        <ul class="cart-payment" role="list">
+          {% for i in (1..3) %}
+            {% capture payment_icon %}c_{{ i }}{% endcapture %}
+            {%  assign title =  settings[payment_icon] %}
+            {% assign newTitle = title | split: "," %}
+            {% assign test =  'payments-c-' | append:  i %}
+            {%  capture mainSni %}{% include test %}  {% endcapture %}
+    
+            {% for payment in newTitle %}
+              {% if payment == localization.country.iso_code %}
+                {%- if settings.enable_payment -%}
+                   {{ mainSni }}
+                {%- endif -%}
+              {% endif %}
+            {% endfor %}
+            
+          {% endfor %}
+        </ul>
+      </div>
+
+    {% endif %}
+
+    {% comment %}
+      {% assign payments = settings.c_1 | split: "," %}
+      {% for payment in payments%}
+        {% if payment == localization.country.iso_code %}
+          {%- if settings.enable_payment -%}
+            <div class="cart_payment">
+              {%- render 'payments-c-1' -%}
+            </div>
+          {%- endif -%}
+        {% endif %}
+      {% endfor %}
+    {{ localization.country.iso_code }}
+    {% endcomment %}
+
+
+    
+  </div>
+  {%- else -%}
+    <div class="empty-cart">
+      <p class="empty-cart-text">{{'sections.cart.empty' | t}}</p>
+      <a href="/collections/all" class="btn btn_grey empty-btn">{{ 'customer.orders.continue_shoping' | t }}</a>
+    </div>
+    <div class="drawer-upsell drawer-upsell-empty">
+      <p class="upsell-title">{{ settings.upsell-title }}</p>
+      <ul class="main-upsell">
+        {% for product in settings.upsell_product %}
+          <li class="singal-upsell row">
+            <div class="left-upsell">
+              {{ product.featured_image | image_url: width: auto | image_tag:loading: 'lazy',class: image_class}}
+            </div>
+            <div class="right-upsell">
+              <div class="row space_between align_center">
+                <div class="info">
+                  <p class="title">{{ product.title }}</p>
+                  <p class="price">
+                    {% if shop.currency == 'EUR' and localization.country.iso_code != "DE" and localization.country.iso_code != "AT" %}
+                      {{ product.price | money_without_currency }}
+                    {% else %}
+                      {{ product.price | money }}
+                    {% endif %}
+                  </p>
+                </div>
+                <div class="add-btn" data-id="{{ product.selected_or_first_available_variant.id }}">
+                  {% render 'add-to-cart-plus' %}
+                </div>
+              </div>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="drawer-footer drawer-footer-empty">
+      {%- if settings.enable_payment -%}
+        <div class="cart_payment">
+          {%- render 'payments' -%}
+        </div>
+      {%- endif -%}
+    </div>
+  {%- endif -%}
+  </form>
+</div>

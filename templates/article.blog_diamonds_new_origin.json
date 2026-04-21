@@ -1,0 +1,88 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_D8FRqV": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/FOTO16_015_1.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Diamanten met</p><p>een <em>nieuwe</em> ontstaansgeschiedenis</p>",
+        "text": "<p><em>Lab grown, for the good in the world.</em></p><p><em><strong> </strong></em> <br/>Onze<em> juwelen</em> zijn persoonlijk. Wat we mooi vinden, wat we willen zeggen, wat we belangrijk vinden. Met<em> lab grown diamanten </em>slaan we een nieuwe weg in. Door hun productie zijn ze niet alleen een keuze die bijdraagt aan een <em>betere wereld,</em> maar <em>ook goedkoper </em>dan natuurlijke diamanten. De stenen hebben precies <em>dezelfde eigenschappen </em>als natuurlijke diamanten en zijn dus <em>echte </em>diamanten.</p>"
+      }
+    },
+    "text_block_BTRWgm": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Om een<em> lab diamond</em> te laten ontstaan wordt een<em> koolstofdeeltje</em> blootgesteld aan krachten die de omstandigheden nabootsen die diep onder de grond natuurlijke diamanten vormen. Terwijl dit proces bij natural diamonds miljoenen jaren in beslag neemt, wordt de lab diamond in <em>enkele weken </em>gecreëerd.</p><p><br/>Wat de creatie van<em> lab diamonds</em> bijzonder maakt is de mogelijkheid om grotere, betaalbare diamanten met een <em>duurzame en ethische herkomst</em> toe te voegen aan onze juwelen. Doordat de stenen niet hoeven te worden gemijnd. Technologie en innovatie gebruiken <em>for the good in the world</em>. Colliers, armbanden, oorbellen en ringen van <em>gerecycled goud </em>met lab grown diamanten; we vragen minder van de aarde en van elkaar. </p>",
+        "padding_top": 20,
+        "padding_bottom": 60
+      }
+    },
+    "image_block_f8BERC": {
+      "type": "image-block",
+      "name": "blog_2 image collage",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "image_left": "shopify://shop_images/Scherm_afbeelding_2025-07-29_om_14.27.55.png",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Scherm_afbeelding_2025-07-29_om_14.24.21.png",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "text_block_nWgPJX": {
+      "type": "text-block",
+      "name": "blog_Text block",
+      "settings": {
+        "content": "<p>Hoe anders ook de herkomst; het resultaat is <em>hetzelfde</em>. Een diamant met <em>dezelfde schittering, hardheid</em> en <em>slijtvastheid.</em> Verschil is niet te zien, niet met het blote oog, maar ook niet met een microscoop. Daarom worden lab diamonds ook officieel erkend als <em>echte</em> diamanten.<br/><br/>Tegelijkertijd is elke de<em> lab grown diamant </em>in jouw favoriete Blush juweel uniek. Bij de vorming van de diamant reageert elk <em>koolstofdeeltje</em> op een eigen manier en zijn hierdoor eigen vormen en bewegingen te zien in de microscopische structuur van de steen. Dit maakt de<em> lab grown diamond</em> niet alleen een mooie en<em> bewuste keuze</em>, maar ook <em>persoonlijk</em> en bijzonder.</p><p><br/></p><p><br/></p><p><a href=\"/collections/alle-lab-diamonds-sieraden\"><span style=\"text-decoration:underline\"><em>ONTDEK DE LAB DIAMONDS COLLECTIE</em></span></a></p>",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_D8FRqV",
+    "text_block_BTRWgm",
+    "image_block_f8BERC",
+    "text_block_nWgPJX",
+    "featured_blog_neX9NU"
+  ]
+}

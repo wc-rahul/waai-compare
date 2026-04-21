@@ -1,0 +1,172 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-collection",
+  "sections": {
+    "promotional_banner_6H4tPm": {
+      "type": "promotional-banner",
+      "custom_css": [
+        "p.moving-text {width: 100%; display: flex; justify-content: center;}"
+      ],
+      "settings": {
+        "collection_list": [
+          "outlet"
+        ],
+        "text_content": "• Tot 25% korting •",
+        "banner_height": 40,
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "background_color": "#a83f21",
+        "text_color": "#ffffff",
+        "text_size": 14,
+        "padding_left": 0,
+        "text_align": "center"
+      }
+    },
+    "banner": {
+      "type": "collection-banner",
+      "settings": {
+        "desktop_fix_height": true,
+        "desktop_height": 480,
+        "mobile_fix_height": true,
+        "mobile_height": 280,
+        "text_alignment": "left",
+        "show_title": true,
+        "show_description": true
+      }
+    },
+    "product-grid": {
+      "type": "collection-section",
+      "blocks": {
+        "1d8fb57a-3ddf-4442-b650-7d4a085090ee": {
+          "type": "promo_image",
+          "disabled": true,
+          "settings": {
+            "collection": [
+              "oorbellen",
+              "armbanden",
+              "colliers",
+              "ringen"
+            ],
+            "show_on_all_collections": true,
+            "image": "shopify://shop_images/FOTO23_803_bigger3.png",
+            "url": "shopify://products/sieraden-travelcase",
+            "overlay": "",
+            "title": "Gratis reis etui bij bestellingen over 219 euro",
+            "paragraph": "",
+            "caption_color": "",
+            "button_label": "Ontdek het etui",
+            "text_alignment": "center",
+            "horizontal_alignment": "middle",
+            "vertical_alignment": "middle",
+            "mobile_image": "shopify://shop_images/FOTO23_803_bigger3.png",
+            "mobile_text_alignment": "center",
+            "mobile_horizontal_alignment": "middle",
+            "mobile_vertical_alignment": "middle",
+            "grid_column_placement": 1,
+            "grid_row_placement": 4,
+            "grid_span": 2,
+            "row_span": 2,
+            "margin_bottom": 0,
+            "mob_grid_column_placement": 1,
+            "mob_grid_row_placement": 7,
+            "mob_grid_span": 2,
+            "mob_margin_bottom": 0
+          }
+        }
+      },
+      "block_order": [
+        "1d8fb57a-3ddf-4442-b650-7d4a085090ee"
+      ],
+      "settings": {
+        "menu": "new-main-menu",
+        "desktop_grid": 3,
+        "mob_grid": "two_column",
+        "gridswap": false,
+        "product_limit": 12,
+        "enable_filter": true,
+        "enable_sort": true
+      }
+    },
+    "36adcf1b-5aa1-4371-85bb-f8181f1c6867": {
+      "type": "next-collection-section",
+      "settings": {
+        "text": "Einde van deze collectie"
+      }
+    },
+    "cbcfd024-9bfb-40d6-b36f-e04e7608cb40": {
+      "type": "previously-viewed",
+      "settings": {
+        "title": "Eerder bekeken"
+      }
+    },
+    "31bbc4bb-f546-443f-93de-eaa81f830707": {
+      "type": "collection-description",
+      "settings": {
+        "heading-1": 25,
+        "heading-2": 20,
+        "heading-3": 18,
+        "heading-4": 16,
+        "heading-5": 15,
+        "heading-6": 14
+      }
+    },
+    "537e5c0a-e65b-464d-a81d-89950535a0c8": {
+      "type": "shipping-info",
+      "blocks": {
+        "f8614359-e7cf-418c-bd97-8caa9a1507a3": {
+          "type": "text",
+          "settings": {
+            "title": "Gratis verzending",
+            "sub_title": "Altijd",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "2586ad69-5665-43e9-b988-63fe2f829088": {
+          "type": "text",
+          "settings": {
+            "title": "Morgen bezorgd",
+            "sub_title": "Vandaag besteld",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "70fbf9c8-c1c9-4674-a8a0-52470cd3ed36": {
+          "type": "text",
+          "settings": {
+            "title": "30 dagen gratis retour",
+            "sub_title": "Tot",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        }
+      },
+      "block_order": [
+        "f8614359-e7cf-418c-bd97-8caa9a1507a3",
+        "2586ad69-5665-43e9-b988-63fe2f829088",
+        "70fbf9c8-c1c9-4674-a8a0-52470cd3ed36"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "promotional_banner_6H4tPm",
+    "banner",
+    "product-grid",
+    "36adcf1b-5aa1-4371-85bb-f8181f1c6867",
+    "cbcfd024-9bfb-40d6-b36f-e04e7608cb40",
+    "31bbc4bb-f546-443f-93de-eaa81f830707",
+    "537e5c0a-e65b-464d-a81d-89950535a0c8"
+  ]
+}

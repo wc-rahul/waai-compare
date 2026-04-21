@@ -1,0 +1,1448 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Not Selling Theme",
+    "theme_version": "0.0.1",
+    "theme_author": "Not Selling",
+    "theme_documentation_url": "https:\/\/help.shopify.com\/en\/manual\/online-store\/themes",
+    "theme_support_url": "https:\/\/support.shopify.com\/"
+  },
+  {
+    "name": "t:settings_schema.typography.name",
+    "settings": [
+      {
+        "type": "header",
+        "content": "t:settings_schema.typography.settings.header__1.content"
+      },
+      {
+        "type": "font_picker",
+        "id": "type_header_font",
+        "default": "assistant_n4",
+        "label": "t:settings_schema.typography.settings.type_header_font.label",
+        "info": "t:settings_schema.typography.settings.type_header_font.info"
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.typography.settings.header__2.content"
+      },
+      {
+        "type": "font_picker",
+        "id": "type_body_font",
+        "default": "assistant_n4",
+        "label": "t:settings_schema.typography.settings.type_body_font.label",
+        "info": "t:settings_schema.typography.settings.type_body_font.info"
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.typography.settings.header__3.content"
+      },
+      {
+        "type": "number",
+        "id": "heading_1",
+        "label": "t:settings_schema.typography.settings.heading_1.label",
+        "default": 30
+      },
+      {
+        "type": "number",
+        "id": "heading_2",
+        "label": "t:settings_schema.typography.settings.heading_2.label",
+        "default": 20
+      },
+      {
+        "type": "number",
+        "id": "heading_3",
+        "label": "t:settings_schema.typography.settings.heading_3.label",
+        "default": 18
+      },
+      {
+        "type": "number",
+        "id": "heading_4",
+        "label": "t:settings_schema.typography.settings.heading_4.label",
+        "default": 16
+      },
+      {
+        "type": "number",
+        "id": "heading_5",
+        "label": "t:settings_schema.typography.settings.heading_5.label",
+        "default": 14
+      },
+      {
+        "type": "number",
+        "id": "heading_6",
+        "label": "t:settings_schema.typography.settings.heading_6.label",
+        "default": 12
+      },
+      {
+        "type": "number",
+        "id": "body",
+        "label": "t:settings_schema.typography.settings.body.label",
+        "default": 12
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.typography.settings.header__4.content"
+      },
+      {
+        "type": "number",
+        "id": "mob_heading_1",
+        "label": "t:settings_schema.typography.settings.mob_heading_1.label",
+        "default": 30
+      },
+      {
+        "type": "number",
+        "id": "mob_heading_2",
+        "label": "t:settings_schema.typography.settings.mob_heading_2.label",
+        "default": 20
+      },
+      {
+        "type": "number",
+        "id": "mob_heading_3",
+        "label": "t:settings_schema.typography.settings.mob_heading_3.label",
+        "default": 18
+      },
+      {
+        "type": "number",
+        "id": "mob_heading_4",
+        "label": "t:settings_schema.typography.settings.mob_heading_4.label",
+        "default": 16
+      },
+      {
+        "type": "number",
+        "id": "mob_heading_5",
+        "label": "t:settings_schema.typography.settings.mob_heading_5.label",
+        "default": 14
+      },
+      {
+        "type": "number",
+        "id": "mob_heading_6",
+        "label": "t:settings_schema.typography.settings.mob_heading_6.label",
+        "default": 12
+      },
+      {
+        "type": "number",
+        "id": "mob_body",
+        "label": "t:settings_schema.typography.settings.mob_body.label",
+        "default": 12
+      }
+    ]
+  },
+ {
+    "name": "Search",
+    "settings": [
+      {
+        "type": "html",
+        "id": "suggestion",
+        "label": "Suggestion"
+      },
+      {
+        "type": "header",
+        "content": "Recommended for you"
+      },
+      {
+        "type": "text",
+        "id": "search_recommended_title",
+        "label": "Heading"
+      },
+      {
+        "type": "product_list",
+        "id": "search_recommended_products",
+        "label": "Products",
+        "limit": 4
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.colors.name",
+    "settings": [
+      {
+        "type": "header",
+        "content": "t:settings_schema.colors.settings.header__1.content"
+      },
+      {
+        "type": "color",
+        "id": "background_color",
+        "label": "t:settings_schema.colors.settings.background.label",
+        "default": "#fff"
+      },
+      {
+        "type": "color",
+        "id": "text_color",
+        "label": "t:settings_schema.colors.settings.text.label",
+        "default": "#000"
+      },
+      {
+        "type": "color",
+        "id": "button_background_color",
+        "label": "t:settings_schema.colors.settings.button_background.label",
+        "default": "#B8F8D1"
+      },
+      {
+        "type": "color",
+        "id": "button_text_color",
+        "label": "t:settings_schema.colors.settings.button_text.label",
+        "default": "#006929"
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.colors.settings.header__2.content"
+      },
+      {
+        "type": "color",
+        "id": "accent_background_color_1",
+        "label": "t:settings_schema.colors.settings.accent_background_1.label",
+        "default": "#B3CEF6"
+      },
+      {
+        "type": "color",
+        "id": "accent_text_color_1",
+        "label": "t:settings_schema.colors.settings.accent_text_1.label",
+        "default": "#00255C"
+      },
+      {
+        "type": "color",
+        "id": "accent_background_color_2",
+        "label": "t:settings_schema.colors.settings.accent_background_2.label",
+        "default": "#F7CDF8"
+      },
+      {
+        "type": "color",
+        "id": "accent_text_color_2",
+        "label": "t:settings_schema.colors.settings.accent_text_2.label",
+        "default": "#7B007E"
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.social-media.name",
+    "settings": [
+      {
+        "type": "header",
+        "content": "t:settings_schema.social-media.settings.header.content"
+      },
+      {
+        "type": "text",
+        "id": "social_twitter_link",
+        "label": "t:settings_schema.social-media.settings.social_twitter_link.label",
+        "info": "t:settings_schema.social-media.settings.social_twitter_link.info"
+      },
+      {
+        "type": "text",
+        "id": "social_facebook_link",
+        "label": "t:settings_schema.social-media.settings.social_facebook_link.label",
+        "info": "t:settings_schema.social-media.settings.social_facebook_link.info"
+      },
+      {
+        "type": "text",
+        "id": "social_pinterest_link",
+        "label": "t:settings_schema.social-media.settings.social_pinterest_link.label",
+        "info": "t:settings_schema.social-media.settings.social_pinterest_link.info"
+      },
+      {
+        "type": "text",
+        "id": "social_instagram_link",
+        "label": "t:settings_schema.social-media.settings.social_instagram_link.label",
+        "info": "t:settings_schema.social-media.settings.social_instagram_link.info"
+      },
+      {
+        "type": "text",
+        "id": "social_tiktok_link",
+        "label": "t:settings_schema.social-media.settings.social_tiktok_link.label",
+        "info": "t:settings_schema.social-media.settings.social_tiktok_link.info"
+      },
+      {
+        "type": "text",
+        "id": "social_tumblr_link",
+        "label": "t:settings_schema.social-media.settings.social_tumblr_link.label",
+        "info": "t:settings_schema.social-media.settings.social_tumblr_link.info"
+      },
+      {
+        "type": "text",
+        "id": "social_snapchat_link",
+        "label": "t:settings_schema.social-media.settings.social_snapchat_link.label",
+        "info": "t:settings_schema.social-media.settings.social_snapchat_link.info"
+      },
+      {
+        "type": "text",
+        "id": "social_youtube_link",
+        "label": "t:settings_schema.social-media.settings.social_youtube_link.label",
+        "info": "t:settings_schema.social-media.settings.social_youtube_link.info"
+      },
+      {
+        "type": "text",
+        "id": "social_vimeo_link",
+        "label": "t:settings_schema.social-media.settings.social_vimeo_link.label",
+        "info": "t:settings_schema.social-media.settings.social_vimeo_link.info"
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.payment.name",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "enable_apple",
+        "label": "apple pay",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_paypal",
+        "label": "paypal",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_klarna",
+        "label": "t:settings_schema.payment.settings.klarna.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_ideal",
+        "label": "t:settings_schema.payment.settings.ideal.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_fort",
+        "label": "fort",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_bancontact",
+        "label": "t:settings_schema.payment.settings.bancontact.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_mastercard",
+        "label": "t:settings_schema.payment.settings.mastercard.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_visa",
+        "label": "t:settings_schema.payment.settings.visa.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_american_express",
+        "label": "t:settings_schema.payment.settings.american_express.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_afterpay",
+        "label": "t:settings_schema.payment.settings.afterpay.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_discover",
+        "label": "t:settings_schema.payment.settings.discover.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_maestro",
+        "label": "t:settings_schema.payment.settings.maestro.label",
+        "default": true
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.favicon.name",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "t:settings_schema.favicon.settings.favicon.label",
+        "info": "t:settings_schema.favicon.settings.favicon.info"
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.container.name",
+    "settings": [
+      {
+        "type": "select",
+        "id": "header_width_type",
+        "label": "t:settings_schema.container.settings.header_type.label",
+        "options": [
+          {
+            "label": "t:settings_schema.container.settings.header_type.option_1.label",
+            "value": "full-width"
+          },
+          {
+            "label": "t:settings_schema.container.settings.header_type.option_2.label",
+            "value": "specific-width"
+          }
+        ]
+      },
+      {
+        "type": "number",
+        "id": "header_container",
+        "label": "t:settings_schema.container.settings.header_container.label",
+        "default": 1410
+      },
+      {
+        "type": "checkbox",
+        "id": "sticky_header",
+        "label": "t:settings_schema.container.settings.sticky_header.label",
+        "default": true
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.product-grid.name",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "enable_image_hover",
+        "label": "t:settings_schema.product-grid.settings.enable_image_hover.label",
+        "default": true
+      },
+      {
+        "type": "select",
+        "id": "product_image_height",
+        "label": "t:settings_schema.product-grid.settings.grid_ratio.label",
+        "options": [
+          {
+            "label": "t:settings_schema.product-grid.settings.grid_ratio.option__1.label",
+            "value": "square"
+          },
+          {
+            "label": "t:settings_schema.product-grid.settings.grid_ratio.option__2.label",
+            "value": "portrait"
+          }
+        ]
+      },
+      {
+        "type": "checkbox",
+        "id": "show_size_Selector",
+        "label": "t:settings_schema.product-grid.settings.show_size_selector.label",
+        "default": true
+      },
+      {
+        "type": "select",
+        "id": "size_selector",
+        "label": "t:settings_schema.product-grid.settings.size_selector.label",
+        "options": [
+          {
+            "label": "t:settings_schema.product-grid.settings.size_selector.option__1.label",
+            "value": "go_to_detail"
+          },
+          {
+            "label": "t:settings_schema.product-grid.settings.size_selector.option__2.label",
+            "value": "go_to_cart"
+          }
+        ]
+      },
+      {
+        "type": "checkbox",
+        "id": "show_quickbuy_mobile",
+        "label": "t:settings_schema.product-grid.settings.show_quidckbuy.label",
+        "default": true
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.products-badge.name",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Badge Outlet"
+      },
+      {
+        "type": "color",
+        "id": "badge_text_outlet",
+        "label": "t:settings_schema.products-badge.settings.badge_color.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_background_outlet",
+        "label": "t:settings_schema.products-badge.settings.badge_background.label"
+      },
+      {
+        "type": "range",
+        "id": "badge_alpha_outlet",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "label": "Background opacity",
+        "default": 10
+      },
+      {
+        "type": "paragraph",
+        "content": "t:settings_schema.products-badge.settings.paragraph.label"
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.products-badge.settings.header_1.content"
+      },
+      {
+        "type": "text",
+        "id": "tag_1",
+        "label": "Corresponding tag"
+      },
+      {
+        "type": "text",
+        "id": "badge_1",
+        "label": "t:settings_schema.products-badge.settings.badge_title.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_text_1",
+        "label": "t:settings_schema.products-badge.settings.badge_color.label",
+        "default": "#B3CEF6"
+      },
+      {
+        "type": "color",
+        "id": "badge_background_1",
+        "label": "t:settings_schema.products-badge.settings.badge_background.label",
+        "default": "#000"
+      },
+      {
+        "type": "range",
+        "id": "badge_alpha_1",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "label": "Background opacity",
+        "default": 10
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.products-badge.settings.header_2.content"
+      },
+      {
+        "type": "text",
+        "id": "tag_2",
+        "label": "Corresponding tag"
+      },
+      {
+        "type": "text",
+        "id": "badge_2",
+        "label": "t:settings_schema.products-badge.settings.badge_title.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_text_2",
+        "label": "t:settings_schema.products-badge.settings.badge_color.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_background_2",
+        "label": "t:settings_schema.products-badge.settings.badge_background.label"
+      },
+      {
+        "type": "range",
+        "id": "badge_alpha_2",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "label": "Background opacity",
+        "default": 10
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.products-badge.settings.header_3.content"
+      },
+      {
+        "type": "text",
+        "id": "tag_3",
+        "label": "Corresponding tag"
+      },
+      {
+        "type": "text",
+        "id": "badge_3",
+        "label": "t:settings_schema.products-badge.settings.badge_title.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_text_3",
+        "label": "t:settings_schema.products-badge.settings.badge_color.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_background_3",
+        "label": "t:settings_schema.products-badge.settings.badge_background.label"
+      },
+      {
+        "type": "range",
+        "id": "badge_alpha_3",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "label": "Background opacity",
+        "default": 10
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.products-badge.settings.header_4.content"
+      },
+      {
+        "type": "text",
+        "id": "tag_4",
+        "label": "Corresponding tag"
+      },
+      {
+        "type": "text",
+        "id": "badge_4",
+        "label": "t:settings_schema.products-badge.settings.badge_title.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_text_4",
+        "label": "t:settings_schema.products-badge.settings.badge_color.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_background_4",
+        "label": "t:settings_schema.products-badge.settings.badge_background.label"
+      },
+      {
+        "type": "range",
+        "id": "badge_alpha_4",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "label": "Background opacity",
+        "default": 10
+      },
+      {
+        "type": "header",
+        "content": "t:settings_schema.products-badge.settings.header_5.content"
+      },
+      {
+        "type": "text",
+        "id": "tag_5",
+        "label": "Corresponding tag"
+      },
+      {
+        "type": "text",
+        "id": "badge_5",
+        "label": "t:settings_schema.products-badge.settings.badge_title.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_text_5",
+        "label": "t:settings_schema.products-badge.settings.badge_color.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_background_5",
+        "label": "t:settings_schema.products-badge.settings.badge_background.label"
+      },
+      {
+        "type": "range",
+        "id": "badge_alpha_5",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "label": "Background opacity",
+        "default": 10
+      },
+      {
+        "type": "header",
+        "content": "Badge 6"
+      },
+      {
+        "type": "text",
+        "id": "tag_6",
+        "label": "Corresponding tag"
+      },
+      {
+        "type": "text",
+        "id": "badge_6",
+        "label": "t:settings_schema.products-badge.settings.badge_title.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_text_6",
+        "label": "t:settings_schema.products-badge.settings.badge_color.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_background_6",
+        "label": "t:settings_schema.products-badge.settings.badge_background.label"
+      },
+      {
+        "type": "range",
+        "id": "badge_alpha_6",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "label": "Background opacity",
+        "default": 10
+      },
+      {
+        "type": "header",
+        "content": "Badge 7"
+      },
+      {
+        "type": "text",
+        "id": "tag_7",
+        "label": "Corresponding tag"
+      },
+      {
+        "type": "text",
+        "id": "badge_7",
+        "label": "t:settings_schema.products-badge.settings.badge_title.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_text_7",
+        "label": "t:settings_schema.products-badge.settings.badge_color.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_background_7",
+        "label": "t:settings_schema.products-badge.settings.badge_background.label"
+      },
+      {
+        "type": "range",
+        "id": "badge_alpha_7",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "label": "Background opacity",
+        "default": 10
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.customer.name",
+    "settings": [
+      {
+        "type": "link_list",
+        "id": "customer_menu",
+        "label": "t:settings_schema.customer.settings.left_sidebar.label"
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.cart_drawer.name",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "enable_cart_drawer",
+        "label": "t:settings_schema.cart_drawer.settings.enable_cart_drawer.label",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "free_zones",
+        "label": "free shipping zones"
+      },
+      {
+        "type": "text",
+        "id": "free_shipping",
+        "label": "Free shipping text"
+      },
+      {
+        "type": "text",
+        "id": "reg_shipping",
+        "label": "Other shipping text"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_payment",
+        "label": "show payment icon",
+        "default": true
+      },
+      {
+        "type": "color_background",
+        "id": "overlay_cart",
+        "label": "t:settings_schema.cart_drawer.settings.color_overlay.label"
+      },
+      {
+        "type": "text",
+        "id": "cart_button_label",
+        "label": "t:settings_schema.cart_drawer.settings.button_label.label"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_country_icon",
+        "label": "enable payment icons per country",
+        "default": false
+      },
+      {
+        "type": "text",
+        "id": "c_1",
+        "label": "country 1",
+        "info": "If you'd only like to display this icon in certain locations you can add (CAPITALIZED) iso codes here split by ','"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_apple_1",
+        "label": "apple pay",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_paypal_1",
+        "label": "paypal",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_klarna_1",
+        "label": "t:settings_schema.payment.settings.klarna.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_ideal_1",
+        "label": "t:settings_schema.payment.settings.ideal.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_fort_1",
+        "label": "fort",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_bancontact_1",
+        "label": "t:settings_schema.payment.settings.bancontact.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_mastercard_1",
+        "label": "t:settings_schema.payment.settings.mastercard.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_visa_1",
+        "label": "t:settings_schema.payment.settings.visa.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_american_express_1",
+        "label": "t:settings_schema.payment.settings.american_express.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_afterpay_1",
+        "label": "t:settings_schema.payment.settings.afterpay.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_discover_1",
+        "label": "t:settings_schema.payment.settings.discover.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_maestro_1",
+        "label": "t:settings_schema.payment.settings.maestro.label",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "c_2",
+        "label": "country 2",
+        "info": "If you'd only like to display this icon in certain locations you can add (CAPITALIZED) iso codes here split by ','"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_apple_2",
+        "label": "apple pay",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_paypal_2",
+        "label": "paypal",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_klarna_2",
+        "label": "t:settings_schema.payment.settings.klarna.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_ideal_2",
+        "label": "t:settings_schema.payment.settings.ideal.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_fort_2",
+        "label": "fort",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_bancontact_2",
+        "label": "t:settings_schema.payment.settings.bancontact.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_mastercard_2",
+        "label": "t:settings_schema.payment.settings.mastercard.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_visa_2",
+        "label": "t:settings_schema.payment.settings.visa.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_american_express_2",
+        "label": "t:settings_schema.payment.settings.american_express.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_afterpay_2",
+        "label": "t:settings_schema.payment.settings.afterpay.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_discover_2",
+        "label": "t:settings_schema.payment.settings.discover.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_maestro_2",
+        "label": "t:settings_schema.payment.settings.maestro.label",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "c_3",
+        "label": "country 3",
+        "info": "If you'd only like to display this icon in certain locations you can add (CAPITALIZED) iso codes here split by ','"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_apple_3",
+        "label": "apple pay",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_paypal_3",
+        "label": "paypal",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_klarna_3",
+        "label": "t:settings_schema.payment.settings.klarna.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_ideal_3",
+        "label": "t:settings_schema.payment.settings.ideal.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_fort_3",
+        "label": "fort",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_bancontact_3",
+        "label": "t:settings_schema.payment.settings.bancontact.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_mastercard_3",
+        "label": "t:settings_schema.payment.settings.mastercard.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_visa_3",
+        "label": "t:settings_schema.payment.settings.visa.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_american_express_3",
+        "label": "t:settings_schema.payment.settings.american_express.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_afterpay_3",
+        "label": "t:settings_schema.payment.settings.afterpay.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_discover_3",
+        "label": "t:settings_schema.payment.settings.discover.label",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_maestro_3",
+        "label": "t:settings_schema.payment.settings.maestro.label",
+        "default": true
+      }
+    ]
+  },
+  {
+    "name": "t:settings_schema.serach.name",
+    "settings": [
+      {
+        "type": "range",
+        "id": "desktop_suggestion",
+        "label": "t:settings_schema.serach.settings.desktop_suggestion.label",
+        "min": 2,
+        "max": 6,
+        "step": 1,
+        "default": 6
+      }
+    ]
+  },
+  {
+    "name": "collection banner",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "enable_image",
+        "label": "Show collection image",
+        "default": true
+      }
+    ]
+  },
+  {
+    "name": "Upsell Products",
+    "settings": [
+      {
+        "type": "text",
+        "id": "upsell-title",
+        "label": "title"
+      },
+      {
+        "type": "product_list",
+        "id": "upsell_product",
+        "label": "select upsell product",
+        "limit": 3
+      }
+    ]
+  },
+  {
+    "name": "Login and Registration",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "lr_img",
+        "label": "Left Side Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "lr_mob_img",
+        "label": "Left Side Mobile Image"
+      },
+      {
+        "type": "text",
+        "id": "lr_text",
+        "label": "Image text"
+      }
+    ]
+  },
+  {
+    "name": "Gift card page",
+    "settings": [
+      {
+        "type": "select",
+        "id": "gift_card_media_type",
+        "label": "Select media type",
+        "options": [
+          {
+            "label": "Image",
+            "value": "image"
+          },
+          {
+            "label": "Video",
+            "value": "video"
+          }
+        ]
+      },
+      {
+        "type": "image_picker",
+        "id": "gift_card_image",
+        "label": "Gift card image"
+      },
+      {
+        "type": "video",
+        "id": "gift_card_video",
+        "label": "Gift card video"
+      }
+    ]
+  },
+  {
+    "name": "Account deletion",
+    "settings": [
+      {
+        "type": "text",
+        "id": "deletion_email",
+        "label": "Deletion recipient email address",
+        "info": "Choose to which email the deletion request should be sent"
+      },
+      {
+        "type": "text",
+        "id": "delete_title",
+        "label": "Delete account title"
+      },
+      {
+        "type": "textarea",
+        "id": "delete_body",
+        "label": "Delete account body text"
+      }
+    ]
+  },
+  {
+    "name": "Black Friday",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "enable_sale",
+        "label": "Enable sale"
+      },
+      {
+        "type": "text",
+        "id": "sale_heading",
+        "label": "Title",
+        "info": "Choose to which email the deletion request should be sent"
+      },
+      {
+        "type": "text",
+        "id": "black_friday_text",
+        "label": "Sale Title"
+      },
+      {
+        "type": "url",
+        "id": "black_friday_url",
+        "label": "URL"
+      }
+    ]
+  },
+  {
+    "name": "Shipping tab on product page",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Shipping cost - Zone 1",
+        "info": "Format is ISO code separated by comma (i.e : NL,BE,DE)"
+      },
+      {
+        "type": "text",
+        "id": "shipping_cost_country_1",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping cost",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_cost_1",
+        "label": "Cost label"
+      },
+      {
+        "type": "header",
+        "content": "Shipping cost - Zone 2"
+      },
+      {
+        "type": "text",
+        "id": "shipping_cost_country_2",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping cost",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_cost_2",
+        "label": "Cost label"
+      },
+      {
+        "type": "header",
+        "content": "Shipping cost - Zone 3"
+      },
+      {
+        "type": "text",
+        "id": "shipping_cost_country_3",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping cost",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_cost_3",
+        "label": "Cost label"
+      },
+      {
+        "type": "header",
+        "content": "Shipping cost - Zone 4"
+      },
+      {
+        "type": "text",
+        "id": "shipping_cost_country_4",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping cost",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_cost_4",
+        "label": "Cost label"
+      },
+      {
+        "type": "header",
+        "content": "Delivery time - Zone 1",
+        "info": "Format is ISO code separated by comma (i.e : NL,BE,DE)"
+      },
+      {
+        "type": "text",
+        "id": "shipping_time_country_1",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping time",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_time_1",
+        "label": "Delivery time label"
+      },
+      {
+        "type": "header",
+        "content": "Delivery time - Zone 2"
+      },
+      {
+        "type": "text",
+        "id": "shipping_time_country_2",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping time",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_time_2",
+        "label": "Delivery time label"
+      },
+      {
+        "type": "header",
+        "content": "Delivery time - Zone 3"
+      },
+      {
+        "type": "text",
+        "id": "shipping_time_country_3",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping time",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_time_3",
+        "label": "Delivery time label"
+      },
+      {
+        "type": "header",
+        "content": "Delivery time - Zone 4"
+      },
+      {
+        "type": "text",
+        "id": "shipping_time_country_4",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping time",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_time_4",
+        "label": "Delivery time label"
+      },
+      {
+        "type": "header",
+        "content": "Delivery time - Zone 5"
+      },
+      {
+        "type": "text",
+        "id": "shipping_time_country_5",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping time",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_time_5",
+        "label": "Delivery time label"
+      },
+      {
+        "type": "header",
+        "content": "Delivery time - Zone 6"
+      },
+      {
+        "type": "text",
+        "id": "shipping_time_country_6",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping time",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_time_6",
+        "label": "Delivery time label"
+      },
+      {
+        "type": "header",
+        "content": "Delivery time - Zone 7"
+      },
+      {
+        "type": "text",
+        "id": "shipping_time_country_7",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping time",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_time_7",
+        "label": "Delivery time label"
+      },
+      {
+        "type": "header",
+        "content": "Delivery time - Zone 8"
+      },
+      {
+        "type": "text",
+        "id": "shipping_time_country_8",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping time",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_time_8",
+        "label": "Delivery time label"
+      },
+      {
+        "type": "header",
+        "content": "Delivery time - Zone 9"
+      },
+      {
+        "type": "text",
+        "id": "shipping_time_country_9",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping time",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_time_9",
+        "label": "Delivery time label"
+      },
+      {
+        "type": "header",
+        "content": "Delivery time - Zone 10"
+      },
+      {
+        "type": "text",
+        "id": "shipping_time_country_10",
+        "label": "ISO country",
+        "info": "ISO code to include this shipping time",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "shipping_time_10",
+        "label": "Delivery time label"
+      },
+      {
+        "type": "header",
+        "content": "Packaging - Zone 1"
+      },
+      {
+        "type": "text",
+        "id": "packaging_country_1",
+        "label": "ISO country",
+        "info": "ISO code to include this packaging information",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "packaging_1",
+        "label": "Packaging label"
+      },
+      {
+        "type": "header",
+        "content": "Packaging - Zone 2"
+      },
+      {
+        "type": "text",
+        "id": "packaging_country_2",
+        "label": "ISO country",
+        "info": "ISO code to include this packaging information",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "packaging_2",
+        "label": "Packaging label"
+      },
+      {
+        "type": "header",
+        "content": "Packaging - Zone 3"
+      },
+      {
+        "type": "text",
+        "id": "packaging_country_3",
+        "label": "ISO country",
+        "info": "ISO code to include this packaging information",
+        "placeholder": "NL,BE,DE"
+      },
+      {
+        "type": "richtext",
+        "id": "packaging_3",
+        "label": "Packaging label"
+      }
+      
+    ]
+  },
+  {
+    "name": "Snow Effect",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "enable_snow_effect",
+        "label": "Enable Snow Effect",
+        "default": false
+      }
+    ]
+  },
+  {
+    "name": "SEO / LLM",
+    "settings": [
+      {
+        "type": "text",
+        "id": "homepage_description",
+        "label": "Homepage Description - Schema",
+        "default": "Tijdloze en verfijnde sieraden van 14 karaat goud. Sieraden om een leven lang te koesteren. Gemaakt om belangrijke momenten en connecties te bezegelen."
+      }
+    ]
+  }
+]

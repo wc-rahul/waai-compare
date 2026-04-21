@@ -1,0 +1,33 @@
+<div {{ block.shopify_attributes }} class="top_sec">
+  <div class="title_left">
+    {% comment %} {% assign pro_first = product.title | split: '-' | first %} {% endcomment %}
+    {% comment %} {% assign pro_last = product.title | split: '-' | last %} {% endcomment %}
+      <h1 class="h3">{{ product.title }}</h1>
+  </div>
+  <div class="title_right">
+  <!-- Swym button on product pages -->
+    <div class="pro-page-wishlist">
+      <div class="swym-wishlist-button-bar"></div>
+    </div>
+  <!-- Swym button on product pages -->
+  </div>
+</div>
+{% if template.suffix == "price_product_template" or template.suffix == "more-variant-product" %}
+<div class="sku">
+    {% if product.metafields.custom.sku_frontend != blank %}
+      <p>{{ product.metafields.custom.sku_frontend.value }}</p>
+    {% else %}
+      <p>{{ product.variants[0].sku | split: "/" | first }}</p>
+    {% endif %}
+  </div>
+{% endif %}
+{%- if product.vendor == 'Blush Lab Diamonds'  -%}
+  {%- if section.settings.labgrown != blank -%}
+  <div class="prod-labgrown-btn">
+    <a href="#prod-labgrown-section">
+      <span>{{ section.settings.labgrown }}</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="11" height="14" viewBox="0 0 11 14" fill="none"><path d="M5.808 5.48C5.65867 5.48 5.53067 5.42933 5.424 5.328C5.32267 5.22133 5.272 5.096 5.272 4.952C5.272 4.808 5.32267 4.68533 5.424 4.584C5.53067 4.47733 5.65867 4.424 5.808 4.424C5.95733 4.424 6.08267 4.47733 6.184 4.584C6.29067 4.68533 6.344 4.808 6.344 4.952C6.344 5.096 6.29067 5.22133 6.184 5.328C6.08267 5.42933 5.95733 5.48 5.808 5.48ZM4.776 10.096C4.648 10.096 4.544 10.0613 4.464 9.992C4.38933 9.92267 4.352 9.816 4.352 9.672C4.352 9.58667 4.368 9.488 4.4 9.376L5.112 6.856C5.128 6.792 5.136 6.73867 5.136 6.696C5.136 6.61067 5.10667 6.552 5.048 6.52C4.98933 6.48267 4.896 6.464 4.768 6.464H4.552L4.592 6.272L5.824 5.984L5.984 6.152L5.12 9.232C5.10933 9.27467 5.104 9.304 5.104 9.32C5.104 9.368 5.11733 9.408 5.144 9.44C5.176 9.472 5.216 9.488 5.264 9.488C5.344 9.488 5.456 9.432 5.6 9.32C5.744 9.20267 5.896 9.032 6.056 8.808L6.232 8.928C5.98667 9.30133 5.728 9.58933 5.456 9.792C5.18933 9.99467 4.96267 10.096 4.776 10.096Z" fill="#C0B8AD"/><circle cx="5.5" cy="7.5" r="5" stroke="#C0B8AD"/></svg>
+    </a>
+  </div>
+  {%- endif -%}
+{%- endif -%}

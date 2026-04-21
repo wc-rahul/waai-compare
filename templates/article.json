@@ -1,0 +1,50 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "banner": {
+      "type": "article-banner",
+      "settings": {
+        "desktop_fix_height": true,
+        "desktop_height": 500,
+        "mobile_fix_height": true,
+        "mobile_height": 500,
+        "text_alignment": "center",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "middle",
+        "mobile_text_alignment": "center",
+        "mobile_horizontal_alignment": "center",
+        "mobile_vertical_alignment": "middle"
+      }
+    },
+    "main": {
+      "type": "article-template",
+      "settings": {}
+    },
+    "16492194508c3f1b3b": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "More golden stories",
+        "title_alignment": "center",
+        "limit": 2,
+        "desktop_grid": 2,
+        "mob_grid": "one_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "main",
+    "16492194508c3f1b3b"
+  ]
+}

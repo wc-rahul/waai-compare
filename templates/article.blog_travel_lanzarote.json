@@ -1,0 +1,278 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "banner": {
+      "type": "article-banner",
+      "disabled": true,
+      "settings": {
+        "desktop_fix_height": true,
+        "desktop_height": 500,
+        "mobile_fix_height": true,
+        "mobile_height": 500,
+        "text_alignment": "center",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "middle",
+        "mobile_text_alignment": "center",
+        "mobile_horizontal_alignment": "center",
+        "mobile_vertical_alignment": "middle"
+      }
+    },
+    "media_with_intro_GqDmx9": {
+      "type": "media-with-intro",
+      "name": "blog_Media with intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/Travel_Guide_lanzarote14.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p><strong>Travel Guide Lanzarote </strong></p>",
+        "text": "<p>Voor onze <em>SS25-campagne</em> reisden we naar <em>Lanzarote</em>, een plek waar de tijd vertraagt en de natuur het ritme bepaalt. We lieten ons meevoeren door <em>het eiland</em>: van verborgen stranden tot bijzondere architectuur, alles ademt <em>rust en ruimte</em>. In deze gids delen we een selectie van plekken die ons inspireerden - om te verblijven, te proeven en <em>te ontdekken</em>. Elk met hun eigen schoonheid.</p>"
+      }
+    },
+    "image_with_text_block_WG4wyk": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Travel_Guide_lanzarote15.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>Buenavista Lanzarote<br/><br/></em>Verborgen langs een ruig vulkanisch pad biedt <em>Buenavista</em> een zeldzame rust die je meteen omarmt. Met slechts een paar suites die opgaan in het landschap, voelt het als de <em>perfecte plek</em> om de <em>verbinding</em> aan te gaan met de natuur, de ruimte, anderen en jezelf. Fruitbomen groeien in oude kraters en de horizon lijkt altijd binnen handbereik. Een plek om <em>te vertragen</em> en gewoon te zijn.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_gfRFW7": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Travel_Guide_lanzarote16.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>Hektor<br/><br/>Hekto</em>r is een gerestaureerde Canarische boerderij in het hart van <em>het eiland</em>, waar hedendaagse kunst en natuur samenkomen. Omgeven door moestuinen en rondlopende boerderijdieren, biedt het een<em> vredige plek </em>om je terug te trekken. Elke suite is uniek en gevuld met <em>kunst</em>, terwijl buitenruimtes je uitnodigen om te <em>ontspannen</em> bij het doopbad of te wandelen tussen de omliggende landbouwgrond en heuvels.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_EKehBy": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Travel_Guide_lanzarote17.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>César Manrique Foundation</em><br/><br/>Gelegen in een <em>oude lavastroom</em>, was dit huis bijna twintig jaar lang de woonplaats van <em>César Manrique</em>. Gedeeltelijk ondergronds, in vulkanische luchtbellen gebouwd, belichaamt het zijn visie op een<em> leven in harmonie</em> met het landschap. Boven de grond verwijst de architectuur naar lokale tradities; beneden zijn de kamers direct uit de rots gehouwen. Vandaag de dag is het een stichting gewijd aan <em>zijn leven en werk</em> – een plek waar kunst, natuur en stilte samenkomen.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_NGYKCn": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Travel_Guide_lanzarote18.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>Bodega Cohombrillo</em><br/><br/>Tussen lavavelden en door de wind gevormde <em>wijnstokken</em> ligt <em>Bodega Cohombrillo</em>. Een kleine, door een familie gerunde wijnmakerij, diep geworteld in het ritme van het land. De stenen kelder, de <em>stille omgeving</em>, de <em>pure wijnen</em> - elk onderdeel van het bezoek voelt oprecht. Proef een van de heerlijke wijnen en laat je meenemen door de<em> liefde en aandacht</em> die in elk glas te proeven is.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_QQHgnB": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Travel_Guide_lanzarote19.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>Restaurante Casa Torano</em></p><p>Aan het water in <em>El Golfo</em> ligt Casa Torano, geliefd om zijn pure visgerechten en <em>mooie uitzichten</em> tijdens het <em>golden hour</em>. Terwijl de zon in de Atlantische Oceaan zakt, schuiven locals en reizigers aan voor verse gegrilde vis en een verkoelend drankje. <em>Zo’n plek</em> die je bijblijft, lang nadat de tafel is afgeruimd. </p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_8HbEK9": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Travel_Guide_lanzarote20.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>LagOmar Museum</em><br/><br/>Uitgehouwen in een oude steengroeve, laat <em>LagOmar</em> architectuur en landschap samensmelten op een manier die zowel <em>surrealistisch als aards</em> aanvoelt. Gedeeltelijk ontworpen door <em>César Manrique </em>en<em> Jesús Soto </em>ontvouwt het huis zich langs natuurlijke grotten, stenen trappen en zonovergoten terrassen. Schipbreukhout en lavasteen vormen de basis, <em>materialen geboetseerd </em>door de tijd en met zorg hergebruikt.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_BJkiEq": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Travel_Guide_lanzarote21.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>Famara Beach</em><br/><br/>Onder <em>torenhoge kliffen</em> strekt<em> Famara </em>zich uit - een wijds strand gevormd door wind en zee. Geliefd bij <em>surfers en locals</em>, is het een plek om diep adem te halen, te wandelen en het<em> ritme van de oceaan</em> de snelheid van je dag te laten bepalen.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_mQAMcL": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Travel_Guide_lanzarote22.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>Mura<br/><br/></em>Verborgen in de straten van Teguise is <em>Mura.</em> Een<em> rustige, zorgvuldig</em> samengestelde ruimte waar alles doordacht aanvoelt. Of je nu stopt voor koffie en iets zoets, of blijft hangen voor een glas van hun natuurlijke wijnen, de tijd lijkt hier <em>te vertragen</em>. Zachte muziek en een warme sfeer nodigen uit om even <em>stil</em> te staan en gewoon <em>te genieten</em> van het moment.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_tdmBkX": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Travel_Guide_lanzarote23.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>Mirador del Río</em><br/><br/>Hoog boven de Risco de <em>Famara-klif</em> biedt <em>Mirador del Río</em> een van de meest adembenemende uitzichten van Lanzarote. Ontworpen door <em>César Manrique</em>, is het gebouw naadloos opgenomen in het landschap. Twee grote ramen omlijsten het <em>panorama</em> van de Chinijo-archipel en geven het gevoel tussen<em> lucht, zee </em>en <em>steen</em> te zweven. Een rustig moment - een perfecte ontmoeting tussen<em> kunst </em>en <em>natuur.</em></p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_YGwgMc": {
+      "type": "image-with-text-block",
+      "name": "blog_Image text block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Travel_Guide_lanzarote24.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>Natuurlijke Zwembaden van Punta Mujeres</em><br/><br/>Uitgehouwen in zwart <em>vulkanisch gesteente</em> en gevuld met helder <em>zeewater</em>, bieden de natuurlijke zwembaden van <em>Punta Mujeres </em>een rustige alternatieve strandervaring. Vredig en niet overvol, nodigen ze uit tot een <em>verfrissende duik</em>, omgeven door de<em> ruwe schoonheid</em> van het eiland.</p>",
+        "text_position": "center"
+      }
+    },
+    "text_block_LT6a8L": {
+      "type": "text-block",
+      "name": "blog_Text block",
+      "settings": {
+        "content": "<p><em>Lanzarote</em> herinnerde ons eraan om<em> te</em> <em>vertragen.</em> We keerden terug met zon op onze huid, stof op onze schoenen en een dieper <em>gevoel </em>van kalmte. We hopen dat deze gids je dezelfde<em> inspiratie brengt</em> die <em>het eiland</em> ons gaf, of je nu een bezoek plant of gewoon van ver<em> droomt.</em></p>",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "16492194508c3f1b3b": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "More <span>golden</span> stories",
+        "title_alignment": "center",
+        "limit": 2,
+        "desktop_grid": 2,
+        "mob_grid": "one_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "media_with_intro_GqDmx9",
+    "image_with_text_block_WG4wyk",
+    "image_with_text_block_gfRFW7",
+    "image_with_text_block_EKehBy",
+    "image_with_text_block_NGYKCn",
+    "image_with_text_block_QQHgnB",
+    "image_with_text_block_8HbEK9",
+    "image_with_text_block_BJkiEq",
+    "image_with_text_block_mQAMcL",
+    "image_with_text_block_tdmBkX",
+    "image_with_text_block_YGwgMc",
+    "text_block_LT6a8L",
+    "main",
+    "16492194508c3f1b3b"
+  ]
+}

@@ -1,0 +1,124 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_teaxND": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/Naamloos-2_4ceeb350-53e4-4489-905d-1d04730c93f0.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Achter de schermen </p><p>bij onze jaarlijkse campagne shoot</p>",
+        "text": "<p>Deze jaarlijkse campagne is een ode aan de kracht van vrouwen, vastgelegd door fotograaf Paul Bellaart en videograaf Christiaan Grammer. Hun beelden vangen elke vrouw in haar unieke kracht, terwijl stylist Danielle Kempen met haar verfijnde styling de verschillende facetten van hun persoonlijkheden naar voren brengt.</p>"
+      }
+    },
+    "text_block_bRXfDE": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p>Voor onze campagne lieten we ons inspireren door de vrouwen die we dagelijks ontmoeten in onze thuisbasis, Amsterdam. Het was dan ook vanzelfsprekend om ‘onze stad’ als decor te gebruiken. Als merk dat hier is ontstaan en gevestigd, voelen we ons diep verbonden met Amsterdam – een plek vol kracht, creativiteit en veelzijdigheid. Net zoals onze sieraden, die deze eigenschappen vieren. Tijdloos en veelzijdig, sterk en elegant – elk stuk vertelt een verhaal, een herinnering aan kracht, schoonheid en individualiteit.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "large_image_block_8JApk9": {
+      "type": "large-image-block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image": "shopify://shop_images/blog_beelden_bts2.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "pad_around": 0,
+        "pad_mob_around": 0
+      }
+    },
+    "text_block_FJ3YH7": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Dag 1: We begonnen de shoot in een iconisch gebouw in Amsterdam: Soho House. De dag startte met een gezamenlijk ontbijt, een fijn begin van onze dag. Het team kent elkaar al langer, dus de samenwerking verliep moeiteloos. Simone ging aan de slag met een mooie tafelsetting, terwijl de rest van het team de stad in ging en de grachten opzocht. We schoten het hoofdcampagnebeeld en daarna de feestdagen collectie, wat echt een feestje was. Alles voelde zo natuurlijk – alsof de modellen elkaar al jaren kenden en het team perfect op elkaar was ingespeeld.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "large_image_block_LXL3Rw": {
+      "type": "large-image-block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image": "shopify://shop_images/Naamloos-2_774bfdde-d37c-418e-bd2e-a3182f2823b0.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "pad_around": 50,
+        "pad_mob_around": 20
+      }
+    },
+    "text_block_Pact6m": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Dag 2: Van de stad gingen we naar de studio van Paul, net buiten Abcoude. Hier maakten we portretten, schoten we de Spring-campagne in de weide en de Natural Diamonds-campagne met Giselle Azad en haar vriend Rudmer. Ook legden we de Lab Diamonds-collectie vast met modellen Kiki en Lieke.<br/><br/>Dag 3: Tijd voor stills – de producten in de spotlight. Een mooie afsluiting van een driedaagse shoot, waarvan Danielle, de stylist, zelfs zei dat het voelde als een mini-vakantie.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "large_image_block_ADzxbp": {
+      "type": "large-image-block",
+      "name": "Large image block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 60,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image": "shopify://shop_images/Naamloos-22_47a0a686-fb24-4e8b-be1d-2c9b16a767a7.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "pad_around": 0,
+        "pad_mob_around": 0
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_teaxND",
+    "text_block_bRXfDE",
+    "large_image_block_8JApk9",
+    "text_block_FJ3YH7",
+    "large_image_block_LXL3Rw",
+    "text_block_Pact6m",
+    "large_image_block_ADzxbp",
+    "featured_blog_neX9NU"
+  ]
+}

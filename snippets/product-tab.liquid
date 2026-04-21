@@ -1,0 +1,8 @@
+<ul>
+  {% assign append = '' %}
+{% for block in section.blocks %}
+   {% assign append =  block.settings.tab-title  %}
+    <pre> {{ append }}</pre>
+  <!-- <li>{{ block.settings.tab-title }}</li> -->
+{% endfor %}
+</ul>

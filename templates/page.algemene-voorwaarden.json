@@ -1,0 +1,30 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-page",
+  "sections": {
+    "92c1413a-f943-4ccd-99f5-19c13d8e7955": {
+      "type": "header-submenu",
+      "settings": {
+        "menu": "header-submenu"
+      }
+    },
+    "main": {
+      "type": "algemene-page",
+      "settings": {
+        "text_alignment": "left"
+      }
+    }
+  },
+  "order": [
+    "92c1413a-f943-4ccd-99f5-19c13d8e7955",
+    "main"
+  ]
+}

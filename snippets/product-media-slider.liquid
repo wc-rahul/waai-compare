@@ -1,0 +1,147 @@
+{%- assign media_column = section.settings.media_column -%}
+<style>
+  .media-grid-inner {
+    {%- if section.settings.media_ratio == '100vh' -%}
+      height: 100vh;
+      min-height: 400px;
+    {%- else -%}
+      aspect-ratio: {{ section.settings.media_ratio }};
+    {%- endif -%}
+  }
+  {%- if section.settings.media_ratio == '100vh' -%}
+    .media-thumb .media-grid-inner {
+      height: inherit;
+      min-height: auto;
+    }
+  {%- endif -%}
+  .slider-thumb.autoheight .media-grid-inner {
+    height: 100%;
+  }
+</style>
+{%- assign img_zoom = false -%}
+{%- if section.settings.enable_zoom -%}
+  {%- assign img_zoom = true -%}
+{%- endif -%}
+<div class="media-slider">
+  <div class="media-nav swiper main-slider-{{section.settings.media_slider}}">
+    <div class="swiper-wrapper medialist">
+      {%- for media in product.media -%}
+        <div class="media-grid-column swiper-slide {{ media.id }}">
+          <div class="media-grid-inner">
+            {%- case media.media_type -%}
+              {%- when 'image' -%}
+                <img
+                  src="{{ media | img_url: '800X'}}" data-id="{{media.id}}"
+                  alt="{{ media.alt }}"
+                  loading="lazy"
+                  {% if img_zoom %}
+                  class="product-image-zoom" 
+                  {% endif %}>
+                {%- when 'external_video' -%}
+                  {%- assign video_class = 'js-' | append: media.host -%}
+                  {%- if media.host == 'youtube' -%}
+                    {{- media | external_video_url: autoplay: true, mute: true, loop: true, playlist: media.external_id | external_video_tag: class: video_class, loading: "lazy" ,data-id:media.id -}}
+                  {%- else -%}
+                    {{- media | external_video_url: autoplay: true, muted: true, loop: true | external_video_tag: class: video_class, loading: "lazy",data-id:media.id  -}}
+                  {%- endif -%}
+                {%- when 'video' -%}
+                  {{- media | video_tag: autoplay: true, mute: true, loop: true,data-id:media.id  -}}
+                {%- when 'model' -%}
+                  {{- media | model_viewer_tag -}}
+                {%- else -%}
+                  {{- media | media_tag -}}
+              {%- endcase -%}
+            </div>
+          </div>
+        {%- endfor -%}
+      </div>
+      {% comment %}
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      {% endcomment %}
+      <div class="swiper-pagination"></div>
+      <div class="product-zoom">
+        <span>{% render 'zoom-plus' %}</span>
+      </div>
+    </div>
+    <div class="media-thumb slider-{{section.settings.media_slider}} swiper {% if section.settings.media_ratio == '100vh' %}autoheight{% endif %}">
+      <div class="swiper-wrapper">
+        {%- for media in product.media -%}
+          <div
+            class="media-grid-column swiper-slide"
+            data-id="{{media.id}}"
+            data-index="{{forloop.index0}}">
+            <div class="media-grid-inner">
+              {%- case media.media_type -%}
+                {%- when 'image' -%}
+                  <img
+                    src="{{ media | img_url: '800X'}}" data-id="{{media.id}}"
+                    alt="{{ media.alt }}"
+                    loading="lazy">
+                {%- when 'external_video' -%}
+                  {%- assign video_class = 'js-' | append: media.host -%}
+                  {%- if media.host == 'youtube' -%}
+                    {{- media | external_video_url: autoplay: true, mute: true, loop: true, playlist: media.external_id | external_video_tag: class: video_class, loading: "lazy", data-id:media.id  -}}
+                  {%- else -%}
+                    {{- media | external_video_url: autoplay: true, muted: true, loop: true | external_video_tag: class: video_class, loading: "lazy" , data-id:media.id -}}
+                  {%- endif -%}
+                {%- when 'video' -%}
+                  {{- media | video_tag: autoplay: true, mute: true, loop: true , data-id:media.id -}}
+                {%- when 'model' -%}
+                  {{- media | model_viewer_tag -}}
+                {%- else -%}
+                  {{- media | media_tag -}}
+              {%- endcase -%}
+            </div>
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+
+    <div class="product-tag grid-badge">
+
+      {%- for i in (1..7) -%}
+        {%- capture temp_tag -%}tag_{{i}}{%- endcapture -%}
+        {%- assign badgetag = settings[temp_tag] | handle -%}
+
+        {%- capture temp_title -%}badge_{{i}}{%- endcapture -%}
+        {%- assign badgetitle = settings[temp_title] -%}
+
+        {%- capture temp_badge_text -%}badge_text_{{i}}{%- endcapture -%}
+        {%- assign badge_text = settings[temp_badge_text] -%}
+
+        {%- capture temp_badge_background -%}badge_background_{{i}}{%- endcapture -%}
+        {%- assign badge_background = settings[temp_badge_background] -%}
+
+
+        {%- capture temp_badge_alpha -%}badge_alpha_{{i}}{%- endcapture -%}
+        {% assign badge_bg_alpha = settings[temp_badge_alpha] %}
+
+        {%- for tag in product.tags -%}
+          {%- assign current_tag = tag | handle -%}
+          {%- if badgetag == current_tag -%}
+            {% comment %} <span class="tag-badge" style="color:{{badge_text}};fill:{{badge_text}} !important;background:{{badge_background}}{{ hex_alpha_array[badge_bg_alpha] }}; padding:5px; line-height:150%; font-size:10px"> {% endcomment %}
+            <span class="tag-badge" style="color:{{badge_text}};fill:{{badge_text}} !important;background:{{badge_background}}{{ hex_alpha_array[badge_bg_alpha] }}">
+              {{- badgetitle -}}
+              {% if tag == 'Personaliseer' or tag == 'personaliseer' %}
+                {% render 'personaliseer' %}
+              {% endif %}
+            </span>
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endfor -%}
+
+      {% assign hex_alpha_array = '00,1A,33,4D,66,80,99,B3,CC,E6,FF' | split: ',' %}
+      {%- assign price = product.selected_or_first_available_variant.price -%}
+      {%- assign compare_price = product.selected_or_first_available_variant.compare_at_price -%}
+      {%- if compare_price > price -%}
+        {% assign saving = compare_price | minus: price | times: 100 | divided_by: compare_price | round %}
+        {% assign percentage = saving | at_least: percentage %}
+        {% comment %} <span class="sale-tag" style="color:{{settings.badge_text_outlet}};background:{{settings.badge_background_outlet}}{{ hex_alpha_array[settings.badge_alpha_outlet] }}; padding:5px; line-height:150%; margin-left:5px"> {% endcomment %}
+        <span class="sale-tag" style="color:{{settings.badge_text_outlet}};background:{{settings.badge_background_outlet}}{{ hex_alpha_array[settings.badge_alpha_outlet] }}">
+          {{ 'sections.collection_template.sale' | t }} -{{ percentage }}%
+        </span>
+      {% endif %}
+    </div>
+
+  </div>

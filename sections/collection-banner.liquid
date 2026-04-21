@@ -1,0 +1,146 @@
+<section class="section-collection-banner section-id-{{section.id}}">
+  {{ 'collection-banner.css' | asset_url | stylesheet_tag }}
+  {%- comment -%}<!-----------Collection Banner------------------------>{%- endcomment -%}
+  {%- if settings.enable_image -%}
+  <div class="collection-image">
+    {%- liquid
+    	if section.settings.desktop_fix_height
+            assign banner_desktop = section.settings.desktop_height | append:'px'
+            assign banner_class = 'banner-height'
+        else
+            assign banner_desktop = 'auto'
+        endif
+        if section.settings.mobile_fix_height
+            assign banner_mobile = section.settings.mobile_height | append:'px'
+            assign banner_class = 'banner-height'
+        else
+            assign banner_mobile = 'auto'
+        endif
+    -%}
+    <style>
+      @media(min-width:992px){.banner-height{height:{{banner_desktop}};}}
+      @media(max-width:991px){.banner-height{height:{{banner_mobile}};}}
+    </style>
+    {%- liquid
+      assign desktop_media = collection.metafields.custom.collection_banner_image
+      assign mobile_media = collection.metafields.custom.collection_mobile_banner_image
+      
+      if mobile_media == blank
+        assign mobile_media = desktop_media
+      endif
+    -%}
+    {% if desktop_media != blank %}
+    <div class="{{banner_class}}">
+      {%- if mobile_media != blank and mobile_media != desktop_media -%}
+        <picture>
+          <source
+            media="(max-width: 991px)"
+            srcset="{{ mobile_media | image_url: width: 400 }} 400w, {{ mobile_media | image_url: width: 600 }} 600w, {{ mobile_media | image_url: width: 800 }} 800w, {{ mobile_media | image_url: width: 1000 }} 1000w"
+            width="{{ mobile_media.width }}"
+            height="{{ mobile_media.height }}"
+          >
+          {{- desktop_media | image_url: width: desktop_media.width | image_tag: loading: 'lazy', sizes: '100vw', widths: '400,600,800,1000,1200,1400,1600,1800,2000' -}}
+        </picture>
+      {%- else -%}
+        {{- desktop_media | image_url: width: desktop_media.width | image_tag: loading: 'lazy', sizes: '100vw', widths: '400,600,800,1000,1200,1400,1600,1800,2000' -}}
+      {%- endif -%}
+    </div>
+    {% endif %}
+    {%- if section.settings.show_title or section.settings.show_description -%}
+    <div class="text-{{section.settings.text_alignment}} animatable fadeInUp collection-banner-text container row {% if collection.metafields.custom.collection_banner_image == blank %}only-text{% endif %} ">
+      {%- comment -%}<!-----------Collection Title------------------------>{%- endcomment -%}
+      {%- if section.settings.show_title -%}
+      <h1 class="collection-title h2">{{- collection.title -}}</h1>
+      {%- endif -%}
+      {%- comment -%}<!-----------Collection Description------------------------>{%- endcomment -%}
+      {%- if section.settings.show_description and collection.description != blank -%}
+      <div class="rte collection-description">{{- collection.description -}}</div>
+      {%- endif -%}
+    </div>
+    {%- endif -%}
+  </div>
+  {%- else -%}
+    {%- if section.settings.show_title or section.settings.show_description -%}
+    <div class="text-{{section.settings.text_alignment}} collection-banner-text only-text container row">
+      {%- comment -%}<!-----------Collection Title------------------------>{%- endcomment -%}
+      {%- if section.settings.show_title -%}
+      <h1 class="collection-title h2">{{- collection.title -}}</h1>
+      {%- endif -%}
+      {%- comment -%}<!-----------Collection Description------------------------>{%- endcomment -%}
+      {%- if section.settings.show_description and collection.description != blank -%}
+      <div class="rte collection-description">{{- collection.description -}}</div>
+      {%- endif -%}
+    </div>
+    {%- endif -%}
+  {% endif %}
+</section>
+{% schema %}
+  {
+    "name": "t:sections.collection-banner.name",
+    "settings": [
+		{
+			"type":"paragraph",
+			"content":"t:sections.collection-banner.settings.paragraph.label"
+		},
+		{
+			"type":"checkbox",
+			"id":"desktop_fix_height",
+			"label":"t:sections.collection-banner.settings.desktop_height.label"
+		},
+		{
+			"type":"range",
+			"id":"desktop_height",
+			"label":"t:sections.collection-banner.settings.desktop_height.label",
+			"min":40,
+			"max":600,
+			"step":20,
+			"default":200
+		},
+		{
+			"type":"checkbox",
+			"id":"mobile_fix_height",
+			"label":"t:sections.collection-banner.settings.mobile_height.label"
+		},
+		{
+			"type":"range",
+			"id":"mobile_height",
+			"label":"t:sections.collection-banner.settings.mobile_height.label",
+			"min":40,
+			"max":400,
+			"step":20,
+			"default":200
+		},
+        {
+            "type":"select",
+            "id":"text_alignment",
+            "label":"t:sections.all.text_alignment.name",
+            "options":[
+                {
+                    "label":"t:sections.all.text_alignment.left.label",
+                    "value":"left"
+                },
+                {
+                    "label":"t:sections.all.text_alignment.center.label",
+                    "value":"center"
+                },
+                {
+                    "label":"t:sections.all.text_alignment.right.label",
+                    "value":"right"
+                }
+            ]
+        },
+		{
+			"type":"checkbox",
+			"id":"show_title",
+			"label":"t:sections.collection-banner.settings.enable_title.label",
+			"default":true
+		},
+		{
+			"type":"checkbox",
+			"id":"show_description",
+			"label":"t:sections.collection-banner.settings.enable_description.label",
+			"default":true
+		}
+	 ]
+  }
+{% endschema %}

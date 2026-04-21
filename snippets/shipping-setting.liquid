@@ -1,0 +1,16 @@
+{% assign show_setting = false %}
+
+{% for i in (1..range) %}
+  {% capture country_key %}{{ setting_type }}_country_{{i}}{% endcapture %}
+  {% capture value_key %}{{ setting_type }}_{{i}}{% endcapture %}
+  {% assign zones = settings[country_key] | split: "," %}
+  {% assign value = settings[value_key] %}
+
+  {% for zone in zones %}
+    {% if zone == localization.country.iso_code %}
+      {% assign show_setting = true %}
+      {% assign setting_value = value %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}

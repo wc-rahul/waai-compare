@@ -1,0 +1,498 @@
+{{ 'image-collage.css' | asset_url | stylesheet_tag }}
+<script>
+  createSingleInstanceOfJS('{{"custom-media-row.js" | asset_url}}', '.section-media-row')
+</script>
+<noscript>{{ 'cust-media-row.css' | asset_url | stylesheet_tag }}</noscript>
+<div class="imclg_wraper">
+  <div class="container">
+    {% if section.settings.heading != blank %}
+      <div class="animatable fadeInUp ic_main col-8 col-md-12">
+        <div class="ic_head">{{ section.settings.heading }}</div>
+      </div>
+    {% endif %}
+    <div class="media-row-new row col-8 col-md-12 parallax-trigger">
+        {%- for block in section.blocks -%}
+      <div class="media-row-left col-6 col-sm-12 offset-1">
+          {% if forloop.index == 1 %}
+          {% assign  data-mobile-y = "-50"  %}
+          {% assign  data-mobile-from-y="80" %}
+          {% assign  data-y="-170" %}
+          {% assign  data-from-y="370" %}
+         {% elsif  forloop.index == 2 %} 
+          {% assign  data-mobile-y = "-50"  %}
+          {% assign  data-mobile-from-y="80" %}
+          {% assign  data-y="-200" %}
+          {% assign  data-from-y="600" %}
+        {% endif %}
+         {% assign loop_index = forloop.index %}
+            {%- render 'media-row-cust',block:block,section:section,loop_index:loop_index,data-mobile-y:data-mobile-y,data-mobile-from-y:data-mobile-from-y,data-y:data-y,data-from-y:data-from-y -%}
+      </div>
+        {%- endfor -%}
+    </div>
+    {% if section.settings.title != blank or section.settings.txt != blank %}
+      <div class="animatable fadeInUp ic_block">
+        <div class="row gap-40">
+          <div class="medtxt_col col col-3 col-md-12">
+            <div class="mt_title">{{ section.settings.title }}</div>
+          </div>
+          <div class="medtxt_col col col-9 col-md-12">
+            <div class="mt_desc">{{ section.settings.txt }}</div>
+          </div>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</div>
+{%- if request.design_mode -%}
+<script>
+  document.addEventListener("shopify:section:load", function(event) {
+      createSingleInstanceOfJS('{{"custom-media-row.js" | asset_url}}', '.section-media-row')
+  });
+</script>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Image collage",
+  "class": "parallax-trigger section-media-row",
+  "settings": [
+    {
+      "type":"richtext",
+      "id":"heading",
+      "label":"Heading"
+    },
+    {
+      "type":"text",
+      "id":"title",
+      "label":"Title"
+    },
+    {
+      "type":"richtext",
+      "id":"txt",
+      "label":"Content"
+    },
+    {
+        "type":"select",
+        "id":"heading_selector",
+        "label":"t:sections.all.title_format.name",
+        "options":[
+            {
+                "label":"t:sections.all.title_format.option__1.label",
+                "value":"h1"
+            },
+            {
+                "label":"t:sections.all.title_format.option__2.label",
+                "value":"h2"
+            },
+            {
+                "label":"t:sections.all.title_format.option__3.label",
+                "value":"h3"
+            },
+            {
+                "label":"t:sections.all.title_format.option__4.label",
+                "value":"h4"
+            },
+            {
+                "label":"t:sections.all.title_format.option__5.label",
+                "value":"h5"
+            },
+            {
+                "label":"t:sections.all.title_format.option__6.label",
+                "value":"h6"
+            }
+        ],
+        "default":"h2"
+    }
+  ],
+  "max_blocks":2,
+  "blocks":[
+    {
+      "name":"t:sections.media-row.blocks.image.name",
+      "type":"image",
+      "limit":3,
+      "settings":[
+          {
+              "type":"select",
+              "id":"reposnsive_option",
+              "label":"t:sections.media-row.settings.responsive_options.label",
+              "options":[
+                  {
+                      "value":"show_all",
+                      "label":"t:sections.media-row.settings.responsive_options.option__1.label"
+                  },
+                  {
+                      "value":"show_mobile",
+                      "label":"t:sections.media-row.settings.responsive_options.option__2.label"
+                  },
+                  {
+                      "value":"show_desktop",
+                      "label":"t:sections.media-row.settings.responsive_options.option__3.label"
+                  }
+              ]
+          },
+          {
+              "type":"image_picker",
+              "id":"image",
+              "label":"t:sections.all.media.desktop_image.label"
+          },
+          {
+              "type":"url",
+              "id":"url",
+              "label":"t:sections.all.button_url"
+          },
+          {
+              "type":"color_background",
+              "id":"overlay",
+              "label":"t:sections.all.overlay"
+          },				
+          {
+              "type":"richtext",
+              "id":"title",
+              "label":"t:sections.all.title"
+          },
+          {
+              "type":"richtext",
+              "id":"paragraph",
+              "label":"t:sections.all.paragraph"
+          },
+          {
+              "type":"color",
+              "id":"caption_color",
+              "label":"t:sections.all.text_color"
+          },
+          {
+              "type":"text",
+              "id":"button_label",
+              "label":"t:sections.all.button_label"
+          },
+          {
+              "type":"select",
+              "id":"text_alignment",
+              "label":"t:sections.all.text_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.text_alignment.left.label",
+                      "value":"left"
+                  },
+                  {
+                      "label":"t:sections.all.text_alignment.center.label",
+                      "value":"center"
+                  },
+                  {
+                      "label":"t:sections.all.text_alignment.right.label",
+                      "value":"right"
+                  }
+              ]
+          },
+          {
+              "type":"select",
+              "id":"horizontal_alignment",
+              "label":"t:sections.all.horizontal_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.horizontal_alignment.left.label",
+                      "value":"left"
+                  },
+                  {
+                      "label":"t:sections.all.horizontal_alignment.center.label",
+                      "value":"center"
+                  },
+                  {
+                      "label":"t:sections.all.horizontal_alignment.right.label",
+                      "value":"right"
+                  }
+              ]
+          },
+          {
+              "type":"select",
+              "id":"vertical_alignment",
+              "label":"t:sections.all.vertical_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.vertical_alignment.left.label",
+                      "value":"top"
+                  },
+                  {
+                      "label":"t:sections.all.vertical_alignment.center.label",
+                      "value":"middle"
+                  },
+                  {
+                      "label":"t:sections.all.vertical_alignment.right.label",
+                      "value":"bottom"
+                  }
+              ]
+          },
+          {
+              "type":"header",
+              "content":"t:sections.all.header_mobile.content"
+          },
+          {
+              "type":"image_picker",
+              "id":"mobile_image",
+              "label":"t:sections.all.media.mobile_image.label"
+          },
+          {
+              "type":"select",
+              "id":"mobile_text_alignment",
+              "label":"t:sections.all.text_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.text_alignment.left.label",
+                      "value":"left"
+                  },
+                  {
+                      "label":"t:sections.all.text_alignment.center.label",
+                      "value":"center"
+                  },
+                  {
+                      "label":"t:sections.all.text_alignment.right.label",
+                      "value":"right"
+                  }
+              ]
+          },
+          {
+              "type":"select",
+              "id":"mobile_horizontal_alignment",
+              "label":"t:sections.all.horizontal_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.horizontal_alignment.left.label",
+                      "value":"left"
+                  },
+                  {
+                      "label":"t:sections.all.horizontal_alignment.center.label",
+                      "value":"center"
+                  },
+                  {
+                      "label":"t:sections.all.horizontal_alignment.right.label",
+                      "value":"right"
+                  }
+              ]
+          },
+          {
+              "type":"select",
+              "id":"mobile_vertical_alignment",
+              "label":"t:sections.all.vertical_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.vertical_alignment.left.label",
+                      "value":"top"
+                  },
+                  {
+                      "label":"t:sections.all.vertical_alignment.center.label",
+                      "value":"middle"
+                  },
+                  {
+                      "label":"t:sections.all.vertical_alignment.right.label",
+                      "value":"bottom"
+                  }
+              ]
+          }
+      ]
+    },
+    {
+      "name":"t:sections.media-row.blocks.video.name",
+      "type":"video",
+      "settings":[
+          {
+              "type":"select",
+              "id":"reposnsive_option",
+              "label":"t:sections.media-row.settings.responsive_options.label",
+              "options":[
+                  {
+                      "value":"show_all",
+                      "label":"t:sections.media-row.settings.responsive_options.option__1.label"
+                  },
+                  {
+                      "value":"show_mobile",
+                      "label":"t:sections.media-row.settings.responsive_options.option__2.label"
+                  },
+                  {
+                      "value":"show_desktop",
+                      "label":"t:sections.media-row.settings.responsive_options.option__3.label"
+                  }
+              ]
+          },
+          {
+              "type":"select",
+              "id":"media_type",
+              "label":"t:sections.all.media.video_type.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.media.video_type.option__1.label",
+                      "value":"iframe"
+                  },
+                  {
+                      "label":"t:sections.all.media.video_type.option__2.label",
+                      "value":"mp4"
+                  }
+              ]
+          },
+          {
+              "type":"video_url",
+              "id":"video",
+              "label":"t:sections.all.media.video_iframe.label",
+              "accept":["youtube","vimeo"]
+          },
+          {
+              "type":"text",
+              "id":"mp4",
+              "label":"t:sections.all.media.video_mp4.label"
+          },
+          {
+              "type":"url",
+              "id":"url",
+              "label":"t:sections.all.button_url"
+          },
+          {
+              "type":"color_background",
+              "id":"overlay",
+              "label":"t:sections.all.overlay"
+          },				
+          {
+              "type":"richtext",
+              "id":"title",
+              "label":"t:sections.all.title"
+          },
+          {
+              "type":"richtext",
+              "id":"paragraph",
+              "label":"t:sections.all.paragraph"
+          },
+          {
+              "type":"color",
+              "id":"caption_color",
+              "label":"t:sections.all.text_color"
+          },
+          {
+              "type":"text",
+              "id":"button_label",
+              "label":"t:sections.all.button_label"
+          },
+          {
+              "type":"select",
+              "id":"text_alignment",
+              "label":"t:sections.all.text_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.text_alignment.left.label",
+                      "value":"left"
+                  },
+                  {
+                      "label":"t:sections.all.text_alignment.center.label",
+                      "value":"center"
+                  },
+                  {
+                      "label":"t:sections.all.text_alignment.right.label",
+                      "value":"right"
+                  }
+              ]
+          },	
+          {
+              "type":"select",
+              "id":"horizontal_alignment",
+              "label":"t:sections.all.horizontal_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.horizontal_alignment.left.label",
+                      "value":"left"
+                  },
+                  {
+                      "label":"t:sections.all.horizontal_alignment.center.label",
+                      "value":"center"
+                  },
+                  {
+                      "label":"t:sections.all.horizontal_alignment.right.label",
+                      "value":"right"
+                  }
+              ]
+          },
+          {
+              "type":"select",
+              "id":"vertical_alignment",
+              "label":"t:sections.all.vertical_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.vertical_alignment.left.label",
+                      "value":"top"
+                  },
+                  {
+                      "label":"t:sections.all.vertical_alignment.center.label",
+                      "value":"middle"
+                  },
+                  {
+                      "label":"t:sections.all.vertical_alignment.right.label",
+                      "value":"bottom"
+                  }
+              ]
+          },
+          {
+              "type":"header",
+              "content":"t:sections.all.header_mobile.content"
+          },				
+          {
+              "type":"select",
+              "id":"mobile_text_alignment",
+              "label":"t:sections.all.text_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.text_alignment.left.label",
+                      "value":"left"
+                  },
+                  {
+                      "label":"t:sections.all.text_alignment.center.label",
+                      "value":"center"
+                  },
+                  {
+                      "label":"t:sections.all.text_alignment.right.label",
+                      "value":"right"
+                  }
+              ]
+          },
+          {
+              "type":"select",
+              "id":"mobile_horizontal_alignment",
+              "label":"t:sections.all.horizontal_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.horizontal_alignment.left.label",
+                      "value":"left"
+                  },
+                  {
+                      "label":"t:sections.all.horizontal_alignment.center.label",
+                      "value":"center"
+                  },
+                  {
+                      "label":"t:sections.all.horizontal_alignment.right.label",
+                      "value":"right"
+                  }
+              ]
+          },
+          {
+              "type":"select",
+              "id":"mobile_vertical_alignment",
+              "label":"t:sections.all.vertical_alignment.name",
+              "options":[
+                  {
+                      "label":"t:sections.all.vertical_alignment.left.label",
+                      "value":"top"
+                  },
+                  {
+                      "label":"t:sections.all.vertical_alignment.center.label",
+                      "value":"middle"
+                  },
+                  {
+                      "label":"t:sections.all.vertical_alignment.right.label",
+                      "value":"bottom"
+                  }
+              ]
+          }
+      ]
+    }
+  ],
+  "presets":[
+    {
+      "name": "Image collage"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,52 @@
+<section class="section-text-block-{{ section.id }}">
+    <div class="text">
+        {{ section.settings.content }}
+    </div>
+</section>
+
+<style>
+    .section-text-block-{{ section.id }} {padding:0 15vw;padding-bottom:{{ section.settings.padding_bottom }}px;padding-top:{{ section.settings.padding_top }}px;background-color: var(--color-creme);}
+    .section-text-block-{{ section.id }} .text {line-height: 120%;}
+
+    @media (max-width:991px) {
+        .section-text-block-{{ section.id }} {padding-left: 30px;padding-right: 30px;}
+
+    }
+</style>
+{% schema %}
+{
+    "name": "blog_Text block",
+    "settings": [
+        {
+            "type": "richtext",
+            "id": "content",
+            "label": "Content",
+            "info": "To return line, press Shift + Enter"
+        },
+        {
+            "type": "range",
+            "id": "padding_top",
+            "label": "Padding top",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 60
+        },
+        {
+            "type": "range",
+            "id": "padding_bottom",
+            "label": "Padding bottom",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 60
+        }
+    ],
+    "presets": [
+        {
+            "name": "blog_Text block",
+            "category": "Text"
+        }
+    ]
+}
+{% endschema %}

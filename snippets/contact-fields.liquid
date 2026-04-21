@@ -1,0 +1,40 @@
+{%- case block.type -%}
+  {%- when 'text_field' -%}
+  <div>
+    <input class="in_field" autocomplete="{{block.settings.title | handle}}" type="text" id="ContactForm-{{block.settings.title | handle}}" name="contact[name]" placeholder="{{block.settings.title}}" required>
+  </div>
+  {%- when 'email_field' -%}
+  <div>
+    <input
+           class="in_field"
+           autocomplete="{{block.settings.title | handle}}"
+           type="email"
+           id="ContactForm-{{block.settings.title | handle}}"
+           name="contact[email]"
+           spellcheck="false"
+           autocapitalize="off"
+           value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}"
+           aria-required="true"
+           {% if form.errors contains 'email' %}
+           aria-invalid="true"
+           aria-describedby="ContactForm-email-error"
+           {% endif %}
+           placeholder="{{block.settings.title}}"
+          required
+           >
+    {%- if form.errors contains 'email' -%}
+    <small id="ContactForm-email-error">
+      <span class="visually-hidden">{{ 'accessibility.error' | t }}</span>
+      <span>{{ form.errors.translated_fields['email'] | capitalize }} {{ form.errors.messages['email'] }}</span>
+    </small>
+    {%- endif -%}
+  </div>
+  {%- when 'textarea_field' -%}
+  <div>
+    <textarea class="in_field" rows="5" id="ContactForm-{{block.settings.title | handle}}" name="contact[description]" placeholder="{{block.settings.title}}" required>{{- form.body -}}</textarea>
+  </div>
+  {%- when 'number_field' -%}
+  <div>
+    <input autocomplete="{{block.settings.title | handle}}" type="text" id="ContactForm-{{block.settings.title | handle}}" name="contact[number]" placeholder="{{block.settings.title}}">
+  </div>
+{%- endcase -%}

@@ -1,0 +1,183 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-page",
+  "sections": {
+    "ear_charms_banner_WBi44w": {
+      "type": "ear-charms-banner",
+      "settings": {
+        "image": "shopify://shop_images/story1_shot_09-291_16.jpg",
+        "title": "Medium gold ear charms",
+        "text": "<p>Classic ear charms sets with zirconias or pearls. To combine endlessly.</p>"
+      }
+    },
+    "ear_charms_grid_yKMAP9": {
+      "type": "ear-charms-grid",
+      "blocks": {
+        "step_MYt4EH": {
+          "type": "step",
+          "settings": {
+            "subtitle": "Step 1",
+            "title": "Choose your ear charms",
+            "text": "<p>The largest natural stone charms in our collection; pair beautifully with our earrings.</p>",
+            "collection": "fijn-gouden-oorbedels",
+            "amount_of_products": 30
+          }
+        },
+        "step_aMAEUp": {
+          "type": "step",
+          "settings": {
+            "subtitle": "Step 2",
+            "title": "Match with earrings for large natural stone charms",
+            "text": "<p>After choosing an ear charm, the matching earring can be chosen below to make the perfect set.</p>",
+            "collection": "oorbellen-voor-medium-gouden-oorbedels",
+            "amount_of_products": 20
+          }
+        },
+        "step_tKgb3f": {
+          "type": "step",
+          "settings": {
+            "subtitle": "Step 3",
+            "title": "Complete the set with 14k gold pendants",
+            "text": "<p>After choosing an ear charm, the matching earring can be chosen below to make the perfect set.</p>",
+            "collection": "oorbellen-voor-fijn-gouden-oorbedels",
+            "amount_of_products": 40
+          }
+        }
+      },
+      "block_order": [
+        "step_MYt4EH",
+        "step_aMAEUp",
+        "step_tKgb3f"
+      ],
+      "settings": {}
+    },
+    "ear_charms_shop_look_jBCKyq": {
+      "type": "ear-charms-shop-look",
+      "settings": {
+        "title": "Shop de look",
+        "products": [
+          "blush-armband-2155ygo-geel-goud-14krt",
+          "blush-armband-2156bzi-geel-en-wit-goud-14krt-met-zirconia"
+        ],
+        "image": "shopify://shop_images/7269WZI_6.jpg"
+      }
+    },
+    "media_row_heDJGW": {
+      "type": "media-row",
+      "blocks": {
+        "image_9k3QVC": {
+          "type": "image",
+          "settings": {
+            "reposnsive_option": "show_all",
+            "image": "shopify://shop_images/story1_shot_09-291_23.jpg",
+            "url": "",
+            "overlay": "",
+            "title": "<p>We create 14k gold jewellery that is made to last and be loved a lifetime.</p>",
+            "paragraph": "",
+            "caption_color": "#ffffff",
+            "button_label": "",
+            "text_alignment": "center",
+            "horizontal_alignment": "center",
+            "vertical_alignment": "middle",
+            "mobile_image": "shopify://shop_images/31709bd687df01ce08ec75c0c7e8e2f8.jpg",
+            "mobile_text_alignment": "center",
+            "mobile_horizontal_alignment": "center",
+            "mobile_vertical_alignment": "middle",
+            "advanced": false,
+            "column_count": 1
+          }
+        }
+      },
+      "block_order": [
+        "image_9k3QVC"
+      ],
+      "settings": {
+        "container": false,
+        "desktop_height": "adapt_media",
+        "mobile_height": "full_height",
+        "reverse_direction_mobile": true,
+        "heading_selector": "h2"
+      }
+    },
+    "ear_charms_next_coll_tHcJXJ": {
+      "type": "ear-charms-next-coll",
+      "settings": {
+        "title": "End of this collection",
+        "button-label": "shop necklaces",
+        "button-link": ""
+      }
+    },
+    "product_carousel_GCcaNh": {
+      "type": "product-carousel",
+      "settings": {
+        "title": "<p>Eerder bekeken</p>",
+        "btn": "",
+        "btn_url": "",
+        "heading_selector": "h3",
+        "collection": "feestelijke-sieraden",
+        "loop_infinite": false,
+        "amount_of_products": 12,
+        "desktop_grid": 4,
+        "mob_grid": "two_column"
+      }
+    },
+    "shipping_info_TJh69d": {
+      "type": "shipping-info",
+      "blocks": {
+        "text_tVLHQf": {
+          "type": "text",
+          "settings": {
+            "title": "Altijd",
+            "sub_title": "Gratis verzending",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "text_8ywXFV": {
+          "type": "text",
+          "settings": {
+            "title": "Vandaag besteld",
+            "sub_title": "Morgen bezorgd",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "text_LNfdiQ": {
+          "type": "text",
+          "settings": {
+            "title": "Tot",
+            "sub_title": "30 dagen gratis retour",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_tVLHQf",
+        "text_8ywXFV",
+        "text_LNfdiQ"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "ear_charms_banner_WBi44w",
+    "ear_charms_grid_yKMAP9",
+    "ear_charms_shop_look_jBCKyq",
+    "media_row_heDJGW",
+    "ear_charms_next_coll_tHcJXJ",
+    "product_carousel_GCcaNh",
+    "shipping_info_TJh69d"
+  ]
+}

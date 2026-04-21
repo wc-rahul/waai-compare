@@ -1,0 +1,42 @@
+{{ 'link-underline.css' | asset_url | stylesheet_tag }}
+{{ 'job-text.css' | asset_url | stylesheet_tag }}
+{{ 'ship-faq.css' | asset_url | stylesheet_tag }}
+
+<div class="job_txt_main container offset-4 offset-r-3">
+  <div class="job_wrap">
+  {% if section.settings.title != blank %}
+    <h3 class="jt_ttle">{{ section.settings.title }}</h3>
+  {% endif %}
+  {% if section.settings.txt != blank %}
+    <div class="jt_cnt">{{ section.settings.txt }}</div>
+  {% endif %}
+  {% render 'country-zone' %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Job text",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "richtext",
+      "id": "txt",
+      "label": "Text"
+    },
+    {
+      "type": "richtext",
+      "id": "email",
+      "label": "Email"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Job text"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,289 @@
+<div class="snippet-menu-drawer">
+  <style>
+    {%- if section.settings.mobile_menu_direction == 'left' -%}
+    .snippet-menu-drawer{left: 0;-webkit-transform:translateX(-100%);transform:translateX(-100%);}
+    {%- else -%}
+    .snippet-menu-drawer{right: 0;-webkit-transform:translateX(100%);transform:translateX(100%);}
+    {%- endif -%}
+  </style>
+
+<div class="menu-main-parent">
+
+    <div class="menu-drawer-top row align_center">
+    <div class="menu-close col-2">
+      <button class="close-menu">
+        {%- render 'icon-close' -%}
+      </button>
+    </div>
+    <div class="menu-logo col-8 text-center">
+      <a href="/">{% render 'menu-icon' %}</a>
+    </div>
+    <ul class="col-2 header-icons list--inline" role="list">
+      {%- if section.settings.enable_search -%}
+      <li class="searchlist">
+        <div class="">
+            {%- render 'search-bar', section:section -%}
+        </div>
+        {% comment %}
+        <div class="d-block d-lg-none">
+          <button class="mobile-search">{{-section.settings.search_icon-}}</button>
+        </div>
+        {% endcomment %}
+      </li>
+      {%- endif -%}
+      {%- if section.settings.wishlist_icon != blank -%}
+      <li class="wishlist">
+        <a href="">
+          {{- section.settings.wishlist_icon -}}
+        </a>
+      </li>
+      {%- endif -%}
+      {%- if shop.customer_accounts_enabled -%}
+      <li class="userlist">
+        <a href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}">
+        {%- if section.settings.account_icon != blank -%}
+          {{- section.settings.account_icon -}}
+        {%- else -%}
+          {{- 'customer.account_fallback' | t -}}
+        {%- endif -%}
+        </a>
+      </li>
+      {%- endif -%}
+      <li class="cartlist">
+        {%- unless settings.enable_cart_drawer -%}
+          <a href="{{ routes.cart_url }}">
+          {%- if section.settings.cart_icon != blank -%}
+            {{- section.settings.cart_icon -}}
+          {%- else -%}
+            {{- 'templates.cart.cart' | t -}}
+          {%- endif -%}
+            <span class="cart-count">{%- if cart.item_count > 0 -%}{{cart.item_count}}{%- endif -%}</span>
+          </a>
+        {%- else -%}
+          {%- if template contains 'cart' -%}
+            <a href="{{ routes.cart_url }}">
+            {%- if section.settings.cart_icon != blank -%}
+              {{- section.settings.cart_icon -}}
+            {%- else -%}
+              {{- 'templates.cart.cart' | t -}}
+            {%- endif -%}
+              <span class="cart-count">{%- if cart.item_count > 0 -%}{{cart.item_count}}{%- endif -%}</span>
+            </a>
+          {%- else -%}
+            <button class="header-cart">
+            {%- if section.settings.cart_icon != blank -%}
+              {{- section.settings.cart_icon -}}
+            {%- else -%}
+              {{- 'templates.cart.cart' | t -}}
+            {%- endif -%}
+              <span class="cart-count">{%- if cart.item_count > 0 -%}{{cart.item_count}}{%- endif -%}</span>
+            </button>
+          {%- endif -%}              
+        {%- endunless -%}
+      </li>          
+    </ul>
+  </div>
+  <div class="menu-drawer-inner">
+    <div class="custom-search-btn">
+      <div>{{-section.settings.search_icon-}}
+      <p>Waar ben je naar op zoek?</p>
+      </div>
+    </div>
+  {% comment %}
+      <div class="mobile-nav mobile-top-nav">
+        <ul>{%- for link in linklists[section.settings.mobile_top_nav].links -%}<li><a href="{{ link.url }}">{{ link.title }}</a></li>{%- endfor -%}</ul>
+      </div>
+  {% endcomment %}
+    <ul class="mobile-nav first-mobile-nav nav-drop-1st">
+      {%- for link in linklists[section.settings.menu].links -%}
+      <li class="level-1">
+        <div {% if link.links != blank %}class="nav-wrap"{% endif %}>
+          <a href="{{link.url}}">{{link.title}}</a>
+          {%- if link.links != blank -%}
+          <span class="nav-arrow">
+          	{%- render 'icon-chevron' -%}
+          </span>
+          {%- endif -%}
+        </div>
+        {%- if link.links != blank -%}
+        <ul class="navmobile-dropdown nav-drop-2nd">
+        <li class="back_btn">
+          {%- render 'icon-chevron' -%}
+          {{ link.title }}
+         <div class="nav-i-close">{%- render 'icon-close' -%}</div>
+        </li>
+      	{%- for child in link.links -%}
+           {% assign grandchild = 0 %}
+          {%- for grand in child.links -%}  {% assign grandchild = grandchild | plus : 1 %}{% endfor %}
+          <li class="level-2" {% if child.links != blank %} class="inner-menu level-2"{% endif %}>
+            <div {% if child.links != blank %}class="nav-wrap"{% endif %}>
+            <a href="#" class="sub-nav-title">{{child.title}}</a>
+           {% comment %}
+              <a href="{% if grandchild > 0 %}#{% else %}{{ child.url }}{% endif %}" class="sub-nav-title">{{child.title}}</a>
+              {%- if child.links != blank -%}
+            <span class="nav-arrow">
+            	{%- render 'icon-chevron' -%}
+            </span>
+            {%- endif -%}
+           {% endcomment %}
+            </div>
+            {%- if child.links != blank -%}
+            <ul class="nav-drop-3rd">
+            {% comment %}
+              <li class="back_btn main-back">
+              {%- render 'icon-chevron' -%}{{ child.title }}
+            </li>
+            {% endcomment %}
+               
+            {%- for grand in child.links -%}
+              <li class="level-3"><a href="{{grand.url}}">{{grand.title}}</a></li>
+            
+            {%- endfor -%}
+            </ul>
+            {%- endif -%}
+          </li>
+        {%- endfor -%}
+
+
+
+
+{%- assign megacount = 0 -%}
+              {%- assign lnktitle = link.title | handle -%}                  
+              {%- for block in section.blocks -%}
+              	{%- if block.type == 'mega-images' -%}
+              		{%- assign mega_maintitle = block.settings.title | handle -%}                            
+                  	{%- if lnktitle == mega_maintitle -%}
+              		{%- for i in (1..3) -%}
+                      {%- capture temp_image -%}image_{{i}}{%- endcapture -%}
+                      	{%- assign mega_image = block.settings[temp_image] -%}
+                      {%- capture temp_title -%}title_{{i}}{%- endcapture -%}
+                      	{%- assign mega_title = block.settings[temp_title] -%}
+                      {%- capture temp_url -%}url_{{i}}{%- endcapture -%}
+                      	{%- assign mega_url = block.settings[temp_url] -%}              
+                      {%- if mega_image != blank or mega_title != blank or mega_url != blank -%}
+              			{%- assign megacount = megacount | plus:1 -%}
+              		  {%- endif -%}
+              		{%- endfor -%}
+              		{%- endif -%}              		
+              	{%- endif -%}
+              {%- endfor -%}
+              {%- if megacount > 0 -%}
+              <div class="mega-right-mobile ">
+                {% comment %}
+                  <p class="mob-menu-img-title">Highlights</p>
+                {% endcomment %}
+                  {%- for block in section.blocks -%}
+                  	{%- if block.type == 'mega-images' -%}
+                  	  {%- assign mega_maintitle = block.settings.title | handle -%}
+                  	  {%- if lnktitle == mega_maintitle -%}
+                        {%- for i in (1..3) -%}
+                          {%- capture temp_image -%}image_{{i}}{%- endcapture -%}
+                              {%- assign mega_image = block.settings[temp_image] -%}
+                          {%- capture temp_video -%}mp_{{i}}{%- endcapture -%}
+                              {%- assign mega_mp = block.settings[temp_video] -%}
+                          {%- capture temp_title -%}title_{{i}}{%- endcapture -%}
+                              {%- assign mega_title = block.settings[temp_title] -%}
+                          {%- capture temp_url -%}url_{{i}}{%- endcapture -%}
+                              {%- assign mega_url = block.settings[temp_url] -%}
+                          {%- if mega_image != blank or mega_title != blank or mega_url != blank or mega_mp != blank -%}
+                          {%- if mega_image != blank or mega_mp != blank -%}
+                             <div>
+                                 <p class="mob-menu-img-title">{{ 'sections.header.trending' | t }}</p>
+                                <div class="tr-product">
+                                  {%- assign mobile_collection = collections[block.settings.collection]  -%}
+                                  {%- if mobile_collection != blank -%}
+                                    {%- for pro in mobile_collection.products limit: 3 -%}
+                                      <a href="{{ pro.url }}">
+                                        <img src="{{ pro.featured_media | img_url: '' }}" width="{{ pro.featured_media.width }}" height="{{ pro.featured_media.height }}" alt="{{ pro.featured_media.alt }}">
+                                      </a>
+                                    {%- endfor -%}
+                                  {%- endif -%}
+                                  {% comment %} {% for pro in block.settings.product_list %}
+                                   <a href="{{ pro.url }}">
+                                     <img src="{{ pro.featured_media | img_url: '' }}" width="{{ pro.featured_media.width }}" height="{{ pro.featured_media.height }}" alt="{{ pro.featured_media.alt }}">
+                                   </a>
+                                  {% endfor %} {% endcomment %}
+                                </div>
+                              </div>
+                            <div class="mega-image-grid">
+                              <p class="mob-menu-img-title">{{ 'sections.header.explore' | t }}</p>
+                              <div class="mega-image-box">
+                                {%- if mega_url != blank -%}
+                                <a href="{{mega_url}}" class="mega-image">
+                                {%- else -%}
+                                <div class="mega-image">
+                                {%- endif -%}
+                                  {%- if mega_image != blank -%}
+                                    {{mega_image | image_url:width:300 | image_tag : loading:'lazy' , class:'full-image'}}
+                                  {%- else -%}
+                                  {% comment %}
+                                    <video muted loop autoplay playsinline class="">
+                                      <source src="{{- mega_mp -}}" type="video/mp4">
+                                    </video>
+                                  {% endcomment %}
+                                  {{- mega_mp | video_tag: controls: video_control, autoplay:true ,muted: true, loop: true, playsinline: true, preload: 'metadata', class:'' -}}
+                                  {% endif %}
+                                {%- if mega_url == blank -%}
+                                </div>
+                                {%- else -%}
+                                </a>
+                                {%- endif -%}
+                                {%- if mega_title != blank -%}
+                                <p class="mega_img_title">{{mega_title}}</p>
+                                {%- endif -%}
+                              </div>
+                            </div>
+
+                
+                          {% endif %}
+                          {%- endif -%}
+                        {%- endfor -%}
+                  	  {%- endif -%}
+                  	{%- endif -%}
+                  {%- endfor -%}               
+              </div>
+              {%- endif -%}
+
+
+
+          
+        </ul>
+        {%- endif -%}
+      </li>
+      {%- endfor -%}
+    </ul>
+   {% comment %}
+      {% if section.settings.mob_btn != blank %}
+    <div class="mega_mob_btn">
+      <a class="btn btn_grey creme w-100" href="{{ section.settings.mob_btn_url }}">{{ section.settings.mob_btn }}</a>
+    </div>
+    {% endif %}
+   {% endcomment %}
+    <div class="mobile-nav second-mobile-nav">
+      {%- for link in linklists[section.settings.mobile_second_nav].links -%}
+      <div class="main-m-li">
+        <a href="{{link.url}}" class="mn-title">{{link.title}}</a>
+        <ul class="main-m-ul">
+          {%- for child in link.links -%}
+            <li><a href="{{ child.url }}">{{ child.title }}</a></li>
+          {%- endfor -%}
+        </ul>
+      </div>
+      {%- endfor -%}
+      <div class="block_991 mobile-lang">
+        {% comment %} <selector data-type="languages" data-id="6290099789"></selector> {% endcomment %}
+      </div>
+    </div>
+    <div class="mb-bottom">
+       <a href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}">
+        Acount
+        {{- section.settings.account_icon -}}
+      </a>
+      <a href="/pages/verlanglijstje">
+        wishlist
+              {{- section.settings.wishlist_icon -}}
+            </a>
+    </div>
+  </div>
+</div>
+</div>

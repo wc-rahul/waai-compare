@@ -1,0 +1,32 @@
+{{ 'previously-viewed.css' | asset_url | stylesheet_tag }}
+{{ 'product-grid.css' | asset_url | stylesheet_tag }}
+{{ 'product-carousel.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'product-carousel.js' | asset_url  }}"></script>
+
+
+<div class="prev_viewed">
+  <div class="container">
+    {% if section.settings.title != blank %}
+      <h3 class="rc_title">{{ section.settings.title }}</h3>
+    {% endif %}
+    {% render 'viewed-products' %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Previously viewed",
+  "settings": [
+    {
+      "type":"text",
+      "id":"title",
+      "label":"Title"
+    }
+  ],
+  "presets":[
+    {
+      "name": "Previously viewed"
+    }
+  ]
+}
+{% endschema %}

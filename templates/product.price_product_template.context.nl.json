@@ -1,0 +1,24 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.price_product_template.json",
+  "context": {
+    "market": "nl"
+  },
+  "sections": {
+    "main": {
+      "settings": {
+        "enable_drop_hint": true,
+        "drop_hint_desc": "<p>Laat iemand weten wat je dit echt mooi vindt met een kleine hint. Deel dit product via een van de onderstaande links.</p>"
+      },
+      "blocks": {}
+    }
+  }
+}

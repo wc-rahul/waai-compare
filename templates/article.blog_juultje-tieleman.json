@@ -1,0 +1,130 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_WgLCV3": {
+      "type": "media-with-intro",
+      "name": "Media with intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 0,
+        "image": "shopify://shop_images/image00004_Final_264ff9f8-2186-4cd5-931d-ee507b8cecdc.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Blush x Juultje Tieleman</p>",
+        "text": "<p>Speciaal voor deze periode vol bijzondere mijlpalen - of je nu geslaagd bent, aan een nieuw hoofdstuk begint of een ander moment viert - heeft Blush samen met Juultje Tieleman een unieke collectie samengesteld van haar favoriete 14k gouden sieraden.</p>"
+      }
+    },
+    "16492194508c3f1b3b": {
+      "type": "featured-blog",
+      "disabled": true,
+      "settings": {
+        "title": "More golden stories",
+        "title_alignment": "center",
+        "limit": 2,
+        "desktop_grid": 2,
+        "mob_grid": "one_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    },
+    "product_carousel_NkjWjT": {
+      "type": "product-carousel",
+      "custom_css": [
+        "{background-color: #f1efe9;}"
+      ],
+      "name": "t:sections.product-carousel.presets.name",
+      "settings": {
+        "title": "<p>Juultje's Favorieten</p>",
+        "btn": "",
+        "btn_url": "",
+        "heading_selector": "h2",
+        "collection": "juultje-carousel-1",
+        "loop_infinite": true,
+        "amount_of_products": 4,
+        "desktop_grid": 3,
+        "mob_grid": "two_column"
+      }
+    },
+    "image_with_text_block_4AijFG": {
+      "type": "image-with-text-block",
+      "name": "Image with text block",
+      "settings": {
+        "padding_top": 4,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/image00003_Final.jpg",
+        "image_position": "center",
+        "pad_around": 100,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<h2>Het perfecte sieraad om een bijzonder moment voor altijd bij je te dragen.</h2>",
+        "text_position": "center"
+      }
+    },
+    "product_carousel_BD7e8n": {
+      "type": "product-carousel",
+      "custom_css": [
+        "{background-color: #f1efe9;}"
+      ],
+      "name": "t:sections.product-carousel.presets.name",
+      "settings": {
+        "title": "<p>Juultje's Favorieten</p>",
+        "btn": "",
+        "btn_url": "",
+        "heading_selector": "h2",
+        "collection": "juultje-carousel-2",
+        "loop_infinite": true,
+        "amount_of_products": 4,
+        "desktop_grid": 4,
+        "mob_grid": "two_column"
+      }
+    },
+    "image_with_text_block_pNfVQC": {
+      "type": "image-with-text-block",
+      "name": "Image with text block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 60,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/image00006_Final.jpg",
+        "image_position": "center",
+        "pad_around": 100,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p>Sieraden die je elke dag kunt dragen en die met je meegroeien. Niet alleen mooi, maar ook waardevol door de betekenis die ze met zich meedragen. Een tastbare herinnering aan waar je nu staat - en aan alles wat nog komt. Ben je op zoek naar een cadeau met betekenis, of wil je jezelf iets geven dat je herinnert aan deze mijlpaal? Ontdek de collectie en vind het sieraad dat past bij jouw verhaal.</p>",
+        "text_position": "center"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_WgLCV3",
+    "16492194508c3f1b3b",
+    "product_carousel_NkjWjT",
+    "image_with_text_block_4AijFG",
+    "product_carousel_BD7e8n",
+    "image_with_text_block_pNfVQC"
+  ]
+}

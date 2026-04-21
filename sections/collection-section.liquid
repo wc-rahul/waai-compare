@@ -1,0 +1,689 @@
+<script src="{{ 'ajaxinate.min.js' | asset_url }}"></script>
+{% comment %} <script>
+  createSingleInstanceOfJS('{{"collection-section.js" | asset_url}}', '.section-collection')                    
+</script> {% endcomment %}
+{{ 'collection-section.css' | asset_url | stylesheet_tag }}
+{{ 'product-grid.css' | asset_url | stylesheet_tag }}
+<noscript>
+{{ 'product-grid.css' | asset_url | stylesheet_tag }}
+</noscript>
+
+{%- capture contentForQuerystring -%}{{ content_for_header }}{%- endcapture -%}
+{%- assign pageUrl = contentForQuerystring
+  | split: '"pageurl":"'
+  | last
+  | split: '"'
+  | first
+  | split: '.myshopify.com'
+  | last
+  | replace: '\/', '/'
+  | replace: '%20', ' '
+  | replace: '\u0026', '&'
+-%}
+{%- assign pageQuerystring = pageUrl | split: '?' | last -%}
+
+{%- paginate collection.products by section.settings.product_limit -%}
+  {% assign bl_nav = false %}
+  {%- for link in section.settings.menu.links -%}
+        {%- if link.links -%}
+          {%- for child in link.links -%}
+            {%- if child.links != blank -%}
+              {%- for grand in child.links -%}
+                {%- if grand.url == collection.url -%}
+                  {% assign bl_nav = true %}
+                {%- endif -%}
+              {%- endfor -%}
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
+      {%- endfor -%}
+<section class="section-collection section-id-{{section.id}} container">
+  <div class="collection-top-section row align_center gap-40{% unless bl_nav %} none_767{% endunless %}">
+    <div class="left-collection-list col col-10 col-sm-12">
+      {%- render 'collection-navigation' -%}
+    </div>
+    <div class="collection-filter-btn none_767 col col-2">
+      <span class="filter-btn">{% render 'filter-arrow' %} filter <span class="product-count"></span> </span>
+    </div>
+  </div>
+  
+  {%- liquid
+  	assign desktop_grid = section.settings.desktop_grid
+    if section.settings.mob_grid   == 'two_column'
+    	assign mobile_grid = 2
+    else
+    	assign mobile_grid = 1
+    endif
+  -%}
+  <style>
+    @media(min-width:992px){.collection-grid{grid-template-columns: repeat({{desktop_grid}}, minmax(0, 1fr));}}
+    @media(max-width:991px){.collection-grid{grid-template-columns: repeat({{mobile_grid}}, minmax(0, 1fr));}}
+  </style>
+  {%- comment -%}<!-------------------Collection Filter-------------------------------->{%- endcomment -%}
+  {%- if section.settings.enable_filter or section.settings.enable_sort -%}
+  	{%- render 'collection-filter', section:section , block:block , collection:collection , results:collection -%}
+  {%- endif -%}
+  {%- comment -%}<!-------------------Product Grid------------------------------------->{%- endcomment -%}
+
+  <div class="collection-active-filter" id="collection-active-filter">
+      <div class="active_filter_div">
+        {%- liquid
+        assign sort_by = collection.sort_by | default: collection.default_sort_by
+        assign total_active_values = 0
+        if collection.url
+          assign results_url = collection.url
+        else
+          assign terms = collection.terms | escape
+          assign results_url = '?q=' | append: terms | append: '&options%5Bprefix%5D=last&sort_by=' | append: sort_by
+        endif
+      -%}
+       {% if collection.filters %}
+       {%- for filter in collection.filters -%}
+					{%- for value in filter.active_values -%}
+						{%- unless value.param_name == 'filter.v.availability' -%}
+							<facet-remove>
+								<a href="{{ value.url_to_remove }}" class="active-facets__button active-facets__button--light">
+								<span class="active-facets__button-inner ">
+									{% comment %}{{ filter.label | escape }}:{% endcomment %} {{ value.label | escape }}
+								{% render 'icon-close-filter' %}
+									<span class="visually-hidden">{{ 'products.facets.clear_filter' | t }}</span>
+								</span>
+								</a>
+							</facet-remove>
+						{%- endunless -%}
+					{%- endfor -%}
+					{% if filter.type == 'price_range' %}
+						{%- if filter.min_value.value != null or filter.max_value.value != null -%}
+						
+						{% unless filter.min_value.value == 0 and filter.max_value.value == filter.range_max %}
+						<facet-remove>
+							<a href="{{ filter.url_to_remove }}" class="active-facets__button active-facets__button--light">
+							<span class="active-facets__button-inner button button--tertiary">
+								{{ filter.label | escape }}:
+								{%- if filter.min_value.value -%}
+								{{ filter.min_value.value | money }}
+								{%- else -%}
+								{{ 0 | money }}
+								{%- endif -%}
+								-
+								{%- if filter.max_value.value -%}
+								{{ filter.max_value.value | money }}
+								{%- else -%}
+								{{ filter.range_max | money }}
+								{%- endif -%}
+								{% render 'icon-close-filter' %}
+								<span class="visually-hidden">{{ 'products.facets.clear_filter' | t }}</span>
+							</span>
+							</a>
+						</facet-remove>
+							{% endunless %}
+						{%- endif -%}   
+					{% endif %}
+					{%- endfor -%}
+        {% endif %}  
+      </div >
+  </div>
+
+  <div id="collection-grid" data-id="{{ section.id }}">
+    {%- if collection.products.size == 0 -%}
+      <div class="empty-collection">
+        <p>{{ 'sections.collection_template.empty' | t }}</p>
+      </div>
+    {%- endif -%} 
+
+
+      {% paginate collections['all'].products by 999 %}
+        {% assign count = collection.products.size %}
+      {% endpaginate %}
+
+
+  
+    <div class="collection-grid" id="product-grid" data-count={{ count }}>
+      {%- assign pagesize = paginate.page_size -%}
+      {%- assign currentpage = current_page -%}
+      {%- assign pagemultiply = pagesize | times:currentpage -%}
+      {%- for product in collection.products -%}
+        {% assign loopIndex = forloop.index %}
+        {% assign current_page_count = paginate.current_page | minus: 1 %}
+        {% assign paginateLimit = section.settings.product_limit | times: current_page_count %}
+        {% assign loopIndex = forloop.index | plus: paginateLimit %}
+        <div class="product-item">
+          {%- render 'product-grid' , product:product -%}
+        </div>
+      {%- endfor -%}
+      {%- render 'promo-image' , section:section , block:block , forloop:forloop.index , paginate:paginate -%}
+    </div>
+    <div id="AjaxinatePagination" class="ajax-text" data-text="{{'sections.collection_template.load_more' | t}}">
+      {% if paginate.next %}
+        <a href="{{ paginate.next.url }}" data-page="{{paginate.current_page}}">{{'sections.collection_template.load_more' | t}}</a>
+      {% endif %}
+    </div>
+    {% comment %}
+    <div class="collection-mobile-bottom">
+      {% if section.settings.gridswap %}
+      <div class="grid-icon">
+        <span class="inner-icon"></span>
+      </div>
+      {% endif %}
+      <div class="collection-filter-btn btn btn_grey mobile block_767">
+        <span class="filter-btn">filter <span class="product-count"></span></span>
+      </div>
+    </div>
+    {% endcomment %}
+    {% comment %}
+      {%- if paginate.pages > 1 -%}
+      {%- render 'pagination', paginate: paginate, anchor: '' -%}
+      {%- endif -%}
+    {% endcomment %}
+  </div>
+  <div class="collection-mobile-bottom">
+    {% if section.settings.gridswap %}
+    <div class="grid-icon">
+      <span class="inner-icon"></span>
+    </div>
+    {% endif %}
+    <div class="collection-filter-btn btn btn_grey mobile block_767">
+      <span class="filter-btn">filter <span class="product-count"></span></span>
+    </div>
+  </div>
+  {%- comment -%}<!-------------------End Product Grid--------------------------------->{%- endcomment -%}
+</section>
+
+{%- comment -%} CollectionPage Schema {%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": {{ collection.title | json }},
+  "url": "{{ request.origin }}{{ collection.url }}"
+  {%- if collection.description != blank -%}
+    ,"description": {{ collection.description | strip_html | json }}
+  {%- endif -%}
+}
+</script>
+
+{%- comment -%} ItemList Schema - Products in Collection {%- endcomment -%}
+{% paginate collection.products by 250 %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": [
+    {%- for product in collection.products -%}
+      {
+        "@type": "ListItem",
+        "position": {{ forloop.index }},
+        "url": "{{ request.origin }}{{ product.url }}"
+      }{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}
+  ]
+}
+</script>
+{% endpaginate %}
+
+{%- comment -%} BreadcrumbList Schema {%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "{{ request.origin }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": {{ collection.title | json }},
+      "item": "{{ request.origin }}{{ collection.url }}"
+    }
+  ]
+}
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  const collectionInfo = {
+    handle: '{{ collection.handle }}',
+    title: {{ collection.title | json }},
+    url: '{{ collection.url }}'
+  };
+  document.querySelectorAll('a[href*="/products/"]').forEach(a => {
+    a.addEventListener('click', function(){
+      try { sessionStorage.setItem('last_collection', JSON.stringify(collectionInfo)); } catch (e) {}
+    });
+  });
+});
+</script>
+
+{%- if request.design_mode -%}
+	<script>
+	document.addEventListener("shopify:section:load", function(event) {
+	createSingleInstanceOfJS('{{"ajaxinate.min.js" | asset_url}}', '.section-collection')
+	createSingleInstanceOfJS('{{"collection-section.js" | asset_url}}', '.section-collection')
+		infinitescroll.scolljs();
+	});
+	</script>
+{%- endif -%}
+{%- endpaginate -%}
+
+{% javascript %}  
+var swiper3;
+
+function swiperCardColl() {
+  if (document.querySelector(".product-images.swiper")) {
+    if (window.innerWidth <= 575) {
+      console.log("initSwiper");
+      swiper3 = new Swiper(".product-images.swiper", {
+        slidesPerView: 1,
+        loop: true,
+        spaceBetween: 1
+      });
+    } else {
+      if (swiper3) {
+        swiper3.destroy(true, true);
+        swiper3 = null;
+      }
+    }
+  }
+}
+
+swiperCardColl();
+document.addEventListener('DOMContentLoaded', function () {
+  swiperCardColl();
+  window.addEventListener("resize", swiperCardColl);
+});
+
+
+var lastScroll = 0;
+window.addEventListener('scroll', function() {
+  var topHeader = document.querySelector('#collection-grid');
+  var sPage = topHeader.offsetTop - window.pageYOffset;
+  if (sPage < 0) {
+    let scrollCount = window.pageYOffset;
+    if (scrollCount > lastScroll) {
+      document.querySelector('body').classList.remove('up');
+      document.querySelector('body').classList.add('down');
+    } else if (scrollCount < lastScroll) {
+      document.querySelector('body').classList.remove('down');
+      document.querySelector('body').classList.add('up');
+    }
+    lastScroll = scrollCount;
+  }else{
+    document.querySelector('body').classList.remove('up');
+  }
+  
+});  
+
+var advance = function advance() {
+    if(typeof quickAddButton == 'function'){
+      quickAddButton();
+    }
+
+    swiperCardColl();
+  }
+  var infinitescroll = {
+    scolljs: function(){
+      var endlessScroll = new Ajaxinate({
+        container: '#product-grid',
+        pagination: '#AjaxinatePagination',
+        loadingText: document.getElementById('AjaxinatePagination').dataset.text,
+        callback: swiperCardColl, advance,
+        //offset: 200
+      });
+    }
+  }
+  infinitescroll.scolljs();
+  document.addEventListener('scroll', function(e) {
+  	var totalpage = document.querySelector('#AjaxinatePagination a')?.dataset?.page ?? sessionStorage?.getItem('totalpage');
+    var pos = document.documentElement.scrollTop;
+    sessionStorage.setItem('scrollPos',pos)
+	//sessionStorage.scrollPos = document.documentElement.scrollTop;
+	sessionStorage.totalpage = totalpage;
+  });
+
+
+  if (window.performance && window.performance.navigation.type == window.performance.navigation.TYPE_BACK_FORWARD) {
+     var scrollTop= sessionStorage.getItem('scrollPos')
+	 
+    var buttonTop = document.querySelector('#AjaxinatePagination');
+    var buttonScroll = buttonTop.offsetTop - window.scrollY;
+	document.documentElement.scrollTop = scrollTop ??  document.body.scrollTop;
+
+   // window.scrollTo(0, 0);
+      if(buttonScroll < scrollTop) {
+      var buttonScroll = buttonTop.offsetTop - window.scrollY ;
+    	scrollManualy(buttonScroll);
+    } else {
+       scrollManualy(scrollTop);
+    }
+
+	function scrollManualy(scrollTop1){
+    
+		scrollTop1 = parseInt(scrollTop1);
+		window.scrollTo(0,scrollTop1)
+ 		setTimeout(function(){
+          if(buttonScroll < scrollTop) {
+          buttonScroll = buttonTop.offsetTop ;
+          	scrollManualy(buttonScroll);
+          } else {  
+          	//scrollManualy(scrollTop);
+            window.scrollTo(0,scrollTop)
+            return false;
+          }
+          // if(window.scrollY < buttonScroll){
+          //     scrollManualy(scrollTop)
+          // }
+		},500);
+      
+	 }
+   
+  }
+{% endjavascript %}
+
+{% schema %}
+{
+  "name": "t:sections.collection-section.name",
+  "settings": [
+        {
+			"type":"link_list",
+			"id":"menu",
+			"label":"Menu"
+		},
+        {
+			"type":"range",
+			"id":"desktop_grid",
+			"label":"t:sections.all.desktop_grid.label",
+			"min":2,
+			"max":4,
+			"default":4
+		},
+		{
+			"type":"select",
+			"id":"mob_grid",
+			"label":"t:sections.all.mobile_grid.name",
+			"options":[
+				{
+					"label":"t:sections.all.mobile_grid.option__1.label",
+					"value":"two_column"
+				},
+				{
+					"label":"t:sections.all.mobile_grid.option__2.label",
+					"value":"one_column"
+				}
+			]
+		},
+        {
+          "type": "checkbox",
+          "id": "gridswap",
+          "label": "grid columns options",
+          "info": "allows visitors to swap between 1 and 2 column grid on mobile",
+          "default": false
+        },    
+        {
+			"type":"range",
+			"id":"product_limit",
+			"label":"t:sections.collection-section.settings.product_limit.label",
+			"min":2,
+			"max":50,
+			"default":16
+		},
+		{
+			"type":"checkbox",
+			"id":"enable_filter",
+			"label":"t:sections.collection-section.settings.enable_filter.label",
+			"default":true
+		},
+		{
+			"type":"checkbox",
+			"id":"enable_sort",
+			"label":"t:sections.collection-section.settings.enable_sort.label",
+			"default":true
+		}
+	],
+	"blocks":[
+		{
+			"name":"t:sections.collection-section.blocks.promo_image.name",
+			"type":"promo_image",
+			"settings":[
+				{
+					"type":"collection_list",
+					"id":"collection",
+					"label":"t:sections.collection-section.blocks.promo_image.collection.label"
+				},
+				{
+				"type": "checkbox",
+				"id": "show_on_all_collections",
+				"label": "Show on all collection pages",
+				"default": false
+				},
+				{
+					"type":"image_picker",
+					"id":"image",
+					"label":"t:sections.all.media.image.label"
+				},
+				{
+                  "type": "video",
+                  "id": "video",
+                  "label": "video"
+                },
+				{
+					"type":"url",
+					"id":"url",
+					"label":"t:sections.all.media.image.label"
+				},
+				{
+					"type":"color_background",
+					"id":"overlay",
+					"label":"t:sections.all.button_url"
+				},				
+				{
+					"type":"text",
+					"id":"title",
+					"label":"t:sections.all.title"
+				},
+				{
+					"type":"richtext",
+					"id":"paragraph",
+					"label":"t:sections.all.paragraph"
+				},
+				{
+					"type":"color",
+					"id":"caption_color",
+					"label":"t:sections.all.text_color"
+				},
+				{
+					"type":"text",
+					"id":"button_label",
+					"label":"t:sections.all.button_label"
+				},
+				{
+					"type":"select",
+					"id":"text_alignment",
+					"label":"t:sections.all.text_alignment.name",
+					"options":[
+						{
+							"label":"t:sections.all.text_alignment.left.label",
+							"value":"left"
+						},
+						{
+							"label":"t:sections.all.text_alignment.center.label",
+							"value":"center"
+						},
+						{
+							"label":"t:sections.all.text_alignment.right.label",
+							"value":"right"
+						}
+					]
+				},
+				{
+					"type":"select",
+					"id":"horizontal_alignment",
+					"label":"t:sections.all.horizontal_alignment.name",
+					"options":[
+						{
+							"label":"t:sections.all.horizontal_alignment.left.label",
+							"value":"top"
+						},
+						{
+							"label":"t:sections.all.horizontal_alignment.center.label",
+							"value":"middle"
+						},
+						{
+							"label":"t:sections.all.horizontal_alignment.right.label",
+							"value":"bottom"
+						}
+					]
+				},
+				{
+					"type":"select",
+					"id":"vertical_alignment",
+					"label":"t:sections.all.vertical_alignment.name",
+					"options":[
+						{
+							"label":"t:sections.all.vertical_alignment.left.label",
+							"value":"top"
+						},
+						{
+							"label":"t:sections.all.vertical_alignment.center.label",
+							"value":"middle"
+						},
+						{
+							"label":"t:sections.all.vertical_alignment.right.label",
+							"value":"bottom"
+						}
+					]
+				},
+				{
+					"type":"image_picker",
+					"id":"mobile_image",
+					"label":"t:sections.all.media.mobile_image.label"
+				},
+                {
+                  "type": "video",
+                  "id": "mob_video",
+                  "label": "mobile video"
+                },
+				{
+					"type":"select",
+					"id":"mobile_text_alignment",
+					"label":"t:sections.all.text_alignment.name",
+					"options":[
+						{
+							"label":"t:sections.all.text_alignment.left.label",
+							"value":"left"
+						},
+						{
+							"label":"t:sections.all.text_alignment.center.label",
+							"value":"center"
+						},
+						{
+							"label":"t:sections.all.text_alignment.right.label",
+							"value":"right"
+						}
+					]
+				},
+				{
+					"type":"select",
+					"id":"mobile_horizontal_alignment",
+					"label":"t:sections.all.horizontal_alignment.name",
+					"options":[
+						{
+							"label":"t:sections.all.horizontal_alignment.left.label",
+							"value":"top"
+						},
+						{
+							"label":"t:sections.all.horizontal_alignment.center.label",
+							"value":"middle"
+						},
+						{
+							"label":"t:sections.all.horizontal_alignment.right.label",
+							"value":"bottom"
+						}
+					]
+				},
+				{
+					"type":"select",
+					"id":"mobile_vertical_alignment",
+					"label":"t:sections.all.vertical_alignment.name",
+					"options":[
+						{
+							"label":"t:sections.all.vertical_alignment.left.label",
+							"value":"top"
+						},
+						{
+							"label":"t:sections.all.vertical_alignment.center.label",
+							"value":"middle"
+						},
+						{
+							"label":"t:sections.all.vertical_alignment.right.label",
+							"value":"bottom"
+						}
+					]
+				},
+				{
+					"type":"header",
+					"content":"t:sections.all.header_desktop.content"
+				},
+				{
+					"type":"number",
+					"id":"grid_column_placement",
+					"label":"t:sections.collection-section.blocks.promo_image.grid_column_placement.label"
+				},
+				{
+					"type":"number",
+					"id":"grid_row_placement",
+					"label":"t:sections.collection-section.blocks.promo_image.grid_row_placement.label"
+				},
+				{
+					"type":"number",
+					"id":"grid_span",
+					"label":"t:sections.collection-section.blocks.promo_image.grid_span.label"
+				},
+                {
+					"type":"number",
+					"id":"row_span",
+					"label":"Row span"
+				},
+				{
+					"type":"range",
+					"id":"margin_bottom",
+					"label":"t:sections.collection-section.blocks.promo_image.margin_bottom.label",
+					"min":0,
+					"max":50,
+					"default":0
+				},
+				{
+					"type":"header",
+					"content":"t:sections.all.header_mobile.content"
+				},
+				{
+					"type":"number",
+					"id":"mob_grid_column_placement",
+					"label":"t:sections.collection-section.blocks.promo_image.grid_column_placement.label"
+				},
+				{
+					"type":"number",
+					"id":"mob_grid_row_placement",
+					"label":"t:sections.collection-section.blocks.promo_image.grid_row_placement.label"
+				},
+				{
+					"type":"number",
+					"id":"mob_grid_span",
+					"label":"t:sections.collection-section.blocks.promo_image.grid_span.label"
+				},
+				{
+					"type":"range",
+					"id":"mob_margin_bottom",
+					"label":"t:sections.collection-section.blocks.promo_image.margin_bottom.label",
+					"min":0,
+					"max":50,
+					"default":0
+				}
+			]
+		}
+	]
+}
+{% endschema %}

@@ -1,0 +1,5 @@
+<div class="main-service-text">
+  {% if block.settings.title != blank  %}<p class="h3">{{ block.settings.title }}</p>{% endif %}
+  {% if block.settings.desc != blank %}{{ block.settings.desc }}{% endif %}
+  {% if block.settings.btn != blank %}<a class="btn btn_grey " href="{{ block.settings.btn_link }}">{{ block.settings.btn }}</a>{% endif %}
+</div>

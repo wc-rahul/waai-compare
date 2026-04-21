@@ -1,0 +1,130 @@
+<style>
+.Footer {
+  padding: 0 0 42px!important;
+}
+  #shopify-section-giftfinder-quiz{z-index: 50;}
+</style>
+
+{% if shop.locale == 'nl' %}
+    {% unless section.settings.quiz_id_nl == blank %}
+        {% comment %} <div class="test-quiz"> {% endcomment %}
+            <div class="rh-widget rh-inline" data-url="https://admin.revenuehunt.com/public/quiz/{{section.settings.quiz_id_nl |strip}}" style="margin: 0 auto; width: 100%; height: 100%; display: flex;"></div>
+        {% comment %} </div> {% endcomment %}
+    {% endunless %}
+{% endif %}
+
+{% if shop.locale == 'en' %}
+    {% unless section.settings.quiz_id_en == blank %}
+        {% comment %} <div class="test-quiz"> {% endcomment %}
+            <div class="rh-widget rh-inline" data-url="https://admin.revenuehunt.com/public/quiz/{{section.settings.quiz_id_en |strip}}" style="margin: 0 auto; width: 100%; height: 100%; display: flex;"></div>
+        {% comment %} </div> {% endcomment %}
+    {% endunless %}
+{% endif %}
+
+{% if shop.locale == 'fr' %}
+    {% unless section.settings.quiz_id_fr == blank %}
+        {% comment %} <div class="test-quiz"> {% endcomment %}
+            <div class="rh-widget rh-inline" data-url="https://admin.revenuehunt.com/public/quiz/{{section.settings.quiz_id_fr |strip}}" style="margin: 0 auto; width: 100%; height: 100%; display: flex;"></div>
+        {% comment %} </div> {% endcomment %}
+    {% endunless %}
+{%endif%}
+
+{% if shop.locale == 'de' %}
+    {% unless section.settings.quiz_id_de == blank %}
+        {% comment %} <div class="test-quiz"> {% endcomment %}
+            <div class="rh-widget rh-inline" data-url="https://admin.revenuehunt.com/public/quiz/{{section.settings.quiz_id_de |strip}}" style="margin: 0 auto; width: 100%; height: 100%; display: flex;"></div>
+        {% comment %} </div> {% endcomment %}
+    {% endunless %}
+{% endif %}
+
+{% comment %} <div class="test-quiz">
+    <h1>Looking to buy a gift but don't know where to start?</h1>
+    <p>We've built a simple guide to help you choose the perfect piece. </p>
+    <a>START QUIZ</a>
+</div> {% endcomment %}
+
+{% comment %} <style>
+
+    .test-quiz div {
+        /* color: white; */
+        position: relative;
+        z-index: 999;
+    }
+
+    .test-quiz {
+        position: relative;
+        background-image: url("{{'gift-quiz.jpg' | asset_url}}");
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* flex-direction: column; */
+        /* gap: 15px; */
+    }
+
+    .test-quiz::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+        background-color: rgba(0, 0, 0, 0.5); /* 50% darker */
+        pointer-events: none;
+    }
+</style> {% endcomment %}
+
+
+{% schema %}
+    {
+        "name": "Gift Finder Options",
+        "settings": [
+            {
+                "type": "paragraph",
+                "content": "Dutch"
+            },
+            {
+                "type": "text",
+                "id": "quiz_id_nl",
+                "label": "Quiz ID Dutch"
+            },
+            {
+                "type": "paragraph",
+                "content": "English"
+            },
+            {
+                "type": "text",
+                "id": "quiz_id_en",
+                "label": "Quiz ID English"
+            },
+            {
+                "type": "paragraph",
+                "content": "French"
+            },
+            {
+                "type": "text",
+                "id": "quiz_id_fr",
+                "label": "Quiz ID French"
+            },
+            {
+                "type": "paragraph",
+                "content": "German"
+            },
+            {
+                "type": "text",
+                "id": "quiz_id_de",
+                "label": "Quiz ID German"
+            }
+        
+        ],
+        "presets":[
+          {
+            "name":"Gift Finder Options"
+          }
+        ]
+    }
+{% endschema %}

@@ -1,0 +1,206 @@
+{{ 'ar-banner.css' | asset_url | stylesheet_tag }}
+  <div class="article_banner">
+    {%- liquid
+      if section.settings.desktop_fix_height
+        assign banner_desktop = section.settings.desktop_height | append: 'px'
+        assign banner_class = 'banner-height'
+      else
+        assign banner_desktop = 'auto'
+      endif
+      if section.settings.mobile_fix_height
+        assign banner_mobile = section.settings.mobile_height | append: 'px'
+        assign banner_class = 'banner-height'
+      else
+        assign banner_mobile = 'auto'
+      endif
+    -%}
+    {%- liquid
+      assign text-alignment = section.settings.text_alignment
+      assign mob_text_alignment = section.settings.mobile_text_alignment
+      assign horizontal = section.settings.horizontal_alignment
+      assign mob_horizontal = section.settings.mobile_horizontal_alignment
+      assign vertical = section.settings.vertical_alignment
+      assign mob_vertical = section.settings.mobile_vertical_alignment
+    -%}
+    <style>
+      @media(min-width:992px){.banner-height{height:{{banner_desktop}};}}
+      @media(max-width:991px){.banner-height{height:{{banner_mobile}};}}
+    </style>
+    {% if article != blank %}
+      <div class="{{banner_class}} article_image">
+        {% if article.image != blank %}
+          <img src="{{ article.image | img_url:'master' }}" alt="{{ article.image.alt | escape }}">
+        {% endif %}
+        <div class="media-caption vertical-{{vertical}} mobile-vertical-{{mob_vertical}}">
+          <div class="media-caption-inner mediatext-{{text-alignment}} mobile-mediatext-{{mob_text_alignment}} horizontal-{{horizontal}} mobile-horizontal-{{mob_horizontal}}">
+            <h1 class="ar_title">{{- article.title }}</h1>
+            {% if article.metafields.custom.real_time != blank %}
+              <span class="meta_txt">{{- article.metafields.custom.real_time }} {{ 'blogs.article.min' | t }}</span>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+{% schema %}
+ {
+   "name": "Article banner",
+   "settings": [
+	{
+		"type":"checkbox",
+		"id":"desktop_fix_height",
+		"label":"t:sections.collection-banner.settings.desktop_height.label"
+	},
+	{
+		"type":"range",
+		"id":"desktop_height",
+		"label":"t:sections.collection-banner.settings.desktop_height.label",
+		"min":40,
+		"max":600,
+		"step":20,
+		"default":200
+	},
+	{
+		"type":"checkbox",
+		"id":"mobile_fix_height",
+		"label":"t:sections.collection-banner.settings.mobile_height.label"
+	},
+	{
+		"type":"range",
+		"id":"mobile_height",
+		"label":"t:sections.collection-banner.settings.mobile_height.label",
+		"min":40,
+		"max":600,
+		"step":20,
+		"default":200
+	},
+	{
+		"type":"header",
+		"content":"t:sections.blog-section.settings.desktop.label"
+	},
+	{
+           "type":"select",
+           "id":"text_alignment",
+           "label":"t:sections.all.text_alignment.name",
+           "options":[
+             {
+               "label":"t:sections.all.text_alignment.left.label",
+               "value":"left"
+             },
+             {
+               "label":"t:sections.all.text_alignment.center.label",
+               "value":"center"
+             },
+             {
+               "label":"t:sections.all.text_alignment.right.label",
+               "value":"right"
+             }
+           ]
+       },
+       {
+           "type":"select",
+           "id":"horizontal_alignment",
+           "label":"t:sections.all.horizontal_alignment.name",
+           "options":[
+             {
+               "label":"t:sections.all.horizontal_alignment.left.label",
+               "value":"left"
+             },
+             {
+               "label":"t:sections.all.horizontal_alignment.center.label",
+               "value":"center"
+             },
+             {
+               "label":"t:sections.all.horizontal_alignment.right.label",
+               "value":"right"
+             }
+           ]
+       },
+       {
+           "type":"select",
+           "id":"vertical_alignment",
+           "label":"t:sections.all.vertical_alignment.name",
+           "options":[
+             {
+               "label":"t:sections.all.vertical_alignment.left.label",
+               "value":"top"
+             },
+             {
+               "label":"t:sections.all.vertical_alignment.center.label",
+               "value":"middle"
+             },
+             {
+               "label":"t:sections.all.vertical_alignment.right.label",
+               "value":"bottom"
+             }
+           ]
+       },
+	{
+		"type":"header",
+		"content":"t:sections.blog-section.settings.mobile.label"
+	},
+	{
+           "type":"select",
+           "id":"mobile_text_alignment",
+           "label":"t:sections.all.text_alignment.name",
+           "options":[
+             {
+               "label":"t:sections.all.text_alignment.left.label",
+               "value":"left"
+             },
+             {
+               "label":"t:sections.all.text_alignment.center.label",
+               "value":"center"
+             },
+             {
+               "label":"t:sections.all.text_alignment.right.label",
+               "value":"right"
+             }
+           ]
+       },
+       {
+           "type":"select",
+           "id":"mobile_horizontal_alignment",
+           "label":"t:sections.all.horizontal_alignment.name",
+           "options":[
+             {
+               "label":"t:sections.all.horizontal_alignment.left.label",
+               "value":"left"
+             },
+             {
+               "label":"t:sections.all.horizontal_alignment.center.label",
+               "value":"center"
+             },
+             {
+               "label":"t:sections.all.horizontal_alignment.right.label",
+               "value":"right"
+             }
+           ]
+       },
+       {
+         "type":"select",
+         "id":"mobile_vertical_alignment",
+         "label":"t:sections.all.vertical_alignment.name",
+         "options":[
+             {
+               "label":"t:sections.all.vertical_alignment.left.label",
+               "value":"top"
+             },
+             {
+               "label":"t:sections.all.vertical_alignment.center.label",
+               "value":"middle"
+             },
+             {
+               "label":"t:sections.all.vertical_alignment.right.label",
+               "value":"bottom"
+             }
+          ]
+       }
+],
+   "presets":[
+     {
+       "name": "t:sections.blog-banner.name"
+     }
+   ]
+ }
+{% endschema %}

@@ -1,0 +1,180 @@
+{{ 'blog-post-new.css' | asset_url | stylesheet_tag }}
+<div class="blog_post container">
+  <div class="blog_post_header">
+    <h1 class="blog_post_title">{{ section.settings.title }}</h1>
+    <div class="blog_post_description">
+      {{ section.settings.description }}
+    </div>
+  </div>
+  {%- assign journal_blog = blogs['journal'] -%}
+  {%- if journal_blog.articles_count > 0 -%}
+    {%- assign all_tags = "" -%}
+    {%- for article in journal_blog.articles -%}
+      {%- for tag in article.tags -%}
+        {%- unless all_tags contains tag -%}
+          {%- assign all_tags = all_tags | append: tag | append: ',' -%}
+        {%- endunless -%}
+      {%- endfor -%}
+    {%- endfor -%}
+    {%- assign tag_array = all_tags | split: ',' | uniq | sort -%}
+    
+    <div class="blog-tags-filter-wrap">
+      <div class="blog-tags-filter mobile-scroll">
+        <button class="blog-tag-btn active" data-tag="all">{{ section.settings.all_copy }}</button>
+        {%- for tag in tag_array -%}
+          {%- if tag != "" -%}
+            {% unless tag contains 'related-collection' %}
+              <button class="blog-tag-btn" data-tag="{{ tag | escape }}">{{ tag }}</button>
+            {% endunless %}
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+    <ul class="blog-articles-list">
+      {% assign journal_articles = journal_blog.articles | sort: "created_at" | reverse %}
+      {%- for article in journal_articles -%}
+        {% assign visual_class = article.metafields.custom.visual_article_cards | remove: '%'%}
+        {% if visual_class == '25' %}
+          <li class="blog-article-item one-block" data-tag="{{ article.tags | join: ',' }}" >
+            <a href="{% if article.metafields.custom.visual_article_card_url != blank %}{{ article.metafields.custom.visual_article_card_url }}{% else %}{{ article.url }}{% endif %}" class="blog-article-link" data-url="{{  article.metafields.custom.visual_article_card_url }}">
+              <div class="blog-article-image-wrap">
+                {%- if article.image -%}
+                  <img
+                    class="blog-article-image"
+                    src="{{ article.image | img_url: '800X' }}"
+                    alt="{{ article.title | escape }}"
+                    width="300"
+                    height="220"
+                    loading="lazy"
+                  >
+                {%- else -%}
+                  <div style="width:100%;height:220px;background:transparent;"></div>
+                {%- endif -%}
+              </div>
+              <div class="blog-article-content">
+                <div class="blog-article-date">
+                  {{ article.published_at | date: "%d/%m/%y" }}
+                </div>
+                <div class="blog-article-title">{{ article.title }}</div>
+                <span class="blog-article-more">Ontdek meer</span>
+              </div>
+            </a>
+          </li>
+        {% elsif visual_class == '50' %}
+          <li class="blog-article-item one-block two-block" data-tag="{{ article.tags | join: ',' }}" >
+            <a href="{% if article.metafields.custom.visual_article_card_url != blank %}{{ article.metafields.custom.visual_article_card_url }}{% else %}{{ article.url }}{% endif %}" class="blog-article-link">
+              <div class="blog-article-image-wrap">
+                {%- if article.image -%}
+                  <img
+                    class="blog-article-image"
+                    src="{{ article.image | img_url: '800X' }}"
+                    alt="{{ article.title | escape }}"
+                    width="300"
+                    height="220"
+                    loading="lazy"
+                  >
+                {%- else -%}
+                  <div style="width:100%;height:220px;background:transparent;"></div>
+                {%- endif -%}
+              </div>
+              <div class="blog-article-content">
+                <div class="blog-article-date">
+                  {{ article.published_at | date: "%d/%m/%y" }}
+                </div>
+                <div class="blog-article-title">{{ article.title }}</div>
+                <span class="blog-article-more">Ontdek meer</span>
+              </div>
+            </a>
+          </li>
+        {% else %}
+        <li class="blog-article-item{% if visual_class != blank %} {{ visual_class }}{% endif %}" data-tag="{{ article.tags | join: ',' }}" >
+          <a href="{{ article.url }}" class="blog-article-link">
+            <div class="blog-article-image-wrap">
+              {%- if article.image -%}
+                {% comment %} {{-  article.image | image_url: height: 220 | image_tag: loading: 'lazy', alt: article.image.alt -}}                           {% endcomment %}
+              <img
+                class="blog-article-image"
+                src="{{ article.image | img_url: '800x600_crop_center' }}"
+                alt="{{ article.title | escape }}"
+                width="400"
+                height="300"
+                loading="lazy"
+              />
+              {%- else -%}
+                <div style="width:100%;height:220px;background:transparent;"></div>
+              {%- endif -%}
+            </div>
+            <div class="blog-article-content">
+              <div class="blog-article-date">
+                {{ article.published_at | date: "%d/%m/%y" }}
+              </div>
+              <div class="blog-article-title">{{ article.title }}</div>
+              <div class="blog-article-excerpt">
+                {{ article.excerpt_or_content | strip_html | truncate: 105 }}
+              </div>
+              <span class="blog-article-more">Lees meer</span>
+            </div>
+          </a>
+        </li>
+        {% endif %}
+      {%- endfor -%}
+    </ul>
+  {%- endif -%}
+</div>
+<script>
+
+  document.addEventListener('DOMContentLoaded', function() {
+    const tagBtns = document.querySelectorAll('.blog-tag-btn');
+    const articles = document.querySelectorAll('.blog-article-item');
+    tagBtns.forEach(btn => {
+      btn.addEventListener('click', function() {
+        tagBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const tag = btn.getAttribute('data-tag');
+        articles.forEach(article => {
+          if (tag === 'all') {
+            article.style.display = '';
+          } else {
+            const tags = article.getAttribute('data-tag').split(',');
+            article.style.display = tags.includes(tag) ? '' : 'none';
+          }
+        });
+      });
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Blog post new",
+  "settings": [
+    {
+      "type":"text",
+      "id":"title",
+      "label":"Title",
+      "default": "Blush Journal"
+    },
+    {
+      "type":"richtext",
+      "id":"description",
+      "label":"Subtitle"
+    },
+    {
+      "type": "text",
+      "id": "all_copy",
+      "label": "All story copy",
+      "default": "All golden story"
+    },
+    {
+      "type": "paragraph",
+      "content":"To apply a visual style to an article, add a metafield custom.visual_article_cards value 25% or 50%. If no metafield or the Default value is set, the default style will be applied."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Blog post new",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

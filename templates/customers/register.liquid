@@ -1,0 +1,93 @@
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+<div class="customer register">
+  <div class="main-reg row align_center">
+
+    <div class="left-reg col-5 col-sm-12">
+      {% if settings.lr_img != blank  %}
+        <figure class="left-img">
+          {% if settings.lr_img != blank %}<img class="none_767" src="{{ settings.lr_img | img_url:'master' }}" loading="lazy">{% endif %}
+          {% if settings.lr_mob_img != blank %}<img class="block_767" src="{{ settings.lr_mob_img | img_url:'master' }}" loading="lazy">{% endif %}
+          {% if settings.lr_text != blank %}
+          <div class="image-text">
+            <h2>{{ settings.lr_text }}</h2>
+          </div>
+          {% endif %}
+        </figure>
+      {% endif %}
+    </div>
+    <div class="right-reg col-7 col-sm-12 offset-1">
+    <div class="right-reg-inner">
+      <h1>{{ 'customer.register.title' | t }}</h1>
+      <p class="acc-log-text">{{ 'customer.register.account' | t }}
+        <a href="/account" class="back-login">
+          {{ 'customer.login_page.sign_in' | t }}
+        </a>  
+      </p>
+      <div class="main-reg-form">
+      {%- form 'create_customer', novalidate: 'novalidate' -%}
+        {% comment %}
+        {%- if form.errors -%}
+        <div class="form-error">
+          <h4 class="form-message" tabindex="-1" autofocus>        
+            {{ 'templates.contact.form.error_heading' | t }}
+          </h4>
+          <ul>
+            {%- for field in form.errors -%}
+              <li>
+                {%- if field == 'form' -%}
+                  {{- form.errors.messages[field] -}}
+                {%- else -%}
+                  <a href="#RegisterForm-{{ field }}">
+                    {{- form.errors.translated_fields[field] | capitalize -}}
+                    {{- form.errors.messages[field] -}}
+                  </a>
+                {%- endif -%}
+              </li>
+            {%- endfor -%}
+          </ul>
+        </div>
+        {%- endif -%}
+        {% endcomment %}
+        <div class="customer-field">
+          {%- comment -%}<label for="RegisterForm-FirstName">{{ 'customer.register.first_name' | t }}</label>{%- endcomment -%}
+          <input type="text" name="customer[first_name]" id="RegisterForm-FirstName" {% if form.first_name %}value="{{ form.first_name }}"{% endif %} autocomplete="given-name" placeholder="{{ 'customer.register.first_name' | t }}">
+        </div>
+        {% comment %}
+        <div class="customer-field">
+          <label for="RegisterForm-LastName">{{ 'customer.register.last_name' | t }}</label>
+          <input type="text" name="customer[last_name]" id="RegisterForm-LastName" {% if form.last_name %}value="{{ form.last_name }}"{% endif %} autocomplete="family-name" placeholder="{{ 'customer.register.last_name' | t }}" >
+        </div>
+        {% endcomment %}
+        <div class="customer-field">
+          {%- comment -%}<label for="RegisterForm-email">{{ 'customer.register.email' | t }}</label>{%- endcomment -%}
+          <input type="email" name="customer[email]" id="RegisterForm-email" {% if form.email %} value="{{ form.email }}"{% endif %} spellcheck="false" autocapitalize="off" autocomplete="email" aria-required="true" {% if form.errors contains 'email' %} aria-invalid="true" aria-describedby="RegisterForm-email-error"{% endif %} placeholder="{{ 'customer.register.email' | t }}">
+        </div>
+        {%- if form.errors contains 'email' -%}
+          <span id="RegisterForm-email-error" class="form-message">
+            {{ form.errors.translated_fields['email'] | capitalize }} {{ form.errors.messages['email'] }}.
+          </span>
+        {%- endif -%}
+        <div class="customer-field">
+          {%- comment -%}<label for="RegisterForm-password">{{ 'customer.register.password' | t }}</label>{%- endcomment -%}
+          <input type="password" name="customer[password]" id="RegisterForm-password" aria-required="true" {% if form.errors contains 'password' %}aria-invalid="true" aria-describedby="RegisterForm-password-error"{% endif %} placeholder="{{ 'customer.register.password' | t }}">
+        </div>
+        {%- if form.errors contains 'password' -%}
+          <span id="RegisterForm-password-error" class="form-message">
+            {{ form.errors.translated_fields['password'] | capitalize }} {{ form.errors.messages['password'] }}.
+          </span>
+        {%- endif -%}
+        <div class="submit-btn">
+        <button class="button btn btn_grey w-100">
+          {{ 'customer.register.submit' | t }}
+        </button>
+        </div>
+        <div class="back-to-store">
+          <a href="/">{{ 'customer.register.back_to_store' | t }}</a>
+        </div>
+      {%- endform -%}
+      </div>
+    </div>
+    </div>
+    
+  </div>
+</div>

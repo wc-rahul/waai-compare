@@ -1,0 +1,8 @@
+{% if customer %}
+
+{{ 'customer.css' | asset_url | stylesheet_tag }}
+{%- render 'account-details-order' -%}
+
+{%- section 'customer-service' -%}
+
+{% endif %}

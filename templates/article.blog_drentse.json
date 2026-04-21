@@ -1,0 +1,65 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_KhH6Ck": {
+      "type": "media-with-intro",
+      "name": "Media with intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/BF24_newsletter_1_artwork_22.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>De kleine erfstukken die de bijzondere momenten samen vereeuwigen</p>",
+        "text": "<p><em>Gisele Azad </em>(VOGUE-columnist) en <em>Rudmer van Hulzen</em> (architect) bouwen momenteel twee moderne cabins in de Drentse bossen.</p>"
+      }
+    },
+    "text_block_FJ3YH7": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Gisele neemt je graag mee in hun verhaal – een verhaal waarin liefde niet alleen gedeeld wordt, maar ook vereeuwigd. Met een <em>speciaal sieraad van Blush</em> hebben ze een symbolisch erfstuk gecreëerd dat hun bijzondere momenten samen voor altijd vastlegt.<br/><br/>Hoe is het eigenlijk om in het bos te wonen met de liefde van je leven? Waar moet ik beginnen? Het doet me denken aan ons ochtendritueel, dat de toon zet voor de rest van de dag. Zodra de zon opkomt, trekken we onze badjassen en slippers aan en lopen we naar onze bos-tuin. De geur van het bos, de kalmte van de ochtendbries die, net als ik, door de dennenbomen beweegt die ons huis omarmen. Zijn arm om mijn schouder terwijl we samen van ons kopje koffie genieten. Het zijn de kleinste dingen die uiteindelijk de grootste en meest bijzondere gebeurtenissen worden, de meest gekoesterde herinneringen.<br/><br/>Toen we elkaar bijna zes jaar geleden ontmoetten, was het liefde op het eerste gezicht. Na acht uur in het park, wijn drinkend en eindeloos pratend, fietste ik naar huis terwijl ik luidkeels aan het zingen was. Ik herinner me nog dat ik mezelf stopte en dacht: zing ik echt hardop midden op straat? Het was alsof iets mij overnam. Een paar uur later stuurde hij me een bericht: “Ik kan niet wachten om je weer te zien.” We boekten een vlucht naar New York voor onze tweede date, en toen we terugkwamen, vroeg hij me om samen te gaan wonen. Als ik er nu op terugkijk, lijkt het misschien snel, dat geef ik toe, maar op dat moment was er geen twijfel. Vanaf het moment dat we elkaar ontmoetten, leefden we in onze eigen wereld; niets deed er toe, zolang we maar samen waren.<br/><br/>Een paar jaar later bezochten we New York opnieuw, de stad die ons samenbracht. Maar dit keer was het om een nieuwe speciale herinnering te maken. Hij had een servet ontworpen met de ‘grote vraag’. We gingen uit eten, en toen ik over de tafel keek, zag ik de woorden geborduurd: 'Wil je met me trouwen?'<br/><br/>Nu, vijf jaar later, bouwen we aan onze droomwereld, die we hebben gecreëerd vanuit onze eigen visie. De echte luxe in het leven zijn trage ochtenden, het creëren van een huis dat voelt als een nest, werken met onze handen om het weelderige bos te onderhouden dat we nu onze achtertuin mogen noemen, de liefde voor elkaar die steeds dieper wordt, en <em>de</em> <em>kleine erfstukken die deze bijzondere momenten samen vereeuwigen</em>.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_k3WQN9": {
+      "type": "image-block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/BF24_newsletter_1_artwork.jpg",
+        "image_left_position": "left",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/BF24_newsletter_1_artwork.jpg",
+        "image_right_position": "right",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_right_url": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_KhH6Ck",
+    "text_block_FJ3YH7",
+    "image_block_k3WQN9"
+  ]
+}

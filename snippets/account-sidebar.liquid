@@ -1,0 +1,57 @@
+{% comment %}
+  <div class="{% if template contains 'customers/addresses' %}account-sider{% endif %}">
+  <h1 class="h3">{{'customer.account.welcome' | t}} {{customer.first_name}}</h1>
+  <ul role="list" class="left-nav">
+  {%- for link in linklists[settings.customer_menu].links -%}
+  {%- if request.path == link.url -%}
+  <li class="active singal-nav">
+  <div class="d-none d-lg-block">
+  <a href="javascript:void(0)">{{link.title}}</a>
+  </div>
+  <div class="d-block d-lg-none">
+  <a href="javascript:void(0)" class="account-link">{{link.title}}</a>
+  </div>
+  </li>
+  {%- else -%}
+  <li>
+  <a href="{{link.url}}">{{link.title}}</a>
+  </li>
+  {%- endif -%}
+  {%- endfor -%}
+  <li><a href="{{ routes.account_logout_url }}" class="button">{{ 'customer.log_out' | t }}</a></li>
+  </ul>
+  </div>
+{% endcomment %}
+
+
+<div class="{% if template contains 'customers/addresses' %}account-sider{% endif %}">
+  <h1 class="h3">{{ 'customer.account.welcome' | t }} {{ customer.first_name }}</h1>
+  {% if settings.enable_sale %}
+    <div class="offer_wrapper">
+    <div class="sale_black_friday">
+    <a href="{{ settings.black_friday_url }}" class="sale_link">
+      <p class="offer_heading1">{{ settings.sale_heading }}</p>
+    <div class="text_arrow">
+      <p class="blk_friday">{{ settings.black_friday_text }} </p>
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M11.6667 12.3333L16 8L11.6667 3.66667L11.1953 4.138L14.724 7.66667L0 7.66667V8.33334L14.724 8.33334L11.1953 11.862L11.6667 12.3333Z" fill="#454545"/>
+      </svg>
+    </div>
+    </a>
+    </div>
+    </div>
+  {% endif %}
+  <ul role="list" class="left-nav">
+    {%- for link in linklists[settings.customer_menu].links -%}
+      <li class=" {%- if request.path == link.url -%}active{% endif %} singal-nav">
+        <a href="{{link.url}}">{{ link.title }}</a>
+      </li>
+    {%- endfor -%}
+  </ul>
+  <div class="log-out-btn">
+    <a href="{{ routes.account_logout_url }}" class="button btn btn_grey creme">{{ 'customer.log_out' | t }}</a>
+  </div>
+  <a class="delete-account-button" href="mailto:{{ settings.deletion_email }}?&subject={{ settings.delete_title | replace: ' ', '%20' }}&body={{ settings.delete_body | replace: ' ', '%20' }}%0D%0A%0D%0AID:%20{{ customer.id }}%0D%0AEmail:%20{{ customer.email }}">
+    {{ 'customer.account.delete_account' | t }}
+  </a>
+</div>

@@ -1,0 +1,70 @@
+{% if section.settings.products != blank %}
+{{ 'shop-the-look.css' | asset_url | stylesheet_tag }}
+<section class="section-shop-the-look section-id-{{section.id}} container">
+  <div class="main-shop-the-look row align_center {% if section.settings.products > 2 %}sticky{% endif %}">
+    <div class="left-side col-6 col-md-12 offset-1">
+       {% if section.settings.title != blank %}<h3 class="main-tilte block_991">{{ section.settings.title }}</h3>{% endif %}
+      {{ section.settings.image | image_url: width: auto | image_tag:loading: 'lazy',class: image_class}}
+    </div>
+    <div class="right-side col-6 col-md-12 offset-1 offset-r-1">
+      {% if section.settings.title != blank %}<h3 class="main-tilte none_991">{{ section.settings.title }}</h3>{% endif %}
+      <ul class="product-list row">
+        {% assign product_meta = section.settings.products  %}
+        {% for s_product in product_meta limit:4  %}
+          {% for var in s_product.variants %}
+            {% assign var_title = var.title  %}
+          {% endfor %}
+          <li class="singal-product-list col-6 col-sm-12 ">
+            <div class="product-image">
+              {{ s_product.featured_image | image_url: width: auto | image_tag:loading: 'lazy',class: image_class}}
+              <div class="add-to-cart none_767">
+                <a href="{{ s_product.url }}" class="btn btn_grey var w-100">{{ 'products.product.view' | t }}</a>
+              </div>
+            </div>
+            <div class="product-info">
+              {% assign pro_first = s_product.title | split: '-' | first %}
+              <p class="title">{{ pro_first }}</p>
+              <p class="price">{{ s_product.price | money }}</p>
+              <div class="add-to-cart block_767">
+                {% if var_title == 'Default Title'  %}
+                  <a href="{{ s_product.url }}" class="btn btn_grey not-var w-100">{{ 'products.product.view' | t }}</a>
+                {% else %}
+                  <a href="{{ s_product.url }}" class="btn btn_grey var w-100">{{ 'products.product.view' | t }}</a>
+                {% endif %}
+              </div>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+{% endif %}
+{% schema %}
+  {
+    "name": "Ear Charms Shop the Look",
+    "settings": [
+      {
+        "type":"text",
+        "id":"title",
+        "label":"title",
+        "default":"Shop de look"
+      },
+      {
+        "type":"product_list",
+        "id":"products",
+        "label":"Products"
+      },
+      {
+        "type":"image_picker",
+        "id":"image",
+        "label":"Image"
+      }
+    ],
+    "presets":[
+      {
+        "name": "Ear Charms Shop the Look"
+      }
+    ]
+  }
+{% endschema %}

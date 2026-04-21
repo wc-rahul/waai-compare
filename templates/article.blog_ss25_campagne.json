@@ -1,0 +1,159 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_D8FRqV": {
+      "type": "media-with-intro",
+      "name": "Media with intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/banner_blog_Lanzarote.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Het verhaal achter onze SS25-campagne</p>",
+        "text": "<p>Voor onze <em>SS25-campagne</em> reisden we naar<em> Lanzarote</em> met een open plan en een duidelijke intentie: het eiland en ons team het verhaal laten vormen. Wat volgde, was een <em>gelaagd proces van verzamelen</em> - niet alleen beelden, maar ook objecten, verhalen en gedeelde momenten. Dit is een<em> kijkje achter de schermen</em> en hoe het verhaal scène voor scène tot leven kwam.  </p>"
+      }
+    },
+    "text_block_BTRWgm": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Vanaf het moment dat we op <em>Lanzarote</em> aankwamen, groeide onze nieuwsgierigheid naar het eiland. Wat begon als een concept rond water, ontwikkelde zich al snel tot iets groters. <em>De ruige landschappen, het vulkanisch gesteente, de zachte kleuren van aarde en lucht</em> - alles leek een rol te willen spelen. We realiseerden ons dat<em> Lanzarote </em>méér is dan alleen een fotogenieke locatie. De natuur is er<em> krachtig, stil en intens.</em> Niet alleen mooi om vast te leggen, maar ook om te omarmen.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_kW8JWD": {
+      "type": "image-block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/banner_blog_Lanzarote_single.jpg",
+        "image_left_position": "left",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/FOTO3_328_1_kopie.jpg",
+        "image_right_position": "right",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "text_block_FJ3YH7": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>We verbleven <em>vijf dagen</em>op het eiland, samen met een<em>team van elf</em>. In plaats van te werken met een strakke planning of storyboard, kozen we ervoor om te vertragen.<em>We volgden het ritme van de omgeving.</em>Wat we meebrachten was slechts een gevoel, een richting - de rest lieten we ontstaan. Onze<em>modellen en creatives</em>kregen de<em>vrijheid om zelf te kiezen</em>hoe ze de sieraden droegen, wat ze combineerden en hoe ze zich door<em>elk moment </em>bewogen.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_k3WQN9": {
+      "type": "image-block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/banner_blog_Lanzarote.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Landingspagina_banner_SS25.jpg",
+        "image_right_position": "center",
+        "pad_around": 62,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "text_block_Pact6m": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Onderweg verzamelden we<em> kleine dingen</em>: een steentje, een stukje hout, een blad dat opviel. Ze vonden vanzelf hun weg in de shoot – niet als gestileerde props, maar <em>als onderdeel van het verhaal dat zich daar afspeelde.</em> Ook de verhalen van het team vormden een laag. Persoonlijke reflecties, spontane observaties, gesprekken onderweg – al die<em> elementen </em>gaven <em>extra diepte </em>aan de beelden. SS25 is daarmee geen afgerond hoofdstuk, maar een open verhaal. <em>Iets dat mag blijven groeien.</em></p><p> </p><p>We lieten controle los en hielden vast aan <em>intuïtie</em>. Iedereen bewoog op zijn <em>eigen manier </em>door de dagen heen. Niet poserend, maar aanwezig. En precies dát zie je terug in de beelden.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_F8z87p": {
+      "type": "image-block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/banner_blog_Lanzarote_singleleft.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/banner_blog_Lanzarote_signgle_right.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "text_block_iTUExx": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><em>Onze sieraden </em>werden onderdeel van dat ritme. Ze werden gekozen op<em> gevoel</em>, gedragen op manieren die pasten bij het moment. Dat is waar Blush voor staat: <em>tijdloze 14k gouden sieraden die met je meebewegen.</em> Die je elke dag draagt – en die een deel van jou worden. Omdat ze bij je passen, waar je ook bent. <em>Draagbaar. Veelzijdig. En persoonlijk.</em></p><p><br/></p><p>“<em>Laat achter wat niet nodig is – omarm het moment.</em>”</p><p><br/></p><p>Dat is de <em>essentie</em> van deze campagne.<br/>Een collectie gevormd door tijd, ruimte en aanwezigheid.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_jJJ648": {
+      "type": "image-block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/Blog_Lanzarote.png",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/banner_blog_Lanzarote_singleleft1.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_D8FRqV",
+    "text_block_BTRWgm",
+    "image_block_kW8JWD",
+    "text_block_FJ3YH7",
+    "image_block_k3WQN9",
+    "text_block_Pact6m",
+    "image_block_F8z87p",
+    "text_block_iTUExx",
+    "image_block_jJJ648",
+    "featured_blog_neX9NU"
+  ]
+}

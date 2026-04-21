@@ -1,0 +1,88 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_D8FRqV": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/blush_spring-156.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Reminders</p>",
+        "text": "<p>Een <em>herinnering</em>, van tijd tot tijd hebben we er allemaal een nodig. Soms als een <em>stille aanmoediging</em> en sporen ze ons aan om toegewijd te blijven aan onze doelen en verlangens. Ook kunnen <em>herinneringen</em> de vorm van signalen van de mensen om ons heen aannemen, om zo een <em>onvoorwaardelijke verbinding</em> in stand te houden. Hierin vormen herinneringen een brug en koesteren ze het<em> gevoel van eenheid en solidariteit,</em> met name als er sprake is van fysieke afstand.</p>"
+      }
+    },
+    "text_block_BTRWgm": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Onlangs hoorden we het verhaal over een <em>groep van vier vriendinnen </em>die al goed bevriend zijn sinds de middelbare school, zij besloten om zelf <em>zo'n herinnering te creëren.</em> Toen <em>één</em> van de vriendinnen ernstig ziek werd en in het ziekenhuis moest worden opgenomen, in afwachting van een transplantatie voor haar nieuwe longen, kwamen de <em>andere drie vriendinnen</em> in de problemen. De barrières, zowel fysieke afstand als het risico op besmetting, verhinderden dat ze gedurende deze tijd<em> bij haar konden zijn. </em>Daarom besloten ze <em>gezamenlijk om identieke subtiele armbandjes te dragen</em>, als een <em>symbolische</em> herinnering aan de steun voor elkaar en hun vriendschap. De gezamenlijke beslissing om deze armbanden te dragen diende als een <em>tastbare herinnering</em> dat, ongeacht de afstand of omstandigheden, hun wederzijdse <em>steun </em>en<em> verbinding</em> onvoorwaardelijk blijft en hun vriendschap fysieke barrières overstijgt.</p>",
+        "padding_top": 20,
+        "padding_bottom": 60
+      }
+    },
+    "image_block_WKtXMm": {
+      "type": "image-block",
+      "name": "blog_2 image collage",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "image_left": "shopify://shop_images/blush_spring-160.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/blush_spring-167.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "text_block_YN7XbN": {
+      "type": "text-block",
+      "name": "blog_Text block",
+      "settings": {
+        "content": "<p>Herinneringen komen voor in vele vormen. Toch delen ze een <em>gemeenschappelijke essentie</em>: om verbindingen te versterken en <em>te koesteren</em> en dienen ze een handvat voor persoonlijke kracht en een<em> langdurige verbinding</em>. Het verhaal van de vier vriendinnen is een voorbeeld van <em>deze essentie</em>. In dit verhaal overstijgen de herinneringen de <em>tastbare vorm van de armbandjes</em>, en belichamen ze een gedeelde toewijding om elkaar te steunen in moeilijke tijden en tegelijkertijd waarborgen ze het gevoel van<em> onvoorwaardelijke eenheid.</em></p>",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_D8FRqV",
+    "text_block_BTRWgm",
+    "image_block_WKtXMm",
+    "text_block_YN7XbN",
+    "featured_blog_neX9NU"
+  ]
+}

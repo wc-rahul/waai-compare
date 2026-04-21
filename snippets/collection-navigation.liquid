@@ -1,0 +1,30 @@
+{%- assign collectionurl = collection.url -%}
+<div class="collection-navigation snippet-collection-navigation">
+  <div class="dp-container">
+    <ul class="list--inline row">
+      {%- for level1_link in section.settings.menu.links -%}
+        {%- if level1_link.links -%}
+          {%- assign first_level2 = level1_link.links | first -%}
+          {%- if first_level2.links != blank -%}
+            {%- for level3_link in first_level2.links -%}
+              {%- if level3_link.url == collectionurl -%}
+                {%- for level3_display in first_level2.links -%}
+                  <li
+                    {% if level3_display.url == collectionurl %}
+                      class="active"
+                    {% endif %}
+                  >
+                    <a href="{{level3_display.url}}"
+                      ><span class="navfirsttitle">{{ level3_display.title }}</span>
+                    </a>
+                  </li>
+                {%- endfor -%}
+                {%- break -%}
+              {%- endif -%}
+            {%- endfor -%}
+          {%- endif -%}
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+  </div>
+</div>

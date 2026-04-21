@@ -1,0 +1,205 @@
+<section class="section-image-block-{{ section.id }}">
+    {% liquid
+        assign image_left = section.settings.image_left
+        assign image_right = section.settings.image_right
+        assign image_left_url = section.settings.image_left_url
+        assign image_right_url = section.settings.image_right_url
+    %}
+
+    <div class="image-block">
+        <div class="image-block__left">
+            {%- if image_left != blank -%}
+                {%- if section.settings.image_left_url != blank -%}
+                    <a href="{{ section.settings.image_left_url }}">
+                        {{- image_left | image_url: width: 1920 | image_tag: loading: 'lazy', width: image_left.width, height: image_left.height -}}
+                    </a>
+                {%- else -%}
+                    {{- image_left | image_url: width: 1920 | image_tag: loading: 'lazy', width: image_left.width, height: image_left.height -}}
+                {%- endif -%}
+            {%- endif -%}
+        </div>
+        <div class="image-block__right">
+            {%- if image_right != blank -%}
+                {%- if section.settings.image_right_url != blank -%}
+                    <a href="{{ section.settings.image_right_url }}">
+                        {{- image_right | image_url: width: 1920 | image_tag: loading: 'lazy', width: image_right.width, height: image_right.height -}}
+                    </a>
+                {%- else -%}
+                    {{- image_right | image_url: width: 1920 | image_tag: loading: 'lazy', width: image_right.width, height: image_right.height -}}
+                {%- endif -%}
+            {%- endif -%}
+        </div>
+
+</section>
+
+<style>
+.section-image-block-{{ section.id }} {padding:0 15vw;padding-bottom:{{ section.settings.padding_bottom }}px;padding-top:{{ section.settings.padding_top }}px; background-color: var(--color-creme);}
+.section-image-block-{{ section.id }} .image-block{display: grid; grid-template-columns: 1fr 1fr;}
+.section-image-block-{{ section.id }} .image-block__left img{aspect-ratio: 9/12; object-fit: cover; object-position: {{ section.settings.image_left_position }};}
+.section-image-block-{{ section.id }} .image-block__right img{aspect-ratio: 9/12; object-fit: cover; object-position: {{ section.settings.image_right_position }}; padding: {{ section.settings.pad_around }}px 0 {{ section.settings.pad_around }}px {{ section.settings.pad_around }}px;}
+
+@media (max-width:991px) {
+    .section-image-block-{{ section.id }} {padding-left: 30px;padding-right: 30px;padding-bottom:{{ section.settings.padding_mob_bottom }}px;padding-top:{{ section.settings.padding_mob_top }}px; background-color: var(--color-creme);}
+    .section-image-block-{{ section.id }} .image-block__right img{padding: {{ section.settings.pad_mob_around }}px 0 {{ section.settings.pad_mob_around }}px {{ section.settings.pad_mob_around }}px;}
+}
+</style>
+
+{% schema %}
+{
+    "name": "blog_2 image collage",
+    "settings": [
+        {
+            "type":"header",
+            "content":"Padding desktop"
+        },
+        {
+            "type": "range",
+            "id": "padding_top",
+            "label": "Padding desktop top",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 60
+        },
+        {
+            "type": "range",
+            "id": "padding_bottom",
+            "label": "Padding desktop bottom",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 60
+        },
+        {
+            "type":"header",
+            "content":"Padding mobile"
+        },
+        {
+            "type": "range",
+            "id": "padding_mob_top",
+            "label": "Padding mobile top",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 30
+        },
+        {
+            "type": "range",
+            "id": "padding_mob_bottom",
+            "label": "Padding mobile bottom",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 30
+        },
+        {
+            "type": "header",
+            "content": "Image left"
+        },
+        {
+            "type":"image_picker",
+            "id": "image_left",
+            "label": "Image left"
+        },
+        {
+            "type": "select",
+            "id": "image_left_position",
+            "label": "Image left position",
+            "default": "center",
+            "options": [
+                {
+                    "value": "center",
+                    "label": "Center"
+                },
+                {
+                    "value": "left",
+                    "label": "Left"
+                },
+                {
+                    "value": "right",
+                    "label": "Right"
+                },
+                {
+                    "value": "top",
+                    "label": "Top"
+                },
+                {
+                    "value": "bottom",
+                    "label": "Bottom"
+                }
+            ]
+        },
+        {
+            "type": "url",
+            "id": "image_left_url",
+            "label": "Image left URL"
+        },
+        {
+            "type": "header",
+            "content": "Image right"
+        },
+        {
+            "type": "image_picker",
+            "id": "image_right",
+            "label": "Image right"
+        },
+        {
+            "type": "select",
+            "id": "image_right_position",
+            "label": "Image right position",
+            "default": "center",
+            "options": [
+                {
+                    "value": "center",
+                    "label": "Center"
+                },
+                {
+                    "value": "left",
+                    "label": "Left"
+                },
+                {
+                    "value": "right",
+                    "label": "Right"
+                },
+                {
+                    "value": "top",
+                    "label": "Top"
+                },
+                {
+                    "value": "bottom",
+                    "label": "Bottom"
+                }
+            ]
+        },
+        {
+            "type": "range",
+            "id": "pad_around",
+            "label": "Padding around image desktop",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 50
+        },
+        {
+            "type": "range",
+            "id": "pad_mob_around",
+            "label": "Padding around image mobile",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 20
+        },
+        {
+            "type": "url",
+            "id": "image_right_url",
+            "label": "Image right URL"
+        }
+    ],
+    "presets": [
+        {
+            "name": "blog_2 image collage",
+            "category": "Media"
+        }
+    ]
+}
+{% endschema %}

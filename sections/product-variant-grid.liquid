@@ -1,0 +1,66 @@
+{{ 'product-grid.css' | asset_url | stylesheet_tag }}
+
+<section class="section-variant-product-grid container">
+  <div id="collection-grid" data-id="{{ section.id }}">
+    
+    {%- unless section.settings.product.variants -%}
+      <div class="empty-collection">
+        <p>{{ 'sections.collection_template.empty' | t }}</p>
+      </div>
+    {%- endunless -%} 
+    <div class="collection-grid" id="product-grid" data-count={{ count }}>
+    {%- for variant in section.settings.product.variants -%}
+      <div class="product-item">
+        {%- render 'variant-grid' , product:variant -%}
+      </div>
+    {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{%- liquid
+  assign desktop_grid = section.settings.desktop_grid
+  if section.settings.mob_grid   == 'two_column'
+      assign mobile_grid = 2
+  else
+      assign mobile_grid = 1
+  endif
+-%}
+
+<style>
+  @media(min-width:992px){.collection-grid{grid-template-columns: repeat({{desktop_grid}}, minmax(0, 1fr));}}
+  @media(max-width:991px){.collection-grid{grid-template-columns: repeat({{mobile_grid}}, minmax(0, 1fr));}}
+</style>
+
+
+{% schema %}
+  {
+    "name": "Product variant grid",
+    "settings": [
+      {
+        "type": "product",
+        "id": "product",
+        "label": "Product"
+      },
+      {
+          "type":"range",
+          "id":"desktop_grid",
+          "label":"t:sections.all.desktop_grid.label",
+          "min":2,
+          "max":4,
+          "default":4
+      }      
+    ],
+    "presets":[
+      {
+        "name": "Product variant grid"
+      }
+    ]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

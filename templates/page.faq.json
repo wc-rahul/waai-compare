@@ -1,0 +1,698 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-faq",
+  "sections": {
+    "cda2cffa-242b-4162-88e1-b0d75a973db6": {
+      "type": "header-submenu",
+      "settings": {
+        "menu": "header-submenu"
+      }
+    },
+    "rich_text_hYwTma": {
+      "type": "rich-text",
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "title_format": "h1",
+        "title": "Veelgestelde vragen",
+        "paragraph": "",
+        "button_label": "",
+        "button_url": "",
+        "text_alignment": "left"
+      }
+    },
+    "custom_code_Ucy9Hg": {
+      "type": "custom-code",
+      "settings": {
+        "code": "<script defer src=\"https://help-center.gorgias.help/api/help-centers/loader.js?v=2\" data-gorgias-loader-help-center=\"\" data-gorgias-help-center-uid=\"vzfwjlme\"></script>"
+      }
+    },
+    "main": {
+      "type": "faq-section",
+      "blocks": {
+        "bcede36c-80fc-46d1-9617-9edf71e7ef72": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Algemene informatie",
+            "question": "Hoe kan ik contact opnemen met de klantenservice?",
+            "answer": "<p>Onze klantenservice is bereikbaar van 09.00 - 18.00 op maandag t/m donderdag en van 09.00 - 17.00 op vrijdag. We zijn telefonish bereikbaar op T.: +31(0)20 342 80 40 of je kunt mailen naar E.: info@blush-jewels.com. Je kunt ook ons contactformulier invullen op onze website.</p>"
+          }
+        },
+        "7f77dee1-67ff-46ba-821d-ae88b18200d9": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Algemene informatie",
+            "question": "Wat is de Blush-garantieperiode?",
+            "answer": "<p>Blush sieraden hebben een standaard garantieperiode van zes maanden. In het geval van een productiefout is de garantie vierentwintig maanden.</p>"
+          }
+        },
+        "8c2a28dd-f247-478c-b53c-90b7dc6c45e3": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Algemene informatie",
+            "question": "Wat is jullie privacybeleid?",
+            "answer": "<p>Klik <a href=\"/pages/privacy-en-cookieverklaring\" title=\"Privacy- en cookieverklaring Blush Jewels\">hier</a> om ons privacy beleid te zien.</p>"
+          }
+        },
+        "3d373c33-8f06-4e70-8cf5-f328d18ecc7c": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Account",
+            "question": "Ik ben mijn wachtwoord vergeten. Wat moet ik doen?",
+            "answer": "<p>Als je het wachtwoord van jouw account bent vergeten, kun je op de inlogpagina op onze website de optie \"Wachtwoord vergeten?\" klikken. je kunt dan jouw e-mailadres invoeren en dan ontvang je van ons een e-mail waarmee je het wachtwoord van jouw account opnieuw kunt instellen.</p>"
+          }
+        },
+        "07aaf48d-9d65-46fd-a7f8-9437db4c8d13": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Account",
+            "question": "Kan ik een bestelling plaatsen zonder mij te registreren?",
+            "answer": "<p>Ja, je kunt ook een bestelling plaatsen zonder een account aan te maken. Wij raden wel aan om gratis een account aan te maken tijdens jouw bestelling zodat je, via onze site jouw bestelling altijd in kan zien</p>"
+          }
+        },
+        "60e4c2fd-502c-43c6-a0e1-88f9447250a2": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Bestellen",
+            "question": "Wat zijn de verzendkosten?",
+            "answer": "<p>Jouw bestelling wordt gratis bezorgt in Nederland, België en Luxemburg. Buiten deze landen worden er bezorgkosten in rekening gebracht. Deze zijn afhankelijk van het bestemmingsland en worden automatisch aangepast in het afrekenproces.</p>"
+          }
+        },
+        "52e1548a-ed6a-4a36-9a59-96135317bcac": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Bestellen",
+            "question": "Waar kan ik een kortingscode invoeren?",
+            "answer": "<p>Als je een kortingscode of cadeaubon hebt, kun je deze invoeren in de kassamodule wanneer je jouw bestelling gaat plaatsen.</p>"
+          }
+        },
+        "bdab4bee-82be-479b-94c3-588de5055fb8": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Bestellen",
+            "question": "Kan ik ook online een giftcard/cadeaubon kopen?",
+            "answer": "<p>Helaas verkopen we op het moment nog geen cadeaubonnen online.</p>"
+          }
+        },
+        "c8a1f7c9-91fa-44af-a217-4260c7e257d8": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Bestellen",
+            "question": "Kan ik mijn verzendadres aanpassen?",
+            "answer": "<p>Als jouw bestelling eenmaal geplaatst is, is het helaas niet meer mogelijk om zelf het verzendadres aan te passen. In dit geval kun je contact opnemen met onze klantenservice. Als jouw bestelling nog niet is verzonden, kunnen we het verzendadres voor je aanpassen.</p>"
+          }
+        },
+        "181e81d1-a563-4928-9eb5-b71da317dc55": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Bestellen",
+            "question": "Kan ik Blush sieraden ook in een winkel kopen?",
+            "answer": "<p>Je kunt Blush sieraden ook in de winkel kopen bij een van onze dealers. Deze kun je vinden via de <a href=\"https://blush-jewels.com/a/store-locator\" title=\"dealer locator\">dealer locator</a> op onze website.</p>"
+          }
+        },
+        "be877d57-9c43-48d7-8596-6593f7990145": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Bestellen",
+            "question": "Hoe plaats ik een bestelling?",
+            "answer": "<p>We hebben geprobeerd de bestelprocedure zo gemakkelijk mogelijk te maken. Op de productpagina's kun je jouw product naar keuze toevoegen aan jouw winkelwagen. je krijgt de optie om te betalen of verder te winkelen. Als je gaat betalen vragen wij jouw gegevens voor verzending en de gewenste verzendwijze. Vervolgens heb je de keuze uit een aantal betaalmogelijkheden. Na ontvangst van de betaling wordt jouw bestelling in behandeling genomen en ontvangt je een bevestiging per e-mail.</p>"
+          }
+        },
+        "60871d06-bdf4-40f1-bb13-b07fcc8052ed": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Bestellen",
+            "question": "Het product waar ik interesse in heb is niet meer op voorraad, wordt dit aangevuld?",
+            "answer": "<p>Het kan voorkomen dat een product uitverkocht is op onze website, maar we doen ons best om alles zo snel mogelijk weer aan te vullen. Indien het product uitverkocht is, kun je jouw email adres op de product pagina achterlaten om een email notificatie te ontvangen op het moment dat het product weer op voorraad is.</p>"
+          }
+        },
+        "14785170-8504-4928-98c4-cea9c9ccc8e9": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Bestellen",
+            "question": "Kan ik een bestelling plaatsen onder mijn bedrijfsnaam of -nummer?",
+            "answer": "<p>Je kunt op onze site een bestelling laten bezorgen op een bedrijfsadres, hiervoor biedt ons kassa proces een mogelijkheid om de Bedrijfsnaam in te voeren. Helaas is het momenteel niet mogelijk om een BTW of KVK nummer in te voeren tijdens het plaatsen van een bestelling.</p>"
+          }
+        },
+        "fdfae47a-798b-49bd-bf7d-5ae219c451d6": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Bestellen",
+            "question": "Ik heb een bestelling geplaatst, maar geen bevestiging ontvangen. Wat moet ik doen?",
+            "answer": "<p>Als je geen bevestiging hebt ontvangen van jouw bestelling, adviseren wij je om contact op te nemen met onze klantenservice.</p>"
+          }
+        },
+        "7d47a8b0-0bbe-4f99-9065-279275148f3c": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Bestellen",
+            "question": "Kan ik een factuur ontvangen?",
+            "answer": "<p>Momenteel is het helaas niet mogelijk om een factuur te ontvangen bij de bestelling. Na het plaatsen van een bestelling op onze website, zal er wel een order bevestiging per mail verstuurd worden en bij de verzending zelf voegen wij een geprinte pakbon bij.</p>"
+          }
+        },
+        "c51d74a9-798b-468a-929f-bf3cd2226a62": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Bestellen",
+            "question": "Wat moet ik doen als er iets mis is met mijn bestelling?",
+            "answer": "<p>Als er iets mis is met jouw bestelling, adviseren wij je om contact op te nemen met onze klantenservice.</p>"
+          }
+        },
+        "1168e785-dd61-4a36-9b4c-6a1555e6abc2": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Betalen",
+            "question": "Zijn de prijzen inclusief invoerrechten?",
+            "answer": "<p>Nee, de prijzen op onze website zijn niet inclusief invoerrechten. Je betaalt alleen invoerrechten als je bestelt vanuit een land buiten de EU.</p>"
+          }
+        },
+        "c7b9b696-0dd3-4c7a-89b8-f4de474af1c2": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Betalen",
+            "question": "Zijn de prijzen inclusief btw?",
+            "answer": "<p>Ja, alle prijzen op onze website zijn inclusief BTW.</p>"
+          }
+        },
+        "f17d766b-0292-4898-99c4-eec2f48585c8": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Betalen",
+            "question": "Welke betaalmogelijkheden bieden jullie?",
+            "answer": "<p>Wij bieden de volgende betaalmogelijkheden op onze website: Amex, Mastercard, Visa, Apple Pay, Bancontact, iDeal, Klarna en Sofort Banking.</p>"
+          }
+        },
+        "a9e0c87c-7580-4b61-a7d5-3d4af871bf81": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Betalen",
+            "question": "Wat moet ik doen als er iets misgaat tijdens mijn betaling?",
+            "answer": "<p>In het geval dat er iets misgaat met jouw betaling, adviseren wij je om contact op te nemen met onze klantenservice. Wij zullen dit zo snel mogelijk voor je proberen op te lossen.</p>"
+          }
+        },
+        "af5b8f48-6b0c-423b-8d54-41b9ac9e0dbe": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Betalen",
+            "question": "Wat is een CVC/CVV/CID?",
+            "answer": "<p>CVC/CVV/CID is een verificatiemethode om online fraude te voorkomen. Het is een veiligheidscode die vereist dat de eigenaar fysiek over de betaalkaart beschikt zodat hij/zij de drie- of viercijferige code op de kaart zelf kan invoeren bij online transacties.</p>"
+          }
+        },
+        "8aff0307-fab9-4d64-b65e-75c61bbfe9c5": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Betalen",
+            "question": "Kan ik in mijn eigen valuta betalen?",
+            "answer": "<p>Helaas is het op dit moment nog niet mogelijk om in jouw eigen munteenheid te betalen. Alle prijzen op onze website zijn in EUR.</p>"
+          }
+        },
+        "4a509ca9-e61b-4ae4-994b-779bcf548630": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Betalen",
+            "question": "Hoe lang duurt de verwerking van de verschillende betaalmethodes?",
+            "answer": "<p>Betalingen die worden gedaan op onze website worden meteen verwerkt. Dit geldt voor alle betaalmogelijkheden behalve Klarna, omdat je dan hebt gekozen voor de optie om achteraf te betalen.</p>"
+          }
+        },
+        "03b6ebca-1cea-4275-af82-48bfae82f63f": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Nieuwsbrief",
+            "question": "Ik wil me graag aanmelden voor de nieuwsbrief van Blush-Jewels.",
+            "answer": "<p>Je kunt je op iedere willekeurige pagina onderaan op onze website aanmelden voor onze nieuwsbrief. Je hoeft alleen maar jouw e-mailadres op te geven en akkoord te gaan met onze Algemene Voorwaarden en Privacy Policy.</p>"
+          }
+        },
+        "684b7f3b-e266-4801-afd1-ed67006052ef": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Nieuwsbrief",
+            "question": "Hoe vaak zal ik de nieuwsbrief van Blush-Jewels ontvangen?",
+            "answer": "<p>Wij houden ook niet van spam, dus we zullen je alleen berichten als we iets belangrijks te melden hebben. Je zult ongeveer een of twee keer per maand van ons een nieuwsbrief ontvangen.</p>"
+          }
+        },
+        "c8c7373f-1293-43f0-8123-9769025d7659": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Nieuwsbrief",
+            "question": "Hoe kan ik me afmelden voor de nieuwsbrief?",
+            "answer": "<p>In elke nieuwsbrief vind je onderaan de optie om je af te melden van de nieuwsbrief. Je hoeft alleen maar op de link te klikken en je wordt automatisch afgemeld.</p>"
+          }
+        },
+        "d73e6da7-ec14-4bfd-9b30-86dfda78a53d": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Onderhoud",
+            "question": "Hoe kan ik mijn sieraden het beste opbergen?",
+            "answer": "<p>Om lang te kunnen genieten van jouw Blush sieraad, is het belangrijk zorgvuldig met jouw sieraad om te gaan. Indien je jouw sieraden niet draagt, is het het beste om deze goed op te bergen. Dit kan in het Blush doosje waarin jouw sieraad wordt geleverd.</p>"
+          }
+        },
+        "a7758f86-bc9e-43fd-a83b-db32f859d817": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Onderhoud",
+            "question": "Hoe kan ik mijn sieraad het beste onderhouden?",
+            "answer": "<p>Behoud de glans van Jouw Blush sieraad door het goud met een juwelen poetsdoek op te poetsen. Om de zirkonia te reinigen, plaats het sieraad in een afgesloten potje met pure alcohol (verkrijgbaar bij Jouw plaatselijke apotheek) voor 1 uur. Gebruik een kleine zachte borstel om de zirconia schoon te maken en droog met een zeemdoek. Spoel niet af met water, dit kan kalkaanslag achterlaten. Voorkom bij sieraden met parels direct contact met parfum, pure alcohol, schoonmaakmiddelen en andere cosmetische producten.</p><h1></h1>"
+          }
+        },
+        "3f94619b-8ba3-44cb-9f16-27d3662aa4af": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Kan ik ook gepersonaliseerde sieraden bij jullie bestellen?",
+            "answer": "<p>Het is mogelijk om een gepersonaliseerd sieraad via onze webshop te bestellen. Alle producten die gepersonaliseerd kunnen worden kun je op de <a href=\"https://blush-jewels.com/collections/gepersonaliseerde-sieraden\" title=\"Gepersonaliseerde sieraden\">gepersonaliseerde sieraden</a> pagina vinden.</p>"
+          }
+        },
+        "820b2a3b-9f2f-412f-9589-ccb5678aa7f2": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Kan ik een product op maat laten maken?",
+            "answer": "<p>Het is (eventueel) mogelijk om een sieraad op maat bij ons te bestellen, echter verwijzen wij je hier graag voor door naar een van onze dealers.</p>"
+          }
+        },
+        "47378059-dc24-4020-b3c5-2ddae77a690a": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Wat is een zirkonia?",
+            "answer": "<p>Een zirkonia is een kunstmatig geproduceerd kristal. Een zirkonia is van zeer hard materiaal en is goed bestand tegen krassen. Ook is met het blote oog is het verschil tussen een diamant en een zirkonia moeilijk te zien.</p>"
+          }
+        },
+        "742dafab-e0db-4481-b32b-f9865246ac04": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Wat houdt 14 karaat goud in?",
+            "answer": "<p>Karaat geeft aan hoeveel puur goud er in een sieraad verwerkt zit. Een sieraad van 14 karaat bestaat voor 58,5% uit goud. De rest is aangevuld met koper en/of zilver.</p>"
+          }
+        },
+        "55a4c876-aeb2-4fdd-a008-775eb85e85fd": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Kunnen de Blush sieraden gegraveerd worden?",
+            "answer": "<p>Verschillende sieraden on onze collectie kunnen gegraveerd worden, maar niet allemaal. Alle producten die gegraveerd kunnen worden kun je op de <a href=\"https://blush-jewels.com/collections/gepersonaliseerde-sieraden\" title=\"Gepersonaliseerde sieraden\">gepersonaliseerde sieraden</a> pagina vinden.</p>"
+          }
+        },
+        "e076ac99-772c-4156-a219-3fde420a4e36": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Waar kan ik meer productinformatie vinden?",
+            "answer": "<p>Als je meer informatie wilt over een specifiek product, dan kan je op de productpagina op onze website meer informatie vinden. Mocht je nog meer vragen hebben of informatie willen, dan kan je altijd contact opnemen met onze klantenservice.</p>"
+          }
+        },
+        "5bf876c6-c12d-4705-8fc3-d466748e2337": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Van welk materiaal zijn de sieraden van Blush gemaakt?",
+            "answer": "<p>Alle sieraden van Blush zijn gemaakt van 14 karaat goud. We hebben hierbij de keuze tussen geelgoud, rose goud, witgoud of een combinatie.</p>"
+          }
+        },
+        "1208fe7e-f62c-4161-88eb-2c0db1fecc69": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Kan ik nog artikelen uit een vorige seizoenscollectie bestellen?",
+            "answer": "<p>Alle producten die we beschikbaar hebben zijn te vinden op onze website. Indien je een product zoekt uit een eerdere collectie, kun je altijd contact opnemen met onze klantenservice.</p>"
+          }
+        },
+        "27134e92-01d5-4d26-aa9f-3b78b326763d": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Kan ik de maat van mijn sieraad aanpassen?",
+            "answer": "<p>Wij passen helaas geen maten aan van sieraden. Indien je een andere maat nodig hebt, adviseren wij je om een nieuwe bestelling te plaatsen. Houdt er rekening mee dat indien je zelf de maat hebt laten aanpassen bij een juwelier, de garantie van jouw Blush sieraad komt te vervallen. Indien je een product op maat wil laten maken, raden wij je aan om contact op te nemen met een van onze dealers.</p>"
+          }
+        },
+        "401ea3e0-440d-4a28-a0e0-6d51012c1abc": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Hoe weet ik wanneer een product weer terug op voorraad is?",
+            "answer": "<p>Wanneer een product uitverkocht is op onze website, heb je de mogelijkheid om jouw email adres achter te laten, om notificaties te ontvangen zodra het product terug op voorraad is.</p>"
+          }
+        },
+        "c82e26d6-0500-461b-af39-48815e75a2bb": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Hoe meet ik mijn ring maat op?",
+            "answer": "<p>Om je te helpen met het vinden van de juiste maat, hebben wij een pagina gemaakt die je uit kunt printen om onze ringmaten te vergelijken met de ringmaten die je nu al in huis hebt. Daarnaast biedt deze pagina een meetlint waarmee je de omvang van jouw vinger kunt opmeten en daarbij de juiste maat kunt vinden.</p>"
+          }
+        },
+        "13eb651a-0398-4d94-8817-a3828b645b04": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Hoe kan het dat sommige producten verschillen in kleur?",
+            "answer": "<p>Voor sommige producten werken we met natuurstenen. Iedere steen is in dit geval dus een uniek exemplaar en kan daardoor van elkaar verschillen in kleur.</p>"
+          }
+        },
+        "8108b0d3-9955-46ea-8bbf-430bca9c230e": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Producten",
+            "question": "Waarom zit er een stempel afdruk in mijn sieraad?",
+            "answer": "<p>In Nederland zijn wij als merk dat gouden sieraden verkoopt, verplicht om de waarborgwet te volgen. Deze wet zorgt ervoor dat alle edelmetalen voorwerpen eerst gekeurd moeten worden door een instantie die kan keuren of het sieraad daadwerkelijk van edelmetaal is en of het gehalte daarvan hoog genoeg is om te voldoen aan de Nederlandse standaarden. Als de sieraden goedgekeurd zijn,  stempelt of lasert de instantie die het keurt, hier een keurmerk in.</p><h1></h1>"
+          }
+        },
+        "79d9086a-1ffc-4f0a-bbff-8215cfd8c563": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Reparaties/Onderdelen",
+            "question": "Is het mogelijk losse onderdelen te bestellen?",
+            "answer": "<p>Praktische onderdelen, zoals pousettes en sluitingen kunnen eventueel besteld worden, maar niet via onze website. Hiervoor kunt je terecht bij de dichtstbijzijnde Blush dealer. Deze kun je vinden bij onze dealer locator op de website.</p>"
+          }
+        },
+        "c201a001-316b-48d3-b036-289c64c3204f": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Reparaties/Onderdelen",
+            "question": "Ik ben mijn pousettes kwijtgeraakt, wat moet ik nu doen?",
+            "answer": "<p>Mocht je jouw pousettes zijn kwijtgeraakt binnen de garantieperiode, dan adviseren wij je om contact op te nemen met onze klantenservice of om langs te gaan bij een van onze dealers. Deze dealers kunt je vinden op onze dealer locator op de site.</p>"
+          }
+        },
+        "3152afa6-8493-4ff0-92a3-1ec1271d9a7b": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Reparaties/Onderdelen",
+            "question": "Bieden jullie ook reparatieservice aan?",
+            "answer": "<p>Blush sieraden hebben een garantieperiode van zes maanden. Mocht er iets mis zijn, dan zullen wij dit zo snel mogelijk voor je proberen op te lossen. Mocht er een defect zijn, na verloop van de garantie periode, dan kun je jouw sieraad bij een officiële Blush dealer laten repareren.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "bcede36c-80fc-46d1-9617-9edf71e7ef72",
+        "7f77dee1-67ff-46ba-821d-ae88b18200d9",
+        "8c2a28dd-f247-478c-b53c-90b7dc6c45e3",
+        "3d373c33-8f06-4e70-8cf5-f328d18ecc7c",
+        "07aaf48d-9d65-46fd-a7f8-9437db4c8d13",
+        "60e4c2fd-502c-43c6-a0e1-88f9447250a2",
+        "52e1548a-ed6a-4a36-9a59-96135317bcac",
+        "bdab4bee-82be-479b-94c3-588de5055fb8",
+        "c8a1f7c9-91fa-44af-a217-4260c7e257d8",
+        "181e81d1-a563-4928-9eb5-b71da317dc55",
+        "be877d57-9c43-48d7-8596-6593f7990145",
+        "60871d06-bdf4-40f1-bb13-b07fcc8052ed",
+        "14785170-8504-4928-98c4-cea9c9ccc8e9",
+        "fdfae47a-798b-49bd-bf7d-5ae219c451d6",
+        "7d47a8b0-0bbe-4f99-9065-279275148f3c",
+        "c51d74a9-798b-468a-929f-bf3cd2226a62",
+        "1168e785-dd61-4a36-9b4c-6a1555e6abc2",
+        "c7b9b696-0dd3-4c7a-89b8-f4de474af1c2",
+        "f17d766b-0292-4898-99c4-eec2f48585c8",
+        "a9e0c87c-7580-4b61-a7d5-3d4af871bf81",
+        "af5b8f48-6b0c-423b-8d54-41b9ac9e0dbe",
+        "8aff0307-fab9-4d64-b65e-75c61bbfe9c5",
+        "4a509ca9-e61b-4ae4-994b-779bcf548630",
+        "03b6ebca-1cea-4275-af82-48bfae82f63f",
+        "684b7f3b-e266-4801-afd1-ed67006052ef",
+        "c8c7373f-1293-43f0-8123-9769025d7659",
+        "d73e6da7-ec14-4bfd-9b30-86dfda78a53d",
+        "a7758f86-bc9e-43fd-a83b-db32f859d817",
+        "3f94619b-8ba3-44cb-9f16-27d3662aa4af",
+        "820b2a3b-9f2f-412f-9589-ccb5678aa7f2",
+        "47378059-dc24-4020-b3c5-2ddae77a690a",
+        "742dafab-e0db-4481-b32b-f9865246ac04",
+        "55a4c876-aeb2-4fdd-a008-775eb85e85fd",
+        "e076ac99-772c-4156-a219-3fde420a4e36",
+        "5bf876c6-c12d-4705-8fc3-d466748e2337",
+        "1208fe7e-f62c-4161-88eb-2c0db1fecc69",
+        "27134e92-01d5-4d26-aa9f-3b78b326763d",
+        "401ea3e0-440d-4a28-a0e0-6d51012c1abc",
+        "c82e26d6-0500-461b-af39-48815e75a2bb",
+        "13eb651a-0398-4d94-8817-a3828b645b04",
+        "8108b0d3-9955-46ea-8bbf-430bca9c230e",
+        "79d9086a-1ffc-4f0a-bbff-8215cfd8c563",
+        "c201a001-316b-48d3-b036-289c64c3204f",
+        "3152afa6-8493-4ff0-92a3-1ec1271d9a7b"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_title": true,
+        "title": "Veelgestelde vragen",
+        "title_alignment": "left",
+        "enable_page_content": false,
+        "category_title_select": "h6",
+        "question_title_select": "h6"
+      }
+    },
+    "a4686dfd-47cf-4503-9291-4268d8fb381b": {
+      "type": "faq-section",
+      "blocks": {
+        "304506ff-f044-4ee2-9615-6e7d59825384": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Retourneren",
+            "question": "Wanneer ontvang ik mijn geld terug?",
+            "answer": "<p>Wij betalen het gehele aankoopbedrag (inclusief eventuele verzend- en betaalkosten) zo snel mogelijk, maar uiterlijk binnen 14 dagen terug na ontvangst van de herroepingsmededeling. Wij mogen echter wel wachten met terugbetaling totdat we de producten hebben ontvangen, of tot het moment dat je aangetoond hebt deze te hebben opgestuurd. Het aankoopbedrag wordt terugbetaald met hetzelfde betaalmiddel als waarmee je de aankoop hebt gedaan (voor zover technisch mogelijk).</p>"
+          }
+        },
+        "f1f7f37a-b3c2-4253-b30f-30313976c62a": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Retourneren",
+            "question": "Mijn terugbetaling klopt niet, wat moet ik nu doen?",
+            "answer": "<p>Als jouw terugbetaling niet klopt, adviseren wij je om contact op te nemen met onze klantenservice.</p>"
+          }
+        },
+        "484b2da4-8f95-49db-b44a-40f60a58ef63": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Retourneren",
+            "question": "Ik heb mijn product geretourneerd en betaald met Klarna, wanneer word ik terugbetaald?",
+            "answer": "<p>Zodra wij jouw goederen in goede orde retour hebben ontvangen, sturen wij een notificatie hierover naar Klarna die dit weer in orde maken met jouw openstaande factuur. Houdt er wel rekening mee dat je de goederen retourneert binnen de betalingstermijn die wordt geboden door Klarna. Klarna biedt een extra optie om de betaling nog iets langer uit te stellen mocht dit nodig zijn.</p>"
+          }
+        },
+        "ad261b65-b030-4b6f-86ef-bb04575ded16": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Retourneren",
+            "question": "Krijg ik een bevestiging als mijn teruggestuurde artikelen zijn ontvangen?",
+            "answer": "<p>Zodra wij jouw retourzending hebben ontvangen, krijg je van ons een ontvangstbevestiging. Wij betalen het gehele aankoopbedrag (inclusief eventuele verzend- en betaalkosten) zo snel mogelijk, maar uiterlijk binnen 14 dagen terug na ontvangst van de herroepingsmededeling. Wij mogen echter wel wachten met terugbetaling totdat we de producten hebben ontvangen, of tot het moment dat je aangetoond hebt deze te hebben opgestuurd.</p>"
+          }
+        },
+        "f32f9b0d-e788-4747-8aaf-637531c4b241": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Retourneren",
+            "question": "Kan ik meerdere bestellingen in een keer tegelijk retourneren?",
+            "answer": "<p>Iedere bestelling moet apart aangemeld worden op onze website voor retournering. Je ontvangt voor iedere aangemelde retournering een apart retourlabel. Het is dus helaas niet mogelijk om meerdere bestelling tegelijk in één pakket terug te sturen.</p>"
+          }
+        },
+        "44976df0-2672-4fc8-8e04-d8770effdc36": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Retourneren",
+            "question": "Hoe retourneer ik mijn bestelling?",
+            "answer": "<p>Als je jouw bestelling of een gedeelte hiervan wilt retourneren, kun je op onze retourpagina <a href=\"https://blush-jewels.returnista.com/\">hier jouw retour aanmelden</a>. Je kunt op deze pagina jouw retournering registreren door middel van jouw bestelnummer en jouw email adres. Als je alle stappen hebt doorlopen ontvang je van ons een retourlabel, waarna je jouw retour kunt afgeven bij het door je lokale service punt. Bewaar het verzendbewijs goed tot jouw terugbetaling is uitgevoerd. Deze retourservice is gratis voor alle bestellingen in Nederland & Belgie, mits deze retour binnen 30 dagen na aankoop aangemeld wordt.</p>"
+          }
+        },
+        "71bfcb70-1996-4f08-bc28-5f3182c534ce": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Retourneren",
+            "question": "Kunnen oorbellen geretourneerd worden?",
+            "answer": "<p>Alle producten die beschikbaar zijn op onze website kunnen geretourneerd worden, waaronder ook de oorbellen. Retouren kunnen aangemeld worden tot 30 dagen na aankoop.</p>"
+          }
+        },
+        "6eccffe8-3d24-483f-84ee-8034e4a65233": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Retourneren",
+            "question": "Wat is jullie retouradres?",
+            "answer": "<p>Ons retouradres is: Elements Logistics BV. Lemelerbergweg 42, 1101AM Amsterdam. Houdt er rekening mee dat in het geval je een product wilt retourneren je deze binnen 30 dagen na ontvangst kunt aanmelden op onze website via ons <a href=\"https://blush-jewels.returnista.com/\">retouren portaal</a>, waarna je van ons een retourlabel krijgt om jouw product kosteloos aan ons te retourneren.</p>"
+          }
+        },
+        "1630e02f-cfe8-47db-9b3b-cba017450078": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Retourneren",
+            "question": "Hoe lang loopt de garantie periode?",
+            "answer": "<p>Blush sieraden hebben een garantieperiode van zes maanden. In het geval van een productiefout bieden wij 24 maanden garantie.</p>"
+          }
+        },
+        "88fdf6d6-bf30-48b5-8d4e-599f3c01c85c": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Retourneren",
+            "question": "Wat is een productiefout?",
+            "answer": "<p>Een productiefout kan helaas voorkomen en deze fouten kunnen wij opmerken als er vaak hetzelfde probleem ontstaat met een product. Mocht je een probleem hebben met een van onze sieraden, en vermoed je dat dit een productiefout betreft, neem dan contact op met onze <a href=\"https://blush-jewels.com/pages/contactus\" title=\"Neem contact met ons op\">klantenservice</a>.</p>"
+          }
+        },
+        "79b2bfc4-386d-484a-9d71-97615a79eabc": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Ruilen/annuleren",
+            "question": "Kan ik mijn bestelling ruilen voor een andere maat?",
+            "answer": "<p>Als je een ring hebt besteld en deze niet de juiste maat is, kan je online een andere maat aanvragen. Om dit aan te vragen, ga naar ons <a href=\"https://blush-jewels.returnista.com/\" target=\"_blank\" title=\"https://blush-jewels.returnista.com/\">retouren portaal</a>, selecteer de nieuwe maat die je wilt ontvangen, en gebruik het retour label om de verkeerde maat naar ons terug te sturen.  Zodra we de retour hebben ontvangen en hebben verwerkt, zullen we de nieuwe maat meteen naar je opsturen.</p>"
+          }
+        },
+        "9649248d-a040-404c-a36c-960f8bf31bd7": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Ruilen/annuleren",
+            "question": "Kan ik mijn bestelling annuleren?",
+            "answer": "<p>Het is mogelijk om een reeds gedane bestelling te annuleren zolang deze nog niet is verzonden. Neem hiervoor alstublieft contact op met onze klantenservice. Nadat je een e-mail hebt ontvangen met een verzendbevestiging is het niet meer mogelijk de bestelling te annuleren. Je kunt dan, na ontvangst, het pakket retour sturen volgens de reguliere retour procedure. Dit wordt momenteel gratis aangeboden voor bestellingen in Nederland en Belgie.</p>"
+          }
+        },
+        "d561fedf-f821-4b2f-b0dc-c10209d7b973": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Ruilen/annuleren",
+            "question": "Kan ik mijn bestelling wijzigen?",
+            "answer": "<p>Als jouw bestelling eenmaal geplaatst is, is het helaas nog niet mogelijk deze zelf te wijzigen. In dit geval kunt je contact opnemen met onze klantenservice die jouw bestelling kan wijzigen of annuleren mits deze nog niet is verzonden.</p>"
+          }
+        },
+        "0d8721e1-72ec-4bc9-aa7f-a5de3215f20f": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Verzending",
+            "question": "Ik heb het verkeerde of een beschadigd artikel ontvangen, wat moet ik doen?",
+            "answer": "<p>Als je het verkeerde artikel hebt ontvangen, adviseren wij je om contact op te nemen met onze klantenservice.</p>"
+          }
+        },
+        "6856a795-4b8d-413f-936e-a2b5755c8bec": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Verzending",
+            "question": "Er mist een artikel bij mijn bestelling, wat moet ik doen?",
+            "answer": "<p>Als er een artikel mist bij jouw bestelling, adviseren wij je om direct contact op te nemen met onze klantenservice.</p>"
+          }
+        },
+        "7396e0db-428d-49f6-b882-69941ad65005": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Verzending",
+            "question": "Hoe wordt mijn bestelling verzonden?",
+            "answer": "<p>Jouw bestelling wordt zorgvuldig verpakt. Blush sieraden worden in een blush cadeauverpakking ingepakt zodat je het sieraad op een gepaste wijze cadeau kunt geven of bewaren.</p>"
+          }
+        },
+        "5e390739-7dd1-410c-8bef-3fc25dc1f659": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Verzending",
+            "question": "Kan ik mijn aankoop bij jullie ophalen?",
+            "answer": "<p>Nee, dit kan helaas niet. Vanuit onze webwinkel hebben wij geen fysieke locatie waar je bestellingen op kunt halen. Indien je voor aankoop de producten zou willen zien en/of passen, verwijzen we je graag door naar een van onze dealers. Jouw dichtstbijzijnde dealer kunt je vinden via de dealer locator op onze site.</p>"
+          }
+        },
+        "df99ab62-2dea-405a-856e-1d8e4875f686": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Verzending",
+            "question": "Mijn pakket is volgens de T&T geleverd, maar ik heb niks ontvangen. Wat moet ik doen?",
+            "answer": "<p>In het geval dat je niks hebt ontvangen als dit wel zou moeten, adviseren wij je om contact op te nemen met onze klantenservice. Wij zullen dit zo snel mogelijk voor je proberen op te lossen.</p>"
+          }
+        },
+        "fff14e8d-769b-4c8a-9217-018a720ee3ad": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Verzending",
+            "question": "Mijn pakket is beschadigd, wat moet ik nu doen?",
+            "answer": "<p>In het geval je jouw pakket beschadigd hebt ontvangen, kan je het beste direct contact opnemen met onze klantenservice. Zij zullen dit zo snel mogelijk voor je proberen op te lossen.</p>"
+          }
+        },
+        "2cb9edb8-9172-4a58-85db-b56e5d1f4c33": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Verzending",
+            "question": "Kan mijn bestelling ook op een postbus afgeleverd worden?",
+            "answer": "<p>Het is helaas niet mogelijk om uw bestelling te laten bezorgen op een postbus.</p>"
+          }
+        },
+        "5f844332-7190-48e1-889c-868e7eaf3946": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Verzending",
+            "question": "Kan ik mijn bestelling volgen?",
+            "answer": "<p>Zodra jouw bestelling ingepakt is en klaar is voor verzending, ontvangt je een e-mail met daarin een link waarmee je jouw bestelling kunt volgen.</p>"
+          }
+        },
+        "4ff213dd-073d-4742-8a0e-d21769ba27fe": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Verzending",
+            "question": "Kan ik de bezorgtijd wijzigen?",
+            "answer": "<p>Zodra jouw pakket verzonden is, kunnen wij helaas geen wijzigingen meer doorvoeren. Verschillende vervoerders zullen de mogelijkheid bieden om het bezorgmoment aan te passen. Hiervoor raden wij je aan om jouw verzending op te zoeken op de site van de vervoerder waarmee jouw pakket bezorgt zal worden.</p>"
+          }
+        },
+        "20fd2f8c-b9b0-471d-8803-3eecd55784d2": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Verzending",
+            "question": "Wanneer wordt mijn bestelling verstuurd?",
+            "answer": "<p>We doen er alles aan om jouw bestelling zo snel mogelijk te versturen. Voor Nederland geldt, bestellingen geplaatst op werkdagen voor 15.00 uur, worden de volgende werkdag geleverd met PostNL. Verzending naar België neemt ongeveer twee werkdagen in beslag.</p>"
+          }
+        },
+        "05dbff98-5b67-4d65-a04b-2ab53dbac8e1": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Overige vragen",
+            "question": "Ik heb een klacht over een product dat ik in de webwinkel gekocht heb.",
+            "answer": "<p>Wij willen continue onze service verbeteren en nemen klachten serieus. Je kunt hiervoor contact opnemen met onze klantenservice.</p><h1></h1>"
+          }
+        },
+        "4e6b54f3-8e66-4ad8-9ca3-1783987f8eec": {
+          "type": "faq_block",
+          "settings": {
+            "title": "Overige vragen",
+            "question": "Ik ben een fout tegengekomen op de website. Kan ik dit melden?",
+            "answer": "<p>Klopt er iets niet op onze site, horen wij graag van je! Je kunt contact opnemen met onze klantenservice om dit direct aan ons te melden.</p><h1></h1>"
+          }
+        }
+      },
+      "block_order": [
+        "304506ff-f044-4ee2-9615-6e7d59825384",
+        "f1f7f37a-b3c2-4253-b30f-30313976c62a",
+        "484b2da4-8f95-49db-b44a-40f60a58ef63",
+        "ad261b65-b030-4b6f-86ef-bb04575ded16",
+        "f32f9b0d-e788-4747-8aaf-637531c4b241",
+        "44976df0-2672-4fc8-8e04-d8770effdc36",
+        "71bfcb70-1996-4f08-bc28-5f3182c534ce",
+        "6eccffe8-3d24-483f-84ee-8034e4a65233",
+        "1630e02f-cfe8-47db-9b3b-cba017450078",
+        "88fdf6d6-bf30-48b5-8d4e-599f3c01c85c",
+        "79b2bfc4-386d-484a-9d71-97615a79eabc",
+        "9649248d-a040-404c-a36c-960f8bf31bd7",
+        "d561fedf-f821-4b2f-b0dc-c10209d7b973",
+        "0d8721e1-72ec-4bc9-aa7f-a5de3215f20f",
+        "6856a795-4b8d-413f-936e-a2b5755c8bec",
+        "7396e0db-428d-49f6-b882-69941ad65005",
+        "5e390739-7dd1-410c-8bef-3fc25dc1f659",
+        "df99ab62-2dea-405a-856e-1d8e4875f686",
+        "fff14e8d-769b-4c8a-9217-018a720ee3ad",
+        "2cb9edb8-9172-4a58-85db-b56e5d1f4c33",
+        "5f844332-7190-48e1-889c-868e7eaf3946",
+        "4ff213dd-073d-4742-8a0e-d21769ba27fe",
+        "20fd2f8c-b9b0-471d-8803-3eecd55784d2",
+        "05dbff98-5b67-4d65-a04b-2ab53dbac8e1",
+        "4e6b54f3-8e66-4ad8-9ca3-1783987f8eec"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable_title": true,
+        "title": "",
+        "title_alignment": "left",
+        "enable_page_content": false,
+        "category_title_select": "h4",
+        "question_title_select": "h5"
+      }
+    }
+  },
+  "order": [
+    "cda2cffa-242b-4162-88e1-b0d75a973db6",
+    "rich_text_hYwTma",
+    "custom_code_Ucy9Hg",
+    "main",
+    "a4686dfd-47cf-4503-9291-4268d8fb381b"
+  ]
+}

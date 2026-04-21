@@ -1,0 +1,66 @@
+<div class="product-carousel swiper">
+  <div class="swiper-wrapper recently-viewed-grid">
+    <!-- Recently viewed products will appear here -->
+  </div>
+  <div class="swiper-scrollbar block_767"></div>
+</div>
+
+<script>
+  
+function getRecentlyViewedProducts() {
+  const productData = JSON.parse(localStorage.getItem("RecentlyViewedProduct"));
+  const recentlyViewedHtml = [];
+  if(productData){
+    productData.map(item => {
+    recentlyViewedHtml.unshift(`
+	<div class="swiper-slide col col-md-3 col-6">
+ 
+      <div class="snippet-product-grid">
+        <div class="grid-imagebox">
+          <a href="${item.productUrl}" class="product-link"><div class="product-images">
+            <img src="${item.productImg}"
+            width="${item.productWidth}"
+            height="${item.productHeight}"
+                   alt="${item.productImageAltText}"
+                   loading="lazy">
+                   <img src="${item.productHoverImg}"
+            width="${item.productHoverWidth}"
+            height="${item.productHoverHeight}"
+                   alt="${item.productHoverImageAltText}"
+                   loading="lazy" class="second-image">
+          </div></a>
+          ${item.productVariant}
+        </div>
+        <div class="grid-meta product_description row space_between">
+            <div class="desc_left">
+              <p class="pro_title first"><a href="${item.productUrl}">${item.productTitlefirst}</a></p>
+              <p class="pro_title last">${item.productTitlelast}</p>
+          </div>
+          <div class="desc_right">
+            <p class="pro_price">
+                {%- if product.compare_at_price > product.price -%}
+                  <span class="compare-price">${item.productComparePrice}</span>
+                {% endif %}
+                ${item.productPrice}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+   `);
+  });
+  }  
+  const newProductData = `${recentlyViewedHtml.join("")}`;
+  const fullContent = document.getElementsByClassName("recently-viewed-grid");
+  fullContent[0].innerHTML = newProductData;
+
+}
+
+document.addEventListener("DOMContentLoaded", function (event) {
+  getRecentlyViewedProducts();
+  if(typeof quickAddButton == 'function'){
+    quickAddButton();
+  }
+  productcarousel();
+});
+</script>

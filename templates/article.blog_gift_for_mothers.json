@@ -1,0 +1,90 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_teaxND": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/Blush_blog_baargoud_2_480x480_2de73376-8e9c-4307-8ee6-49b40d93c3ff.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p><em>Baargoud</em>, het </p><p>mooiste cadeau </p><p>voor moeders</p>",
+        "text": "<p>Een<em> bijzonder moment</em> vraagt om een blijvend aandenken. Steeds meer vrouwen ontvangen na de <em>geboorte van hun kind</em> een symbolisch sieraad: <em>baargoud.</em></p>"
+      }
+    },
+    "text_block_bRXfDE": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Het is een<em> mooie traditie </em>om een vrouw die net moeder is geworden zogenaamd <em>baargoud te schenken. </em>Een gouden sieraad als dank of bewondering voor het feit dat ze haar baby zo veel maanden bij zich heeft gedragen en het op de wereld heeft gezet. <em>Baargoud</em> wordt vaak gegeven door de vader, maar soms kiest de moeder ook zelf een sieraad. Bijvoorbeeld een medaillon waarin <em>de naam en geboortedatum</em> van de baby staat gegraveerd en waarin plaats is voor een <em>foto</em> of <em>haarlokje.</em></p><p><br/></p><p>Een van onze collega’s bij Blush hielp bij het bedenken en ontwikkelen van <em>zo’n medaillon </em>en zorgde voor de prachtige fotografie ervan. Nadat ze <em>zelf moeder</em> was geworden van een dochtertje liet ze het <em>unieke baargoud sieraad graveren </em>met de naam en geboortedatum. Zo voelt ze haar kindje altijd <em>dichtbi</em>j zich. </p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_with_text_block_AxkCG8": {
+      "type": "image-with-text-block",
+      "name": "Image with text block",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 54,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/8ab2dc5e-dca6-48c5-93f0-d7b84cfbeb33.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p>‘Zij heeft van mij een<em> moeder</em> gemaakt. Door haar heb ik een geluk, een kwetsbaarheid en gevoeligheid ontdekt die ik nooit voor mogelijk had gehouden. Het medaillon is daarvan een schitterende en<em> zeer</em> <em>waardevolle expressie</em>. Als mijn dochter later volwassen is, zal ik het medaillon op een dag <em>met liefde</em> aan haar doorgeven’.</p><p><br/></p><p>Een<em> liefdevoller geschenk</em> dan een gegraveerd medaillon is bijna niet denkbaar. Geweldig om<em> cadeau </em>te doen aan elke moeder die haar kind niet alleen in haar hart maar ook<em> bij haar hart</em> wil dragen.</p>",
+        "text_position": "center"
+      }
+    },
+    "text_block_k94wmG": {
+      "type": "text-block",
+      "disabled": true,
+      "name": "Text block",
+      "settings": {
+        "content": "<p>Een liefdevoller geschenk dan een gegraveerd medaillon is bijna niet denkbaar. Geweldig om cadeau te doen aan elke moeder die haar kind niet alleen in haar hart maar ook bij haar hart wil dragen.</p>",
+        "padding_top": 20,
+        "padding_bottom": 60
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_teaxND",
+    "text_block_bRXfDE",
+    "image_with_text_block_AxkCG8",
+    "text_block_k94wmG",
+    "featured_blog_neX9NU"
+  ]
+}

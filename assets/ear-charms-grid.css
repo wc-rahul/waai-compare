@@ -1,0 +1,22 @@
+.ear-charms-grid-inr:not(:last-child){border:1px solid var(--color-creme);}
+.ear-charms-grid-coll{display:grid;}
+.ear-charms-grid-head{text-align:center;}
+.ear-charms-grid-head span{font-style:italic;font-weight:350;display:block;margin-bottom:10px;}
+.ear-charms-grid-text{font-weight:350;line-height:150%;margin-top:20px;}
+@media(min-width:992px){
+  .ear-charms-grid-inr{padding:80px 40px;}
+  .ear-charms-grid-inr:last-child{padding:80px 40px 60px 40px;}
+  .ear-charms-grid-head{margin:0 20px 80px;}
+  .ear-charms-grid-coll{grid-template-columns:repeat(4, minmax(0, 1fr));gap:80px 20px;}
+}
+@media(max-width:991px){
+  .ear-charms-grid-inr{padding:50px 0;}
+  .ear-charms-grid-inr:last-child{padding:50px 0 0;}
+  .ear-charms-grid-head{margin:0 15px 50px;}
+  .ear-charms-grid-coll{grid-template-columns:repeat(2, minmax(0, 1fr));gap:40px 5px;}
+  .ear-charms-grid .grid-meta.product_description{padding:10px;}
+}
+@media(max-width:575px){
+  .product_description .desc_left{width:100%}
+  .product_description .desc_right{width:100%;text-align:left;}
+}

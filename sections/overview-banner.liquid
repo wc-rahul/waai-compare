@@ -1,0 +1,118 @@
+{{ 'overview-banner.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  if section.settings.desktop_fix_height
+    assign banner_desktop = section.settings.desktop_height | append: 'px'
+    assign banner_class = 'banner-height'
+  else
+    assign banner_desktop = 'auto'
+  endif
+  if section.settings.mobile_fix_height
+    assign banner_mobile = section.settings.mobile_height | append: 'px'
+    assign banner_class = 'banner-height'
+  else
+    assign banner_mobile = 'auto'
+  endif
+-%}
+
+
+<style>
+  @media(min-width:992px){.banner-height{height:{{banner_desktop}};}}
+  @media(max-width:991px){.banner-height{height:{{banner_mobile}};}}
+</style>
+<div class="ovr_banner">
+  <div class="{{banner_class}} ovr_image">
+      {% if section.settings.img != blank %}
+        <img class="none_767" src="{{ section.settings.img | img_url:'master' }}" alt="{{ section.settings.img.alt | escape }}">
+      {% endif %}
+      {% if section.settings.mob_img != blank %}
+        <img class="block_767" src="{{ section.settings.mob_img | img_url:'master' }}" alt="{{ section.settings.mob_img.alt | escape }}">
+      {% else %}
+        <img class="block_767" src="{{ section.settings.img | img_url:'master' }}" alt="{{ section.settings.img.alt | escape }}">
+      {% endif %}
+      
+    {% if section.settings.title != blank or section.settings.cnt != blank %}
+    <div class="ovr_content desktop">
+      <div class="ovr_cls">
+        {% if section.settings.title != blank %}
+          <h1 class="ovr_title">{{ section.settings.title }}</h1>
+        {% endif %}
+        {% if section.settings.cnt != blank %}
+          <div class="ovr_cnt">{{ section.settings.cnt }}</div>
+        {% endif %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+  {% if section.settings.title != blank or section.settings.cnt != blank %}
+    <div class="ovr_content mobile">
+      <div class="ovr_cls">
+        {% if section.settings.title != blank %}
+          <p class="ovr_title h1">{{ section.settings.title }}</p>
+        {% endif %}
+        {% if section.settings.cnt != blank %}
+          <div class="ovr_cnt">{{ section.settings.cnt }}</div>
+        {% endif %}
+      </div>
+    </div>
+    {% endif %}
+</div>
+{% schema %}
+{
+  "name": "Overview banner",
+  "settings": [
+    {
+      "type":"image_picker",
+      "id":"img",
+      "label":"Banner image"
+    },
+    {
+      "type":"image_picker",
+      "id":"mob_img",
+      "label":"mobile Banner image"
+    },
+    {
+        "type":"checkbox",
+        "id":"desktop_fix_height",
+        "label":"t:sections.collection-banner.settings.desktop_height.label"
+    },
+    {
+        "type":"range",
+        "id":"desktop_height",
+        "label":"t:sections.collection-banner.settings.desktop_height.label",
+        "min":40,
+        "max":600,
+        "step":20,
+        "default":200
+    },
+    {
+        "type":"checkbox",
+        "id":"mobile_fix_height",
+        "label":"t:sections.collection-banner.settings.mobile_height.label"
+    },
+    {
+        "type":"range",
+        "id":"mobile_height",
+        "label":"t:sections.collection-banner.settings.mobile_height.label",
+        "min":40,
+        "max":600,
+        "step":20,
+        "default":200
+    },
+    {
+        "type":"text",
+        "id":"title",
+        "label":"Title"
+    },
+    {
+        "type":"richtext",
+        "id":"cnt",
+        "label":"Content"
+    }
+  ],
+  "presets": [
+    {
+      "name":"Overview banner"
+    }
+  ]
+}
+{% endschema %}

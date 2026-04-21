@@ -1,0 +1,89 @@
+.cart-sidebar{position:fixed;right:0;top:0;height:100%;overflow:auto;background:var(--color-bgwhite);z-index:99;width:375px;border-left:1px solid #efefef;transform: translateX(100%);transition: 0.4s;}
+.cart-sidebar::-webkit-scrollbar-track{background-color: #F5F5F5;}
+.cart-sidebar::-webkit-scrollbar{width: 3px;background-color: #efefef;}
+.cart-sidebar::-webkit-scrollbar-thumb{background-color: #999;}
+/* .item-remove{background: #cccccc;width: 22px;height: 22px;display: inline-block;text-align: center;line-height: 22px;} */
+/* .cart-drawer-close{position:absolute;right:0;top:0;border:0;} */
+.cart-drawer-close svg{width:11px;height:11px;vertical-align:middle;}
+.item-row{display:flex;column-gap:22px}
+.item-left{width:95px;flex:0 0 auto;}
+.item-right{width:calc(100% - 117px);flex:0 0 auto;}
+.item-left img,.item-left svg{vertical-align:middle;}
+/* .item-image{aspect-ratio: 1/1;display:block;} */
+.item-image{aspect-ratio: unset;display:block;}
+.item-image img{width:100%;height:100%;object-fit:cover;object-position:center;}
+.open-drawer .cart-sidebar{transform: translateX(0%);}
+.overlay-box{position:fixed;top: 0;right: 0;left: 0;background:var(--cart-overlay);display: block;bottom: 0;cursor: pointer;opacity:0;visibility:hidden;z-index:-1;pointer-events:none;}
+.open-drawer .overlay-box{z-index:99;visibility:visible;pointer-events:auto;cursor:pointer;opacity:1;}
+
+/* changes */
+.drawer-header {position: sticky;top: 0;background: white;z-index: 1;}
+.drawer-header .header-top{padding:19px 10px 19px 15px}
+.cart-drawer-close{line-height:0;padding:5px;cursor:pointer}
+.drawer-header .cart-title{line-height:180%}
+.drawer-header .header-bottom{padding:8px 15px;text-align:center;background:var(--color-creme)}
+.drawer-header .header-bottom p{font-family:var(--font-tertiary);font-size:9px;line-height:150%}
+.drawer-middle{padding:30px 15px;display: flex;flex-direction: column;row-gap: 30px;}
+.item-right p.title-first{line-height:180%}
+.item-right p.title-last,.drawer-var{font-size:10px;line-height:150%;color:var(--color-sgrey);margin-top:5px}
+.item-right p.price{line-height:130%}
+.main-item-remove{line-height:0}
+.main_qty{display:flex;max-width: 95px;width: 100%;border:1px solid var(--color-creme)}
+.main_qty .item_minus,.main_qty .center_qty,.main_qty .item_plus{max-width:33.33%;width:100%;display:flex;justify-content:center;align-items:center;padding:4px}
+/* .main_qty .item_minus{color:var(--color-cgrey)} */
+.main_qty .center_qty input{padding:0;border:none;text-align:center}
+.item_qty{display:flex;column-gap:10px;margin-top:10px}
+.drawer-footer{padding:15px 15px 10px}
+.drawer-footer .cart-checkout-button{display:flex;justify-content:center;align-items:center;margin-top:15px}
+.drawer-footer .cart-checkout-button svg{margin-left:15px}
+.cart_payment{margin-top:17px}
+/* .cart-payment{display:flex;flex-wrap:wrap;justify-content:center;column-gap:10px;filter: grayscale(1);} */
+.cart-payment{display:flex;flex-wrap:wrap;justify-content:center;column-gap:10px;}
+.cart-payment li{line-height:0}
+.cart-payment li svg {width: 26px;height:18px;}
+.drawer-total .total{line-height:18px}
+.drawer-total .price{line-height:22px}
+
+.drawer-footer{position: fixed;bottom: 0;left: 0;width: 100%;background:var(--color-bgwhite);box-shadow: 20px 20px 20px 20px rgba(0, 0, 0, 0.05);}
+.drawer-footer.drawer-footer-empty{background:transparent;box-shadow:none}
+.drawer-footer.drawer-footer-empty .cart_payment{margin:0}
+.cart-sidebar form{height:calc(100% - 155px);overflow-y:auto}
+
+
+
+.upsell-title{padding:16px 15px;background:var(--color-lcreme)}
+.singal-upsell{padding:20px 15px;border-bottom:1px solid var(--color-creme)}
+.singal-upsell .left-upsell{width:60px;line-height:0}
+.singal-upsell .right-upsell{width:calc(100% - 60px);padding-left:19px}
+/* .right-upsell .info .title,.right-upsell .info .price{line-height:180%} */
+.right-upsell .info .price{margin-top:5px}
+.right-upsell .add-btn{line-height:0;cursor:pointer}
+
+.empty-cart{padding:20px 15px}
+.empty-cart .empty-btn{margin-top:15px}
+.drawer-upsell.drawer-upsell-empty{margin-top:30px}
+
+.item_minus.btn_qty.disabled{pointer-events: none;opacity: 0.5;}
+
+/* changes */
+
+@media(max-width:991px){
+  .cart-sidebar{width:100%;}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

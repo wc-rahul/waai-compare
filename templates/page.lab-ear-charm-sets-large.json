@@ -1,0 +1,156 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-page",
+  "sections": {
+    "ear_charms_banner_WBi44w": {
+      "type": "ear-charms-banner",
+      "settings": {
+        "image": "shopify://shop_images/2025.11.17_Blush_Banners_Website-groteoorbedelslab_FINALCROP.jpg",
+        "title": "Grote gouden oorbedels met lab diamonds",
+        "enable_max_height": false,
+        "max-height": 30,
+        "text": "<p>Selecteer je favoriete Lab diamonds oorbedels om te combineren met de juiste oorringen.</p>"
+      }
+    },
+    "ear_charms_grid_yKMAP9": {
+      "type": "ear-charms-grid",
+      "blocks": {
+        "step_MYt4EH": {
+          "type": "step",
+          "settings": {
+            "subtitle": "Stap 1",
+            "title": "Kies eerst je oorbedels",
+            "text": "<p>Oorbedels van 14k gerecycled goud met schitterende lab diamonds</p>",
+            "collection": "large-lab-diamonds-oorbedels",
+            "amount_of_products": 30
+          }
+        },
+        "step_aMAEUp": {
+          "type": "step",
+          "settings": {
+            "subtitle": "Stap 2",
+            "title": "Oorringen",
+            "text": "<p>Voor deze oorbedels passen binnen onze collectie alleen onderstaande oorringen.</p>",
+            "collection": "large-lab-diamonds-oorbedelset-oorringen",
+            "amount_of_products": 20
+          }
+        }
+      },
+      "block_order": [
+        "step_MYt4EH",
+        "step_aMAEUp"
+      ],
+      "settings": {}
+    },
+    "ear_charms_media_buttom_combined_jx7Rqf": {
+      "type": "ear-charms-media-buttom-combined",
+      "blocks": {
+        "image_3naNpE": {
+          "type": "image",
+          "settings": {
+            "reposnsive_option": "show_all",
+            "image": "shopify://shop_images/PDP_desktop_oorbel_highlight.jpg",
+            "url": "",
+            "overlay": "",
+            "title": "",
+            "paragraph": "",
+            "caption_color": "",
+            "button_label": "",
+            "text_alignment": "center",
+            "horizontal_alignment": "center",
+            "vertical_alignment": "middle",
+            "mobile_image": "shopify://shop_images/31709bd687df01ce08ec75c0c7e8e2f8.jpg",
+            "mobile_text_alignment": "center",
+            "mobile_horizontal_alignment": "center",
+            "mobile_vertical_alignment": "middle",
+            "advanced": false,
+            "column_count": 1
+          }
+        }
+      },
+      "block_order": [
+        "image_3naNpE"
+      ],
+      "settings": {
+        "container": false,
+        "desktop_height": "adapt_media",
+        "mobile_height": "adapt_media",
+        "reverse_direction_mobile": true,
+        "heading_selector": "h2",
+        "title": "Op zoek naar een andere stijl oorbedels? Ontdek onze andere oorbedel sets en vind het perfecte setje voor jouw stijl.",
+        "button-label": "Zie alle oorbedel types",
+        "button-link": "shopify://pages/alle-oorbedel-sets"
+      }
+    },
+    "product_carousel_GCcaNh": {
+      "type": "product-carousel",
+      "settings": {
+        "title": "<p>Eerder bekeken</p>",
+        "btn": "",
+        "btn_url": "",
+        "heading_selector": "h3",
+        "collection": "feestelijke-sieraden",
+        "loop_infinite": false,
+        "amount_of_products": 12,
+        "desktop_grid": 4,
+        "mob_grid": "two_column"
+      }
+    },
+    "shipping_info_TJh69d": {
+      "type": "shipping-info",
+      "blocks": {
+        "text_tVLHQf": {
+          "type": "text",
+          "settings": {
+            "title": "Altijd",
+            "sub_title": "Gratis verzending",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "text_8ywXFV": {
+          "type": "text",
+          "settings": {
+            "title": "Vandaag besteld",
+            "sub_title": "Morgen bezorgd",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "text_LNfdiQ": {
+          "type": "text",
+          "settings": {
+            "title": "Tot",
+            "sub_title": "30 dagen gratis retour",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_tVLHQf",
+        "text_8ywXFV",
+        "text_LNfdiQ"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "ear_charms_banner_WBi44w",
+    "ear_charms_grid_yKMAP9",
+    "ear_charms_media_buttom_combined_jx7Rqf",
+    "product_carousel_GCcaNh",
+    "shipping_info_TJh69d"
+  ]
+}

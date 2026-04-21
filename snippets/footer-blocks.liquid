@@ -1,0 +1,49 @@
+{%- case block.type -%}
+{%- when 'navigation' -%}
+{%- if block.settings.title != blank or block.settings.menu != blank -%}
+<div class="column-navigation col col-2 col-md-3 col-sm-6 {% if block.settings.hide_mobile %}hide-footer-nav{% endif %}">
+  <div class="footer-navigation">
+    {%- if block.settings.title != blank -%}
+    <h6>{{- block.settings.title -}}</h6>
+    {%- else -%}
+    <h6>{{- block.settings.menu.title -}}</h6>
+    {%- endif -%}
+    {%- if block.settings.menu != blank -%}
+    <ul role="list">
+      {%- for link in block.settings.menu.links -%}
+      <li>
+        <a 
+          href="{{link.url}}"
+          {% if link.url contains 'returnista' %}
+            rel="nofollow"
+          {% endif %}
+        >
+          {{- link.title -}}
+        </a>
+      </li>
+      {%- endfor -%}
+    </ul>
+    {%- endif -%}
+  </div>
+</div>
+{%- endif -%}
+{%- when 'newsletter' -%}
+<div class="column-newsletter col col-4 col-md-12">
+  <div class="footer-newsletter">
+    <h6>{{- block.settings.news_title -}}</h6>
+    <p class="h2">{{ block.settings.sub_title }}</p>
+    <span class="subtext">{{ block.settings.desc }}</span>
+    
+  {% if localization.language.iso_code == 'nl' %}
+    {{- block.settings.klaviyo_nl -}}
+  {% elsif localization.language.iso_code == 'fr' %}
+    {{- block.settings.klaviyo_fr -}}
+  {% elsif localization.language.iso_code == 'de' %}
+    {{- block.settings.klaviyo_de -}}
+  {% else %}
+    {{- block.settings.klaviyo_en -}}
+  {% endif %}
+  
+  </div>
+</div>
+{%- endcase -%}

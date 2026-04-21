@@ -1,0 +1,366 @@
+{%- if collection.products.size == 0 -%}
+    {{ 'previously-viewed.css' | asset_url | stylesheet_tag }}
+    {{ 'product-grid.css' | asset_url | stylesheet_tag }}
+    {{ 'product-carousel.css' | asset_url | stylesheet_tag }}
+    <script src="{{ 'product-carousel.js' | asset_url  }}"></script>
+    
+    <div class="empty-collection-combined">
+      <div class="container">
+        
+        {% if section.settings.show_klaviyo_signup %}
+          <div class="klaviyo-signup-wrapper">
+            {% if section.settings.klaviyo_title != blank %}
+              <{{section.settings.klaviyo_heading_selector}} class="klaviyo-title">{{ section.settings.klaviyo_title }}</{{section.settings.klaviyo_heading_selector}}>
+            {% endif %}
+            
+            {% assign current_locale = request.locale.iso_code %}
+            
+              {% case current_locale %}
+                {% when 'nl' %}
+                  {% if section.settings.klaviyo_nl != blank %}
+                    {{ section.settings.klaviyo_nl }}
+                  {% endif %}
+                {% when 'en' %}
+                  {% if section.settings.klaviyo_en != blank %}
+                    {{ section.settings.klaviyo_en }}
+                  {% endif %}
+                {% when 'fr' %}
+                  {% if section.settings.klaviyo_fr != blank %}
+                    {{ section.settings.klaviyo_fr }}
+                  {% endif %}
+                {% when 'de' %}
+                  {% if section.settings.klaviyo_de != blank %}
+                    {{ section.settings.klaviyo_de }}
+                  {% endif %}
+                {% else %}
+                  {% if section.settings.klaviyo_en != blank %}
+                    {{ section.settings.klaviyo_en }}
+                  {% endif %}
+              {% endcase %}
+          </div>
+        {% endif %}
+    
+        {% if section.settings.show_bestseller_carousel %}
+          <div class="bestseller-carousel-wrapper prev_viewed">
+            {% if section.settings.bestseller_title != blank %}
+              <{{section.settings.bestseller_heading_selector}} class="rc_title">{{ section.settings.bestseller_title }}</{{section.settings.bestseller_heading_selector}}>
+            {% endif %}
+            
+            <div class="product-carousel swiper">
+              <div class="swiper-wrapper">
+                {% if section.settings.collection != blank %}
+                  {% assign bestseller_products = section.settings.collection.products %}
+                {% else %}
+                  {% assign bestseller_products = collections.all.products %}
+                {% endif %}
+                
+                {% case section.settings.sort_by %}
+                  {% when 'best-selling' %}
+                    {% assign sorted_products = bestseller_products | sort: 'best-selling' %}
+                  {% when 'created-desc' %}
+                    {% assign sorted_products = bestseller_products | sort: 'created_at' | reverse %}
+                  {% when 'price-asc' %}
+                    {% assign sorted_products = bestseller_products | sort: 'price' %}
+                  {% when 'price-desc' %}
+                    {% assign sorted_products = bestseller_products | sort: 'price' | reverse %}
+                  {% when 'title-asc' %}
+                    {% assign sorted_products = bestseller_products | sort: 'title' %}
+                  {% when 'title-desc' %}
+                    {% assign sorted_products = bestseller_products | sort: 'title' | reverse %}
+                  {% else %}
+                    {% assign sorted_products = bestseller_products | sort: 'best-selling' %}
+                {% endcase %}
+                
+                {% for product in sorted_products limit: section.settings.products_to_show %}
+                  <div class="swiper-slide col col-md-3 col-6">
+                    {% render 'product-grid', product: product %}
+                  </div>
+                {% else %}
+                  {% for i in (1..4) %}
+                    <div class="swiper-slide col col-md-3 col-6">
+                      {% render 'product-card-placeholder' %}
+                    </div>
+                  {% endfor %}
+                {% endfor %}
+              </div>
+              <div class="swiper-scrollbar block_767"></div>
+            </div>
+            
+            {% if section.settings.show_view_all and section.settings.collection != blank %}
+              <div class="bestseller-view-all">
+                <a href="{{ section.settings.collection.url }}" class="btn btn_s_outline">
+                  {% if section.settings.view_all_text != blank %}
+                    {{ section.settings.view_all_text }}
+                  {% else %}
+                    View All
+                  {% endif %}
+                </a>
+              </div>
+            {% endif %}
+          </div>
+        {% endif %}
+    
+      </div>
+    </div>
+    
+    <style>
+      .empty-collection-combined {
+        padding: 40px 0;
+      }
+      
+      .klaviyo-signup-wrapper {
+        margin-bottom: 60px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .klaviyo-title {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      
+      .klaviyo-signup-block {
+        margin: 0 auto;
+      }
+      
+      .bestseller-carousel-wrapper .rc_title {
+        margin-bottom: 30px;
+        text-align: center;
+      }
+      
+      .bestseller-view-all {
+        text-align: center;
+        margin-top: 30px;
+      }
+      
+      @media (max-width: 767px) {
+        .empty-collection-combined {
+          padding: 20px 0;
+        }
+        
+        .klaviyo-signup-wrapper {
+          margin-bottom: 40px;
+        }
+        
+        .klaviyo-title {
+          margin-bottom: 20px;
+        }
+        
+        .bestseller-carousel-wrapper .rc_title {
+          margin-bottom: 20px;
+        }
+        
+        .bestseller-view-all {
+          margin-top: 20px;
+        }
+      }
+    </style>
+    
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        if(typeof quickAddButton == 'function'){
+          quickAddButton();
+        }
+        productcarousel();
+      });
+    </script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Empty Collection",
+  "class": "section-empty-collection-combined",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Klaviyo Signup Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_klaviyo_signup",
+      "label": "Show Klaviyo Signup",
+      "default": true
+    },
+    {
+      "type": "richtext",
+      "id": "klaviyo_title",
+      "label": "Klaviyo Section Title",
+      "default": "<p>Stay Updated</p>"
+    },
+    {
+      "type": "select",
+      "id": "klaviyo_heading_selector",
+      "label": "Klaviyo Title Format",
+      "options": [
+        {
+          "label": "H1",
+          "value": "h1"
+        },
+        {
+          "label": "H2",
+          "value": "h2"
+        },
+        {
+          "label": "H3",
+          "value": "h3"
+        },
+        {
+          "label": "H4",
+          "value": "h4"
+        },
+        {
+          "label": "H5",
+          "value": "h5"
+        },
+        {
+          "label": "H6",
+          "value": "h6"
+        }
+      ],
+      "default": "h2"
+    },
+    {
+      "type":"html",
+      "id":"klaviyo_nl",
+      "label":"klaviyo NL"
+    },
+    {
+      "type":"html",
+      "id":"klaviyo_en",
+      "label":"klaviyo EN"
+    },
+    {
+      "type":"html",
+      "id":"klaviyo_fr",
+      "label":"klaviyo FR"
+    },
+    {
+      "type":"html",
+      "id":"klaviyo_de",
+      "label":"klaviyo DE"
+    },
+    {
+      "type": "header",
+      "content": "Best Seller Carousel Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_bestseller_carousel",
+      "label": "Show Best Seller Carousel",
+      "default": true
+    },
+    {
+      "type": "richtext",
+      "id": "bestseller_title",
+      "label": "Bestseller Section Title",
+      "default": "<p>Best Sellers</p>"
+    },
+    {
+      "type": "select",
+      "id": "bestseller_heading_selector",
+      "label": "Bestseller Title Format",
+      "options": [
+        {
+          "label": "H1",
+          "value": "h1"
+        },
+        {
+          "label": "H2",
+          "value": "h2"
+        },
+        {
+          "label": "H3",
+          "value": "h3"
+        },
+        {
+          "label": "H4",
+          "value": "h4"
+        },
+        {
+          "label": "H5",
+          "value": "h5"
+        },
+        {
+          "label": "H6",
+          "value": "h6"
+        }
+      ],
+      "default": "h2"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection",
+      "info": "Leave empty to show products from all collections"
+    },
+    {
+      "type": "select",
+      "id": "sort_by",
+      "label": "Sort Products By",
+      "options": [
+        {
+          "label": "Best Selling",
+          "value": "best-selling"
+        },
+        {
+          "label": "Newest First",
+          "value": "created-desc"
+        },
+        {
+          "label": "Price: Low to High",
+          "value": "price-asc"
+        },
+        {
+          "label": "Price: High to Low",
+          "value": "price-desc"
+        },
+        {
+          "label": "Title: A-Z",
+          "value": "title-asc"
+        },
+        {
+          "label": "Title: Z-A",
+          "value": "title-desc"
+        }
+      ],
+      "default": "best-selling"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "label": "Products to Show",
+      "min": 4,
+      "max": 20,
+      "step": 1,
+      "default": 8
+    },
+    {
+      "type": "checkbox",
+      "id": "show_view_all",
+      "label": "Show View All Button",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "view_all_text",
+      "label": "View All Button Text",
+      "default": "View All",
+      "info": "Leave empty to use default text"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Empty Collection",
+      "settings": {
+        "show_klaviyo_signup": true,
+        "show_bestseller_carousel": true,
+        "klaviyo_title": "<p>Stay Updated</p>",
+        "bestseller_title": "<p>Best Sellers</p>",
+        "sort_by": "best-selling",
+        "products_to_show": 8
+      }
+    }
+  ]
+}
+{% endschema %}

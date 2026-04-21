@@ -1,0 +1,278 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_teaxND": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/Blush_blog_natuurstenen_cover.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Draag de kracht van de natuur als sieraad</p>",
+        "text": "<p>Water, vuur, licht en aarde. De elementen hebben een krachtige werking. Ze vertegenwoordigen niet alleen de machtigste natuurverschijnselen, ze hebben ook invloed op natuurstenen en hun werking. Niet alleen dat, ze zijn onlosmakelijk verbonden aan je sterrenbeeld. We hebben alle elementen, natuurstenen en sterrenbeelden die bij elkaar horen op een rijtje gezet. Het maakt niet uit of je heel erg gelooft in astrologie of in de kracht van natuurstenen – want laten we eerlijk zijn – meer lezen over je horoscoop blijft gewoon leuk. Vooral als die positief uitpakt. Een sieraad met een natuursteen passend bij het sterrenbeeld is altijd een perfect persoonlijk cadeau. Want of je nu spiritueel of nuchter bent, een mooi sieraad doet elk geaard type even zweven. De beste match: sterrenbeeld en natuursteen.</p>"
+      }
+    },
+    "image_with_text_block_AxkCG8": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Ram.png",
+        "image_position": "right",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Ram, vuurteken, 21 maart - 20 april<br/><br/></em>Het vuurteken Ram uit zich in een spontaan, extravert en onafhankelijk karakter dat soms wat direct en dominant kan overkomen. Heb jij een Ram in je leven of ben je het zelf? Geluksvogel, want een Ram is een echte vriend. Bij een echte Ram past dan ook een krachtige steen zoals de Rode Agate of een Hematiet. Deze stenen vind je terug in deze <a href=\"https://online-store-web.shopifyapps.com/products/blush-oorbedel-820bonl-onyx\">zwarte</a>-of <a href=\"https://online-store-web.shopifyapps.com/collections/all/products/blush-oorbedel-810rago-red-agate\">rode</a> oorbedels.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_rHDrA7": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Stier.png",
+        "image_position": "right",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Stier, aardeteken, 21 april - 20 mei<br/><br/></em>Een Stier is een echt aardeteken en niet geheel verrassend vrij koppig. Maar de Stier maakt dat goed door de hoge mate van betrouwbaarheid. Op een Stier kun je altijd vertrouwen, misschien ken je wel een Stier die altijd voor je klaar staat? Bedank de Stier met een prachtig sieraad met de natuurstenen Grijze of Groene Agate, of ga voor Rose of Smokey Quartz. Je vindt deze in onze <a href=\"https://online-store-web.shopifyapps.com/collections/all?sort_by=best-selling&filter.p.m.custom.filter_materialen=Grijze+agate&filter.p.m.custom.filter_materialen=Groene+Agate&filter.p.m.custom.filter_materialen=Rose+Quartz&filter.p.m.custom.filter_materialen=Smokey+Quartz&filter.v.price.gte=0&filter.v.price.lte=1599\">oorbedel collectie</a>. </p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_RAyBMC": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Tweelingen.png",
+        "image_position": "left",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Tweelingen, luchtteken, 21 mei - 21 juni<br/><br/></em>Zoals de naam doet vermoeden is het luchtteken Tweelingen wat wispelturig en daarom wat rusteloos. Daarentegen is een Tweelingen ook intelligent, nieuwsgierig en opgewekt. Laten we zeggen dat de Tweelingen in je leven fijn gezelschap is. Vooral dat laatste komt terug in de bijpassende natuurstenen, door de stralende Citrien, Grijze of Groene Agate, Tijgeroog, London Blue Topaz of Smokey Topaz. Bij een Tweelingen kun je gerust met kleurrijke items aankomen, zoals deze <a href=\"https://online-store-web.shopifyapps.com/collections/all?sort_by=best-selling&filter.p.m.custom.filter_steen_kleur=Geel&filter.p.m.custom.filter_steen_kleur=Oranje&filter.v.price.gte=0&filter.v.price.lte=1599\">sieraden met citrien.</a></p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_4HQLWX": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Kreeft.png",
+        "image_position": "center",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Kreeft, waterteken, 22 juni - 22 juli<br/><br/></em>Het waterteken Kreeft is huiselijk, empathisch, verzorgend en emotioneel. Maar zeker geen softie want een Kreeft is ook vasthoudend. Laat de liefde voor de Kreeft in jouw leven spreken, want dat is geheel terecht. Een Kreeft maak je blij met uiteenlopende natuurstenen zoals Maansteen, Rose Quartz, Diamant, Mother of Pearl, Parel of Swarovski Parel. <a href=\"https://online-store-web.shopifyapps.com/collections/all?sort_by=best-selling&filter.p.m.custom.filter_materialen=Parel&filter.p.m.custom.filter_materialen=Swarovski+Parel&filter.v.price.gte=0&filter.v.price.lte=1599\">Zoals in onze parel collectie</a>.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_Jf8g3K": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Leeuw.png",
+        "image_position": "center",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Leeuw, vuurteken, 23 juli - 23 augustus<br/><br/></em>Niet verrassend, maar het vuurteken Leeuw is moedig en temperamentvol. En heel stabiel – je weet dus precies wat je aan een Leeuw hebt. Grappig dat twee van de natuurstenen die bij een Leeuw passen ook iets dierlijks in de naam hebben, namelijk Tijgeroog en Labradoriet, maar ook de bijpassende kleur geel komt terug in de steen Citrien. Een Leeuw maak je blij met <a href=\"https://online-store-web.shopifyapps.com/products/blush-oorbedel-810tigo-tiger-eye\">oorbedels van tijgeroog</a><a href=\"https://online-store-web.shopifyapps.com/products/blush-oorbedel-810tigo-tiger-eye?_pos=1&_fid=b633f8c3e&_ss=c\">.</a></p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_dfwCrk": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Maagd.png",
+        "image_position": "center",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Maagd, aardeteken, 24 augustus - 22 september<br/><br/></em>Een kritische en analytische denker is het aardeteken Maagd. Gelukkig wel met gevoel voor humor en praktische inborst, dit maakt een Maagd voor iedereen een fijne vriend. De natuurstenen Groene Peridot en Lapis lazuli spreken een Maagd het meeste aan, dus wat dacht je van een <a href=\"https://online-store-web.shopifyapps.com/collections/all/products/blush-zegelring-1214yla-geelgoud-14krt-met-lapis\">zegelring met lapis</a>?</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_8MHMdW": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Weegschaal.png",
+        "image_position": "center",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Weegschaal, luchtteken, 23 september - 23 oktober<br/><br/></em>Zoals de naam doet vermoeden is een Weegschaal diplomatiek, verstandig, maar ook besluiteloos. Klinkt onhandig, maar dat hoeft niet altijd zo te zijn. Fijn is dat een Weegschaal altijd vriendelijk is en slim. Hier past de natuursteen <a href=\"https://online-store-web.shopifyapps.com/products/blush-oorbedel-820piql-rose-quartz\">rozenkwarts</a> bij.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_9YbNRf": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Schorpioen.png",
+        "image_position": "center",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Schorpioen, waterteken, 24 oktober - 22 november<br/><br/></em>Het waterteken Schorpioen is niet voor een gat te vangen en kenmerkt zich als een sterke, intense en vastberaden persoonlijkheid. Eentje met veel hartstocht en met een scherpzinnige blik. Niet zomaar iemand dus een Schorpioen –  de natuurstenen die bij dit sterrenbeeld passen zijn dan ook de Grijze of Groene Agate. Je maakt een Schorpioen blij met een <a href=\"https://online-store-web.shopifyapps.com/products/blush-ring-14k-1204ygp-geelgoud-met-groene-peridot\">ring met groene peridot</a>.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_RYxmQD": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Boogschutter.png",
+        "image_position": "left",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Boogschutter, vuurteken, 23 november - 21 december<br/><br/></em>De openhartige, maar ook ongeduldige Boogschutter maakt alles goed met veel humor en enthousiasme. Gelukkig maar. Want een leven zonder Boogschutter zou een stuk minder gezellig en grappig zijn. Dit vuurteken maak je blij met sieraden waarin je de natuurstenen Blauwe Topas, London Blue Topaz, Smokey Topaz of Lapis lazuli terugvindt. Zoals in <a href=\"https://online-store-web.shopifyapps.com/products/blush-ring-1204ylb-geelgoud-met-blue-topas-14krt\">deze ring met blauwe topaz</a>.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_F6tPwd": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Steenbok.png",
+        "image_position": "center",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Steenbok, aardeteken, 22 december - 20 januari<br/><br/></em>De Steenbok is een aardeteken en is iemand waar je op kunt bouwen. Betrouwbaar en stabiel maar ook ambitieus en serieus. Misschien soms iets te serieus waardoor een Steenbok wat voorzichtig kan zijn in keuzes maken. Om de Steenbok te belonen voor het maken van een goede keuze, zou een mooi cadeau een goed idee zijn. Kies dan niet voor een kleurrijke steen, maar een sieraad met Smokey Quartz of Maansteen, zoals deze prachtige, understated <a href=\"https://online-store-web.shopifyapps.com/collections/all/products/blush-oorbedel-810smqo-smokey-quartz\">oorbedels</a> of deze sierlijke <a href=\"https://online-store-web.shopifyapps.com/collections/rings/products/blush-ring-1204ysq-geelgoud-met-smokey-quartz-14krt\">ring</a>.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_UFm7pJ": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Waterman.png",
+        "image_position": "center",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Waterman, luchtteken, 21 januari - 18 februari<br/><br/></em>Een echt luchtteken is de Waterman; dit uit zich in een originele en artistieke persoonlijkheid. Een Waterman is ook vindingrijk en onbevoordeeld, waardoor de Waterman open staat voor nieuwe, originele ervaringen. De Waterman zit nooit stil en zal altijd op zoek gaan naar nieuwe ervaringen. Een Waterman verrassen is daardoor moeilijk, maar je maakt een Waterman blij met een elegant cadeau met Zwarte Onyx, Grijze, Groene of Rode Agate, zoals deze <a href=\"https://online-store-web.shopifyapps.com/products/blush-oorbedel-810rago-red-agate\">oorbedels</a> die in rood of groen agate verkrijgbaar zijn.</p>",
+        "text_position": "center"
+      }
+    },
+    "image_with_text_block_xFnLe6": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 20,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Vissen.png",
+        "image_position": "center",
+        "pad_around": 110,
+        "pad_mob_around": 80,
+        "image_url": "",
+        "text": "<p><em>Vissen, waterteken, 19 februari - 20 maart<br/><br/></em>Niet geheel verrassend is Vissen een waterteken. Vissen zijn gevoelig, fantasievol, inlevend, bescheiden en behulpzaam. Lieve, creatieve types dus waar je ook veel verschillende sieraden voor kunt uitkiezen. Toon je waardering voor de Vissen in jouw leven want die mag ook weleens in het zonnetje gezet worden. Meerdere natuurstenen passen bij Vissen, zoals Grijze, Groene en Rode Agate, Maansteen en Zirkonia. Maar waarom zou je verder zoeken dan dit elegante <a href=\"https://online-store-web.shopifyapps.com/collections/necklaces-with-pendant/products/blush-collier-3077bzi-geel-en-wit-goud-14krt-met-zirkonia\">collier</a> in een combinatie van wit en geel goud met zirkonia?</p>",
+        "text_position": "center"
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_teaxND",
+    "image_with_text_block_AxkCG8",
+    "image_with_text_block_rHDrA7",
+    "image_with_text_block_RAyBMC",
+    "image_with_text_block_4HQLWX",
+    "image_with_text_block_Jf8g3K",
+    "image_with_text_block_dfwCrk",
+    "image_with_text_block_8MHMdW",
+    "image_with_text_block_9YbNRf",
+    "image_with_text_block_RYxmQD",
+    "image_with_text_block_F6tPwd",
+    "image_with_text_block_UFm7pJ",
+    "image_with_text_block_xFnLe6",
+    "featured_blog_neX9NU"
+  ]
+}

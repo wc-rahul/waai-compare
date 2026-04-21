@@ -1,0 +1,167 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-page",
+  "sections": {
+    "ear_charms_banner_WBi44w": {
+      "type": "ear-charms-banner",
+      "settings": {
+        "image": "shopify://shop_images/Mini_natural_stone_ear_charms_d21fbea3-b374-4423-88d5-b3424d229395.jpg",
+        "title": "Medium natuurstenen bedels",
+        "enable_max_height": false,
+        "max-height": 30,
+        "text": "<p>Combineer ovale oorringen met oorbedels van geslepen natuursteen voor een persoonlijke look.</p>"
+      }
+    },
+    "ear_charms_grid_yKMAP9": {
+      "type": "ear-charms-grid",
+      "blocks": {
+        "step_MYt4EH": {
+          "type": "step",
+          "settings": {
+            "subtitle": "Stap 1",
+            "title": "Kies eerst je oorbedels",
+            "text": "<p>Facet geslepen medium natuurstenen.</p>",
+            "collection": "medium-natuurstenen-oorbedels",
+            "amount_of_products": 30
+          }
+        },
+        "step_aMAEUp": {
+          "type": "step",
+          "settings": {
+            "subtitle": "Stap 2",
+            "title": "Kies je oorringen medium stenen oorbedels",
+            "text": "<p>Na het kiezen van een oorbedel, kan hieronder de bijpassende oorring gekozen worden, om de perfecte set te maken.</p>",
+            "collection": "oorbellen-voor-medium-natuurstenen-oorbedels",
+            "amount_of_products": 20
+          }
+        },
+        "step_tKgb3f": {
+          "type": "step",
+          "settings": {
+            "subtitle": "Stap 3",
+            "title": "Vul de oorbedelset aan met 14k gouden voorhangers",
+            "text": "<p>Gouden voorhanger voor een extra sprankelend effect.</p>",
+            "collection": "voorhangers-medium-stenen-oorbedels",
+            "amount_of_products": 40
+          }
+        }
+      },
+      "block_order": [
+        "step_MYt4EH",
+        "step_aMAEUp",
+        "step_tKgb3f"
+      ],
+      "settings": {}
+    },
+    "ear_charms_media_buttom_combined_jx7Rqf": {
+      "type": "ear-charms-media-buttom-combined",
+      "blocks": {
+        "image_3naNpE": {
+          "type": "image",
+          "settings": {
+            "reposnsive_option": "show_all",
+            "image": "shopify://shop_images/PDP_desktop_oorbel_highlight.jpg",
+            "url": "",
+            "overlay": "",
+            "title": "",
+            "paragraph": "",
+            "caption_color": "",
+            "button_label": "",
+            "text_alignment": "center",
+            "horizontal_alignment": "center",
+            "vertical_alignment": "middle",
+            "mobile_image": "shopify://shop_images/31709bd687df01ce08ec75c0c7e8e2f8.jpg",
+            "mobile_text_alignment": "center",
+            "mobile_horizontal_alignment": "center",
+            "mobile_vertical_alignment": "middle",
+            "advanced": false,
+            "column_count": 1
+          }
+        }
+      },
+      "block_order": [
+        "image_3naNpE"
+      ],
+      "settings": {
+        "container": false,
+        "desktop_height": "adapt_media",
+        "mobile_height": "adapt_media",
+        "reverse_direction_mobile": true,
+        "heading_selector": "h2",
+        "title": "Op zoek naar een andere stijl oorbedels? Ontdek onze andere oorbedel sets en vind het perfecte setje voor jouw stijl.",
+        "button-label": "Zie alle oorbedel types",
+        "button-link": "shopify://pages/alle-oorbedel-sets"
+      }
+    },
+    "product_carousel_GCcaNh": {
+      "type": "product-carousel",
+      "settings": {
+        "title": "<p>Eerder bekeken</p>",
+        "btn": "",
+        "btn_url": "",
+        "heading_selector": "h3",
+        "collection": "feestelijke-sieraden",
+        "loop_infinite": false,
+        "amount_of_products": 12,
+        "desktop_grid": 4,
+        "mob_grid": "two_column"
+      }
+    },
+    "shipping_info_TJh69d": {
+      "type": "shipping-info",
+      "blocks": {
+        "text_tVLHQf": {
+          "type": "text",
+          "settings": {
+            "title": "Altijd",
+            "sub_title": "Gratis verzending",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "text_8ywXFV": {
+          "type": "text",
+          "settings": {
+            "title": "Vandaag besteld",
+            "sub_title": "Morgen bezorgd",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "text_LNfdiQ": {
+          "type": "text",
+          "settings": {
+            "title": "Tot",
+            "sub_title": "30 dagen gratis retour",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_tVLHQf",
+        "text_8ywXFV",
+        "text_LNfdiQ"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "ear_charms_banner_WBi44w",
+    "ear_charms_grid_yKMAP9",
+    "ear_charms_media_buttom_combined_jx7Rqf",
+    "product_carousel_GCcaNh",
+    "shipping_info_TJh69d"
+  ]
+}

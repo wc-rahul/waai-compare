@@ -1,0 +1,45 @@
+{{ 'icon-with-text.css' | asset_url | stylesheet_tag }}
+
+<section class="section-icon-with-text section-id-{{section.id}} container">
+  <div class="main-icon-with-text offset-1">
+    <p class="title">{{ section.settings.title }}</p>
+    <h3 class="desc">{{ section.settings.desc }}</h3>
+    <span class="icon">{{ section.settings.svg }}</span>
+  </div>
+</section>
+
+
+
+{% schema %}
+  {
+    "name": "icon with text",
+    "settings": [
+      {
+        "type":"text",
+        "id":"title",
+        "label":"title"
+      },
+      {
+        "type":"richtext",
+        "id":"desc",
+        "label":"Description"
+      },
+      {
+        "type":"html",
+        "id":"svg",
+        "label":"svg icon code"
+      }
+    ],
+    "presets":[
+      {
+        "name":"icon with text"
+      }
+    ]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

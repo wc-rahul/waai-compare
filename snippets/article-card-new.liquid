@@ -1,0 +1,20 @@
+{% if article != blank %}
+  <div class="blog_item next_cls col col-6 col-xsm-12 swiper-slide">
+    <a href="{{ article.url }}" class="ar_img">
+      <div class="ar_bnr">
+        <img src="{{ article.image | img_url:'master' }}" alt="{{ article.image.alt | escape }}">
+        {% if article.metafields.custom.real_time != blank %}
+          <div class="ar_publs">
+            {{ article.metafields.custom.real_time }}
+            {{ 'blogs.article.minutes' | t }}
+          </div>
+        {% endif %}
+      </div>
+      <h2 class="ar_ttle">{{ article.title }}</h2>
+      <div class="ar_detail">
+        <p class="ar_excerpt">{{ article.excerpt | strip_html | truncate: 140 }}</p>
+        <div class="read_btn">{{ 'blogs.article.read_more' | t }}</div>
+      </div>
+    </a>
+  </div>
+{% endif %}

@@ -1,0 +1,52 @@
+{% if product.available %}
+  <a class="btn btn_black w-100 trigger-btn">
+    <span>
+    {{ 'products.product.add_to_cart' | t }}
+    </span>
+    {% render 'add-to-cart-arrow' %}
+  </a>
+{% elsif product.metafields.custom.product_is_weer_op_voorraad %}
+  <a class="btn w-100 full-sold-out klaviyo-bis-trigger">
+    <span class="sold-out-text">{{ 'products.product.sold_out' | t }}</span><span>{{ 'products.product.sold_out_2' | t }}</span>    
+  </a>
+{% else %}
+  <a class="btn w-100 full-sold-out"><span>{{ 'products.product.sold_out' | t }}</span></a>
+{% endif %}
+
+
+
+
+
+{%- for block in section.blocks -%}
+    {%- case block.type -%}
+      {%- when 'delivery-text' -%}
+              {% case block.settings.zone_restriction %}
+                {% when 'none' %}
+                  {% assign show_content = true %} 
+                {% when 'exclude' %}
+                  {% assign show_content = true %} 
+              	{% assign zones = block.settings.zones | split: "," %}
+                	{% for zone in zones%}
+                	  {% if zone == localization.country.iso_code %}
+                		{% assign show_content = false %}
+                		{% break %} 
+                	  {% endif %}
+                  {% endfor %}      
+                {% when 'include' %} 
+                  {% assign show_content = false %} 
+              	{% assign zones = block.settings.zones | split: "," %}
+                	{% for zone in zones%}
+                	  {% if zone == localization.country.iso_code %}
+                		{% assign show_content = true %}
+                		{% break %} 
+                	  {% endif %}
+                  {% endfor %}
+              {% endcase %}  
+                
+              {% if show_content %}
+                {% if block.settings.delivery_text != blank %}<p class="delivery-text block_991">{{ block.settings.delivery_text }}</p>{% endif %}
+              {% endif %}  
+
+  
+    {%- endcase -%}
+  {% endfor %}

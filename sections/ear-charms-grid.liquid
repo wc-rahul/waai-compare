@@ -1,0 +1,75 @@
+{{ 'product-grid.css' | asset_url | stylesheet_tag }}
+{{ 'product-carousel.css' | asset_url | stylesheet_tag }}
+{{ 'ear-charms-grid.css' | asset_url | stylesheet_tag }}
+<section class="sectipn-ear-charms-grid section-id-{{ section.id }}">
+  <div class="ear-charms-grid">
+    {%- for block in section.blocks -%}
+      <div class="ear-charms-grid-inr">
+        {%- if block.settings.subtitle != blank or block.settings.title != blank or block.settings.text != blank -%}
+        <div class="ear-charms-grid-head">
+          {%- if block.settings.subtitle != blank -%}<span>{{ block.settings.subtitle }}</span>{%- endif -%}
+          {%- if block.settings.title != blank -%}<h2>{{ block.settings.title }}</h2>{%- endif -%}
+          {%- if block.settings.text != blank -%}<div class="ear-charms-grid-text">{{ block.settings.text }}</div>{%- endif -%}
+          </div>
+        {%- endif -%}
+        {%- assign collection = block.settings.collection -%}
+        {%- if collection != blank -%}
+        <div class="ear-charms-grid-coll">
+          {%- for product in collection.products limit: block.settings.amount_of_products -%}
+            <div class="ear-charms-grid-product">
+              {%- render 'product-grid', product:product -%}
+            </div>
+          {%- endfor -%}
+        </div>
+        {%- endif -%}
+      </div>
+    {%- endfor -%}
+  </div>
+</section>
+{% schema %}
+  {
+    "name": "Ear Charms Grid",
+    "settings": [],
+    "blocks":[
+      {
+        "type":"step",
+        "name":"Step",
+        "settings": [
+          {
+            "type":"text",
+            "id":"subtitle",
+            "label":"Subtitle"
+          },
+          {
+            "type":"text",
+            "id":"title",
+            "label":"Heading"
+          },
+          {
+            "type":"richtext",
+            "id":"text",
+            "label":"Text"
+          },
+          {
+            "type":"collection",
+            "id":"collection",
+            "label":"Collection"
+          },
+          {
+  			"type":"range",
+  			"id":"amount_of_products",
+  			"label":"Products Amount",
+  			"min":1,
+  			"max":50,
+  			"default":20
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Ear Charms Grid"
+      }
+    ]
+  }
+{% endschema %}

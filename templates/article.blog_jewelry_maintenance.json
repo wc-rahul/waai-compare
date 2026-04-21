@@ -1,0 +1,60 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_D8FRqV": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/Blush_blog_product_onderhoud_cover.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Sieraden Mooi Houden: Expert Tips voor Glans en Onderhoud</p>",
+        "text": "<p>Wanneer je onderzoekt hoe je sieraden het beste mooi kunt houden, kom je veel informatie tegen over wat je juist moet vermijden. Weet je wat het is, sieraden zijn gewoon kwetsbaar en kunnen beschadigd raken en dof worden. Graag delen we onze tips om zo lang mogelijk van je stralende sieraden te genieten. Hoewel gouden sieraden doorgaans niet verkleuren, kunnen geelgouden en roségouden sieraden na verloop van tijd wat donkerder worden. Witgouden sieraden kunnen daarentegen een gele tint krijgen.Dit wil je natuurlijk voorkomen. We beginnen met wat algemene tips voor elk type sieraad van elk soort materiaal.</p>"
+      }
+    },
+    "text_block_BTRWgm": {
+      "type": "text-block",
+      "settings": {
+        "content": "<h2><strong>Sieraden afdoen</strong></h2><p>Het is belangrijk om te weten wanneer je sieraden het beste kunt afdoen om ze mooi te houden. Verschillende factoren zoals zweet, parfum, make-up, zeep, chloor en crèmes kunnen de glans beïnvloeden. Het is verstandig om je sieraden af te doen tijdens slapen, douchen, sporten, zwemmen en schoonmaken.</p><p>Probeer een gewoonte te maken van het afdoen van je sieraden voordat je naar bed gaat. Doe ze pas weer om nadat je hebt gedoucht en je make-up en parfum hebt aangebracht.</p><p>Ga je sporten, schoonmaken of zwemmen? Doe ze dan weer af. Klinkt als gedoe, <em>but you will thank us later. </em>Je zult merken dat de glans langer blijft.</p><h2><strong>Sieraden opbergen</strong></h2><p>We hebben net de nadruk gelegd op het afdoen en dan wil je jouw sieraden natuurlijk niet kwijtraken. </p><p>Selecteer een vaste plek weg van de wastafel of gootsteen en zorg ervoor dat het niet toegankelijk is voor kleine kinderen. Goede opties zijn je nachtkastje, de dressoir in je slaapkamer of een lade in de badkamer.</p><p> Je kunt je sieraden bijvoorbeeld bewaren in het Blush doosje waarin jouw sieraad wordt geleverd. Wil je meerdere sieraden tegelijk opbergen, dan is het wel handig om deze in aparte doosjes te bewaren of een sieradendoos te gebruiken met verschillende vakjes. Zo voorkom je dat de items met elkaar verstrikt raken en krassen achterlaten.</p><p></p><h2><strong>Sieraden schoonmaken</strong></h2><p>Zelfs als je ervoor kiest om je sieraden niet te dragen tijdens activiteiten zoals sporten of douchen, zullen ze na verloop van tijd toch wat van hun glans verliezen.</p><p>Olie, vet, crèmes en zeepresten kunnen ervoor zorgen dat je diamanten, zirkonia's en andere stenen in je Blush-sieraden hun glans kwijtraken.</p><p>Hier zijn enkele tips voor het schoonmaken van je sieraden door ze in een badje te leggen. Let goed op het type edelmetaal dat je hebt, omdat de schoonmaakmethode kan variëren.</p><ol><li>Om gouden sieraden weer te laten glanzen, kun je ze onderdompelen in een kom met lauwwarm gedemineraliseerd water en een beetje ammoniak of een ander ontvettend middel. Zorg ervoor dat het water niet heet is.</li><li>Voor zilveren sieraden kun je ook een lauwwarm badje met gedemineraliseerd water maken, doe hier schoonmaaksoda en een propje aluminiumfolie in. </li><li>Heb je sieraden met steentjes? Poets, na het badje, het vuil van de steentjes met een schone ongebruikte tandenborstel.</li><li>Voorkom bij sieraden met parels direct contact met parfum, pure alcohol, schoonmaakmiddelen en cosmetische producten. Deze sieraden kun je het beste alleen oppoetsen. </li></ol><p>Na de verschillende soorten badjes, poets je met een speciale poetsdoek je sieraden op. Kies een zilver- of goudpoetsdoek. Een microvezeldoek is af te raden omdat deze hele kleine krasjes kan veroorzaken. </p><p></p><h2><strong>Sieraden laten reinigen</strong></h2><p>Heb je de bovenstaande stappen gevolgd maar mis je toch wat glans, of vind je het te ingewikkeld om zelf aan de slag te gaan?</p><p> Ga dan naar een goede juwelier. </p><p>Als je een juwelier inhuurt voor hun expertise, informeer dan eerst naar de prijs. Houd er ook rekening mee dat je je sieraden soms een paar dagen moet missen.</p><p> Maar daarna zullen ze stralen als nooit tevoren!</p>",
+        "padding_top": 90,
+        "padding_bottom": 60
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_D8FRqV",
+    "text_block_BTRWgm",
+    "featured_blog_neX9NU"
+  ]
+}

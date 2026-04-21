@@ -1,0 +1,13 @@
+.job_main {padding-top: 70px;padding-bottom: 100px;background-color:var(--color-lcreme);}
+.job_wrap {max-width: 539px;}
+.job_wrap p {line-height: 21.6px;}
+.job_txt {max-width: 527px;margin-bottom: 50px;}
+.job_wrap .accordian-wrap {border: 0 !important;padding: 0;margin-bottom: 20px;}
+.job_wrap .accordian-wrap.active .accordian-title {margin-bottom: 30px;}
+.job_cnt{padding-top: 30px;}
+.j_titl {margin-bottom: 30px;}
+.j_para {margin-bottom: 30px;}
+.job_cnt .ac-cnt {margin-bottom: 0;}
+/* media query */
+@media screen and (max-width:991px){.job_wrap {margin: 0 auto;}}
+@media screen and (max-width:767px){.job_main{padding-top: 50px;}}

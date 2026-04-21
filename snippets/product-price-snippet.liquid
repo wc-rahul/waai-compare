@@ -1,0 +1,22 @@
+<div class="product-price-wrapper">
+  <h5 class="product-main-price" {{ block.shopify_attributes }} id="price-{{ section.id }}" {% if template contains 'product.price_product_template' %}style="margin-bottom: 15px"{% endif %}>
+  {%- assign price = product.selected_or_first_available_variant.price -%}
+  {%- assign compare_price = product.selected_or_first_available_variant.compare_at_price -%}
+
+    {% if shop.currency == 'EUR' and localization.country.iso_code != "DE" and localization.country.iso_code != "AT" %}
+      {%- if compare_price > price -%}
+      <span class="price-compare">{{compare_price | money_without_currency}}</span>
+      {%- endif -%}
+      <span class="price-regular">{{price | money_without_currency}}</span>
+    {% else %}
+      {%- if compare_price > price -%}
+      <span class="price-compare">{{compare_price | money}}</span>
+      {%- endif -%}
+      <span class="price-regular">{{price | money}}</span>
+    {% endif %}
+
+  </h5>
+  {% if section.settings.enable_drop_hint %}
+    {% render 'drop-a-hint-snippet' %}  
+  {% endif %}
+</div>

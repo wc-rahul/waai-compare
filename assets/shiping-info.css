@@ -1,0 +1,17 @@
+.section-shiping-info{background:var(--color-lcreme);}
+.main-shiping-info{padding:71px 0 73px 0}
+.main-shiping-info .singal-shiping-info{text-align:center;border-right:1px solid var(--color-cgrey);padding:7px 0}
+.main-shiping-info .singal-shiping-info:last-child{border:none}
+.main-shiping-info .singal-shiping-info .sub_title{line-height:180%}
+.main-shiping-info .singal-shiping-info .title{line-height:140%}
+
+@media(max-width:991px){
+  .page-ear-charms .section-shiping-info{margin-bottom:96px;}
+}
+@media(max-width:767px){
+  .main-shiping-info .singal-shiping-info{border:none}
+  .main-shiping-info{padding:0}
+  .main-shiping-info .singal-shiping-info{padding: 60px 0;position:relative}
+  .main-shiping-info .singal-shiping-info::before{position: absolute;content: '';width: 80px;height: 1px;background: var(--color-cgrey);bottom: 0;left: 50%;transform: translateX(-50%);}
+  .main-shiping-info .singal-shiping-info:last-child::before{display:none}
+}

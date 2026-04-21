@@ -1,0 +1,97 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_MqhPRw": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/Blush_blog_baargoud_1.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Baargoud, het mooiste cadeau voor moeders</p>",
+        "text": "<p>Het is een mooie traditie om een vrouw die net moeder is geworden zogenaamd baargoud te schenken. Een gouden sieraad als dank of bewondering voor het feit dat ze haar baby zo veel maanden bij zich heeft gedragen en het op de wereld heeft gezet.</p>"
+      }
+    },
+    "text_block_FJ3YH7": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Baargoud wordt vaak gegeven door de vader, maar soms kiest de moeder ook zelf een sieraad. Bijvoorbeeld een medaillon waarin de naam en geboortedatum van de baby staat gegraveerd en waarin plaats is voor een foto of haarlokje.</p><p></p><p></p>",
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
+    "text_block_bKycGf": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Een van onze collega’s bij Blush Jewels hielp bij het bedenken en ontwikkelen van zo’n medaillon en zorgde voor de prachtige fotografie ervan. Nadat ze zelf moeder was geworden van een dochtertje liet ze het unieke baargoud sieraad graveren met de naam en geboortedatum. Zo voelt ze haar kindje altijd dichtbij zich. </p>",
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
+    "text_block_Vd6Ydc": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>‘Zij heeft van mij een moeder gemaakt. Door haar heb ik een geluk, een kwetsbaarheid en gevoeligheid ontdekt die ik nooit voor mogelijk had gehouden. Het medaillon is daarvan een schitterende en zeer waardevolle expressie. Als mijn dochter later volwassen is, zal ik het medaillon op een dag met liefde aan haar doorgeven’.</p>",
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
+    "image_with_text_block_BGMfGx": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row-reverse",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/Blush_blog_baargoud_2_5f0f14ae-fe2a-4c3f-93aa-1106f36536d0.jpg",
+        "image_position": "left",
+        "pad_around": 86,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p>Een liefdevoller geschenk dan een gegraveerd medaillon is bijna niet denkbaar. Geweldig om cadeau te doen aan elke moeder die haar kind niet alleen in haar hart maar ook bij haar hart wil dragen.</p>",
+        "text_position": "center"
+      }
+    },
+    "16492194508c3f1b3b": {
+      "type": "featured-blog",
+      "disabled": true,
+      "settings": {
+        "title": "More golden stories",
+        "title_alignment": "center",
+        "limit": 2,
+        "desktop_grid": 2,
+        "mob_grid": "one_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_MqhPRw",
+    "text_block_FJ3YH7",
+    "text_block_bKycGf",
+    "text_block_Vd6Ydc",
+    "image_with_text_block_BGMfGx",
+    "16492194508c3f1b3b"
+  ]
+}

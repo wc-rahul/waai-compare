@@ -1,0 +1,143 @@
+{% if product.tags contains 'not-returning-product' %}
+  {% assign hide_bis = true %}
+{% endif %}
+
+<div class="addto-cart-anchor"></div>
+<div class="snippet-addto-cart" {{ block.shopify_attributes }} id ="snippet-addto-cart">
+  {%- assign product_form_id = 'product-form-' | append: section.id -%}
+    {%- form 'product'
+      , product
+      , id: product_form_id
+      , class: 'form'
+      , novalidate: 'novalidate'
+      , data-type: 'add-to-cart-form' -%}
+    <input
+      type="hidden"
+      name="id"
+      value="{{ product.selected_or_first_available_variant.id }}">
+    {%- comment -%}<!------------Variant Row----------------------------->{%- endcomment -%}
+    {%- if variant_type == 'row' -%}
+      {% unless product.has_only_default_variant %}
+        {% if template contains 'product.price_product_template' %}
+          {%- render 'product-price-snippet' -%}
+        {% endif %}
+        {% for block in section.blocks %}          
+          {% if block.settings.enable_promo_text %}
+            <div class="promo-text-wrapper" {% if block.settings.promo_title == blank %} style="justify-content: center;"  {% endif %}>
+              <span class="promo-title-pdp">{{ block.settings.promo_title }}</span>
+              <span class="promo-subtitle-pdp">{{ block.settings.promo_subtitle }}</span>
+            </div>
+          {% endif %}
+        {% endfor %}
+        {{ block.settings.enable_promo_text }}
+        <div class="choose-selector {% if pageQuerystring contains 'variant' or choose_selector == false %}hide-selectore-button{% endif %}">
+          {% if product.available %}
+            <a href="javascript:void(0)" class="btn btn_black w-100 dup-add-to-cart">{{ 'products.product.add_to_cart' | t }}
+              {% render 'add-to-cart-arrow' %}
+            </a>
+            <a href="javascript:void(0)" class="btn btn_black w-100 select-size-add-to-cart">{{ 'products.product.size_selector' | t }}</a>
+          {% elsif product.metafields.custom.product_is_weer_op_voorraad %}
+            <a href="javascript:void(0)" class="btn disable full-sold-out w-100 klaviyo-bis-trigger">
+              <span class="sold-out-text">{{ 'products.product.sold_out' | t }}</span>
+              <span>{{ 'products.product.sold_out_2' | t }}</span>
+            </a>
+          {% else %}
+            <a href="javascript:void(0)" class="btn disable w-100">{{ 'products.product.sold_out' | t }}
+            {%- comment -%}
+              <span class="next-option">{%- for option in product.options limit:1 -%}{{- option -}}{%- endfor -%}</span>
+            {%- endcomment -%}
+            </a>
+          {% endif %}
+        </div>
+      {%- endunless -%}
+      <div class="choose-cart {% unless product.has_only_default_variant %}{% unless pageQuerystring contains 'variant' or choose_selector == false %}hide-selectore-button{% endunless %}{% endunless %}">
+        {% if template contains 'product.price_product_template' and product.has_only_default_variant %}
+          {%- render 'product-price-snippet' -%}
+          {% for block in section.blocks %}          
+            {% if block.settings.enable_promo_text %}
+              <div class="promo-text-wrapper"  style="{% if block.settings.promo_title == blank %}justify-content: center;{% endif %}--promo-text-background-color:{{ block.settings.promo_text_background }}; --promo-text-color:{{ block.settings.promo_text_color }}"  >
+                <span class="promo-title-pdp">{{ block.settings.promo_title }}</span>
+                <span class="promo-subtitle-pdp">{{ block.settings.promo_subtitle }}</span>
+              </div>
+            {% endif %}
+          {% endfor %}
+          {{ block.settings.enable_promo_text }}
+        {% endif %}
+        {% if product.available %}
+          <button
+            type="submit"
+            name="add"
+            class="btn btn_black product-addcart add w-100"
+            {% unless product.selected_or_first_available_variant.available %}
+            style="display:none"
+            ;
+            {% endunless %}>
+            <span>
+              {{ 'products.product.add_to_cart' | t }}
+            </span>
+            {% render 'add-to-cart-arrow' %}
+          </button>
+          <button
+          
+            type="submit"
+            name="add"
+            class="btn btn_grey product-addcart2 sold-out-btn w-100 {% unless product.metafields.custom.product_is_weer_op_voorraad %} transperant {% endunless %} {% if product.metafields.custom.product_is_weer_op_voorraad %} klaviyo-bis-trigger {% endif %}"
+          style="{% if product.selected_or_first_available_variant.available %}display: none;{% endif %}" {% unless product.metafields.custom.product_is_weer_op_voorraad %} disabled {% endunless %}>
+            {% if product.metafields.custom.product_is_weer_op_voorraad %}
+              <span class="sold-out-text">{{ 'products.product.sold_out' | t }}</span>
+              <span>{{ 'products.product.sold_out_2' | t }}</span>
+            {% else %}
+              <span>{{ 'products.product.sold_out' | t }}</span>
+            {% endif %}
+          </button>
+        {% else %}
+          {% unless product.tags contains 'coming soon' %}
+            <a class="btn w-100 full-sold-out {% if product.metafields.custom.product_is_weer_op_voorraad %} klaviyo-bis-trigger {% endif %}">
+              {% if product.metafields.custom.product_is_weer_op_voorraad %}
+                <span class="sold-out-text">{{ 'products.product.sold_out' | t }}</span>
+                <span>{{ 'products.product.sold_out_2' | t }}</span>
+              {% else %}
+                <span>{{ 'products.product.sold_out' | t }}</span>
+              {% endif %}
+            </a>
+          {% else %}
+            <a class="btn w-100 full-sold-out klaviyo-bis-trigger coming-soon ">{{ 'products.product.comming_soon' | t }}</a>
+          {% endunless %}
+        {% endif %}
+      </div>
+    {%- else -%}
+      {%- comment -%}<!------------Variant Dropdown----------------------------->{%- endcomment -%}
+      {% unless product.has_only_default_variant %}
+        {% if template contains 'product.price_product_template' %}
+          {%- render 'product-price-snippet', style: 'margin-bottom: 15px;' -%}
+        {% endif %}
+        <div class="choose-selector {% if pageQuerystring contains 'variant' or choose_selector == false %}hide-selectore-button{% endif %}">
+          <a href="javascript:void(0)" class="btn btn_black w-100">{{ 'products.product.size_selector' | t }}</a>
+        </div>
+      {%- endunless -%}
+      <div class="choose-cart {% unless product.has_only_default_variant %}{% unless pageQuerystring contains 'variant' or choose_selector == false %}hide-selectore-button{% endunless %}{% endunless %}">
+        {% if template contains 'product.price_product_template' %}
+          {%- render 'product-price-snippet', style: 'margin-bottom: 15px;' -%}
+        {% endif %}
+        <button
+          type="submit"
+          name="add"
+          {% if product.selected_or_first_available_variant.available == false %}
+          disabled{% endif %}
+          class="btn btn_black product-addcart w-100">
+          <span>
+            {%- if product.selected_or_first_available_variant.available -%}
+              {{ 'products.product.add_to_cart' | t }}
+            {%- else -%}
+              {{ 'products.product.sold_out' | t }}
+            {%- endif -%}
+          </span>
+        </button>
+      </div>
+    {%- endif -%}
+    <div class="product-form-error"></div>
+  {%- endform -%}
+
+
+
+</div>

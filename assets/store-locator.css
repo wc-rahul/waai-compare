@@ -1,0 +1,5 @@
+body.store-locator-stockist .section-rich-text .text-left p {padding:0 40px 20px; line-height: 180%; background: #FAFAF5}
+body.store-locator-stockist .section-custom-code {position: relative; z-index: 1}
+@media(max-width:767px){
+	body.store-locator-stockist .section-rich-text .text-left p {padding:0 15px 20px; line-height: 180%;}
+}

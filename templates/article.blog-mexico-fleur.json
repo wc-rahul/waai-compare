@@ -1,0 +1,284 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_6CVFQQ": {
+      "type": "media-with-intro",
+      "name": "Media with intro",
+      "settings": {
+        "padding_top": 62,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/blog_beelden.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Blush door de ogen </p><p>van fotograaf <em>Fleur Bult</em> & stylist </p><p><em>Daniëlle Kempen</em></p>",
+        "text": "<p>Blush door de ogen van<em>fotograaf Fleur Bult en stylist Daniëlle Kempen</em>– een unieke visie op onze sieraden, vastgelegd in Mexico. Ontdek hoe onze ontwerpen één worden met de<em>levendige energie</em>van dit bijzondere land.<em>We spraken met Fleur</em>en<em>Daniëlle</em>over hun reis, de verschillende creatieve projecten waaraan ze gewerkt hebben in Mexico en hun ervaringen.</p>"
+      }
+    },
+    "text_block_cT7Ltj": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Kun je iets over jezelf vertellen en hoe je creatieve pad je heeft geleid naar je werk als fotograaf?</em></p>",
+        "padding_top": 20,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_kYqVNU": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Fleur</em><strong>:</strong> “Ik heb Beeldende Kunsten gestudeerd aan de KABK in Den Haag, waar ik me in de eerste jaren richtte op tekenen en schilderen. Maar in mijn derde jaar <em>ontdekte ik fotografie en video</em>. Ik kwam er achter dat ik graag in opdracht werk. Daar past fotografie veel beter bij. <em>Na mijn opleiding ben fotografie gaan studeren en gaan assisteren bij andere fotografen</em>, maar al snel voelde ik de drang om zelf te creëren. Ik vind het een geweldig creatief beroep die mij ook nog eens op <em>bijzondere plekken in de wereld brengt</em>.’’</p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_aCXjR9": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Daniëlle</em><strong>:</strong> \"Mijn werk als stylist begon tijdens mijn stage bij <em>Vogue</em> Nederland, waar ik meewerkte aan het eerste Nederlandse nummer, een bijzonder moment. Daarna assisteerde ik verschillende stylisten, vaak in Parijs. <em>Tegelijk ontwikkelde ik mijn eigen stem in mijn carrière en reisde ik veel</em>, vooral naar landen in Midden- en Zuid-Amerika. Al snel ontdekte ik dat mijn inspiratie niet per se de catwalk was, maar de mensen en cultuur. Deze <em>rode draad</em> zie ik nog steeds in mijn werk. Mijn passie draait niet alleen om mode, <em>maar ook om het vertellen van verhalen, de casting en de gehele productie</em>. Tegenwoordig werk ik naast styling ook als creative director/producer en vervolg ik mijn weg naar creative strategist. Een cirkel is altijd rond, en daarom is het voor mij belangrijk om van het <em>begin tot het einde van een proces betrokken te zijn</em>. Alleen op die manier kan iets volledig aanvoelen.’’ </p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "image_block_wqyRPA": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 76,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/IMG_7535_2.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Blush_Mexico_1264.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "text_block_V8JLPX": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Wat heeft jullie geïnspireerd om naar Mexico te reizen en welk werk hebben jullie daar gecreëerd?</em></p>",
+        "padding_top": 20,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_mh7Tbw": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Fleur</em><strong>:</strong> \"Daniëlle en ik wilden een groot, persoonlijk project creëren, wat uiteindelijk '<em>MEXICO: Echoes of Identity</em>' is geworden, en waarmee we sinds 27 maart samen exposeren in Amsterdam. </p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_3w6a9z": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p>Het concept voor de shoot was geïnspireerd door de videoclip <em>Territory</em> van The Blaze, die zich afspeelt in Algerije en een emotioneel verhaal vertelt over een man die terugkeert naar zijn familie na lange tijd in het buitenland. Het laat zien hoe snel dingen kunnen veranderen tijdens zijn afwezigheid en er worden uiteenlopende verhoudingen tussen mannen belicht. De diepgang van de videoclip sprak me aan, en <em>ik wilde daar iets mee doen</em>. </p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_hirGhm": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p>Mexico kwam op ons pad door de bijzondere gezichten op de website van <em>In The Park Management</em> in Mexico-Stad. Ik wilde <em>intieme portretten maken van mensen in hun eigen omgeving</em>, nieuwsgierig naar hun verhaal en roots. Het werd een mix van gecaste modellen en mensen die we op straat ontmoetten.\"</p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_tVeCHe": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Daniëlle</em><strong>:</strong>‘’Midden-Amerika is altijd een<em>grote inspiratiebron</em>voor mij geweest, met landen als Costa Rica, Nicaragua, Panama en ook Mexico. Vooral Costa Rica geeft me het gevoel van thuiskomen:<em>een vorm van stilte en rust,</em>alleen de natuur. Mexico daarentegen is juist heel levendig:<em>de cultuur, mensen, kleuren en creativiteit</em>. Toen ik een tijd geleden in contact kwam met het modellenbureau<em>In The Park Management</em>in MCDX, wist ik dat ik daar ooit heen moest voor een samenwerking.’’</p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "image_block_RmBDRV": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/Blush_Mexico_000000030008.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Blush_Mexico_000000020003.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "text_block_xYAndB": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Welke unieke elementen van het land hebben jouw werk beïnvloed?</em></p>",
+        "padding_top": 20,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_n7rJwx": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Fleur:</em>‘’Mexico is kleurrijk en levendig. Door de bijzondere architectuur zie je een<em>sterk contrast tussen materialen</em>. De<em>bijzondere gezichten</em>met een bepaalde rauwheid maken het anders dan anders. Dat zie je allemaal terug in het werk dat we daar hebben gemaakt.’’</p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_XyePVf": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Daniëlle:</em>“De prachtige diepe kleuren, de<em>levendigheid</em>van de mensen en de stad, en de contrasten van materialen zoals ruw beton, glas en de wilde,<em>jungle-achtige natuur</em>.’’</p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_tMkEk8": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Is er een bijzonder moment, locatie of beeld van de Blush shoot in Mexico dat je bijblijft?</em></p>",
+        "padding_top": 20,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_LUWXhY": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Fleur:</em>“De dag dat we de beelden voor<em>Blush</em>hebben gemaakt was bijzonder. We werkten met een klein team, de zon scheen de hele dag en de sfeer was ontspannen. Het poederige geel en oranje van de muren, de bijzondere jungle achtige binnentuin was typisch Mexicaans. We hebben ook<em>op verschillende marktjes typische Mexicaanse groenten en fruit gekocht</em>en daar de ringen op gelegd voor bijzondere stills. De mooie diepe kleuren van de muren, die van de groenten en dat dan in combinatie met de<em>gouden sieraden.</em>’’</p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_tFYU7n": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Daniëlle:</em>‘’CDMX heeft een aantal bijzondere architecten die prachtige huizen bezitten in de stad. Voor de shoot met <em>Blush </em>huurden we een van deze huizen om daar de shoot te creëren. Een <em>prachtig mid-century gestyled huis</em>, met felgele muren aan de buitenkant en een prachtige, stille groene binnentuin. Een enorm inspirerende plek en<em>oase van rust midden in de drukte</em>van de stad. Het was heerlijk om daar in alle rust te creëren!’’</p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "image_block_JJaCGE": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/Blush_Mexico_1264.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/IMG_7542_2.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "text_block_Bw8UHt": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Wat betekent Blush voor jou, en welk gevoel krijg je als je denkt aan het merk en de stukken die jullie hebben vastgelegd?</em></p>",
+        "padding_top": 20,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_PtGGpM": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Fleur:</em>“Blush roept voor mij<em>herinneringen op aan mijn jeugd</em>. De sieraden met de rode steentjes deden me denken aan mijn moeder, die altijd zulke verfijnde gouden sieraden droeg.<em>Blush is voor mij een bijzonder warm merk</em>, en heel fijn om mee samen te werken omdat we veel vrijheid kregen in ons proces. Door zoveel<em>creativiteit en vrijheid</em>aan de fotograaf over te laten ontstaan naar mijn mening ook de mooiste shoots.</p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "text_block_XfgzaJ": {
+      "type": "text-block",
+      "name": "Text block",
+      "settings": {
+        "content": "<p><em>Daniëlle:</em>“<em>Blush</em>heeft in een zeer korte tijd een<em>heel bijzondere plek veroverd in mijn carrière en vriendschappen</em>. Het team en het merk voelen als een warme en inspirerende familie. Ken je nog dat gevoel van vroeger, toen je kind was en je moeder je het gevoel gaf dat alles mogelijk was in de wereld?<em>Dat gevoel!</em>Heel bijzonder dat een merk dat kan creëren voor zijn team, want<em>alleen in die wereld ontstaan de allermooiste dingen!</em>’’</p>",
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
+    "image_block_rVe4pr": {
+      "type": "image-block",
+      "name": "2 image collage",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image_left": "shopify://shop_images/IMG_7471_2.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Blush_Mexico_000000020011.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_6CVFQQ",
+    "text_block_cT7Ltj",
+    "text_block_kYqVNU",
+    "text_block_aCXjR9",
+    "image_block_wqyRPA",
+    "text_block_V8JLPX",
+    "text_block_mh7Tbw",
+    "text_block_3w6a9z",
+    "text_block_hirGhm",
+    "text_block_tVeCHe",
+    "image_block_RmBDRV",
+    "text_block_xYAndB",
+    "text_block_n7rJwx",
+    "text_block_XyePVf",
+    "text_block_tMkEk8",
+    "text_block_LUWXhY",
+    "text_block_tFYU7n",
+    "image_block_JJaCGE",
+    "text_block_Bw8UHt",
+    "text_block_PtGGpM",
+    "text_block_XfgzaJ",
+    "image_block_rVe4pr"
+  ]
+}

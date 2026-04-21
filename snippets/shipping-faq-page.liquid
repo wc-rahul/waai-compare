@@ -1,0 +1,59 @@
+{%- for block in section.blocks -%}
+  {% if block.type == 'shipping' %}
+    <div class="accordian-wrap{% unless page.handle == 'vacatures-1' %}{% if forloop.index == 1 %} active{% endif %}{% endunless %}">
+      {%- if block.settings.question != blank -%}
+        <{{ section.settings.question_title_select }} class="accordian-title">
+          {{- block.settings.question }}
+          <svg width="13" height="8" viewBox="0 0 13 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.3984 1.15723L6.41974 7.14202" stroke="#454545" stroke-width="0.7" stroke-miterlimit="10"></path>
+            <path d="M6.65109 7.38549L0.398438 1.13281" stroke="#454545" stroke-width="0.7" stroke-miterlimit="10"></path>
+          </svg>
+        </{{ section.settings.question_title_select }}>
+      {%- endif -%}
+      <div class="accordian-content{% if page.handle == 'vacatures-1' %} n_active{% endif %}">
+        {% for i in (1..4) %}
+          {% capture title %}title{{i}}{% endcapture %}
+          {% assign title = block.settings[title] %}
+
+          {% capture first_txt %}first_txt{{i}}{% endcapture %}
+          {% assign first_txt = block.settings[first_txt] %}
+          {% assign text = first_txt | replace: '<p>', '' | replace: '</p>', '' %}
+          {% assign first_cnt = text | split: '|' | first %}
+          {% assign last_cnt = text | split: '|' | last %}
+
+          {% capture sec_txt %}sec_txt{{i}}{% endcapture %}
+          {% assign sec_txt = block.settings[sec_txt] %}
+          {% assign text1 = sec_txt | replace: '<p>', '' | replace: '</p>', '' %}
+          {% assign first_cnt1 = text1 | split: '|' | first %}
+          {% assign last_cnt1 = text1 | split: '|' | last %}
+
+          {% capture btn_txt %}btn_txt{{i}}{% endcapture %}
+          {% assign btn_txt = block.settings[btn_txt] %}
+          {% capture btn_url %}btn_url{{i}}{% endcapture %}
+          {% assign btn_url = block.settings[btn_url] %}
+          
+          {%- if title != blank -%}
+            <div class="ac-title">{{ title }}</div>
+          {%- endif -%}
+          {%- if text != blank -%}
+            <div class="ac-cnt">
+              <div class="time-txt">{{ first_cnt }}</div>
+              <div class="cost-txt">{{ last_cnt }}</div>
+            </div>
+          {%- endif -%}
+          {%- if text1 != blank -%}
+            <div class="ac-cnt">
+              <div class="time-txt">{{ first_cnt1 }}</div>
+              <div class="cost-txt">{{ last_cnt1 }}</div>
+            </div>
+          {%- endif -%}
+          {% if btn_url != blank and btn_txt != blank %}
+            <div class="ac-btn">
+              <a href="{{ btn_url }}" class="btn">{{ btn_txt}}</a>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  {% endif %}
+{%- endfor -%}

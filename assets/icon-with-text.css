@@ -1,0 +1,16 @@
+.main-icon-with-text{width:75%}
+.main-icon-with-text .title{line-height:180%;font-style:italic}
+.main-icon-with-text .desc{margin-top:10px}
+.main-icon-with-text .icon{margin-top:30px}
+.main-icon-with-text{padding-top:120px;padding-bottom:120px}
+
+
+@media(max-width:1199px){
+  .main-icon-with-text{padding-top:60px;padding-bottom:60px}
+}
+
+@media(max-width:991px){
+  .main-icon-with-text{padding:40px 12px 40px 0;width:100%}
+}
+
+

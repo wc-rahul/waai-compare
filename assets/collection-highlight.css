@@ -1,0 +1,14 @@
+.main-collection-highlight{padding:120px 0 60px 0;text-align:center}
+.main-collection-highlight .title{max-width:456px;width:100%;margin:0 auto;margin-top:10px}
+.main-collection-highlight .sub-title{line-height:180%}
+.main-collection-highlight .bottom-image{margin-top:70px;position:relative}
+.main-collection-highlight .bottom-image img{width:100%}
+.main-collection-highlight .bottom-image .banner-text{position: absolute;top: 50%;left: 50%;transform: translate(-50%, -50%);width:100%;z-index:1}
+
+.main-collection-highlight .collection-top{position: sticky;top: 300px;}
+
+@media(max-width:991px){
+  .main-collection-highlight{padding:50px 0}
+  .main-collection-highlight .bottom-image{margin-top:60px}
+}
+

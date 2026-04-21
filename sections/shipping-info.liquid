@@ -1,0 +1,116 @@
+{{ 'shiping-info.css' | asset_url | stylesheet_tag }}
+
+
+<section class="section-shiping-info section-id-{{section.id}} container">
+  <div class="main-shiping-info row">
+    {% for block in section.blocks %}
+              {% case block.settings.zone_restriction %}
+                {% when 'none' %}
+                  {% assign show_content = true %} 
+                {% when 'exclude' %}
+                  {% assign show_content = true %} 
+              	{% assign zones = block.settings.zones | split: "," %}
+                	{% for zone in zones%}
+                	  {% if zone == localization.country.iso_code %}
+                		{% assign show_content = false %}
+                		{% break %} 
+                	  {% endif %}
+                  {% endfor %}      
+                {% when 'include' %} 
+                  {% assign show_content = false %} 
+              	{% assign zones = block.settings.zones | split: "," %}
+                	{% for zone in zones%}
+                	  {% if zone == localization.country.iso_code %}
+                		{% assign show_content = true %}
+                		{% break %} 
+                	  {% endif %}
+                  {% endfor %}
+              {% endcase %}  
+                
+              {% if show_content %}
+                <div class="singal-shiping-info col-4 col-sm-12">
+                  <p class="sub_title">{{ block.settings.sub_title }}</p>
+                  {% if block.settings.url != blank %}
+                    <a href="{{ block.settings.url }}"><h3 class="title">{{ block.settings.title }}</h3></a>
+                    {% else %}
+                    <h3 class="title">{{ block.settings.title }}</h3>
+                  {% endif %}
+                </div>
+              {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+
+
+{% schema %}
+  {
+    "name": "Shipping Info",
+    "settings": [
+
+    ],
+    "blocks":[
+      {
+        "type":"text",
+        "name":"text",
+        "settings":[
+          {
+            "type":"text",
+            "id":"title",
+            "label":"title"
+          },
+          {
+            "type":"text",
+            "id":"sub_title",
+            "label":"sub title"
+          },
+          {
+            "type":"url",
+            "id":"url",
+            "label":"link"
+          },
+          {
+            "type": "select",
+            "id": "zone_restriction",
+            "label": "Zone restriction",
+            "options": [
+              {
+                "value": "none",
+                "label": "None"
+              },
+              {
+                "value": "exclude",
+                "label": "Hide on selected zones"
+              },
+              {
+                "value": "include",
+                "label": "Show only on selected zones"
+              }
+            ],
+            "default": "none"
+          },
+          {
+            "type": "text",
+            "id": "zones",
+            "label": "Restricted zones (iso code)"
+          },
+          {
+            "type": "paragraph",
+            "content": "If you'd only like to display this message in certain locations you can add (CAPITALIZED) iso codes here split by ','"
+          }
+        ]
+      }
+    ],
+    "presets":[
+      {
+        "name":"Shipping Info"
+      }
+    ]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

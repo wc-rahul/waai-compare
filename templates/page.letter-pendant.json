@@ -1,0 +1,50 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-page",
+  "sections": {
+    "f43f4013-962b-4c06-977f-0069134ee8fe": {
+      "type": "blog-banner",
+      "settings": {
+        "enable_section": true,
+        "enable_banner": true,
+        "image": "shopify://shop_images/Blush_letters_collection_listing_page_74c57594-5f4b-4868-86b5-93a7ef56b0ab.jpg",
+        "mobile_image": "shopify://shop_images/Blush_letters_collection_listing_page_74c57594-5f4b-4868-86b5-93a7ef56b0ab.jpg",
+        "desktop_fix_height": true,
+        "desktop_height": 400,
+        "mobile_fix_height": true,
+        "mobile_height": 300,
+        "ovarlay": "",
+        "margin_bottom": 52,
+        "caption_position": "above_image",
+        "title": "Kettingen met letter",
+        "paragraph": "<p>Vind jouw gouden ketting met letter aanhanger met jouw eigen initiaal of die van een geliefde.</p>",
+        "caption_color": "#454545",
+        "text_alignment": "center",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "bottom",
+        "mobile_text_alignment": "center",
+        "mobile_horizontal_alignment": "center",
+        "mobile_vertical_alignment": "bottom"
+      }
+    },
+    "product_variant_grid_c4DJFJ": {
+      "type": "product-variant-grid",
+      "settings": {
+        "product": "letter-collier-3155ygo-14k-geelgoud",
+        "desktop_grid": 4
+      }
+    }
+  },
+  "order": [
+    "f43f4013-962b-4c06-977f-0069134ee8fe",
+    "product_variant_grid_c4DJFJ"
+  ]
+}

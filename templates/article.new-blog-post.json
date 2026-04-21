@@ -1,0 +1,167 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "banner": {
+      "type": "article-banner",
+      "disabled": true,
+      "settings": {
+        "desktop_fix_height": true,
+        "desktop_height": 500,
+        "mobile_fix_height": true,
+        "mobile_height": 500,
+        "text_alignment": "center",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "middle",
+        "mobile_text_alignment": "center",
+        "mobile_horizontal_alignment": "center",
+        "mobile_vertical_alignment": "middle"
+      }
+    },
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "16492194508c3f1b3b": {
+      "type": "featured-blog",
+      "disabled": true,
+      "settings": {
+        "title": "More <span>golden</span> stories",
+        "title_alignment": "center",
+        "limit": 2,
+        "desktop_grid": 2,
+        "mob_grid": "one_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    },
+    "media_with_intro_MqhPRw": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "image": "shopify://shop_images/Journal_HR_groter.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p>Question to<br/><em>Paul Bellart</em></p>",
+        "text": "<p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.</p>",
+        "button_text": "dew",
+        "button_link": "shopify://products/92243120-walnut-sieraden-reisetui"
+      }
+    },
+    "text_block_FJ3YH7": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><em>Why do we use it?<br/><br/></em>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).<br/><br/><br/><em>Where can I get some?<br/><br/></em>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with a handful of model sentence structures, to generate Lorem Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from repetition, injected humour, or non-characteristic words etc.</p>",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "image_block_k3WQN9": {
+      "type": "image-block",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 32,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 28,
+        "image_left": "shopify://shop_images/Homepage_banner_Ireland_mobile.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/Blush_NYE_homepage_banner_desktop.jpg",
+        "image_right_position": "center",
+        "pad_around": 62,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "image_with_text_block_BGMfGx": {
+      "type": "image-with-text-block",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "flex_direction": "row",
+        "flex_direction_mob": "column",
+        "image": "shopify://shop_images/FOTO11_319_kopie.jpg",
+        "image_position": "center",
+        "pad_around": 0,
+        "pad_mob_around": 0,
+        "image_url": "",
+        "text": "<p><em>Why do we use it?<br/><br/></em>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).<br/><br/><br/><em>Where can I get some?<br/><br/></em>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words, combined with a handful of model sentence structures, to generate Lorem Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from repetition, injected humour, or non-characteristic words etc.</p>",
+        "text_position": "center"
+      }
+    },
+    "large_image_block_nnmX6z": {
+      "type": "large-image-block",
+      "name": "blog_Large image block",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/Medium_gold_ear_charms_b38bf436-8bc6-4631-92e4-24eb13928f32.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "pad_around": 0,
+        "pad_mob_around": 0
+      }
+    },
+    "shop_the_look_blog_fFwArN": {
+      "type": "shop-the-look-blog",
+      "name": "blog_shop the look",
+      "settings": {
+        "title": "Shop the Look",
+        "banner_image": "shopify://shop_images/Banner_new_collection_page.jpg",
+        "select_products": [
+          "blush-ring-1607wdi-wit-goud-14k-met-diamant",
+          "blush-ring-1609bdi-geel-en-wit-goud-14k-met-diamant",
+          "blush-armband-2179ygo-14k-geelgoud",
+          "collier-3200ylg-14k-geel-goud-met-lab-grown-diamant"
+        ]
+      }
+    },
+    "blog_product_grid_Bp6JpT": {
+      "type": "blog-product-grid",
+      "name": "blog_product carousel",
+      "settings": {
+        "title": "<p>Shop our most loved styles</p>",
+        "btn": "Shop now",
+        "btn_url": "shopify://collections/alle-sieraden",
+        "heading_selector": "h2",
+        "collection": "alle-sieraden",
+        "layout": "grid",
+        "loop_infinite": true,
+        "amount_of_products": 4,
+        "grid_columns": 4,
+        "grid_rows": 2,
+        "mobile_columns": 1,
+        "mobile_rows": 3,
+        "background_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "main",
+    "16492194508c3f1b3b",
+    "media_with_intro_MqhPRw",
+    "text_block_FJ3YH7",
+    "image_block_k3WQN9",
+    "image_with_text_block_BGMfGx",
+    "large_image_block_nnmX6z",
+    "shop_the_look_blog_fFwArN",
+    "blog_product_grid_Bp6JpT"
+  ]
+}

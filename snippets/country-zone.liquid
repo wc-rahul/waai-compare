@@ -1,0 +1,11 @@
+{% assign email = section.settings.email %}
+{% assign email_txt = email | replace: '<p>', '' | replace: '</p>', '' %}
+{% assign first_cnt = email_txt | split: '|' | first %}
+{% assign last_cnt = email_txt | split: '|' | last %}
+
+{%- if email_txt != blank -%}
+  <div class="ac-cnt">
+    <div class="time-txt">{{ first_cnt }}</div>
+    <div class="cost-txt">{{ last_cnt }}</div>
+  </div>
+{%- endif -%}

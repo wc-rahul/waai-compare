@@ -1,0 +1,36 @@
+{{ 'ear-charms-next-coll.css' | asset_url | stylesheet_tag }}
+<section class="section-ear-charms-next-coll section-id-{{ section.id }}">
+  <div class="ear-charms-next-coll">
+    {%- if section.settings.title != blank -%}<span>{{ section.settings.title }}</span>{%- endif -%}
+    {%- if section.settings.button-label != blank or section.settings.button-link != blank -%}
+    <a href="{{ section.settings.button-link }}" class="btn btn_s_outline"><span>{{ section.settings.button-label }}</span></a>
+    {%- endif -%}
+  </div>
+</section>
+{% schema %}
+  {
+    "name": "Ear Next Collection",
+    "settings": [
+      {
+        "type": "text",
+        "id":"title",
+        "label": "Heading"
+      },
+      {
+        "type":"text",
+        "id":"button-label",
+        "label": "Button Label"
+      },
+      {
+        "type":"url",
+        "id":"button-link",
+        "label": "Button Link"
+      }
+    ],
+    "presets":[
+      {
+        "name": "Ear Next Collection"
+      }
+    ]
+  }
+{% endschema %}

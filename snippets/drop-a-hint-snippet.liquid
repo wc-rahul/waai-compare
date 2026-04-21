@@ -1,0 +1,90 @@
+{{ 'drop-a-hint.css ' | asset_url | stylesheet_tag }}
+{%- assign product_name = product.title -%}
+{%- assign product_url = shop.url | append: product.url -%}
+{%- assign product_price = product.selected_or_first_available_variant.price | money -%}
+{%- assign custom_message = section.settings.custom_message -%}
+{%- assign custom_email_subject = section.settings.email_subject -%}
+{%- assign whatsapp_text = custom_message | append: " " | append: product_name | append: " - " | append: product_price | append: " " | append: product_url -%}
+{%- assign email_subject = custom_email_subject | append: product_name -%}
+{%- assign email_body = custom_message | append: " " | append: product_name | append: " - " | append: product_price | append: " " | append: product_url -%}
+
+<!-- Drop a hint trigger -->
+<div class="drop-hint-trigger">
+  <button class="drop-hint-btn" onclick="openDropHintModal(event)" style="background: none; border: none; color: inherit; cursor: pointer; font-size: inherit; font-family: inherit; padding: 0;">
+    {{ section.settings.drop_hint_title }}
+    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="10" viewBox="0 0 17 10" fill="none">
+    <path d="M16.987 0.346475C16.987 0.346475 16.9805 0.292712 16.9674 0.268817C16.9609 0.244922 16.9413 0.221027 16.9282 0.197133C16.9217 0.185185 16.9151 0.167264 16.9086 0.155317C16.9086 0.149343 16.8955 0.143369 16.8825 0.137395C16.8628 0.113501 16.8367 0.101553 16.8171 0.083632C16.7975 0.0657109 16.7713 0.0537634 16.7517 0.041816C16.7256 0.0298686 16.6994 0.0238949 16.6733 0.0179211C16.6406 0.0119474 16.6145 0.00597372 16.5818 0H16.5491H0.450982H0.418302C0.385622 0 0.359478 0.00597372 0.326798 0.0179211C0.300655 0.0238949 0.274511 0.0298686 0.248367 0.041816C0.222223 0.0537634 0.202615 0.0657109 0.183007 0.083632C0.156863 0.101553 0.137255 0.119474 0.117647 0.137395C0.111111 0.143369 0.0980395 0.149343 0.0915035 0.155317C0.0784316 0.167264 0.0784316 0.185185 0.0718956 0.197133L0.0326798 0.268817C0.0261439 0.292712 0.0196079 0.322581 0.0130719 0.346475C0.0130719 0.364397 0 0.376344 0 0.394265V9.59379C0 9.81481 0.196079 10 0.444446 10H16.5556C16.7974 10 17 9.82079 17 9.59379V0.394265C17 0.394265 16.9936 0.364397 16.987 0.346475ZM8.50345 5.41219L1.77799 0.800478H15.2356L8.51014 5.41219H8.50345ZM0.889101 1.20076L8.23553 6.23665C8.23553 6.23665 8.2486 6.23665 8.26167 6.2486C8.28782 6.26652 8.31396 6.2725 8.34664 6.28444C8.37278 6.29639 8.39893 6.30237 8.42507 6.30834H8.51004H8.59501C8.62115 6.30834 8.64729 6.29042 8.67344 6.28444C8.69958 6.2725 8.73226 6.26652 8.75841 6.2486C8.76494 6.2486 8.77148 6.2486 8.78455 6.23665L16.131 1.20076V9.1935H0.889101V1.20076Z" fill="#4F392B"/>
+    </svg>
+  </button>
+</div>
+<!-- Drop a hint modal -->
+<div id="drop-hint-modal" class="drop-hint-modal" style="display: none;">
+  <div class="drop-hint-modal-backdrop" onclick="closeDropHintModal()"></div>
+  <div class="drop-hint-modal-content">
+      <button class="drop-hint-modal-close" onclick="closeDropHintModal()" aria-label="Close modal">
+        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 13 13" fill="none">
+        <path d="M0.695312 1L11.8037 12" stroke="#454545" stroke-miterlimit="10"/>
+        <path d="M11.8037 1L0.695312 12" stroke="#454545" stroke-miterlimit="10"/>
+        </svg>
+      </button>
+      <div class="drop-hint-modal-body">
+        <h3 class="drop-hint-modal-title">{{ section.settings.drop_hint_title }}</h3>
+      <p class="drop-hint-modal-description">
+        {{ section.settings.drop_hint_desc | strip_html }}
+      </p>
+      <div class="drop-hint-share-buttons">
+        <!-- WhatsApp Share Button -->
+        <button 
+          type="button"
+          onclick="shareViaWhatsApp('{{ whatsapp_text | url_encode }}')" 
+          class="btn drop-hint-share-btn"
+          aria-label="Share via WhatsApp"
+        >
+          WhatsApp
+        </button>
+
+        <!-- Email Share Button -->
+        <button 
+          type="button"
+          onclick="shareViaEmail('{{ email_subject | url_encode }}', '{{ email_body | url_encode }}')" 
+          class="btn drop-hint-share-btn"
+          aria-label="Share via Email"
+        >
+          Email
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function openDropHintModal(event) {
+  event.preventDefault();
+  document.getElementById('drop-hint-modal').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+}
+
+function closeDropHintModal() {
+  event.preventDefault();
+  document.getElementById('drop-hint-modal').style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+// Share functions that don't create crawlable links
+function shareViaWhatsApp(text) {
+  const url = 'https://wa.me/?text=' + text;
+  window.open(url, '_blank', 'noopener,noreferrer');
+}
+
+function shareViaEmail(subject, body) {
+  const url = 'mailto:?subject=' + subject + '&body=' + body;
+  window.location.href = url;
+}
+
+// Close modal when pressing Escape key
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    closeDropHintModal();
+  }
+});
+</script>

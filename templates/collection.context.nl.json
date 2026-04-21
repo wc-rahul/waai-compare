@@ -1,0 +1,27 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "collection.json",
+  "context": {
+    "market": "nl"
+  },
+  "sections": {
+    "empty_collection_erQjmB": {
+      "settings": {
+        "klaviyo_title": "",
+        "klaviyo_nl": "<div class=\"klaviyo-form-VqXKen\"></div>",
+        "klaviyo_fr": "<div class=\"klaviyo-form-U44prf\"></div>",
+        "klaviyo_de": "<div class=\"klaviyo-form-ScEfGY\"></div>",
+        "klaviyo_en": "<div class=\"klaviyo-form-Uiiauk\"></div>"
+      },
+      "blocks": {}
+    }
+  }
+}

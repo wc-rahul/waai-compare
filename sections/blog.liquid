@@ -1,0 +1,128 @@
+{{ 'blog-post.css' | asset_url | stylesheet_tag }}
+<div class="blog_post">
+  {% if section.blocks.size > 0 %}
+    <div class="blog_grid">
+      {% for block in section.blocks limit: 1 %}
+        {% if block.type == 'article' %}
+          {% assign article = block.settings.article_post %}
+          {% if article != blank %}
+            <div class="blog_item first_cls col-12">
+              <a href="{{ article.url }}" class="ar_img">
+                <img src="{{ article.image | img_url:'master' }}" alt="{{ article.image.alt | escape }}">
+                <div class="ar_detail">
+                  <h2 class="ar_ttle">{{ article.title }}</h2>
+                  <p class="ar_excerpt">{{ article.excerpt }}</p>
+                  {% if article.metafields.custom.real_time != blank %}
+                    <div class="ar_publs">
+                      {{ article.metafields.custom.real_time }}
+                      {{ 'blogs.article.minutes' | t }}
+                    </div>
+                  {% endif %}
+                </div>
+              </a>
+            </div>
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+      <div class="container">
+        {% if section.settings.title != blank %}
+          <h2 class="bl_sec_title col-12">{{ section.settings.title }}</h2>
+        {% endif %}
+        <div class="row gap-40">
+          {% for block in section.blocks offset: 1 %}
+            {% if block.type == 'article' %}
+              {% comment %} {% render 'article-card-new', block: block, article: block.settings.article_post %} {% endcomment %}
+              {% if block.settings.article_post != blank %}
+                <div class="blog_item next_cls col col-6 col-xsm-12 swiper-slide">
+                  <a href="{{ block.settings.article_post.url }}" class="ar_img">
+                    <div class="ar_bnr">
+                      <img src="{{ block.settings.article_post.image | img_url:'master' }}" alt="{{ block.settings.article_post.image.alt | escape }}">
+                      {% if block.settings.article_post.metafields.custom.real_time != blank %}
+                        <div class="ar_publs">
+                          {{ block.settings.article_post.metafields.custom.real_time }}
+                          {{ 'blogs.article.minutes' | t }}
+                        </div>
+                      {% endif %}
+                    </div>
+                    <h2 class="ar_ttle">{{ block.settings.article_post.title }}</h2>
+                    <div class="ar_detail">
+                      <p class="ar_excerpt">{{ block.settings.article_post.excerpt |  strip_html | truncate: 140 }}</p>
+                      <div class="read_btn">{{ 'blogs.article.read_more' | t }}</div>
+                    </div>
+                  </a>
+                </div>
+              {% endif %}
+              
+            {% endif %}
+            {% if block.type == 'email' %}
+              <div class="blog_item nws_bg_clr col col-6 col-xsm-12">
+                <div class="news_inner">
+                  <div class="news_cnt">
+                    {% if block.settings.title != blank %}
+                      <h5 class="nws_title">{{ block.settings.title }}</h5>
+                    {% endif %}
+                    {% if block.settings.cnt != blank %}
+                      <div class="nws_cnt">{{ block.settings.cnt }}</div>
+                    {% endif %}
+                    {% if block.settings.text != blank %}
+                      <div class="sgup_txt">{{ block.settings.text }}</div>
+                    {% endif %}
+                    <div class="klvy_form"><div class="{{- 'blogs.blog.klaviyo' | t -}}"></div></div>
+                  </div>
+                </div>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "Blog post",
+  "settings": [
+    {
+      "type":"text",
+      "id":"title",
+      "label":"Title"
+    }
+  ],
+  "blocks":[
+    {
+      "name":"Article",
+      "type":"article",
+      "settings":[
+        {
+          "type":"article",
+          "id":"article_post",
+          "label":"Articel"
+        }
+      ]
+    },
+    {
+      "name":"Email",
+      "type":"email",
+      "limit": 1,
+      "settings":[
+        {
+          "type":"text",
+          "id":"title",
+          "label":"Title"
+        },
+        {
+          "type":"richtext",
+          "id":"cnt",
+          "label":"Content"
+        },
+        {
+          "type":"text",
+          "id":"text",
+          "label":"Custom text"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

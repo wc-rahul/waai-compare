@@ -1,0 +1,88 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_D8FRqV": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/L2710977.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "heading": "<p><em>Valentijnsdag</em>, zeg </p><p>het met je hart</p>",
+        "text": "<p>Wil jij mijn <em>Valentijn </em>zijn? Een simpele vraag die op <em>14 februari</em> bij veel mensen leeft en op duizenden kaarten geschreven staat. Het is een simpele vraag, maar de<em> intentie erachter </em>heeft een groter doel, met deze vraag laat je jouw speciale persoon zien hoeveel je van diegene houdt en hen waardeert. Op <em>Valentijnsdag </em>maken mensen gebaren - groot of klein, <em>om zo deze vraag </em>te kunnen stellen en hiermee hun gevoelens te kunnen uiten. Maar gevoelens op een kaart zetten en een geschikt cadeau kiezen kan een uitdaging zijn. <em>Esther Howland</em>, ook wel bekend als <em>‘The Mother of the American Valentine’ </em>heeft hier de perfecte oplossing in het leven geroepen.</p>"
+      }
+    },
+    "text_block_BTRWgm": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Toen <em>Esther Howland </em>in de 19e eeuw een <em>Valentijnskaart ontving</em> van een zakenpartner van haar vader uit Engeland, prachtig versierd met kant en bloemen, was zij geïntrigeerd door de handgemaakte en unieke kaart. Ze dacht echter dat zij mooiere kaarten kon ontwerpen. Ze verzamelde een <em>groep lokale vrouwen </em>en<em> vrienden</em> om een productielijn te vormen om de kaarten die ze ontwierp zorgvuldig te vervaardigen, en zo ontstond een<em> bloeiend Valentijnsbedrijf.</em></p><p> </p><p><em>Elke kaart </em>was prachtig versierd met linten, kant, artistieke illustraties, extra geheime deurtjes en kleine envelopjes aan de binnenkant, waar je extra verborgen berichten, haarlokken of zelfs verlovingsringen in kon stoppen. Esther realiseerde zich dat sommige klanten moeite hadden met het vinden van de <em>juiste woorden</em> om op hun kaartje te schrijven. Geïnspireerd door een boekje dat haar vader een paar jaar eerder had geschreven, maakte Esther haar <em>eigen boekje</em> met 31 pagina’s vol verzen waaruit klanten de perfecte tekst konden kiezen, om zo <em>hun gevoelens</em> met hun<em> valentijn</em> te delen.</p>",
+        "padding_top": 20,
+        "padding_bottom": 60
+      }
+    },
+    "image_block_fXmTEr": {
+      "type": "image-block",
+      "name": "blog_2 image collage",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 0,
+        "image_left": "shopify://shop_images/L2710996.jpg",
+        "image_left_position": "center",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/L2720012.jpg",
+        "image_right_position": "center",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "text_block_Gb7xDT": {
+      "type": "text-block",
+      "name": "blog_Text block",
+      "settings": {
+        "content": "<p>Of je nu een <em>mooi sieraad cadeau</em> wilt doen of een zorgvuldig uitgekozen kaartje wilt versturen - uiteindelijk gaat het om<em> de intentie</em> en <em>de tijd</em> die je neemt om<em> jouw </em>dierbare te laten zien hoeveel jij diegene waardeert en wat de persoon voor jou betekent. Niet alleen op 14 februari, maar op <em>elke dag</em> waarop het voelt als <em>Valentijnsdag.</em></p>",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_D8FRqV",
+    "text_block_BTRWgm",
+    "image_block_fXmTEr",
+    "text_block_Gb7xDT",
+    "featured_blog_neX9NU"
+  ]
+}

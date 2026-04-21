@@ -1,0 +1,227 @@
+<section class="section-image-with-text-block section-id-{{section.id}}">
+    <div class="section-media">
+        {%- liquid
+        assign media_image = section.settings.image
+        -%}
+        {%- if media_image != blank -%}
+            {%- if section.settings.image_url != blank -%}
+                <a href="{{ section.settings.image_url }}">
+                    {{- media_image | image_url: width: 1920 | image_tag: loading: 'lazy', width: media_image.width, height: media_image.height -}}
+                </a>
+            {%- else -%}
+                {{- media_image | image_url: width: 1920 | image_tag: loading: 'lazy', width: media_image.width, height: media_image.height -}}
+            {%- endif -%}
+        {%- endif -%}
+    </div>
+    <div class="section-text">
+        <h1>{{ section.settings.heading }}</h1>
+        <div class="text">{{ section.settings.text | raw }}</div>
+    </div>
+</section>
+
+<style>
+    .section-image-with-text-block.section-id-{{section.id}} {padding:0 15vw;padding-bottom:{{ section.settings.padding_bottom }}px;padding-top:{{ section.settings.padding_top }}px; background-color: var(--color-creme);display: flex; gap: 20px; flex-direction:{{ section.settings.flex_direction }};}
+    .section-image-with-text-block.section-id-{{section.id}} .section-media img { aspect-ratio: 9/12; object-fit: cover; object-position: {{ section.settings.image_position}}; height:100%}
+    .section-image-with-text-block.section-id-{{section.id}} .section-text { padding: 0 50px; display: flex; flex-direction: column; justify-content: {{ section.settings.text_position }};}
+    .section-image-with-text-block.section-id-{{section.id}} .section-text .text{line-height: 120%;}
+
+    @media (min-width:992px) {
+        .section-image-with-text-block.section-id-{{section.id}} .section-media {max-width: 40vw;}
+        .section-image-with-text-block.section-id-{{section.id}} .section-text .text{max-width: 30vw;}
+        {% if section.settings.flex_direction == "row" %}
+        .section-image-with-text-block.section-id-{{section.id}} .section-media img { padding: {{ section.settings.pad_around }}px {{ section.settings.pad_around }}px {{ section.settings.pad_around }}px 0;}
+        {% else %}
+            .section-image-with-text-block.section-id-{{section.id}} .section-media img { padding: {{ section.settings.pad_around }}px 0 {{ section.settings.pad_around }}px {{ section.settings.pad_around }}px;}
+        {% endif %}
+    }
+
+    @media (max-width:991px) {
+        .section-image-with-text-block.section-id-{{section.id}} {padding-left: 30px;padding-right: 30px;padding-bottom:{{ section.settings.padding_mob_bottom }}px;padding-top:{{ section.settings.padding_mob_top }}px; gap: 30px; flex-direction:{{ section.settings.flex_direction_mob }}}
+        .section-image-with-text-block.section-id-{{section.id}} .section-text {padding: 0;}
+        .section-image-with-text-block.section-id-{{section.id}} .section-media img {padding: {{ section.settings.pad_mob_around }}px;}
+    }
+</style>
+
+{% schema %}
+{
+    "name": "blog_Image text block",
+    "class": "index-section",
+    "settings": [
+        {
+            "type":"header",
+            "content":"Padding desktop"
+        },
+        {
+            "type": "range",
+            "id": "padding_top",
+            "label": "Padding desktop top",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 60
+        },
+        {
+            "type": "range",
+            "id": "padding_bottom",
+            "label": "Padding desktop bottom",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 60
+        },
+        {
+            "type":"header",
+            "content":"Padding mobile"
+        },
+        {
+            "type": "range",
+            "id": "padding_mob_top",
+            "label": "Padding mobile top",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 30
+        },
+        {
+            "type": "range",
+            "id": "padding_mob_bottom",
+            "label": "Padding mobile bottom",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 30
+        },
+        {
+            "type":"header",
+            "content":"Column order"
+        },
+        {
+            "type": "select",
+            "id": "flex_direction",
+            "label": "Image Desktop Left/Right ",
+            "default": "row",
+            "options": [
+                {
+                    "value": "row",
+                    "label": "Image Left"
+                },
+                {
+                    "value": "row-reverse",
+                    "label": "Image Right"
+                }
+            ]
+        },
+        {
+            "type": "select",
+            "id": "flex_direction_mob",
+            "label": "Image Mobile Top/Bottom",
+            "default": "column",
+            "options": [
+                {
+                    "value": "column",
+                    "label": "Image Top"
+                },
+                {
+                    "value": "column-reverse",
+                    "label": "Image Bottom"
+                }
+            ]
+        },
+        {
+            "type":"header",
+            "content":"Image settings"
+        },
+        {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+        },
+        {
+            "type": "select",
+            "id": "image_position",
+            "label": "Image position",
+            "default": "center",
+            "options": [
+                {
+                    "value": "center",
+                    "label": "Center"
+                },
+                {
+                    "value": "left",
+                    "label": "Left"
+                },
+                {
+                    "value": "right",
+                    "label": "Right"
+                },
+                {
+                    "value": "top",
+                    "label": "Top"
+                },
+                {
+                    "value": "bottom",
+                    "label": "Bottom"
+                }
+            ]
+        },
+        {
+            "type": "range",
+            "id": "pad_around",
+            "label": "Padding around image desktop",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 0
+        },
+        {
+            "type": "range",
+            "id": "pad_mob_around",
+            "label": "Padding around image mobile",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 0
+        },
+        {
+            "type": "url",
+            "id": "image_url",
+            "label": "Image URL"
+        },
+        {
+            "type":"header",
+            "content":"Text settings"
+        },
+        {
+            "type": "richtext",
+            "id": "text",
+            "label": "Text"
+        },
+        {
+            "type": "select",
+            "id": "text_position",
+            "label": "Text position",
+            "default": "flex-start",
+            "options": [
+                {
+                    "value": "flex-start",
+                    "label": "Top"
+                },
+                {
+                    "value": "center",
+                    "label": "Center"
+                },
+                {
+                    "value": "flex-end",
+                    "label": "Bottom"
+                }
+            ]
+        }
+        ],
+    "presets": [
+        {
+            "name": "blog_Image text block",
+            "category": "Media"
+        }
+    ]
+}
+{% endschema %}

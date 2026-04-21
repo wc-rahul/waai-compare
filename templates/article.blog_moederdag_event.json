@@ -1,0 +1,152 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-article",
+  "sections": {
+    "main": {
+      "type": "article-template",
+      "disabled": true,
+      "settings": {}
+    },
+    "media_with_intro_teaxND": {
+      "type": "media-with-intro",
+      "settings": {
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30,
+        "image": "shopify://shop_images/blog_beelden_7.jpg",
+        "image_position": "right",
+        "image_url": "",
+        "heading": "<p>Blush moederdag event - Het Vieren van Moederlijke Verbondenheid</p>",
+        "text": "<p>Afgelopen donderdag organiseerden we een <em>ontbijt </em>in Amsterdam <em>voor 25 vrouwen</em>, ter viering van moederlijke verbondenheid.<br/><br/>Met<em> Moederdag</em> in aantocht, wilden we stilstaan bij de betekenis van deze moederlijke liefde en de sterke verbinding die deze band vormt. We wilden ook de <em>vele vormen van deze liefde vieren</em>, zoals we die in ons eigen leven ervaren. Daarom nodigden we elke gast uit om iemand mee te nemen met wie zij die <em>onvoorwaardelijke liefde</em> en steun delen, iets wat wij zien als de essentie van deze relaties.</p>"
+      }
+    },
+    "large_image_block_8JApk9": {
+      "type": "large-image-block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image": "shopify://shop_images/blog_beelden_7.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "pad_around": 0,
+        "pad_mob_around": 0
+      }
+    },
+    "text_block_FJ3YH7": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Terwijl we samen ontbijt genoten, deelden we ook het verhaal achter Blush. Onze filosofie is simpel:<em> sieraden hebben de unieke kracht om emoties vast te leggen</em>, de meest kostbare momenten te markeren en ze <em>voor altijd te bewaren</em>.<br/>Elke gast ontving een <em>Blush sieraad</em>: één om voor zichzelf te koesteren en één om weg te geven aan de persoon die ze hadden meegenomen. Het symboliseert de blijvende verbindingen die we koesteren, een<em> tastbare herinnering </em>dat deze banden belangrijk zijn en gevierd mogen worden.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "large_image_block_LXL3Rw": {
+      "type": "large-image-block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image": "shopify://shop_images/Naamloos-13.jpg",
+        "image_position": "center",
+        "image_url": "",
+        "pad_around": 50,
+        "pad_mob_around": 20
+      }
+    },
+    "text_block_Pact6m": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Onder de aanwezigen waren journalisten van <em>Vogue, Harper's Bazaar, Volkskrant</em> en <em>Parool</em>, evenals influencers zoals <em>Yara Michels, Tess van Zalinge </em>en <em>Olivia Lonsdale</em>. Samen omarmden we de geest van de dag — een moment om verbinding te maken, te reflecteren en <em>liefde in al haar vormen te vieren</em>. We zijn ontzettend dankbaar dat iedereen de tijd heeft genomen om bij ons te zijn.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_k3WQN9": {
+      "type": "image-block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/blog_beelden_10.jpg",
+        "image_left_position": "left",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/blog_beelden_10.jpg",
+        "image_right_position": "right",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "text_block_iTUExx": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p><em>Nicole – </em>onze<em> Art Director</em> – deelde ook een <em>persoonlijk verhaal </em>over een van haar Blush sieraden. Ze draagt twee gegraveerde Blush medaillons, waarvan de kleinste speciaal voor haar oudste dochter <em>Ella</em> werd gemaakt, kort nadat ze geboren was. <em>Nicole</em> heeft het medaillon niet meer afgedaan sinds <em>Ella</em> zes weken oud was. En op een dag zal het aan <em>Ella</em> worden doorgegeven, op een bijzonder moment in haar leven. Dit was weer een voorbeeld van hoe uniek sieraden zijn in hun vermogen om gevoelens vast te houden. En hoe het feit dat we ze <em>op onze huid dragen en doorgeven</em>, ze zo <em>betekenisvol</em> maakt dat ze een deel van wie we zijn worden.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_block_F8z87p": {
+      "type": "image-block",
+      "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "padding_mob_top": 20,
+        "padding_mob_bottom": 20,
+        "image_left": "shopify://shop_images/blog_beelden_11.jpg",
+        "image_left_position": "left",
+        "image_left_url": "",
+        "image_right": "shopify://shop_images/blog_beelden_11.jpg",
+        "image_right_position": "right",
+        "pad_around": 50,
+        "pad_mob_around": 20,
+        "image_right_url": ""
+      }
+    },
+    "text_block_4mqQM7": {
+      "type": "text-block",
+      "settings": {
+        "content": "<p>Deze moederdag moedigen we je aan <em>om liefde te geven</em> – aan <em>alle moederfiguren</em> die jouw leven hebben aangeraakt. Vier deze betekenisvolle banden met unieke moederdag cadeaus.</p>",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "featured_blog_neX9NU": {
+      "type": "featured-blog",
+      "settings": {
+        "title": "",
+        "title_alignment": "left",
+        "limit": 3,
+        "desktop_grid": 4,
+        "mob_grid": "two_column",
+        "enable_title": true,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "media_with_intro_teaxND",
+    "large_image_block_8JApk9",
+    "text_block_FJ3YH7",
+    "large_image_block_LXL3Rw",
+    "text_block_Pact6m",
+    "image_block_k3WQN9",
+    "text_block_iTUExx",
+    "image_block_F8z87p",
+    "text_block_4mqQM7",
+    "featured_blog_neX9NU"
+  ]
+}

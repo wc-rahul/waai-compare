@@ -1,0 +1,135 @@
+{{ 'featured-blog.css' | asset_url | stylesheet_tag }}
+{{ 'blog-post.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'blog.js' | asset_url }}" defer="defer"></script>
+<div class="featured-blog section-id-{{section.id}}">
+  <div class="container">
+      {%- liquid
+        assign desktop_grid = section.settings.desktop_grid
+        if section.settings.mob_grid == 'two_column'
+          assign mobile_grid = 2
+        else
+          assign mobile_grid = 1
+        endif
+      -%}
+      {%- if section.settings.title != blank -%}
+        <div class="text-{{section.settings.title_alignment}}">
+          <h2>{{- section.settings.title -}}</h2>
+        </div>
+      {%- endif -%}
+      <div class="row gap-40 blog_slider swiper">
+        <div class="swiper-wrapper">
+        {%- for article in blog.articles limit: section.settings.limit -%}
+            {%- render 'article-card-new', article: article, section: section -%}
+        {%- endfor -%}
+        </div>
+        {% comment %} <div class="swiper-pagination"></div> {% endcomment %}
+		<div class="swiper-scrollbar"></div>
+      </div>
+  </div>
+</div>
+
+{% schema %}
+ {
+   "name": "t:sections.featured-blog.name",
+   "settings": [
+	{
+		"type":"text",
+		"id":"title",
+		"label":"t:sections.featured-blog.settings.title.label"
+	},
+	{
+		"type":"select",
+		"id":"title_alignment",
+		"label":"t:sections.all.text_alignment.name",
+           "options":[
+             {
+               "label":"t:sections.all.text_alignment.left.label",
+               "value":"left"
+             },
+             {
+               "label":"t:sections.all.text_alignment.center.label",
+               "value":"center"
+             },
+             {
+               "label":"t:sections.all.text_alignment.right.label",
+               "value":"right"
+             }
+           ]
+	},
+	{
+		"type":"range",
+		"id":"limit",
+		"label":"t:sections.featured-blog.settings.limit.label",
+		"min":2,
+		"max":50,
+		"default":3
+	},
+	{
+		"type":"range",
+		"id":"desktop_grid",
+		"label":"t:sections.all.desktop_grid.label",
+		"min":2,
+		"max":4,
+		"default":4
+	},
+	{
+		"type":"select",
+		"id":"mob_grid",
+		"label":"t:sections.all.mobile_grid.name",
+		"options":[
+			{
+				"label":"t:sections.all.mobile_grid.option__1.label",
+				"value":"two_column"
+			},
+			{
+				"label":"t:sections.all.mobile_grid.option__2.label",
+				"value":"one_column"
+			}
+		]
+	},
+	{
+		"type":"checkbox",
+		"id":"enable_title",
+		"label":"t:sections.featured-blog.settings.enable_title.label",
+		"default":true
+	},
+	{
+		"type":"select",
+		"id":"heading_selector",
+		"label":"t:sections.all.title_format.name",
+		"options":[
+			{
+				"label":"t:sections.all.title_format.option__1.label",
+				"value":"h1"
+			},
+			{
+				"label":"t:sections.all.title_format.option__2.label",
+				"value":"h2"
+			},
+			{
+				"label":"t:sections.all.title_format.option__3.label",
+				"value":"h3"
+			},
+			{
+				"label":"t:sections.all.title_format.option__4.label",
+				"value":"h4"
+			},
+			{
+				"label":"t:sections.all.title_format.option__5.label",
+				"value":"h5"
+			},
+			{
+				"label":"t:sections.all.title_format.option__6.label",
+				"value":"h6"
+			}
+		],
+		"default":"h2"
+	}
+],
+"presets":[
+	{
+		"name":"t:sections.featured-blog.settings.presets.name"
+	}
+]
+ }
+{% endschema %}

@@ -1,0 +1,211 @@
+{% if product.variants %}
+  {%- form 'product'
+    , product
+    , id: 'product-form-installment'
+    , class: 'installment caption-large' -%}
+    {%- assign product_form_id = 'product-form-' | append: section.id -%}
+    <input
+      type="hidden"
+      name="id"
+      value="{{ product.selected_or_first_available_variant.id }}">
+    {{ form | payment_terms }}
+    {%- unless product.has_only_default_variant -%}
+      <div class="product-var-selector">
+        <div class="mobile-width">
+          <variant-radios
+            data-section="{{ section.id }}"
+            data-url="{{ product.url }}"
+            {{ block.shopify_attributes }}
+            data-available-qty="{{ product.selected_or_first_available_variant.inventory_quantity }}">
+            {%- comment -%}<!---------------------------------Variant List----------------------------------->{%- endcomment -%}
+            {%- if variant_type == 'row' -%}
+              {%- for option in product.options_with_values -%}
+                <div
+                  class="option-wrap"
+                  data-index="{{forloop.index}}"
+                  data-name="{{ option.name }}">
+                  {%- if block.settings.display_variant_label -%}
+                    <div class="var-label-main">
+                      <div class="row">
+                        <label class="var-label">{{- option.name -}}</label>
+                        <p id="less-qty-text">{{ 'products.product.left_size' | t }}</p>
+                      </div>
+
+                      {% if option.name == 'Size' %}
+                        {% if section.settings.sizechart == 'pop-up' %}
+                          <div class="size_chart sizechart-pop-up block_991">
+                            <p>{{ 'products.product.size_chart' | t }}</p>
+                          </div>
+                        {% elsif section.settings.sizechart == 'link' %}
+                          <div class="size_chart sizechart-link block_991">
+                            <a href="{{ section.settings.size_link }}" target="_blank">
+                              <p>{{ 'products.product.size_chart' | t }}</p>
+                            </a>
+                          </div>
+                        {% endif %}
+                      {% endif %}
+
+                    </div>
+                  {%- endif -%}
+                  <div class="variant-{{variant_type}}-list {% if template contains 'product.more-variant-product' %} grid-6 {% endif %}">
+                    {%- liquid
+                      assign variants_available_arr = product.variants | map: 'available'
+                      assign variants_option1_arr = product.variants | map: 'option1'
+                      assign variants_option2_arr = product.variants | map: 'option2'
+                      assign variants_option3_arr = product.variants | map: 'option3'
+                    -%}
+
+                    {%- for value in option.values -%}
+                      {%- liquid
+                        assign option_disabled = true
+
+                        for option1_name in variants_option1_arr
+                          case option.position
+                            when 1
+                              if variants_option1_arr[forloop.index0] == value and variants_available_arr[forloop.index0]
+                                assign option_disabled = false
+                              endif
+                            when 2
+                              if option1_name == product.selected_or_first_available_variant.option1 and variants_option2_arr[forloop.index0] == value and variants_available_arr[forloop.index0]
+                                assign option_disabled = false
+                              endif
+                            when 3
+                              if option1_name == product.selected_or_first_available_variant.option1 and variants_option2_arr[forloop.index0] == product.selected_or_first_available_variant.option2 and variants_option3_arr[forloop.index0] == value and variants_available_arr[forloop.index0]
+                                assign option_disabled = false
+                              endif
+                          endcase
+                        endfor
+                      -%}
+
+                      {% if template contains 'product.more-variant-product' %}
+
+                        <div class="singal-var test">
+                          <input
+                            type="radio"
+                            id="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}"
+                            name="{{ option.name }}"
+                            value="{{ value | escape }}"
+                            data-gty="{{ product.selected_or_first_available_variant.inventory_quantity }}"
+                            form="{{ product_form_id }}"
+                            {%- if pageQuerystring contains 'variant' or choose_selector == false -%}
+                            {% if option.selected_value == value %}
+                            checked{% endif %}
+                            {%- endif -%}
+                            test="{{choose_selector}}-{{pageQuerystring}}">
+                          <label
+                            {% if option_disabled %}
+                            class="disabled"
+                            {% endif %}
+                            for="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}">
+                            {{ value }}
+                          </label>
+                        </div>
+
+                      {% else %}
+
+                        <div class="singal-var">
+                          <input
+                            type="radio"
+                            id="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}"
+                            name="{{ option.name }}"
+                            value="{{ value | escape }}"
+                            data-gty="{{ product.selected_or_first_available_variant.inventory_quantity }}"
+                            form="{{ product_form_id }}"
+                            {%- if pageQuerystring contains 'variant' or choose_selector == false -%}
+                            {% if option.selected_value == value %}
+                            checked{% endif %}
+                            {%- endif -%}
+                            test="{{choose_selector}}-{{pageQuerystring}}">
+                          <label
+                            {% if option_disabled %}
+                            class="disabled"
+                            {% endif %}
+                            for="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}">
+                            {{ value }}
+                          </label>
+                        </div>
+
+                      {% endif %}
+
+
+                    {%- endfor -%}
+
+                    {% if template contains 'product.more-variant-product' %}
+                      <a
+                        href="#"
+                        id="loadMore"
+                        class="d-none">{{ 'products.product.more_option' | t }}</a>
+                      <a
+                        href="#"
+                        id="loadLess"
+                        class="d-none">{{ 'products.product.less_option' | t }}</a>
+                    {% endif %}
+
+                  </div>
+                </div>
+              {%- endfor -%}
+            {%- else -%}
+              {%- comment -%}<!--------------------------Start Variant Dropdown------------------------------------------>{%- endcomment -%}
+              {%- for option in product.options_with_values -%}
+                <div
+                  class="option-wrap dropdown-wrap"
+                  data-index="{{forloop.index}}"
+                  data-name="{{ option.name }}">
+                  <a href="#" class="variant-dropdown button">
+                    {%- if pageQuerystring contains 'variant' or choose_selector == false -%}
+                      {%- for value in option.values -%}
+                        {%- if option.selected_value == value -%}
+                          {{ value }}{%- endif -%}
+                      {%- endfor -%}
+                    {%- else -%}
+                      {{ option.name }}
+                    {%- endif -%}
+                  </a>
+                  <div class="variant-{{variant_type}}-list">
+                    {%- for value in option.values -%}
+                      <div>
+                        <input
+                          type="radio"
+                          id="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}"
+                          name="{{ option.name }}"
+                          value="{{ value | escape }}"
+                          form="{{ product_form_id }}"
+                          {%- if pageQuerystring contains 'variant' or choose_selector == false -%}
+                          {% if option.selected_value == value %}
+                          checked{% endif %}
+                          {% endif %}>
+                        <label for="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}">
+                          {{ value }}
+                        </label>
+                      </div>
+                    {%- endfor -%}
+                  </div>
+                </div>
+              {%- endfor -%}
+            {%- endif -%}
+            {%- comment -%}<!--------------------------End Variant Dropdown------------------------------------------>{%- endcomment -%}
+            <script type="application/json">
+              {{ product.variants | json }}
+            </script>
+          </variant-radios>
+        </div>
+
+        {% comment %} the enclosing if checks if the product has different sizes or if it has a anotehr type of variant that does not require a sizechart {% endcomment %}
+        {% if product.options_with_values[0].name == 'Size' or product.options_with_values[0].name == 'Taille' or product.options_with_values[0].name == 'Größe' %}
+          {% if section.settings.sizechart == 'pop-up' %}
+            <div class="size_chart sizechart-pop-up none_991">
+              <p>{{ 'products.product.size_chart' | t }}</p>
+            </div>
+          {% elsif section.settings.sizechart == 'link' %}
+            <div class="size_chart sizechart-link none_991">
+              <a href="{{ section.settings.size_link }}" target="_blank">
+                <p>{{ 'products.product.size_chart' | t }}</p>
+              </a>
+            </div>
+          {% endif %}
+        {% endif %}
+
+      </div>
+    {%- endunless -%}
+  {%- endform -%}
+{% endif %}

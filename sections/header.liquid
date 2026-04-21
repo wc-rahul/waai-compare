@@ -1,0 +1,490 @@
+{{ 'header.css' | asset_url | stylesheet_tag }}
+<script>
+  createSingleInstanceOfCSS('{{"product-grid.css" | asset_url}}', '.section-header')                        
+</script>
+<noscript>
+  {{ 'product-grid.css' | asset_url | stylesheet_tag }}
+</noscript>
+<header class="section-header section-id-{{section.id}}">
+  <div class="container">
+    <div class="main_header row align_center gap-40 gap-md-0">
+      <div class="d-block d-lg-none header-menu-icon col-2 col-xsm-3">
+          <button class="menu-burdger">
+            <span></span><span></span><span></span><span></span>
+          </button>	
+          <button class="close-menu">
+            {%- render 'icon-close' -%}
+          </button>
+      </div>
+      <div class="header-left col col-2 col-md-8 col-xsm-6">
+        <div class="header-logo">
+          <a href="{{ routes.root_url }}" aria-label="logo">
+            {%- if section.settings.logo != blank or section.settings.svg_logo != blank -%}
+              {%- if section.settings.logo_type == 'image' and section.settings.logo != blank -%}
+                {%- assign image_size = section.settings.logo.width | append: 'x' -%}
+                <img srcset="{{ section.settings.logo | img_url: image_size }} 1x, {{ section.settings.logo | img_url: image_size, scale: 2 }} 2x"
+                     src="{{ section.settings.logo | img_url: image_size }}"
+                     loading="lazy"
+                     width="{{ section.settings.logo.width }}"
+                     height="{{ section.settings.logo.height }}"
+                     alt="{{ section.settings.logo.alt | default: shop.name | escape }}"
+                     >
+              {%- else -%}
+              {{- section.settings.svg_logo -}}
+              {%- endif -%}
+            {%- else -%}
+              <span class="h2">{{- shop.name -}}</span>
+          {%- endif -%}
+          </a>
+        </div>
+      </div>
+      <div class="header-center d-none d-lg-block col col-8 text-center">
+        <div class="header-menu">{%- render 'header-nav' , section:section -%}</div>
+      </div>
+      <div class="header-right col col-2 col-md-2 col-xsm-3">
+        <ul class="header-icons list--inline" role="list">
+          {%- if section.settings.enable_search -%}
+          <li class="searchlist">
+            <div class="">
+            	{%- render 'search-bar', section:section -%}
+            </div>
+            {% comment %}
+            <div class="d-block d-lg-none">
+              <button class="mobile-search">{{-section.settings.search_icon-}}</button>
+            </div>
+            {% endcomment %}
+          </li>
+          {%- endif -%}
+          {%- if section.settings.enable_search -%}
+          <li class="search">
+            <a>
+              {{- section.settings.search_icon -}}
+            </a>
+          </li>
+          {% endif %}
+          {%- if section.settings.wishlist_icon != blank -%}
+          <li class="wishlist">
+            <a href="/pages/verlanglijstje">
+              {{- section.settings.wishlist_icon -}}
+            </a>
+          </li>
+          {%- endif -%}
+          {%- if shop.customer_accounts_enabled -%}
+          <li class="userlist">
+            <a href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}">
+            {%- if section.settings.account_icon != blank -%}
+              {{- section.settings.account_icon -}}
+            {%- else -%}
+              {{- 'customer.account_fallback' | t -}}
+            {%- endif -%}
+            </a>
+          </li>
+          {%- endif -%}
+          <li class="cartlist">
+            {%- unless settings.enable_cart_drawer -%}
+              <a href="{{ routes.cart_url }}">
+              {%- if section.settings.cart_icon != blank -%}
+                {{- section.settings.cart_icon -}}
+              {%- else -%}
+                {{- 'templates.cart.cart' | t -}}
+              {%- endif -%}
+                <span class="cart-count">{%- if cart.item_count > 0 -%}({{cart.item_count}}){%- endif -%}</span>
+              </a>
+            {%- else -%}
+              {%- if template contains 'cart' -%}
+            	<a href="{{ routes.cart_url }}">
+                {%- if section.settings.cart_icon != blank -%}
+                  {{- section.settings.cart_icon -}}
+                {%- else -%}
+                  {{- 'templates.cart.cart' | t -}}
+                {%- endif -%}
+                  <span class="cart-count">{%- if cart.item_count > 0 -%}({{cart.item_count}}){%- endif -%}</span>
+                </a>
+              {%- else -%}
+            	<span class="header-cart">
+                {%- if section.settings.cart_icon != blank -%}
+                  {{- section.settings.cart_icon -}}
+                {%- else -%}
+                  {{- 'templates.cart.cart' | t -}}
+                {%- endif -%}
+                  <span class="cart-count">{%- if cart.item_count > 0 -%}({{cart.item_count}}){%- endif -%}</span>
+                </span>
+              {%- endif -%}              
+            {%- endunless -%}
+          </li>          
+        </ul>
+      </div>
+    </div>
+    {%- comment -%}<!----------Search Mobile------------------->{%- endcomment -%}
+    <div class="mobile-serachbox">
+    {%- render 'search-bar', section:section -%}
+    </div>
+  </div>
+
+  <div class="main_cart_notification block_767">{%- render 'cart-notification' -%}</div>
+  
+</header>
+  {%- if section.settings.enable_search -%}
+    <div class="main-search-result">
+      <div class="no-search-result-wrap">
+         <div class="search_recommended">
+            <div id="predictive-search" tabindex="-1"></div>
+            <div class="search_suggestion">
+              <ul>
+                {%- assign suggestions = settings.suggestion | newline_to_br | split: '<br />' -%}
+                {%- for suggestion in suggestions -%}<li><a href="/search?q={{ suggestion | replace:' ','+' }}">{{ suggestion }}</a></li>{%- endfor -%}
+              </ul>
+            </div>
+            <div class="search_recommended_wrap">
+              {%- if settings.search_recommended_title != blank -%}
+              <div class="acc_wrapr search_recommended_head">
+                <p class="h3">{{settings.search_recommended_title}}</p class="h3">
+              </div>
+              {%- endif -%}
+              <div class="search_recommended_inr swiper ">
+                <div class="search_recommended_slider swiper-wrapper">
+                    {%- for product in settings.search_recommended_products -%}
+                         {%- render 'product-grid' , product:product , search_class:'swiper-slide' -%}    
+                    {%- endfor -%}
+                </div>
+                <div class="swiper-scrollbar block_767"></div>
+              </div>
+              
+            </div>
+          </div>
+      </div>
+     
+    </div>
+  
+  {%- endif -%}
+{%- render 'menu-drawer' -%}
+
+{%- comment -%} Organization Schema - Homepage Only {%- endcomment -%}
+{%- if request.page_type == 'index' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "{{ request.origin }}/#organization",
+  "name": "Blush Jewels",
+  "legalName": "Venson Amsterdam BV",
+  "url": {{ request.origin | json }},
+  {%- if section.settings.logo != blank -%}
+    {%- assign logo_size = section.settings.logo.width | append: 'x' | append: section.settings.logo.height -%}
+    "logo": {{ section.settings.logo | image_url: width: section.settings.logo.width | prepend: "https:" | json }},
+  {%- elsif settings.favicon != blank -%}
+    "logo": {{ settings.favicon | image_url: width: 512 | prepend: "https:" | json }},
+  {%- endif -%}
+  {%- if settings.homepage_description != blank -%}
+    "description": {{ settings.homepage_description | json }},
+  {%- endif -%}
+  "foundingDate": "2006",
+  "founder": {
+    "@type": "Person",
+    "name": "C Goldstoff"
+  },
+  "taxID": "NL813075713B01",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "info@blush-jewels.com",
+    "contactType": "Customer Service"
+  },
+  "sameAs": [
+    {%- assign social_links = '' | split: '' -%}
+    {%- if settings.social_instagram_link != blank -%}
+      {%- assign social_links = social_links | push: settings.social_instagram_link -%}
+    {%- endif -%}
+    {%- if settings.social_facebook_link != blank -%}
+      {%- assign social_links = social_links | push: settings.social_facebook_link -%}
+    {%- endif -%}
+    {%- if settings.social_tiktok_link != blank -%}
+      {%- assign social_links = social_links | push: settings.social_tiktok_link -%}
+    {%- endif -%}
+    {%- if settings.social_pinterest_link != blank -%}
+      {%- assign social_links = social_links | push: settings.social_pinterest_link -%}
+    {%- endif -%}
+    {%- for link in social_links -%}
+      {{ link | json }}{% unless forloop.last %},{% endunless %}
+    {%- endfor -%}
+  ]
+}
+</script>
+{%- endif -%}
+
+{%- comment -%} WebSite Schema with Search - Homepage Only {%- endcomment -%}
+{%- if request.page_type == 'index' -%}
+  {% assign potential_action_target = request.origin | append: routes.search_url | append: "?q={search_term_string}" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Blush Jewels",
+    "url": {{ request.origin | json }},
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {{ potential_action_target | json }},
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+{%- endif -%}
+
+{% if template.name == 'page' or template.name == 'blog' %}
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      if (window.innerWidth <= 767) {
+        let ticking = false;
+        
+        const updateScrollbar = (el) => {
+          const scrollWidth = el.scrollWidth;
+          const clientWidth = el.clientWidth;
+          const scrollLeft = el.scrollLeft;
+          const parent = el.parentElement;
+          
+          if (scrollWidth > clientWidth) {
+            parent.classList.remove('no-overflow');
+            const thumbWidthPercent = (clientWidth / scrollWidth) * 100;
+            const scrollPercent = scrollLeft / (scrollWidth - clientWidth);
+            
+            // Detect left offset from parent's computed styles or data attribute
+            const hasLeftOffset = parent.classList.contains('submenu_main');
+            const trackWidth = hasLeftOffset ? parent.offsetWidth - 15 : parent.offsetWidth;
+            const thumbWidthPx = (trackWidth * thumbWidthPercent) / 100;
+            const maxTranslate = trackWidth - thumbWidthPx;
+            const thumbPositionPx = Math.max(0, Math.min(maxTranslate, scrollPercent * maxTranslate));
+            
+            parent.style.setProperty('--scrollbar-width', `${thumbWidthPercent}%`);
+            parent.style.setProperty('--scrollbar-position', `${thumbPositionPx}px`);
+          } else {
+            parent.classList.add('no-overflow');
+          }
+        };
+        
+        const lists = document.querySelectorAll('.mobile-scroll');
+        if (lists.length) {
+          lists.forEach((list) => {
+            updateScrollbar(list);
+            list.addEventListener('scroll', () => {
+              if (!ticking) {
+                requestAnimationFrame(() => {
+                  updateScrollbar(list);
+                  ticking = false;
+                });
+                ticking = true;
+              }
+            }, { passive: true });
+          });
+        }
+      }
+    });
+  </script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "t:sections.header.name",
+  "settings": [	
+	{
+      "type":"select",
+      "id":"logo_type",
+      "label":"t:sections.header.settings.logo_type.label",
+      "options":[
+        {
+          "label":"t:sections.header.settings.logo_type.option_1.label",
+          "value":"image"
+        },
+        {
+          "label":"t:sections.header.settings.logo_type.option_2.label",
+          "value":"svg"
+        }
+      ]
+	},
+	{
+      "type":"image_picker",
+      "id":"logo",
+      "label": "t:sections.header.settings.logo.label"
+	},
+	{
+      "type":"html",
+      "id":"svg_logo",
+      "label": "t:sections.header.settings.svg_logo.label"
+	},
+    {
+      "type": "link_list",
+      "id": "menu",
+      "default": "main-menu",
+      "label": "t:sections.header.settings.menu.label"
+    },
+	{
+      "type":"header",
+      "content":"t:sections.header.settings.header_icons.content"
+	},
+	{
+      "type":"checkbox",
+      "id":"enable_search",
+      "label":"t:sections.header.settings.enable_search.label",
+      "default":true
+	},
+	{
+      "type":"html",
+      "id":"search_icon",
+      "label":"t:sections.header.settings.search_icon.label"
+	},
+	{
+      "type":"text",
+      "id":"search_placeholder",
+      "label":"t:sections.header.settings.search_placeholder.label",
+      "default":"Search..."
+	},
+	{
+      "type":"html",
+      "id":"cart_icon",
+      "label":"t:sections.header.settings.cart_icon.label"
+	},
+	{
+      "type":"html",
+      "id":"account_icon",
+      "label":"t:sections.header.settings.account_icon.label"
+	},
+	{
+      "type":"html",
+      "id":"wishlist_icon",
+      "label":"Wishlist Icon"
+	},
+	{
+      "type":"header",
+      "content":"t:sections.header.settings.header_mobile.content"
+	},
+	{
+      "type":"select",
+      "id":"mobile_menu_direction",
+      "label":"t:sections.header.settings.mobile_direction.name",
+      "options":[
+        {
+          "label":"t:sections.header.settings.mobile_direction.option__1.label",
+          "value":"left"
+        },
+        {
+          "label":"t:sections.header.settings.mobile_direction.option__2.label",
+          "value":"right"
+        }
+      ]
+	},
+	{
+      "type":"link_list",
+      "id":"mobile_second_nav",
+      "label":"Mobile Bottom Nav"
+	}
+  ],
+  "blocks":[
+	{
+		"name":"t:sections.header.blocks.mega-image.name",
+		"type":"mega-images",
+		"settings":[
+          {
+              "type":"select",
+              "id":"media_type",
+              "label":"t:sections.all.media.media_type.name",
+              "options":[
+                  {
+                      "label":"image",
+                      "value":"image"
+                  },
+                  {
+                      "label":"mp4",
+                      "value":"mp4"
+                  }
+              ]
+          },
+          {
+              "type":"text",
+              "id":"title",
+              "label":"t:sections.header.blocks.mega-image.settings.menu-title.label",
+              "info":"t:sections.header.blocks.mega-image.settings.menu-title.info"
+          },
+          {
+              "type":"header",
+              "content":"t:sections.header.blocks.mega-image.settings.header_1"
+          },
+          {
+              "type":"image_picker",
+              "id":"image_1",
+              "label":"t:sections.header.blocks.mega-image.settings.image.label"
+          },
+          {
+              "type":"video",
+              "id":"mp_1",
+              "label":"t:sections.all.media.video_mp4.label"
+          },
+          {
+              "type":"text",
+              "id":"title_1",
+              "label":"t:sections.header.blocks.mega-image.settings.title.label"
+          },
+          {
+              "type":"url",
+              "id":"url_1",
+              "label":"t:sections.header.blocks.mega-image.settings.url.label"
+          },
+          {
+              "type":"header",
+              "content":"t:sections.header.blocks.mega-image.settings.header_2"
+          },
+          {
+              "type":"image_picker",
+              "id":"image_2",
+              "label":"t:sections.header.blocks.mega-image.settings.image.label"
+          },
+          {
+              "type":"video",
+              "id":"mp_2",
+              "label":"t:sections.all.media.video_mp4.label"
+          },
+          {
+              "type":"text",
+              "id":"title_2",
+              "label":"t:sections.header.blocks.mega-image.settings.title.label"
+          },
+          {
+              "type":"url",
+              "id":"url_2",
+              "label":"t:sections.header.blocks.mega-image.settings.url.label"
+          },
+          {
+              "type":"header",
+              "content":"t:sections.header.blocks.mega-image.settings.header_3"
+          },
+          {
+              "type":"image_picker",
+              "id":"image_3",
+              "label":"t:sections.header.blocks.mega-image.settings.image.label"
+          },
+          {
+              "type":"video",
+              "id":"mp_3",
+              "label":"t:sections.all.media.video_mp4.label"
+          },
+          {
+              "type":"text",
+              "id":"title_3",
+              "label":"t:sections.header.blocks.mega-image.settings.title.label"
+          },
+          {
+              "type":"url",
+              "id":"url_3",
+              "label":"t:sections.header.blocks.mega-image.settings.url.label"
+          },
+          {
+            "type": "header",
+            "content": "Trending Section"
+          },
+          {
+            "type": "collection",
+            "id": "collection",
+            "label": "Will show the first 3 products of the collection only for mobile"
+          }
+		]
+	 }
+  ]
+}
+{% endschema %}

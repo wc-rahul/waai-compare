@@ -1,0 +1,26 @@
+.banner-height img{width:100%;height:100%;object-fit:cover;object-position:center;}
+.collection-image img{width:100%;}
+
+
+
+/* ======= Changes ========= */
+
+.section-collection-banner{position:relative}
+.section-collection-banner .collection-banner-text{position:absolute;left:0;bottom:50px;width:100%;color:var(--color-bgwhite);column-gap:40px;align-items:flex-end;}
+.section-collection-banner .collection-description{max-width:358px;width:100%;}
+.section-collection-banner .collection-description{line-height:180%;}
+
+.section-collection-banner .collection-banner-text.only-text{
+  position:unset;
+  color:var(--color-gblack);
+  padding:40px 40px;
+  align-items:flex-end;
+}
+
+.align-center {
+  align-items: center !important;
+}
+
+.section-collection-banner .collection-banner-text.align-center .collection-description{padding-bottom:0px}
+/* ======= Changes ========= */
+.section-collection-banner .rte.collection-description { padding-bottom:2px}

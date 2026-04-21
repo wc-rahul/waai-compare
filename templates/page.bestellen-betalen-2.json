@@ -1,0 +1,60 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-page",
+  "sections": {
+    "f43f4013-962b-4c06-977f-0069134ee8fe": {
+      "type": "blog-banner",
+      "settings": {
+        "enable_section": true,
+        "enable_banner": true,
+        "image": "shopify://shop_images/Bestellen_banner_AW25.jpg",
+        "mobile_image": "shopify://shop_images/Bestellen_banner_mobile_AW25.jpg",
+        "desktop_fix_height": true,
+        "desktop_height": 400,
+        "mobile_fix_height": true,
+        "mobile_height": 300,
+        "ovarlay": "",
+        "margin_bottom": 0,
+        "caption_position": "above_image",
+        "title": "Bestellen & Betalen",
+        "paragraph": "",
+        "caption_color": "#ffffff",
+        "text_alignment": "left",
+        "horizontal_alignment": "left",
+        "vertical_alignment": "bottom",
+        "mobile_text_alignment": "center",
+        "mobile_horizontal_alignment": "center",
+        "mobile_vertical_alignment": "middle"
+      }
+    },
+    "6ec54401-2940-47aa-a246-7aff2cdafec9": {
+      "type": "job-text",
+      "settings": {
+        "title": "Hoe plaats ik een bestelling? ",
+        "txt": "<p>Nadat u een artikel heeft geselecteerd dat u wilt bestellen, kunt u dit aan uw winkelwagen toevoegen. Als u wilt doorgaan met browsen, kunt u dat zonder enig probleem doen. Het door u geselecteerde artikel blijft in uw winkelwagen staan. Als u niet wilt doorgaan met browsen, maar uw bestelling liever meteen plaatst, klikt u op ''Betalen'' en gaat u naar uw account. Als u nog geen account hebt, kunt u er nu een account aanmaken zodat u deze informatie de volgende keer bewaard blijft. U kunt ook afrekenen zonder een account aan te maken.</p><p> </p><p>Nu wordt u gevraagd om uw gegevens en het adres waar u uw bestelling wilt laten bezorgen. Klik op 'Ga naar betaalmethode'. Hier kunt u ook aangeven of het afleveradres hetzelfde of anders is dan het factuuradres en zo nodig een afwijkend factuur adres opgeven.</p>",
+        "email": ""
+      }
+    },
+    "e0e826bf-f375-4e56-89e1-0df8c3abf10a": {
+      "type": "job-text",
+      "settings": {
+        "title": "Betalen en bestelling voltooien",
+        "txt": "<p>Selecteer een betaalmethode. Ons bestelproces biedt de volgende betaal methodes:</p><p> </p><p></p><ul><li>Ideal (alleen voor Nederlandse bankrekeningen)</li><li>Creditcard. Wij accepteren Mastercard, Visa en American Express</li><li>Klarna. Deze betaalmethode zorgt ervoor dat u achteraf kunt betalen. Zodra wij het pakket verzonden hebben, ontvangt u via Klarna een digitale factuur</li><li>Paypal. Bestellen via Paypal biedt u de mogelijkheid on met uw Paypal account veilig te betalen binnen de website van Paypal.</li><li>Bancontact. Dit is een online betaalsysteem in Belgie, die ervoor zorgt dat u veilig binnen de betaalomgeving van uw eigen bank de betaling kan voldoen.</li><li>Sofort Banking. Dit is een online betaalsysteem in verschillende Europese landen waarbij er veilig betaald kan worden via de betaalpagina van de aangesloten bank.</li><li>Shoppay, dit is een betaalmethode van Shopify</li><li>Gpay, Dit is een betaalsysteem van Google</li><li>Maestro: dit is een betaalkaart wat onderdeel is van Mastercard</li><li>Union Pay: dit is een Chinees betaal systeem met betaalkaarten en creditcards</li></ul><p> </p><p>Klik op 'Bestelling voltooien’ om uw bestelling te voltooien. Zodra de betaling goedgekeurd is, ontvangt u van ons een bestellingsbevestiging per mail. </p>",
+        "email": ""
+      }
+    }
+  },
+  "order": [
+    "f43f4013-962b-4c06-977f-0069134ee8fe",
+    "6ec54401-2940-47aa-a246-7aff2cdafec9",
+    "e0e826bf-f375-4e56-89e1-0df8c3abf10a"
+  ]
+}

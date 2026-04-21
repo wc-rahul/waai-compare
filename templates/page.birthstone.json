@@ -1,0 +1,180 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-page",
+  "sections": {
+    "ear_charms_banner_WBi44w": {
+      "type": "ear-charms-banner",
+      "settings": {
+        "image": "shopify://shop_images/2025.11.17_Blush_Banners_Website-colliergeboortesteen_desktop_kopie.jpg",
+        "title": "Geboortestenen collectie",
+        "enable_max_height": true,
+        "max-height": 48,
+        "text": "<p>Voor iedere kalendermaand een eigen steen.</p>"
+      }
+    },
+    "image_collage_cdgHr6": {
+      "type": "image-collage",
+      "blocks": {
+        "image_baWQGn": {
+          "type": "image",
+          "settings": {
+            "reposnsive_option": "show_all",
+            "image": "shopify://shop_images/FOTO11_169_groter_charlotte.png",
+            "url": "",
+            "overlay": "",
+            "title": "",
+            "paragraph": "",
+            "caption_color": "",
+            "button_label": "",
+            "text_alignment": "left",
+            "horizontal_alignment": "left",
+            "vertical_alignment": "top",
+            "mobile_text_alignment": "left",
+            "mobile_horizontal_alignment": "left",
+            "mobile_vertical_alignment": "top"
+          }
+        },
+        "image_wyJ94W": {
+          "type": "image",
+          "settings": {
+            "reposnsive_option": "show_all",
+            "image": "shopify://shop_images/FOTO11_319_kopie.jpg",
+            "url": "",
+            "overlay": "",
+            "title": "",
+            "paragraph": "",
+            "caption_color": "",
+            "button_label": "",
+            "text_alignment": "left",
+            "horizontal_alignment": "left",
+            "vertical_alignment": "top",
+            "mobile_text_alignment": "left",
+            "mobile_horizontal_alignment": "left",
+            "mobile_vertical_alignment": "top"
+          }
+        }
+      },
+      "block_order": [
+        "image_baWQGn",
+        "image_wyJ94W"
+      ],
+      "settings": {
+        "heading": "<p>Vier iedere <em>maand</em> met onze geboortesteen collectie. Ontworpen om net zo helder te schijnen als de <em>connecties</em> die ze inspireren.</p>",
+        "title": "",
+        "txt": "",
+        "heading_selector": "h1"
+      }
+    },
+    "birthstone_grid_bTaUkj": {
+      "type": "birthstone-grid",
+      "blocks": {
+        "step_k7gwrg": {
+          "type": "step",
+          "settings": {
+            "subtitle": "Geboortesteen collectie",
+            "title": "",
+            "text": "<h6>Vind de steen voor jouw maand</h6>",
+            "collection": "collier-met-geboortesteen",
+            "amount_of_products": 20,
+            "cta_text": "Ontdek"
+          }
+        }
+      },
+      "block_order": [
+        "step_k7gwrg"
+      ],
+      "settings": {}
+    },
+    "ear_charms_banner_tKrjRC": {
+      "type": "ear-charms-banner",
+      "settings": {
+        "image": "shopify://shop_images/3200YGA_3200YPA_3200YBS_3200YAM_a46ce26b-e711-45d5-bb58-7a655a67246a.jpg",
+        "title": "",
+        "enable_max_height": true,
+        "max-height": 37,
+        "text": "<h5>Vier iedere maand met onze geboortesteen collectie</h5>"
+      }
+    },
+    "ear_charms_next_coll_tHcJXJ": {
+      "type": "ear-charms-next-coll",
+      "disabled": true,
+      "settings": {
+        "title": "Einde van deze collectie",
+        "button-label": "shop bedeltjes met natuursteen",
+        "button-link": "shopify://collections/collier-met-geboortesteen"
+      }
+    },
+    "product_carousel_GCcaNh": {
+      "type": "product-carousel",
+      "settings": {
+        "title": "<p>Eerder bekeken</p>",
+        "btn": "",
+        "btn_url": "",
+        "heading_selector": "h3",
+        "collection": "feestelijke-sieraden",
+        "loop_infinite": false,
+        "amount_of_products": 12,
+        "desktop_grid": 4,
+        "mob_grid": "two_column"
+      }
+    },
+    "shipping_info_TJh69d": {
+      "type": "shipping-info",
+      "blocks": {
+        "text_tVLHQf": {
+          "type": "text",
+          "settings": {
+            "title": "Altijd",
+            "sub_title": "Gratis verzending",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "text_8ywXFV": {
+          "type": "text",
+          "settings": {
+            "title": "Vandaag besteld",
+            "sub_title": "Morgen bezorgd",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        },
+        "text_LNfdiQ": {
+          "type": "text",
+          "settings": {
+            "title": "Tot",
+            "sub_title": "30 dagen gratis retour",
+            "url": "",
+            "zone_restriction": "none",
+            "zones": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_tVLHQf",
+        "text_8ywXFV",
+        "text_LNfdiQ"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "ear_charms_banner_WBi44w",
+    "image_collage_cdgHr6",
+    "birthstone_grid_bTaUkj",
+    "ear_charms_banner_tKrjRC",
+    "ear_charms_next_coll_tHcJXJ",
+    "product_carousel_GCcaNh",
+    "shipping_info_TJh69d"
+  ]
+}

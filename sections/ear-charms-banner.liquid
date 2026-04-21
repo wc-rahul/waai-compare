@@ -1,0 +1,64 @@
+{{ 'ear-charms-banner.css' | asset_url | stylesheet_tag }}
+<section class="section-ear-charms-banner section-id-{{ section.id }}">
+  <div class="ear-charms-banner">
+    {%- if section.settings.image != blank -%}
+      <img src="{{ section.settings.image | img_url:'master' }}" alt="{{ section.settings.image.alt }}" width="{{ section.settings.image.width }}" height="{{ section.settings.image.height }}" loading="lazy"{% if section.settings.mb_image != blank %} class="d-none d-lg-block"{% endif %} {% if section.settings.enable_max_height %} style="max-height:{{ section.settings.max-height }}rem" {% endif %} />
+    {%- endif -%}
+    {%- if section.settings.mb_image != blank -%}
+      <img src="{{ section.settings.image | img_url:'master' }}" alt="{{ section.settings.image.alt }}" width="{{ section.settings.image.width }}" height="{{ section.settings.image.height }}" loading="lazy" class="d-block d-lg-none" />
+    {%- endif -%}
+    {%- if section.settings.title != blank or section.settings.text != blank -%}
+    <div class="ear-charms-bnr-cont">
+      {%- if section.settings.title != blank -%}<h1>{{ section.settings.title }}</h1>{%- endif -%}
+      {%- if section.settings.text != blank -%}<div class="ear-charms-bnr-text">{{ section.settings.text }}</div>{%- endif -%}
+    </div>
+    {%- endif -%}
+  </div>
+</section>
+{% schema %}
+  {
+    "name": "Ear Charms Banner",
+    "settings": [
+      {
+        "type":"image_picker",
+        "id":"image",
+        "label":"Image"
+      },
+      {
+        "type":"image_picker",
+        "id":"mb_image",
+        "label":"Mobile Image"
+      },
+      {
+        "type":"text",
+        "id":"title",
+        "label":"Heading"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_max_height",
+        "default": false,
+        "label": "Enable Max Height (desktop)"
+      },
+      {
+        "type": "range",
+        "id": "max-height",
+        "min": 30,
+        "max": 50,
+        "step": 1,
+        "default": 30,
+        "label": "Max Height (desktop)"
+      },
+      {
+        "type":"richtext",
+        "id":"text",
+        "label":"Text"
+      }
+    ],
+    "presets":[
+      {
+        "name": "Ear Charms Banner"
+      }
+    ]
+  }
+{% endschema %}

@@ -1,0 +1,67 @@
+{{ 'article.css' | asset_url | stylesheet_tag }}
+<section class="section-article-template section-id-{{section.id}}">
+  <div class="container">
+    <div class="col-6 col-md-12">
+      <article itemscope itemtype="http://schema.org/BlogPosting">
+        {%- comment -%}<!--------------------Article Description-------------------------->{%- endcomment -%}
+        <div class="ar_inner">
+          {%- if article.content -%}
+            <div itemprop="articleBody" class="ar_content">
+              {{ article.content }}
+            </div>
+          {%- endif -%}
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<script type="application/ld+json">
+  {
+    "@context": "http://schema.org",
+    "@type": "Article",
+    "articleBody": {{ article.content | strip_html | json }},
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": {{ request.origin | append: page.url | json }}
+    },
+    "headline": {{ article.title | json }},
+    {% if article.excerpt != blank %}
+      "description": {{ article.excerpt | strip_html | json }},
+    {% endif %}
+    {% if section.settings.enable_image and article.image %}
+      {% assign image_size = article.image.width | append: 'x' %}
+      "image": [
+        {{ article | img_url: image_size | prepend: "https:" | json }}
+      ],
+    {% endif %}
+    {% if section.settings.show_date %}
+    "datePublished": {{ article.published_at | date: '%Y-%m-%dT%H:%M:%SZ' | json }},
+    "dateCreated": {{ article.created_at | date: '%Y-%m-%dT%H:%M:%SZ' | json }},
+    {% endif %}
+    {% if section.settings.show_author %}
+    "author": {
+      "@type": "Person",
+      "name": {{ article.author | json }}
+    },
+    {% endif %}
+    "publisher": {
+      "@type": "Organization",
+      {% if settings.share_image %}
+        {% assign image_size = settings.share_image.width | append: 'x' %}
+        "logo": {
+          "@type": "ImageObject",
+          "height": {{ settings.share_image.height | json }},
+          "url": {{ settings.share_image | img_url: image_size | prepend: "https:" | json }},
+          "width": {{ settings.share_image.width | json }}
+        },
+      {% endif %}
+      "name": {{ shop.name | json }}
+    }
+  }
+</script>
+{% schema %}
+{
+  "name": "t:sections.article-template.name",
+  "settings":[]
+}
+{% endschema %}

@@ -1,0 +1,117 @@
+<script src="{{ 'customer.js' | asset_url }}" defer></script>
+<div class="snippet-account-details main-account container">
+  <div class="account-wrap gap-40">
+    <div class="account-left col col-4 col-sm-12">
+      {%- render 'account-sidebar' -%}   
+    </div> 
+    <div class="account-right col col-8 col-sm-12 account-page-active">
+      <div class="personal-part">
+        <h3 class="personal-title">{{'customer.addresses.personal_details' | t}}</h3>
+        <form class="personal-form">
+          <label for="{{customer.name}}">{{ 'customer.register.first_name' | t }}</label>
+            <input type="text" id="{{customer.name}}" name="{{customer.name}}" value="{{customer.name}}" readonly>
+          <label for="{{ customer.email }}">{{ 'customer.register.email' | t }}</label>
+            <input type="text" id="{{ customer.email }}" name="{{ customer.email }}" value="{{ customer.email }}" readonly>
+          {% comment %}<input type="submit" value="Submit">{% endcomment %}
+        </form>
+          {% comment %} <a class="log-out-btn button btn btn_grey creme delete-account-button" href="mailto:{{ settings.deletion_email }}?&subject={{ settings.delete_title | replace: ' ', '%20' }}&body={{ settings.delete_body | replace: ' ', '%20' }}%0D%0A%0D%0AID:%20{{ customer.id }}%0D%0AEmail:%20{{ customer.email }}">
+            {{ 'customer.account.delete_account' | t }}
+          </a> {% endcomment %}
+        <span class='delete-account-message d-none'>
+          {{ 'customer.account.delete_account_message' | t }}  
+        </span>
+      </div>
+    {% comment %}
+      <div class="d-block d-lg-none">
+        {%- render 'account-back-button' -%}
+      </div>
+      <div class="order">
+        <h3 class="order-title">{{ 'customer.orders.main_title' | t }}</h3>
+      	{%- paginate customer.orders by 20 -%}        	
+        	{%- if customer.orders.size > 0 -%}
+        	<div class="order-wrap d-none d-md-block">
+              <div class="order-row order-top-bar">
+                <div><h3>{{ 'customer.orders.order_number' | t }}</h3></div>
+                <div><h3>{{ 'customer.orders.products' | t }}</h3></div>
+                <div><h3>{{ 'customer.orders.date' | t }}</h3></div>
+                  <div><h3>{{ 'customer.orders.amount' | t }}</h3></div>
+                <div><h3>{{ 'customer.orders.status' | t }}</h3></div>
+                {% comment %}<div><h3>{{ 'customer.orders.address' | t }}</h3></div>{% endcomment %}
+                {% comment %}<div>&nbsp;</div>{% endcomment %}
+              </div>
+              {%- for order in customer.orders -%}
+              <div class="order-row">
+                <div><a href="{{ order.customer_url }}" aria-label="{{ 'customer.orders.order_number_link' | t: number: order.name }}">{{ order.name }}</a></div>
+                <div>
+                {%- assign product_count = 0 -%}
+                {%- for line_item in order.line_items -%}
+                  {%- assign product_count = product_count | plus:1 -%}
+                {%- endfor -%}
+                  {{product_count}}
+                </div>
+                <div>{{ order.created_at | date: "%d/%m/%Y" }}</div>
+                <div>{{ order.total_price | money }}</div>
+                <div>{{ order.financial_status_label }}</div>
+                {% comment %}{{
+                <div>
+                 order.shipping_address | format_address }}
+                </div>
+                {% endcomment %}
+                {% comment %}<div><a href="{{ order.customer_url }}" aria-label="{{ 'customer.orders.order_number_link' | t: number: order.name }}" class="button">{{ 'customer.orders.view' |t}}</a></div>{% endcomment %}
+              </div>
+              {%- endfor -%}
+        	</div>
+        	<div class="order-wrap d-block d-md-none">
+              <div class="order-row">
+                <div class="order-date">{{ 'customer.orders.date' | t }}</div>
+                <div class="order-id">{{ 'customer.orders.id' | t }}</div>
+                <div class="order-total">{{ 'customer.orders.total' | t }}</div>
+                <div class="order-view">&nbsp;</div>
+              </div>
+              {%- for order in customer.orders -%}
+              <div class="order-row">
+                <div class="order-date">{{ order.created_at | date: "%d/%m/%Y" }}</div>
+                <div class="order-id">{{ order.name }}</div>
+                <div class="order-total">{{ order.total_price | money }}</div>
+                <div class="order-view"><a href="{{ order.customer_url }}" aria-label="{{ 'customer.orders.order_number_link' | t: number: order.name }}" class="button">{{ 'customer.orders.view' |t}}</a></div>
+              </div>
+              {%- endfor -%}
+        	</div>
+        	{%- else -%}
+              <p class="no-order-text">{{ 'customer.orders.none' | t }}</p>
+              <a class="btn btn_grey no-order-btn" href="/collections/all">{{ 'customer.orders.continue_shoping' | t }}</a>
+        	{%- endif -%}
+			{%- comment -%}<!------------------Pagination----------------------->{%- endcomment -%}
+            {%- if paginate.pages > 1 -%}
+              {%- if paginate.parts.size > 0 -%}
+              <nav class="pagination" role="navigation" aria-label="{{ 'general.pagination.label' | t }}">
+                <ul role="list">
+                  {%- if paginate.previous -%}
+                  <li><a href="{{ paginate.previous.url }}" aria-label="{{ 'general.pagination.previous' | t }}"></a></li>
+                  {%- endif -%}
+                  {%- for part in paginate.parts -%}
+                  <li>
+                    {%- if part.is_link -%}
+                    <a href="{{ part.url }}" aria-label="{{ 'general.pagination.page' | t: number: part.title }}">{{ part.title }}</a>
+                    {%- else -%}
+                      {%- if part.title == paginate.current_page -%}
+                      <span aria-current="page" aria-label="{{ 'general.pagination.page' | t: number: part.title }}">{{ part.title }}</span>
+                      {%- else -%}
+                      <span>{{ part.title }}</span>
+                      {%- endif -%}
+                    {%- endif -%}
+                  </li>
+                  {%- endfor -%}
+                  {%- if paginate.next -%}
+                  <li><a href="{{ paginate.next.url }}" aria-label="{{ 'general.pagination.next' | t }}" >></a></li>
+                 {%- endif -%}
+                </ul>
+              </nav>
+              {%- endif -%}
+            {%- endif -%}
+        {%- endpaginate -%}
+      </div>
+      {% endcomment %}
+    </div>
+  </div>
+</div>

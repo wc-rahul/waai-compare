@@ -1,0 +1,29 @@
+{%- for block in section.blocks -%}
+  {% if block.type == 'faq' %}
+    {%- if block.settings.question != blank or block.settings.answer != blank -%}
+      <div class="accordian-wrap{% if forloop.index == 1 %} active{% endif %}">
+        {%- if block.settings.question != blank -%}
+          <{{ section.settings.question_title_select }} class="accordian-title">
+            {{- block.settings.question }}
+            <svg width="13" height="8" viewBox="0 0 13 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12.3984 1.15723L6.41974 7.14202" stroke="#454545" stroke-width="0.7" stroke-miterlimit="10"></path>
+              <path d="M6.65109 7.38549L0.398438 1.13281" stroke="#454545" stroke-width="0.7" stroke-miterlimit="10"></path>
+            </svg>
+          </{{ section.settings.question_title_select }}>
+        {%- endif -%}
+        {% if block.settings.answer != blank or block.settings.image != blank %}
+          <div class="accordian-content">
+            {%- if block.settings.answer != blank -%}
+              <div>{{ block.settings.answer }}</div>
+            {%- endif -%}
+            {%- if block.settings.image != blank -%}
+              <div class="accordian-image">
+                <img src="{{block.settings.image | img_url:'master'}}" alt="{{block.settings.imagea.alt | escape}}">
+              </div>
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}

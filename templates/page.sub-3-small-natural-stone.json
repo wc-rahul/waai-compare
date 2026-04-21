@@ -1,0 +1,142 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "628e1fd0-c405-451a-9f43-d680491ee86d": {
+      "type": "media-slider",
+      "blocks": {
+        "template--20567819485521__628e1fd0-c405-451a-9f43-d680491ee86d-media-slider-2": {
+          "type": "media-slider",
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/FOTO10_556_v2_3ff5fdd6-a032-4350-b3ff-94c8590d3a64.jpg",
+            "video": "",
+            "mp4": "",
+            "text_alignment": "left",
+            "horizontal_alignment": "left",
+            "vertical_alignment": "top",
+            "title": "<h2>Mini stenen oorbedels</h2>",
+            "content": "<p>Combineer 14k gouden oorringen met stenen oorbedels van natuursteen voor een unieke look.</p>",
+            "caption_color": "#ffffff",
+            "button_label": "",
+            "button_url": "#",
+            "ovarlay": "",
+            "mobile_image": "shopify://shop_images/FOTO10_790_v2.jpg",
+            "mobile_text_alignment": "center",
+            "mobile_horizontal_alignment": "center",
+            "mobile_vertical_alignment": "middle"
+          }
+        }
+      },
+      "block_order": [
+        "template--20567819485521__628e1fd0-c405-451a-9f43-d680491ee86d-media-slider-2"
+      ],
+      "settings": {
+        "draggable_slider": true,
+        "show_arrows": true,
+        "autoplay_time": 0,
+        "heading_selector": "h2"
+      }
+    },
+    "b4b12a61-d054-429a-86dc-52c6e9979895": {
+      "type": "product-carousel",
+      "settings": {
+        "title": "<h3>Kies eerst je oorbedels</h3>",
+        "btn": "Shop nu",
+        "btn_url": "shopify://collections/fijn-gouden-oorbedels",
+        "heading_selector": "h3",
+        "collection": "mini-natuurstenen-oorbedels",
+        "loop_infinite": true,
+        "amount_of_products": 12,
+        "desktop_grid": 4,
+        "mob_grid": "two_column"
+      }
+    },
+    "ac33534d-817f-45d1-8040-0e89151f2377": {
+      "type": "blog-banner",
+      "settings": {
+        "enable_section": true,
+        "enable_banner": true,
+        "desktop_fix_height": true,
+        "desktop_height": 200,
+        "mobile_fix_height": true,
+        "mobile_height": 320,
+        "ovarlay": "",
+        "caption_position": "above_image",
+        "title": "Na het kiezen van een oorbedel, kan hieronder de bijpassende oorring gekozen worden, om de perfecte set te maken.",
+        "paragraph": "",
+        "caption_color": "",
+        "text_alignment": "center",
+        "horizontal_alignment": "center",
+        "vertical_alignment": "middle",
+        "mobile_text_alignment": "center",
+        "mobile_horizontal_alignment": "left",
+        "mobile_vertical_alignment": "top"
+      }
+    },
+    "602482ed-4da8-4e2c-b511-2f08886aa8d6": {
+      "type": "product-carousel",
+      "settings": {
+        "title": "<h3>Oorringen voor medium gouden bedels</h3>",
+        "btn": "Shop nu",
+        "btn_url": "shopify://collections/oorbellen-voor-mini-natuurstenen-oorbedels",
+        "heading_selector": "h3",
+        "collection": "oorbellen-voor-mini-natuurstenen-oorbedels",
+        "loop_infinite": true,
+        "amount_of_products": 12,
+        "desktop_grid": 4,
+        "mob_grid": "two_column"
+      }
+    },
+    "0366461d-2f25-4363-a675-e003f1b49ebe": {
+      "type": "media-slider",
+      "blocks": {
+        "c59e43bc-5460-42b7-8d13-f639980c3814": {
+          "type": "media-slider",
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/PDP_desktop_oorbel_highlight.jpg",
+            "video": "",
+            "mp4": "",
+            "text_alignment": "left",
+            "horizontal_alignment": "left",
+            "vertical_alignment": "top",
+            "title": "<p>Andere oorbedelsets</p>",
+            "content": "<p>Op zoek naar een andere stijl oorbedels? Ontdek onze andere oorbedel sets en vind het perfecte setje voor jouw stijl</p>",
+            "caption_color": "#ffffff",
+            "button_label": "Zie alle oorbedel types",
+            "button_url": "https://blush-jewels.com/pages/all-earcharm-sets",
+            "ovarlay": "",
+            "mobile_image": "shopify://shop_images/PDP_desktop_oorbel_highlight_be17e1f8-77c4-483e-b883-86ff6bcbf094.jpg",
+            "mobile_text_alignment": "center",
+            "mobile_horizontal_alignment": "center",
+            "mobile_vertical_alignment": "middle"
+          }
+        }
+      },
+      "block_order": [
+        "c59e43bc-5460-42b7-8d13-f639980c3814"
+      ],
+      "settings": {
+        "draggable_slider": true,
+        "show_arrows": true,
+        "autoplay_time": 0,
+        "heading_selector": "h2"
+      }
+    }
+  },
+  "order": [
+    "628e1fd0-c405-451a-9f43-d680491ee86d",
+    "b4b12a61-d054-429a-86dc-52c6e9979895",
+    "ac33534d-817f-45d1-8040-0e89151f2377",
+    "602482ed-4da8-4e2c-b511-2f08886aa8d6",
+    "0366461d-2f25-4363-a675-e003f1b49ebe"
+  ]
+}

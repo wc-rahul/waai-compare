@@ -1,0 +1,162 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-blog",
+  "sections": {
+    "blog_new_HGd3ay": {
+      "type": "blog-new",
+      "name": "Blog post (update may 2025)",
+      "settings": {
+        "title": "Blush Journal",
+        "description": "<p>Ontdek onze gouden verhalen</p>",
+        "all_copy": "Alle Gouden Verhalen"
+      }
+    },
+    "main": {
+      "type": "blog",
+      "blocks": {
+        "article_r8pKRt": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/het-verhaal-achter-onze-ss25-campagne"
+          }
+        },
+        "article_3RdQKK": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/blush-door-de-ogen-van-fotograaf-fleur-bult-stylist-danielle-kempen"
+          }
+        },
+        "article_XtpYTQ": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/blush-moederdag-event-het-vieren-van-moederlijke-verbondenheid"
+          }
+        },
+        "article_8QKTGz": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/achter-de-schermen-bij-onze-jaarlijkse-campagne-shoot"
+          }
+        },
+        "article_YRxGNn": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/de-kleine-erfstukken-die-de-bijzondere-momenten-samen-vereeuwigen"
+          }
+        },
+        "article_8YmqHa": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/natuurlijke-diamanten-alles-wat-je-moet-weten"
+          }
+        },
+        "article_6MHUTw": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/vragen-aan-paul-bellaart"
+          }
+        },
+        "99dcfd1b-70bc-44f2-a44b-0a54445983ba": {
+          "type": "email",
+          "settings": {
+            "title": "Blijf op de hoogte",
+            "cnt": "<p>The blush that occurs when we <em>connect</em> with someone on a <em>deep</em> and personal level, when we open up to our <em>feelings</em>, and these are seen and <em>cherished</em>.</p>",
+            "text": "Schrijf je in om meer gouden verhalen te ontvangen"
+          }
+        },
+        "article_WFQay6": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/wat-zijn-lab-grown-diamanten"
+          }
+        },
+        "article_ABNELQ": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/reminders"
+          }
+        },
+        "b936bda0-979b-4f3c-bf9c-5af058a605a4": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/draag-de-kracht-van-de-natuur-als-sieraad"
+          }
+        },
+        "article_nzmbaz": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/valentijnsdag-zeg-het-met-je-hart"
+          }
+        },
+        "17289938-5487-493f-95f2-e344cda848d6": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/geef-dit-jaar-een-cadeau-om-van-te-blozen"
+          }
+        },
+        "74c2d707-1bae-44f5-859d-5d29bc557056": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/langer-stralen-langer-pronken-onze-tips-voor-het-onderhoud-van-je-sieraden"
+          }
+        },
+        "fdfe6be6-7617-47cb-900b-d3f9c1a8baee": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/baargoud-het-mooiste-cadeau-voor-moeders"
+          }
+        },
+        "828a956b-1209-434e-8fbd-17fc868052e9": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/stenen-zetten-wat-is-dat-eigenlijk"
+          }
+        },
+        "045fcf31-335b-46a3-80c6-731b9a622798": {
+          "type": "article",
+          "settings": {
+            "article_post": "journal/onze-top-5-cadeaus-voor-moederdag"
+          }
+        }
+      },
+      "block_order": [
+        "article_r8pKRt",
+        "article_3RdQKK",
+        "article_XtpYTQ",
+        "article_8QKTGz",
+        "article_YRxGNn",
+        "article_8YmqHa",
+        "article_6MHUTw",
+        "99dcfd1b-70bc-44f2-a44b-0a54445983ba",
+        "article_WFQay6",
+        "article_ABNELQ",
+        "b936bda0-979b-4f3c-bf9c-5af058a605a4",
+        "article_nzmbaz",
+        "17289938-5487-493f-95f2-e344cda848d6",
+        "74c2d707-1bae-44f5-859d-5d29bc557056",
+        "fdfe6be6-7617-47cb-900b-d3f9c1a8baee",
+        "828a956b-1209-434e-8fbd-17fc868052e9",
+        "045fcf31-335b-46a3-80c6-731b9a622798"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h1 {}"
+      ],
+      "settings": {
+        "title": "Ontdek onze gouden verhalen"
+      }
+    }
+  },
+  "order": [
+    "blog_new_HGd3ay",
+    "main"
+  ]
+}

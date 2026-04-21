@@ -1,0 +1,368 @@
+@font-face {
+    font-family: 'GT Super Display';
+    src: url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperDisplay-Light.woff2?v=1695710689') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperDisplay-Light.woff?v=1695710690') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'GT Super Display';
+    src: url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperDisplay-LightItalic.woff2?v=1695710690') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperDisplay-LightItalic.woff?v=1695710690') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'GT Super Text Book';
+    src: url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperText-Book.woff2?v=1695710690') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperText-Book.woff?v=1695710690') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'GT Super Text Book';
+    src: url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperText-Book.woff2?v=1695710690') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperText-Book.woff?v=1695710690') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'GT Super Text Book';
+    src: url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperText-BookItalic.woff2?v=1695710690') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperText-BookItalic.woff?v=1695710690') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'GT Super Text Book';
+    src: url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperText-BookItalic.woff2?v=1695710690') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTSuperText-BookItalic.woff?v=1695710690') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'GT America Extended';
+    src: url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTAmerica-ExtendedLight.woff2?v=1695713983') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTAmerica-ExtendedLight.woff?v=1695713983') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'GT America Extended';
+    src: url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTAmerica-ExtendedRegular.woff2?v=1695713982') format('woff2'),
+        url('https://cdn.shopify.com/s/files/1/0036/5805/5791/files/GTAmerica-ExtendedRegular.woff?v=1695713984') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ================================== START ROOT CSS ============================================ */
+:root {
+  --font-primary: "GT Super Display";
+  --font-secondary: "GT Super Text Book";
+  --font-tertiary: "GT America Extended";
+  --color-gblack: #454545;
+  --color-white: #ffffff;
+  --color-wgrey: #968E83;
+  --color-taupe: #C0B8AD;
+  --color-cgrey: #DEDDD2;
+  --color-sgrey: #8E8E8E;
+  --color-creme: #F1EFE9;
+  --color-lcreme: #FAFAF5;
+  --color-bgwhite: #FEFEFC;
+}
+/* ================================== END ROOT CSS ============================================ */
+
+html{box-sizing:border-box;scroll-behavior:smooth}
+.container{width:100%;padding-left:40px;padding-right:40px}
+body{background:var(--color-bgwhite);line-height:180%}
+/* body{font-family:var(--font-secondary);font-size:12px;line-height:normal;color:var(--color-gblack);font-weight:300;box-sizing:border-box;background:#FEFEFC;-webkit-font-smoothing: antialiased;-moz-osx-font-smoothing: grayscale;} */
+h1,.h1{font-family:var(--font-primary);font-size:32px;line-height:140%}
+h2,.h2{font-family:var(--font-primary);font-size:24px;line-height:140%}
+h3,.h3{font-family:var(--font-primary);font-size:18px;line-height:140%}
+h4,.h4,h4,h5,.h5,h6,.h6{font-family:var(--font-primary);}
+span,a{display:inline-block}
+p,h1,h2,h3,h4,h5,h6,span,a{margin-top:0;margin-bottom:0;font-weight:300}
+.italic{font-style:italic}
+a{cursor:pointer}
+figure{margin:0;line-height:0}
+
+
+.row{display:flex;flex-wrap:wrap;}
+.row.space_between{justify-content:space-between}
+.row.align_center{align-items:center}
+.gap-40 {margin-left: -20px;margin-right: -20px;}
+.gap-40 .col {padding-left: 20px;padding-right: 20px;}
+.col-12{width:100%}
+.col-11{width:91.666667%;}
+.col-10{width:83.333333%;}
+.col-9{width:75%;}
+.col-8{width:66.666667%;}
+.col-7{width:58.333333%;}
+.col-5{width:41.666667%;}
+.col-6{width:50%}
+.col-4{width:33.33%}
+.col-3{width:25%}
+.col-2{width:16.666%}
+.col-1{width:8.3333%}
+.offset-12{padding-left:100%}
+.offset-11{padding-left:91.666667%;}
+.offset-10{padding-left:83.333333%;}
+.offset-9{padding-left:75%;}
+.offset-8{padding-left:66.666667%;}
+.offset-7{padding-left:58.333333%;}
+.offset-5{padding-left:41.666667%;}
+.offset-6{padding-left:50%}
+.offset-4{padding-left:33.33%}
+.offset-3{padding-left:25%}
+.offset-2{padding-left:16.666%}
+.offset-1{padding-left:8.3333%}
+.offset-r-12{padding-right:100%}
+.offset-r-11{padding-right:91.666667%;}
+.offset-r-10{padding-right:83.333333%;}
+.offset-r-9{padding-right:75%;}
+.offset-r-8{padding-right:66.666667%;}
+.offset-r-7{padding-right:58.333333%;}
+.offset-r-5{padding-right:41.666667%;}
+.offset-r-6{padding-right:50%}
+.offset-r-4{padding-right:33.33%}
+.offset-r-3{padding-right:25%}
+.offset-r-2{padding-right:16.666%}
+.offset-r-1{padding-right:8.3333%}
+.text-center{text-align:center}
+.text-left{text-align:left}
+.text-right{text-align:right}
+.w-100{width:100%}
+.d-none{display:none}
+
+.block_991{display:none}
+.block_767{display:none}
+.block_575{display:none}
+
+.z-index-0{z-index:0!important}
+.home-index.sticky-header.open-menu #shopify-section-header{z-index:99;}
+
+
+.btn{padding:12px 39px;text-align:center;font-family:var(--font-tertiary);text-transform:uppercase;font-weight:400;font-size:9px;line-height:150%;letter-spacing:1px;transition:.33s ease-in}
+.btn.btn_p_outline{border:1px solid var(--color-white);color:var(--color-white);}
+.btn.btn_p_outline:hover{background:var(--color-white);color:var(--color-gblack)}
+.btn.btn_s_outline{border:1px solid var(--color-gblack)}
+.btn.btn_s_outline:hover{background:var(--color-gblack);color:var(--color-lcreme)}
+.btn.btn_grey{background:var(--color-cgrey);padding:13px 40px;color:var(--color-gblack)}
+.btn.btn_grey:hover{background:var(--color-gblack);color:var(--color-lcreme)}
+.btn.btn_grey.creme{background:var(--color-creme);}
+.btn.btn_grey.w-100{padding:13px 10px;}
+.btn.btn_black{background:var(--color-gblack);color:var(--color-lcreme);padding:16px 20px;border:1px solid var(--color-gblack)}
+.btn.btn_black svg path{transition: .33s ease-in;}
+.btn.btn_black:hover{background: var(--color-cgrey);border-color: var(--color-cgrey);color: var(--color-gblack);}
+.btn.btn_black:hover svg path{fill: var(--color-gblack);}
+
+/* body.overflow{overflow:hidden}
+body.active_overlay{overflow:hidden}
+body.active_overlay .overlay{background: rgba(0,0,0,.2);display: block;height: 100vh;width: 100vw;position: fixed;top: 0;left: 0;cursor: pointer;z-index:99}
+body.active_overlay.top_40 .overlay{top:40px}
+body.top-100 main{position:relative;top:100px;}
+body.top-100 #shopify-section-footer{position:relative;top:100px;} */
+
+
+body.overflow{overflow:hidden}
+body.open-drawer{overflow:hidden}
+body.active_overlay{overflow:hidden}
+.overlay{position: fixed;top: 0;right: 0;left: 0;background: var(--cart-overlay);display: block;bottom: 0;cursor: pointer;opacity: 0;visibility: hidden;z-index: -1;pointer-events: none;}
+body.active_overlay .overlay{z-index: 98!important;visibility: visible;pointer-events: auto;cursor: pointer;opacity: 1;display:block}
+body.active_overlay.top_40 .overlay{top:40px}
+body.collection.active_overlay.top_40 .overlay{top:100px;z-index:2}
+body.top-100 main{position:relative;top:100px;}
+body.top-100 #shopify-section-footer{position:relative;top:100px;}
+body.active_overlay.z-index-100 .overlay{z-index:100}
+
+@media(max-width:1399px){
+  .col-xl-9{width:75%}
+  .col-xl-3{width:25%}
+  .col-xl-12{width:100%}
+}
+
+@media(max-width:1199px){
+  .col-lg-6{width:50%}
+  .col-lg-8{width: 66.666667%;}
+  .col-lg-4{width: 33.33%;;}
+  .col-lg-12{width:100%}
+  .col-lg-3{width:25%}
+  .row-lg-colr{flex-direction:column-reverse}
+}
+@media(max-width:991px){
+  .container{padding-left:15px;padding-right:15px}
+  .col-md-2{width:16.666%}
+  .col-md-8{width:66.666667%;}
+  .col-md-6{width:50%}
+  .col-md-12{width:100%}
+  .col-md-3{width:25%}
+  .row-md-colr{flex-direction:column-reverse}
+  .d-none-md{display:none}
+  .block_991{display:block}
+  .none_991{display:none!important}
+  .space_between_991{justify-content:space-between}
+  .header-icons li a{line-height:0;padding:0!important}
+  .header-icons li{padding:0 8px}
+  .offset-md-none {margin-left: 0;}
+  .offset-r-md-none {margin-right: 0;}
+  .gap-40 {margin-left: -15px;margin-right: -15px;}
+  .gap-40 .col {padding-left: 15px;padding-right: 15px;}
+  .gap-md-0{margin-left:0;margin-right:0}
+  .gap-md-0 .col{padding-left:0;padding-right:0}
+}
+@media(max-width:767px){
+  .col-sm-12{width:100%}
+  .col-sm-6{width:50%}
+  .block_767{display:block}
+  .none_767{display:none}
+  .section_top{margin-bottom:16px}
+  .offset-sm-none {margin-left: 0;}
+  .offset-r-sm-none {margin-right: 0;}
+  .block_991.none_767{display:none}
+}
+@media(max-width:575px){
+  .block_575{display:block}
+  .col-xsm-6{width:50%}
+  .col-xsm-3{width:25%}
+  .col-xsm-12{width:100%}
+}
+
+
+
+
+
+
+.animatable {
+  
+  /* initially hide animatable objects */
+  visibility: hidden;
+  
+  /* initially pause animatable objects their animations */
+  -webkit-animation-play-state: paused;   
+  -moz-animation-play-state: paused;     
+  -ms-animation-play-state: paused;
+  -o-animation-play-state: paused;   
+  animation-play-state: paused; 
+}
+
+/* show objects being animated */
+.animated {
+  visibility: visible;
+  
+  -webkit-animation-fill-mode: both;
+  -moz-animation-fill-mode: both;
+  -ms-animation-fill-mode: both;
+  -o-animation-fill-mode: both;
+  animation-fill-mode: both;
+  
+  -webkit-animation-duration: 1s;
+  -moz-animation-duration: 1s;
+  -ms-animation-duration: 1s;
+  -o-animation-duration: 1s;
+  animation-duration: 1s;
+
+  -webkit-animation-play-state: running;
+  -moz-animation-play-state: running;
+  -ms-animation-play-state: running;
+  -o-animation-play-state: running;
+  animation-play-state: running;
+}
+
+/* CSS Animations (extracted from http://glifo.uiparade.com/) */
+
+@-webkit-keyframes fadeInUp {
+	0% {
+		opacity: 0;
+		-webkit-transform: translateY(20px);
+	}	100% {
+		opacity: 1;
+		-webkit-transform: translateY(0);
+	}
+}
+
+@-moz-keyframes fadeInUp {
+	0% {
+		opacity: 0;
+		-moz-transform: translateY(20px);
+	}
+
+	100% {
+		opacity: 1;
+		-moz-transform: translateY(0);
+	}
+}
+
+@-o-keyframes fadeInUp {
+	0% {
+		opacity: 0;
+		-o-transform: translateY(20px);
+	}
+
+	100% {
+		opacity: 1;
+		-o-transform: translateY(0);
+	}
+}
+
+@keyframes fadeInUp {
+	0% {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.animated.animationDelay{
+	animation-delay:.4s;
+	-webkit-animation-delay:.4s;
+}
+.animated.animationDelayMed{
+	animation-delay:1.2s;
+	-webkit-animation-delay:1.2s;
+}
+.animated.animationDelayLong{
+	animation-delay:1.6s;
+	-webkit-animation-delay:1.6s;
+}
+
+.animated.fadeInUp {
+	-webkit-animation-name: fadeInUp;
+	-moz-animation-name: fadeInUp;
+	-o-animation-name: fadeInUp;
+	animation-name: fadeInUp;
+}
+
+
+
+/* search (no results) css */
+.no_result_status {padding: 24px 0;text-align: center;}
+
+
+
+.hide-form.block{display:block!important}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

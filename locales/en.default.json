@@ -1,0 +1,468 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "general": {
+    "password_page": {
+      "login_form_heading": "Enter store using password:",
+      "login_password_button": "Enter using password",
+      "login_form_password_label": "Password",
+      "login_form_password_placeholder": "Your password",
+      "login_form_error": "Wrong password!",
+      "login_form_submit": "Enter",
+      "admin_link_html": "Are you the store owner? <a href=\"/admin\" class=\"link underlined-link\">Log in here</a>",
+      "powered_by_shopify_html": "This shop will be powered by {{ shopify }}"
+    },
+    "social": {
+      "links": {
+        "twitter": "Twitter",
+        "facebook": "Facebook",
+        "pinterest": "Pinterest",
+        "instagram": "Instagram",
+        "tumblr": "Tumblr",
+        "snapchat": "Snapchat",
+        "youtube": "YouTube",
+        "vimeo": "Vimeo",
+        "tiktok": "TikTok"
+      }
+    },
+    "pagination": {
+      "label": "Pagination",
+      "page": "Page {{ number }}",
+      "next": "Next page",
+      "previous": "Previous page"
+    },
+    "search": {
+      "search": "Search",
+      "search_button_label": "View all"
+    },
+    "cart": {
+      "view": "View my cart ({{ count }})",
+      "item_added": "Item added to your cart"
+    },
+    "breadcrumb": {
+      "home": "Home"
+    },
+    "back": {
+      "back_button": "Back"
+    }
+  },
+  "newsletter": {
+    "label": "Email",
+    "success": "Thanks for subscribing",
+    "button_label": "Subscribe"
+  },
+  "accessibility": {
+    "skip_to_text": "Skip to content",
+    "skip_to_product_info": "Skip to product information",
+    "close": "Close",
+    "unit_price_separator": "per",
+    "vendor": "Vendor:",
+    "error": "Error",
+    "refresh_page": "Choosing a selection results in a full page refresh.",
+    "link_messages": {
+      "new_window": "Opens in a new window.",
+      "external": "Opens external website."
+    },
+    "loading": "Loading...",
+    "collapsible_content_title": "Collapsible content"
+  },
+  "blogs": {
+    "article": {
+      "blog": "Blog",
+      "read_more_title": "Read more: {{ title }}",
+      "comments": {
+        "one": "{{ count }} comment",
+        "other": "{{ count }} comments"
+      },
+      "moderated": "Please note, comments need to be approved before they are published.",
+      "comment_form_title": "Leave a comment",
+      "name": "Name",
+      "email": "Email",
+      "message": "Comment",
+      "post": "Post comment",
+      "back_to_blog": "Back to blog",
+      "success": "Your comment was posted successfully! Thank you!",
+      "success_moderated": "Your comment was posted successfully. We will publish it in a little while, as our blog is moderated.",
+      "read_more": "Read more",
+      "min": "min",
+      "minutes": "minutes"
+    },
+    "blog": {
+      "klaviyo": "klaviyo-form-WVmtDk"
+    }
+  },
+  "onboarding": {
+    "product_title": "Example product title",
+    "collection_title": "Your collection's name",
+    "badge": "badge",
+    "s": "S",
+    "m": "M",
+    "l": "L",
+    "xl": "XL",
+    "xxl": "XXL"
+  },
+  "products": {
+    "product": {
+      "size_selector": "Please select size",
+      "add_to_cart": "Add to cart",
+      "quick_button": "Quick button",
+      "description": "Description",
+      "on_sale": "Sale",
+      "product_variants": "Product variants",
+      "badge": "badge",
+      "more_option": "+ more options",
+      "less_option": "- fewer options",
+      "media": {
+        "gallery_viewer": "Gallery Viewer",
+        "load_image": "Load image {{ index }} in gallery view",
+        "load_model": "Load 3D Model {{ index }} in gallery view",
+        "load_video": "Play video {{ index }} in gallery view",
+        "image_available": "Image {{ index }} is now available in gallery view",
+        "open_media": "Open media {{ index }} in modal",
+        "play_model": "Play 3D Viewer",
+        "play_video": "Play video"
+      },
+      "quantity": {
+        "label": "Quantity",
+        "input_label": "Quantity for {{ product }}",
+        "increase": "Increase quantity for {{ product }}",
+        "decrease": "Decrease quantity for {{ product }}"
+      },
+      "price": {
+        "from_price_html": "From {{ price }}",
+        "regular_price": "Regular price",
+        "sale_price": "Sale price",
+        "unit_price": "Unit price"
+      },
+      "back_in_stock_notification": {
+        "button_soldout": "sold out?",
+        "button_click": "Click here",
+        "button_notify": "to be notified when it's available.",
+        "headline": "Email me when available",
+        "body_content": "Register to receive a notification when this item comes back in stock.",
+        "email_field_label": "Email address",
+        "button_label": "Email me when available",
+        "small_print_label": "We'll notify you when this product is in stock. We don't share your address with anybody else.",
+        "subscription_success_label": "You're in! We'll let you know when it's back.",
+        "add_me_to_list": "Add me to your email list."
+      },
+      "sold_out": "Sold out",
+      "unavailable": "Unavailable",
+      "vendor": "Vendor",
+      "video_exit_message": "{{ title }} opens full screen video in same window.",
+      "view_full_details": "View full details",
+      "xr_button": "View in your space",
+      "xr_button_label": "View in your space, loads item in augmented reality window",
+      "include_taxes": "Tax included.",
+      "shipping_policy_html": "<a href=\"{{ link }}\">Shipping</a> calculated at checkout.",
+      "color_label": "Colour",
+      "delivery_text": "Free shipping in NL, BE & DE*",
+      "add": "Add to bag",
+      "view": "Show more",
+      "size_chart": "Size chart",
+      "left_size": "Only 1 in stock",
+      "sold_out_2": "Notify me",
+      "comming_soon": "available soon",
+      "wishlist_notification": "Added to wishlist",
+      "cart_notification": "Added to cart",
+      "type_goud": "Type of gold",
+      "steen_grootte": "Stone size",
+      "parel_grootte": "Pearl size",
+      "gewicht_diamant": "Weight Diamond (in ct)",
+      "diamant_kwaliteit": "Diamond quality",
+      "grootte_hanger": "Pendant size",
+      "grootte_detail": "Size detail / applique",
+      "diameter": "Diameter",
+      "lengte": "Length",
+      "Breedte": "Width",
+      "Dikte": "Thickness",
+      "oogje": "Eyelet",
+      "omvang": "Circumference",
+      "type_schakel": "Type of link",
+      "sluiting": "Closure",
+      "zetting": "Type of setting",
+      "steen": "Type of stone",
+      "steenkleur": "Stone color",
+      "overige_materialen": "Other materials"
+    }
+  },
+  "templates": {
+    "search": {
+      "no_results": "No results found for “{{ terms }}”. Check the spelling or use a different word or phrase.",
+      "page": "Page",
+      "products": "Products",
+      "results_with_count": {
+        "one": "{{ count }} result",
+        "other": "{{ count }} results"
+      },
+      "results_with_count_and_term": {
+        "one": "{{ count }} result found for “{{ terms }}”",
+        "other": "{{ count }} results found for “{{ terms }}”"
+      },
+      "title": "Search results “{{ count }}”",
+      "search_for": "Search results for “{{ terms }}”",
+      "end_of_collection": "End of this collection",
+      "shop": "shop charms with natural stone"
+    },
+    "cart": {
+      "cart": "Cart"
+    },
+    "contact": {
+      "form": {
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone number",
+        "comment": "Comment",
+        "send": "Send",
+        "post_success": "Thanks for contacting us. We'll get back to you as soon as possible.",
+        "error_heading": "Please adjust the following:",
+        "title": "Your message",
+        "error_msg": "Fill in all required fields"
+      }
+    },
+    "404": {
+      "title": "404",
+      "subtext": "Page not found"
+    }
+  },
+  "sections": {
+    "header": {
+      "menu": "Menu",
+      "cart_count": {
+        "one": "{{ count }} item",
+        "other": "{{ count }} items"
+      },
+      "trending": "Trending",
+      "explore": "Explore"
+    },
+    "cart": {
+      "title": "Your cart",
+      "caption": "Cart items",
+      "remove_title": "Remove {{ title }}",
+      "subtotal": "Total",
+      "new_subtotal": "New subtotal",
+      "note": "Order special instructions",
+      "checkout": "Check out",
+      "empty": "Your cart is empty",
+      "cart_error": "There was an error while updating your cart. Please try again.",
+      "cart_quantity_error_html": "You can only add {{ quantity }} of this item to your cart.",
+      "taxes_and_shipping_policy_at_checkout_html": "Taxes and <a href=\"{{ link }}\">shipping</a> calculated at checkout",
+      "taxes_included_but_shipping_at_checkout": "Tax included and shipping calculated at checkout",
+      "taxes_included_and_shipping_policy_html": "Tax included. <a href=\"{{ link }}\">Shipping</a> calculated at checkout.",
+      "taxes_and_shipping_at_checkout": "Taxes and shipping calculated at checkout",
+      "cart_heading": "Summarizing orders",
+      "free": "Free",
+      "headings": {
+        "product": "Product",
+        "price": "Price",
+        "total": "Total",
+        "quantity": "Quantity",
+        "size": "Size",
+        "item": "Item"
+      },
+      "update": "Update",
+      "login": {
+        "title": "Have an account?",
+        "paragraph_html": "<a href=\"{{ link }}\" class=\"link underlined-link\">Log in</a> to check out faster."
+      }
+    },
+    "footer": {
+      "payment": "Payment methods"
+    },
+    "collection_list": {
+      "view_all": "View all",
+      "title": "Collections"
+    },
+    "collection_template": {
+      "filter_button": "filter",
+      "sort_button": "Sort",
+      "sort": "Sort",
+      "apply": "view results",
+      "clear": "clear",
+      "empty": "No products found",
+      "title": "Collection",
+      "load_more": "Loading more..",
+      "use_fewer_filters_html": "Use fewer filters or <a class=\"{{ class }}\" href=\"{{ link }}\">clear all</a>",
+      "filter_title": "filter",
+      "sale": "Outlet",
+      "new_label": "newest"
+    },
+    "page": {
+      "title": "Page title"
+    }
+  },
+  "customer": {
+    "account": {
+      "title": "Account",
+      "details": "Account details",
+      "view_addresses": "View addresses",
+      "return": "Return to Account details",
+      "hello": "Hello",
+      "welcome": "Welcome,",
+      "wishlist_empty": "wishlist is empty",
+      "delete_account": "Account Deletion Request",
+      "orders": "Back to my orders",
+      "delete_account_message": "Your account deletion request has been initiated. We will notify you once the process is complete."
+    },
+    "account_fallback": "Account",
+    "activate_account": {
+      "title": "Activate account",
+      "subtext": "Create your password to activate your account.",
+      "password": "Password",
+      "password_confirm": "Confirm password",
+      "submit": "Activate account",
+      "cancel": "Decline invitation"
+    },
+    "addresses": {
+      "personal_details": "Personal information",
+      "title": "Addresses",
+      "default": "Default",
+      "add_new": "add new address",
+      "edit_address": "Change adress",
+      "first_name": "Name",
+      "last_name": "Last name",
+      "company": "Company",
+      "address1": "Street and house number*",
+      "address2": "Address 2",
+      "city": "City",
+      "country": "Country/region",
+      "province": "Province",
+      "zip": "Postal/ZIP code",
+      "phone": "Phone",
+      "set_default": "Set as default address",
+      "add": "Add address",
+      "update": "Update address",
+      "cancel": "Cancel",
+      "edit": "Modify",
+      "delete": "To delete",
+      "delete_confirm": "Are you sure you wish to delete this address?",
+      "short_title": "Address",
+      "new_add_title": "New address",
+      "save": "save",
+      "add_success": "Adres opgeslagen",
+      "no_add": "You haven't added an address yet."
+    },
+    "log_in": "Log in",
+    "log_out": "Log out",
+    "login_page": {
+      "cancel": "Cancel",
+      "create_account": "Register",
+      "email": "Email",
+      "forgot_password": "Forgot your password",
+      "guest_continue": "Continue",
+      "guest_title": "Continue as a guest",
+      "password": "Password",
+      "title": "Login",
+      "sign_in": "Sign in",
+      "submit": "reset password",
+      "no_account": "No account yet?"
+    },
+    "order": {
+      "title": "Order {{ name }}",
+      "date_html": "Placed on {{ date }}",
+      "cancelled_html": "Order Cancelled on {{ date }}",
+      "cancelled_reason": "Reason: {{ reason }}",
+      "billing_address": "Billing Address",
+      "payment_status": "Payment Status",
+      "shipping_address": "Shipping Address",
+      "fulfillment_status": "Fulfillment Status",
+      "discount": "Discount",
+      "shipping": "Shipping",
+      "tax": "Tax",
+      "product": "Product",
+      "sku": "SKU",
+      "price": "Price",
+      "quantity": "Quantity",
+      "total": "Total",
+      "fulfilled_at_html": "Fulfilled {{ date }}",
+      "track_shipment": "Track shipment",
+      "tracking_url": "Tracking link",
+      "tracking_company": "Carrier",
+      "tracking_number": "Tracking number",
+      "subtotal": "Subtotal",
+      "total_duties": "Duties"
+    },
+    "orders": {
+      "title": "Order history",
+      "order_number": "Order",
+      "order_number_link": "Order number {{ number }}",
+      "date": "Date",
+      "products": "Items",
+      "address": "Address",
+      "payment_status": "Status",
+      "id": "ID",
+      "view": "view",
+      "fulfillment_status": "Fulfillment status",
+      "total": "Total",
+      "none": "You have not yet placed any orders with this account.",
+      "main_title": "Orders",
+      "amount": "Amount",
+      "status": "Status",
+      "continue_shoping": "continue shopping"
+    },
+    "recover_password": {
+      "title": "Reset password",
+      "subtext": "Enter your email to reset your password.",
+      "success": "We've sent you an email with a link to update your password."
+    },
+    "register": {
+      "title": "Register",
+      "first_name": "Name*",
+      "last_name": "Last name",
+      "email": "E-mail address*",
+      "password": "Password*",
+      "submit": "Create",
+      "account": "Do you already have an account?",
+      "back_to_store": "Back to store"
+    },
+    "reset_password": {
+      "title": "Reset account password",
+      "subtext": "Enter a new password for {{ email }}",
+      "password": "Password",
+      "password_confirm": "Confirm password",
+      "submit": "Reset password"
+    }
+  },
+  "gift_cards": {
+    "issued": {
+      "title": "Here's your {{ value }} gift card for {{ shop }}!",
+      "subtext": "Your gift card",
+      "gift_card_code": "Gift card code",
+      "shop_link": "Explore collection",
+      "remaining_html": "Remaining amount",
+      "add_to_apple_wallet": "Add to Apple Wallet",
+      "qr_image_alt": "QR code — scan to redeem gift card",
+      "copy_code": "Copy code",
+      "expired": "Expired",
+      "copy_code_success": "Code copied successfully",
+      "print_gift_card": "Print",
+      "description": "All Blush jewellery is made with attention and love from 14k gold - yellow, rose or white. High quality that you will enjoy for years is our top priority, as is the possibility to mix and match endlessly. A piece of Blush jewellery is a gift for yourself or someone else and therefore always comes in a gift box.",
+      "info": "The code can only be used on Blush-Jewels.com."
+    }
+  },
+  "services": {
+    "service": {
+      "service_title": "Customer service",
+      "service_desc": "Customer service is open from 9:00 AM to 5:30 PM."
+    }
+  },
+  "store_locator": {
+    "download_list": "Download List",
+    "dealer_list_title": "Dealer List",
+    "name": "Name",
+    "full_address": "Full Address",
+    "phone": "Phone",
+    "website": "Website",
+    "email": "Email",
+    "lab_diamonds": "Lab Diamonds",
+    "natural_diamonds": "Natural Diamonds"
+  }
+}
+

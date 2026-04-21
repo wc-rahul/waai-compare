@@ -1,0 +1,54 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "wrapper": ".template-page",
+  "sections": {
+    "header_submenu_tWUhDD": {
+      "type": "header-submenu",
+      "name": "Header submenu",
+      "settings": {
+        "menu": "header-about-submenu"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "hide_page_title": false,
+        "text_alignment": "left",
+        "question_title_select": "h5",
+        "faq_title": "",
+        "ship_title": ""
+      }
+    },
+    "contact_form_b2b_tdXNXt": {
+      "type": "contact-form-b2b",
+      "custom_css": [],
+      "name": "Contact Form B2B",
+      "settings": {
+        "enable_title": true,
+        "title": "Wordt lid van het Blush B2B-netwerk",
+        "desc": "<p>Blush Jewels werkt wereldwijd samen met geselecteerde partners. Bent u geïnteresseerd om dealer, agent of distributeur te worden?<br/><br/>Registreer uw interesse via het onderstaande formulier, en wij nemen binnenkort contact met u op voor een persoonlijk gesprek.</p>",
+        "text_alignment": "left",
+        "enable_page_content": false,
+        "enable_klaviyo": true,
+        "klaviyo_en": "<div class=\"klaviyo-form-R7gyyS\"></div>",
+        "klaviyo_fr": "<div class=\"klaviyo-form-SKCrth\"></div>",
+        "klaviyo_de": "<div class=\"klaviyo-form-VmSnnN\"></div>",
+        "klaviyo_nl": "<div class=\"klaviyo-form-XdyHTK\"></div>"
+      }
+    }
+  },
+  "order": [
+    "header_submenu_tWUhDD",
+    "main",
+    "contact_form_b2b_tdXNXt"
+  ]
+}

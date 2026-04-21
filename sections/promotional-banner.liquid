@@ -1,0 +1,134 @@
+{% assign current_url = request.path %}
+{% for collection in section.settings.collection_list %}
+    {% if collection.url == current_url %}
+        <section class="section-promotional-banner section-id-{{section.id}}">
+            {% assign banner_height = section.settings.banner_height %}
+            {% assign margin_top = section.settings.margin_top %}
+            {% assign margin_bottom = section.settings.margin_bottom %}
+            {% assign background_color = section.settings.background_color %}
+            {% assign text_color = section.settings.text_color %}
+            {% assign text_size = section.settings.text_size %}
+            {% assign text_align = section.settings.text_align %}
+            {% assign padding_left = section.settings.padding_left %}
+            
+            <div style="background-color:{{ background_color }}; height:{{ banner_height }}px; margin-top:{{ margin_top }}px; margin-bottom:{{ margin_bottom }}px; text-align:{{ text_align }};display:flex; align-items: center;">
+                <p class="moving-text" style="color:{{ text_color }}; font-size:{{ text_size }}px; white-space:nowrap; overflow:hidden; padding-left:{{ padding_left }}px ">{{ section.settings.text_content }}</p>
+            </div>
+        </section>
+        {% break %}
+    {% endif %}
+{% endfor %}
+
+{% schema %}
+{
+    "name": "Promotional Banner",
+    "settings": [
+        {
+            "type": "collection_list",
+            "id": "collection_list",
+            "label": "Collection List",
+            "info": "Select the collection to display the promotional banner"
+        },
+        {
+            "type": "text",
+            "id": "text_content",
+            "label": "Text Content"
+        },
+        {
+            "type": "range",
+            "id": "banner_height",
+            "label": "Banner Height",
+            "default": 50,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px"
+        },
+        {
+            "type": "range",
+            "id": "margin_top",
+            "label": "Margin top",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px",
+            "info": "Top space outside the banner"
+        },
+        {
+            "type": "range",
+            "id": "margin_bottom",
+            "label": "Margin bottom",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px",
+            "info": "Bottom space outside the banner"
+
+        },
+        {
+            "type": "color",
+            "id": "background_color",
+            "label": "Background Color",
+            "default": "#E06765"
+        },
+        {
+            "type": "color",
+            "id": "text_color",
+            "label": "Text Color",
+            "default": "#FFFFFF"
+        },
+        {
+            "type": "range",
+            "id": "text_size",
+            "label": "Text Size",
+            "default": 10,
+            "min": 6,
+            "max": 30,
+            "step": 1,
+            "unit": "px"
+        },
+        {   
+            "type": "range",
+            "id": "padding_left",
+            "label": "Text Padding Left",
+            "default": 0,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px",
+            "info": "Left space for the text"
+        },
+        {
+            "type": "select",
+            "id": "text_align",
+            "label": "Text Align",
+            "options": [
+                {
+                    "value": "left",
+                    "label": "Left"
+                },
+                {
+                    "value": "center",
+                    "label": "Center"
+                },
+                {
+                    "value": "right",
+                    "label": "Right"
+                }
+            ],
+            "default": "center"
+        }
+        ],
+    "presets": [
+        {
+            "category": "Promotional",
+            "name": "Promotional Banner",
+            "settings": {
+                "text_content": "Promotional Banner"
+            }
+        }
+    ]
+}
+{% endschema %}

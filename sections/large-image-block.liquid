@@ -1,0 +1,145 @@
+<section class="section-large-image-block section-id-{{section.id}}">
+    {% liquid
+        assign img_src = section.settings.image
+    %}
+
+    <div class="image-block">
+        {% if img_src != blank %}
+            {%- if section.settings.image_url != blank -%}
+                <a href="{{ section.settings.image_url }}">
+                    {{- img_src | image_url: width: 1920 | image_tag: loading: 'lazy', width: img_src.width, height: img_src.height -}}
+                </a>
+            {%- else -%}
+                {{- img_src | image_url: width: 1920 | image_tag: loading: 'lazy', width: img_src.width, height: img_src.height -}}
+            {%- endif -%}
+        {% endif %}
+    </div>   
+</section>
+
+<style>
+.section-large-image-block.section-id-{{section.id}} {padding:0 100px;padding-bottom:{{ section.settings.padding_bottom }}px;padding-top:{{ section.settings.padding_top }}px; background-color: var(--color-creme);}
+.section-large-image-block.section-id-{{section.id}} .image-block img{ object-fit: cover; object-position: {{ section.settings.image_position }}; padding: 0 {{ section.settings.pad_around }}px;}
+
+@media (max-width:991px) {
+    .section-large-image-block.section-id-{{section.id}} {padding-left: 30px;padding-right: 30px;padding-bottom:{{ section.settings.padding_mob_bottom }}px;padding-top:{{ section.settings.padding_mob_top }}px; background-color: var(--color-creme);}
+    .section-large-image-block.section-id-{{section.id}} .image-block img{padding:0 {{ section.settings.pad_mob_around }}px;}
+}
+</style>
+
+{% schema %}
+{
+    "name": "Large image block",
+    "settings": [
+        {
+            "type":"header",
+            "content":"Padding desktop"
+        },
+        {
+            "type": "range",
+            "id": "padding_top",
+            "label": "Padding desktop top",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 60
+        },
+        {
+            "type": "range",
+            "id": "padding_bottom",
+            "label": "Padding desktop bottom",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 60
+        },
+        {
+            "type":"header",
+            "content":"Padding mobile"
+        },
+        {
+            "type": "range",
+            "id": "padding_mob_top",
+            "label": "Padding mobile top",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 30
+        },
+        {
+            "type": "range",
+            "id": "padding_mob_bottom",
+            "label": "Padding mobile bottom",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 30
+        },
+        {
+            "type": "header",
+            "content": "Image Settings"
+        },
+        {
+            "type":"image_picker",
+            "id": "image",
+            "label": "Image"
+        },
+        {
+            "type": "select",
+            "id": "image_position",
+            "label": "Image position",
+            "default": "center",
+            "options": [
+                {
+                    "value": "center",
+                    "label": "Center"
+                },
+                {
+                    "value": "left",
+                    "label": "Left"
+                },
+                {
+                    "value": "right",
+                    "label": "Right"
+                },
+                {
+                    "value": "top",
+                    "label": "Top"
+                },
+                {
+                    "value": "bottom",
+                    "label": "Bottom"
+                }
+            ]
+        },
+        {
+            "type": "url",
+            "id": "image_url",
+            "label": "Image URL"
+        },
+        {
+            "type": "range",
+            "id": "pad_around",
+            "label": "Padding around image desktop",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 50
+        },
+        {
+            "type": "range",
+            "id": "pad_mob_around",
+            "label": "Padding around image mobile",
+            "min": 0,
+            "max": 200,
+            "step": 2,
+            "default": 20
+        }
+    ],
+    "presets": [
+        {
+            "name": "Large image block",
+            "category": "Media"
+        }
+    ]
+}
+{% endschema %}

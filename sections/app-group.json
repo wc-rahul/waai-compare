@@ -1,0 +1,68 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "aside",
+  "name": "Apps",
+  "sections": {
+    "main": {
+      "type": "apps",
+      "blocks": {
+        "geolocation_orbe_app_block_custom_button_4Yj7Fw": {
+          "type": "shopify://apps/orbe-geolocation/blocks/app-block-custom-button/7cb09287-cd2b-4646-837c-f1f9b6ea703e",
+          "settings": {
+            "title": "Geolocation Button",
+            "selector_type": "geolocation",
+            "block_position": ".left_lan",
+            "display_position": "last",
+            "button_content": "{square_flag} {language_code} | {currency_symbol}",
+            "custom_icon_svg": "",
+            "style_colors_text": "#454545",
+            "flag_size": 1,
+            "margin_left": 0,
+            "margin_right": 0,
+            "hide_desktop": false,
+            "hide_mobile": false,
+            "custom_classes_css": "my-class another-class",
+            "custom_css": ".left_lan .md-orbe-country-selector{height: 15px; width: 21px; margin-left:0}",
+            "custom_js": ""
+          }
+        },
+        "geolocation_orbe_app_block_custom_button_kCpnCd": {
+          "type": "shopify://apps/orbe-geolocation/blocks/app-block-custom-button/7cb09287-cd2b-4646-837c-f1f9b6ea703e",
+          "settings": {
+            "title": "Geolocation Button",
+            "selector_type": "geolocation",
+            "block_position": ".mobile-lang",
+            "display_position": "last",
+            "button_content": "{square_flag} {language_code} | {currency_symbol}",
+            "custom_icon_svg": "",
+            "style_colors_text": "#454545",
+            "flag_size": 1,
+            "margin_left": 0,
+            "margin_right": 0,
+            "hide_desktop": false,
+            "hide_mobile": false,
+            "custom_classes_css": "my-class another-class",
+            "custom_css": ".mobile-lang .md-orbe-country-selector{height: 15px; width: 21px; margin-left:0}",
+            "custom_js": ""
+          }
+        }
+      },
+      "block_order": [
+        "geolocation_orbe_app_block_custom_button_4Yj7Fw",
+        "geolocation_orbe_app_block_custom_button_kCpnCd"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

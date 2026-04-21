@@ -1,0 +1,20 @@
+<section class="section-custom-code section-id-{{ section.id }}" >
+  {{ section.settings.code }}
+</section>
+{% schema %}
+  {
+    "name": "Custom code",
+    "settings": [
+      {
+        "type": "html",
+        "id": "code",
+        "label": "Code"
+      }
+    ],
+	"presets":[
+		{
+			"name":"Custom code"
+		}
+	]    
+  }
+{% endschema %}
