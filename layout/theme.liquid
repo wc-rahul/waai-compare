@@ -96,7 +96,6 @@
     
     {{ content_for_header }}
     {%- render 'css-variable' -%}
-    {{ 'fonts.css' | asset_url | stylesheet_tag: preload: true }}
     {{ 'slider.css' | asset_url | stylesheet_tag: preload: true }}
     {% if template contains 'collection' %}
       {{ 'flickity.min.css' | asset_url | stylesheet_tag: preload: true }}

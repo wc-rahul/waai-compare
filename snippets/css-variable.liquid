@@ -1,8 +1,8 @@
 {%- liquid
-      assign body_font_bold = settings.type_body_font | font_modify: 'weight', 'bold'
-      assign body_font_italic = settings.type_body_font | font_modify: 'style', 'italic'
-      assign body_font_bold_italic = body_font_bold | font_modify: 'style', 'italic'
-    -%}
+  assign body_font_bold = settings.type_body_font | font_modify: 'weight', 'bold'
+  assign body_font_italic = settings.type_body_font | font_modify: 'style', 'italic'
+  assign body_font_bold_italic = body_font_bold | font_modify: 'style', 'italic'
+-%}
 {%- style -%}
 {{- settings.type_body_font | font_face: font_display: 'swap' -}}
 {{- body_font_bold | font_face: font_display: 'swap' -}}
@@ -20,91 +20,202 @@
   {%- assign grid_product_ratio = '4/5' -%}
 {%- endif -%}
   @font-face {
-    font-family: 'Didot';
-    src: url('Didot-HTF-M96-Medium.woff2') format('woff2'),
-        url('Didot-HTF-M96-Medium.woff') format('woff');
-    font-weight: 500;
+    font-family: 'GT America Extended';
+    src: url("{{ 'GTAmerica-ExtendedLight.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTAmerica-ExtendedLight.woff' | file_url }}") format('woff');
+    font-weight: 300;
     font-style: normal;
     font-display: swap;
-}
-
-@font-face {
-    font-family: 'Didot LT Std';
-    src: url('https://cdn.shopify.com/s/files/1/0511/3937/9396/files/DidotLTStd-Italic.woff2?v=1683712971') format('woff2'),
-        url('https://cdn.shopify.com/s/files/1/0511/3937/9396/files/DidotLTStd-Italic.woff?v=1683712971') format('woff');
-    font-weight: normal;
-    font-style: italic;
+  }
+  @font-face {
+    font-family: 'GT America Extended';
+    src: url("{{ 'GTAmerica-ExtendedLight_1.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTAmerica-ExtendedLight_1.woff' | file_url }}") format('woff');
+    font-weight: 300;
+    font-style: normal;
     font-display: swap;
-}
-
-@font-face {
-    font-family: 'Didot LT Std';
-    src: url('https://cdn.shopify.com/s/files/1/0511/3937/9396/files/DidotLTStd-Bold.woff2?v=1683712971') format('woff2'),
-        url('https://cdn.shopify.com/s/files/1/0511/3937/9396/files/DidotLTStd-Bold.woff?v=1683712971') format('woff');
+  }
+  @font-face {
+    font-family: 'GT America Extended';
+    src: url("{{ 'GTAmerica-ExtendedLight_2.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTAmerica-ExtendedLight_2.woff' | file_url }}") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'GT America Extended';
+    src: url("{{ 'GTAmerica-ExtendedLight_3.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTAmerica-ExtendedLight_3.woff' | file_url }}") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'GT America Extended';
+    src: url("{{ 'GTAmerica-ExtendedRegular.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTAmerica-ExtendedRegular.woff' | file_url }}") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'GT America Extended';
+    src: url("{{ 'GTAmerica-ExtendedRegular_1.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTAmerica-ExtendedRegular_1.woff' | file_url }}") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'GT America Extended';
+    src: url("{{ 'GTAmerica-ExtendedRegular_2.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTAmerica-ExtendedRegular_2.woff' | file_url }}") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'GT America Extended';
+    src: url("{{ 'GTAmerica-ExtendedRegular_3.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTAmerica-ExtendedRegular_3.woff' | file_url }}") format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'GT Cinetype';
+    src: url("{{ 'GTCinetype-Bold.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTCinetype-Bold.woff' | file_url }}") format('woff');
     font-weight: bold;
     font-style: normal;
     font-display: swap;
-}
-
-@font-face {
-    font-family: 'Didot';
-    src: url('https://cdn.shopify.com/s/files/1/0511/3937/9396/files/Didot-HTF-B16-Bold-Ital.woff2?v=1683712970') format('woff2'),
-        url('https://cdn.shopify.com/s/files/1/0511/3937/9396/files/Didot-HTF-B16-Bold-Ital.woff?v=1683712971') format('woff');
+  }
+  @font-face {
+    font-family: 'GT Cinetype';
+    src: url("{{ 'GTCinetype-Bold_1.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTCinetype-Bold_1.woff' | file_url }}") format('woff');
     font-weight: bold;
     font-style: normal;
     font-display: swap;
-}
-
-@font-face {
-    font-family: 'Didot';
-    src: url('https://cdn.shopify.com/s/files/1/0511/3937/9396/files/Didot.woff2?v=1683712971') format('woff2'),
-        url('https://cdn.shopify.com/s/files/1/0511/3937/9396/files/Didot.woff?v=1683712971') format('woff');
-    font-weight: normal;
+  }
+  @font-face {
+    font-family: 'GT Cinetype';
+    src: url("{{ 'GTCinetype-Bold_2.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTCinetype-Bold_2.woff' | file_url }}") format('woff');
+    font-weight: bold;
     font-style: normal;
     font-display: swap;
-}
-
-@font-face {
-    font-family: '.New York';
-    src: url('https://cdn.shopify.com/s/files/1/0511/3937/9396/files/NewYork-Regular.woff2?v=1683712971') format('woff2'),
-        url('https://cdn.shopify.com/s/files/1/0511/3937/9396/files/NewYork-Regular.woff?v=1683712971') format('woff');
-    font-weight: normal;
+  }
+  @font-face {
+    font-family: 'GT Cinetype';
+    src: url("{{ 'GTCinetype-Bold_3.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTCinetype-Bold_3.woff' | file_url }}") format('woff');
+    font-weight: bold;
     font-style: normal;
     font-display: swap;
-}
-:root {
---font-body-family: {{ settings.type_body_font.family }}, {{ settings.type_body_font.fallback_families }};
---font-body-style: {{ settings.type_body_font.style }};
---font-body-weight: {{ settings.type_body_font.weight }};
---font-heading-family: {{ settings.type_header_font.family }}, {{ settings.type_header_font.fallback_families }};
---font-heading-style: {{ settings.type_header_font.style }};
---font-heading-weight: {{ settings.type_header_font.weight }};   
---desktop-body-font:{{settings.body}}px;
---desktop-h1-font:{{settings.heading_1}}px;
---desktop-h2-font:{{settings.heading_2}}px;
---desktop-h3-font:{{settings.heading_3}}px;
---desktop-h4-font:{{settings.heading_4}}px;
---desktop-h5-font:{{settings.heading_5}}px;
---desktop-h6-font:{{settings.heading_6}}px;
---mobile-body-font:{{settings.mob_body}}px;
---mobile-h1-font:{{settings.mob_heading_1}}px;
---mobile-h2-font:{{settings.mob_heading_2}}px;
---mobile-h3-font:{{settings.mob_heading_3}}px;
---mobile-h4-font:{{settings.mob_heading_4}}px;
---mobile-h5-font:{{settings.mob_heading_5}}px;
---mobile-h6-font:{{settings.mob_heading_6}}px;    
---header-width:{{headerwidth}};
---background-color:{{settings.background_color}};
---text-color:{{settings.text_color}};
---button-background:{{settings.button_background_color}};
---button-text:{{settings.button_text_color}};
---accent-background-1:{{settings.accent_background_color_1}};
---accent-text-1:{{settings.accent_text_color_1}};
---accent-background-2:{{settings.accent_background_color_2}};
---accent-text-2:{{settings.accent_text_color_2}};
---cart-overlay:{{settings.overlay_cart}};
---grid-product-ratio:{{grid_product_ratio}};
-}
-*,*::before,*::after {box-sizing: inherit;}
-html {box-sizing: border-box;}    
+  }
+  @font-face {
+    font-family: 'GT Cinetype';
+    src: url("{{ 'GTCinetype-Light.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTCinetype-Light.woff' | file_url }}") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'GT Cinetype';
+    src: url("{{ 'GTCinetype-Light_1.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTCinetype-Light_1.woff' | file_url }}") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'GT Cinetype';
+    src: url("{{ 'GTCinetype-Light_2.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTCinetype-Light_2.woff' | file_url }}") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'GT Cinetype';
+    src: url("{{ 'GTCinetype-Light_3.woff2' | file_url }}") format('woff2'),
+        url("{{ 'GTCinetype-Light_3.woff' | file_url }}") format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  :root {
+    --font-gt-cinetype-family: 'GT Cinetype';
+    --font-gt-cinetype-style: normal;
+    --font-gt-cinetype-weight: 300;
+    --font-gt-america-extended-family: 'GT America Extended';
+    --font-gt-america-extended-style: normal;
+    --font-gt-america-extended-weight: 300;
+
+    --heading_1:{{settings.heading_1}}px;
+    --heading_1_bold:{{settings.heading_1_bold}}px;
+    --heading_2:{{settings.heading_2}}px;
+    --heading_2_bold:{{settings.heading_2_bold}}px;
+    --heading_3:{{settings.heading_3}}px;
+    --heading_4:{{settings.heading_4}}px;
+    --heading_4_bold:{{settings.heading_4_bold}}px;
+    --heading_5_bold:{{settings.heading_5_bold}}px;
+    --mob_heading_1:{{settings.mob_heading_1}}px;
+    --mob_heading_1_bold:{{settings.mob_heading_1_bold}}px;
+    --mob_heading_2:{{settings.mob_heading_2}}px;
+    --mob_heading_2_bold:{{settings.mob_heading_2_bold}}px;
+    --mob_heading_3:{{settings.mob_heading_3}}px;
+    --mob_heading_4:{{settings.mob_heading_4}}px;
+    --mob_heading_4_bold:{{settings.mob_heading_4_bold}}px;
+    --mob_heading_5_bold:{{settings.mob_heading_5_bold}}px;
+    --display_large:{{settings.display_large}}px;
+    --display_medium:{{settings.display_medium}}px;
+    --body_medium:{{settings.body_medium}}px;
+    --body_medium_bold:{{settings.body_medium_bold}}px;
+    --body_small:{{settings.body_small}}px;
+    --body_small_bold:{{settings.body_small_bold}}px;
+    --mob_body_small:{{settings.mob_body_small}}px;
+    --mob_body_small_bold:{{settings.mob_body_small_bold}}px;
+    --body_extra_small:{{settings.body_extra_small}}px;
+    --body_extra_small_bold:{{settings.body_extra_small_bold}}px;
+    --button_large:{{settings.button_large}}px;
+    --button_medium:{{settings.button_medium}}px;
+    --button_small:{{settings.button_small}}px;
+    --badge_large:{{settings.badge_large}}px;
+    --badge_medium:{{settings.badge_medium}}px;
+    --badge_small:{{settings.badge_small}}px;
+
+    --header-width:{{headerwidth}};
+
+    --primary-white:{{settings.primary-white}};
+    --primary-black:{{settings.primary-black}};
+    --secondary-grey:{{settings.secondary-grey}};
+    --secondary-dark-grey:{{settings.secondary-dark-grey}};
+    --secondary-light-beige:{{settings.secondary-light-beige}};
+    --secondary-beige:{{settings.secondary-beige}};
+    --secondary-light-blue:{{settings.secondary-light-blue}};
+    --secondary-bright-blue:{{settings.secondary-bright-blue}};
+    --secondary-deep-blue:{{settings.secondary-deep-blue}};
+    --secondary-bright-green:{{settings.secondary-bright-green}};
+    --secondary-deep-green:{{settings.secondary-deep-green}};
+    --orange:{{settings.orange}};
+    --secondary-red:{{settings.secondary-red}};
+    --overlay-overlay-20:{{settings.overlay-overlay-20}};
+    --overlay-overlay-8:{{settings.overlay-overlay-8}};
+
+    --button-background:{{settings.button_background_color}};
+    --button-text:{{settings.button_text_color}};
+    --accent-background-1:{{settings.accent_background_color_1}};
+    --accent-text-1:{{settings.accent_text_color_1}};
+    --accent-background-2:{{settings.accent_background_color_2}};
+    --accent-text-2:{{settings.accent_text_color_2}};
+    --cart-overlay:{{settings.overlay_cart}};
+    --grid-product-ratio:{{grid_product_ratio}};
+  }
+  *,*::before,*::after {box-sizing: inherit;}
+  html {box-sizing: border-box;}    
 {%- endstyle -%}

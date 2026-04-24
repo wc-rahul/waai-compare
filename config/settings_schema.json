@@ -34,96 +34,217 @@
       },
       {
         "type": "header",
-        "content": "t:settings_schema.typography.settings.header__3.content"
+        "content": "Desktop Font Size"
       },
       {
         "type": "number",
         "id": "heading_1",
-        "label": "t:settings_schema.typography.settings.heading_1.label",
-        "default": 30
+        "label": "Heading 1",
+        "default": 40
+      },
+      {
+        "type": "number",
+        "id": "heading_1_bold",
+        "label": "Heading 1 Bold",
+        "default": 40
       },
       {
         "type": "number",
         "id": "heading_2",
-        "label": "t:settings_schema.typography.settings.heading_2.label",
-        "default": 20
+        "label": "Heading 2",
+        "default": 32
+      },
+      {
+        "type": "number",
+        "id": "heading_2_bold",
+        "label": "Heading 2 Bold",
+        "default": 32
       },
       {
         "type": "number",
         "id": "heading_3",
-        "label": "t:settings_schema.typography.settings.heading_3.label",
-        "default": 18
+        "label": "Heading 3",
+        "default": 24
       },
       {
         "type": "number",
         "id": "heading_4",
-        "label": "t:settings_schema.typography.settings.heading_4.label",
-        "default": 16
+        "label": "Heading 4",
+        "default": 18
       },
       {
         "type": "number",
-        "id": "heading_5",
-        "label": "t:settings_schema.typography.settings.heading_5.label",
+        "id": "heading_4_bold",
+        "label": "Heading 4 Bold",
+        "default": 18
+      },
+      {
+        "type": "number",
+        "id": "heading_5_bold",
+        "label": "Heading 5 Bold",
         "default": 14
       },
       {
         "type": "number",
-        "id": "heading_6",
-        "label": "t:settings_schema.typography.settings.heading_6.label",
+        "id": "body_small",
+        "label": "Body Small",
         "default": 12
       },
       {
         "type": "number",
-        "id": "body",
-        "label": "t:settings_schema.typography.settings.body.label",
+        "id": "body_small_bold",
+        "label": "Body Small Bold",
         "default": 12
       },
       {
         "type": "header",
-        "content": "t:settings_schema.typography.settings.header__4.content"
+        "content": "Mobile Font Size"
       },
       {
         "type": "number",
         "id": "mob_heading_1",
-        "label": "t:settings_schema.typography.settings.mob_heading_1.label",
-        "default": 30
+        "label": "Heading 1",
+        "default": 32
       },
       {
         "type": "number",
+        "id": "mob_heading_1_bold",
+        "label": "Heading 1 Bold",
+        "default": 32
+      },
+      { 
+        "type": "number",
         "id": "mob_heading_2",
-        "label": "t:settings_schema.typography.settings.mob_heading_2.label",
-        "default": 20
+        "label": "Heading 2",
+        "default": 24
+      },
+      {
+        "type": "number",
+        "id": "mob_heading_2_bold",
+        "label": "Heading 2 Bold",
+        "default": 24
       },
       {
         "type": "number",
         "id": "mob_heading_3",
-        "label": "t:settings_schema.typography.settings.mob_heading_3.label",
+        "label": "Heading 3",
         "default": 18
       },
       {
         "type": "number",
         "id": "mob_heading_4",
-        "label": "t:settings_schema.typography.settings.mob_heading_4.label",
-        "default": 16
+        "label": "Heading 4",
+        "default": 18
       },
       {
         "type": "number",
-        "id": "mob_heading_5",
-        "label": "t:settings_schema.typography.settings.mob_heading_5.label",
+        "id": "mob_heading_4_bold",
+        "label": "Heading 4 Bold",
+        "default": 18
+      },
+      {
+        "type": "number",
+        "id": "mob_heading_5_bold",
+        "label": "Heading 5 Bold",
         "default": 14
       },
       {
         "type": "number",
-        "id": "mob_heading_6",
-        "label": "t:settings_schema.typography.settings.mob_heading_6.label",
+        "id": "mob_body_small",
+        "label": "Body Small",
+        "default": 10
+      },
+      {
+        "type": "number",
+        "id": "mob_body_small_bold",
+        "label": "Body Small Bold",
+        "default": 10
+      },
+      {
+        "type": "header",
+        "content": "General Font Size"
+      },
+
+      {
+        "type": "number",
+        "id": "display_large",
+        "label": "Display Large",
+        "default": 64
+      },
+      {
+        "type": "number",
+        "id": "display_medium",
+        "label": "Display Medium",
+        "default": 48
+      },
+      {
+        "type": "number",
+        "id": "body_medium",
+        "label": "Body Medium",
+        "default": 14
+      },
+      {
+        "type": "number",
+        "id": "body_medium_bold",
+        "label": "Body Medium Bold",
+        "default": 14
+      },
+      {
+        "type": "number",
+        "id": "body_extra_small",
+        "label": "Body Extra Small",
+        "default": 10
+      },
+      {
+        "type": "number",
+        "id": "body_extra_small_bold",
+        "label": "Body Extra Small Bold",
+        "default": 10
+      },
+      {
+        "type": "header",
+        "content": "Button Font Size"
+      },
+      {
+        "type": "number",
+        "id": "button_large",
+        "label": "Button Large",
+        "default": 14
+      },
+      {
+        "type": "number",
+        "id": "button_medium",
+        "label": "Button Medium",
         "default": 12
       },
       {
         "type": "number",
-        "id": "mob_body",
-        "label": "t:settings_schema.typography.settings.mob_body.label",
+        "id": "button_small",
+        "label": "Button Small",
+        "default": 10
+      },
+      {
+        "type": "header",
+        "content": "Badge Font Size"
+      },
+      {
+        "type": "number",
+        "id": "badge_large",
+        "label": "Badge Large",
         "default": 12
-      }
+      },
+      {
+        "type": "number",
+        "id": "badge_medium",
+        "label": "Badge Medium",
+        "default": 10
+      },
+      {
+        "type": "number",
+        "id": "badge_small",
+        "label": "Badge Small",
+        "default": 9
+      },
     ]
   },
  {
@@ -156,60 +277,108 @@
     "settings": [
       {
         "type": "header",
-        "content": "t:settings_schema.colors.settings.header__1.content"
+        "content": "Primary Colors"
       },
       {
         "type": "color",
-        "id": "background_color",
-        "label": "t:settings_schema.colors.settings.background.label",
-        "default": "#fff"
+        "id": "primary-white",
+        "default": "#FFFFFF",
+        "label": "White"
       },
       {
         "type": "color",
-        "id": "text_color",
-        "label": "t:settings_schema.colors.settings.text.label",
-        "default": "#000"
-      },
-      {
-        "type": "color",
-        "id": "button_background_color",
-        "label": "t:settings_schema.colors.settings.button_background.label",
-        "default": "#B8F8D1"
-      },
-      {
-        "type": "color",
-        "id": "button_text_color",
-        "label": "t:settings_schema.colors.settings.button_text.label",
-        "default": "#006929"
+        "id": "primary-black",
+        "default": "#000000",
+        "label": "Black"
       },
       {
         "type": "header",
-        "content": "t:settings_schema.colors.settings.header__2.content"
+        "content": "Secondary Colors"
       },
       {
         "type": "color",
-        "id": "accent_background_color_1",
-        "label": "t:settings_schema.colors.settings.accent_background_1.label",
-        "default": "#B3CEF6"
+        "id": "secondary-grey",
+        "default": "#E9E9E7",
+        "label": "Light Grey"
       },
       {
         "type": "color",
-        "id": "accent_text_color_1",
-        "label": "t:settings_schema.colors.settings.accent_text_1.label",
-        "default": "#00255C"
+        "id": "secondary-dark-grey",
+        "default": "#8E8E8E",
+        "label": "Dark Grey"
       },
       {
         "type": "color",
-        "id": "accent_background_color_2",
-        "label": "t:settings_schema.colors.settings.accent_background_2.label",
-        "default": "#F7CDF8"
+        "id": "secondary-light-beige",
+        "default": "#DACFC3",
+        "label": "Light Beige"
       },
       {
         "type": "color",
-        "id": "accent_text_color_2",
-        "label": "t:settings_schema.colors.settings.accent_text_2.label",
-        "default": "#7B007E"
-      }
+        "id": "secondary-beige",
+        "default": "#B9A78C",
+        "label": "Beige"
+      },
+      {
+        "type": "color",
+        "id": "secondary-light-blue",
+        "default": "#84C1D6",
+        "label": "Light Blue"
+      },
+      {
+        "type": "color",
+        "id": "secondary-bright-blue",
+        "default": "#338ACB",
+        "label": "Bright Blue"
+      },
+      {
+        "type": "color",
+        "id": "secondary-deep-blue",
+        "default": "#163FA0",
+        "label": "Deep Blue"
+      },
+      {
+        "type": "color",
+        "id": "secondary-bright-green",
+        "default": "#A7D41F",
+        "label": "Bright Green"
+      },
+      {
+        "type": "color",
+        "id": "secondary-deep-green",
+        "default": "#5C5C26",
+        "label": "Deep Green"
+      },
+      {
+        "type": "color",
+        "id": "orange",
+        "default": "#EDA738",
+        "label": "Orange"
+      },
+      {
+        "type": "color",
+        "id": "secondary-red",
+        "default": "#8C2122",
+        "label": "Red"
+      },
+      {
+        "type": "header",
+        "content": "Overlay Colors"
+      },
+      {
+        "type": "color",
+        "id": "overlay-overlay-20",
+        "default": "rgba(0, 0, 0, 0.20)",
+        "alpha": true,
+        "label": "Overlay-20"
+      },
+      {
+        "type": "color",
+        "id": "overlay-overlay-8",
+        "default": "rgba(0, 0, 0, 0.08)",
+        "alpha": true,
+        "label": "Overlay-8"
+      },
     ]
   },
   {

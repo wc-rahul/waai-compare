@@ -1,65 +1,118 @@
 {{ 'footer.css' | asset_url | stylesheet_tag }}
 <footer class="section-footer section-id-{{section.id}}">
-  <div class="footer-main footer-top">
-    <div class="footer-row row gap-40">
+  <div class="footer-usp text-center">
     {%- for block in section.blocks -%}
-      {%- render 'footer-blocks' , block:block , section:section -%}
-    {%- endfor -%}
-    </div>
-    {% if section.settings.bottom_image %} <a href="{{ section.settings.bottom_image_url }}" rel="nofollow"><img src="{{ section.settings.bottom_image_picker | image_url: width: 184 }}"  alt="{{ section.settings.bottom_image_picker.alt }}" height="{{ section.settings.bottom_image_picker.height }}" width="{{ section.settings.bottom_image_picker.width }}"></a>{% endif %}
-
-  </div>
-  <div class="footer-bottom">
-  <div class="footer-bottom-inner">
-    <div class="footer-bottom-top">
-      {{ section.settings.logo }}
-    </div>
-    <div class="footer-bottom-bottom row">
-      <div class="col-4 col-md-12 footer_copyright">
-        {%- if section.settings.copyright != blank or section.settings.enable_payment -%}
-          <div class="footer-copyright italic">
-            <div class="copyright-row">
-              {%- if section.settings.copyright != blank -%}
-              <div><p class="copyright">{{ 'now' | date: "%Y" }} {{section.settings.copyright}}</p></div>
-              {%- endif -%}
-              {%- if section.settings.enable_payment -%}
-              	{%- render 'payments' -%}
-              {%- endif -%}
-            </div>
-          </div>
+      {%- if block.type == 'usp' -%}
+        {%- if block.settings.usp_subtitle != blank or block.settings.usp_title != blank -%}
+        <div class="footer-usp-wrap">
+          {%- if block.settings.usp_subtitle != blank -%}<p>{{ block.settings.usp_subtitle }}</p>{%- endif -%}
+          {%- if block.settings.usp_title != blank -%}<p class="h4_bold">{{ block.settings.usp_title }}</p>{%- endif -%}
+        </div>
         {%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+  <div class="footer-main">
+    <div class="footer-top">
+      <div class="footer-nav-wrap">
+        <div class="footer-nav">
+          {%- for block in section.blocks -%}
+            {%- if block.type == 'navigation' -%}
+              {%- if block.settings.title != blank or block.settings.menu != blank -%}
+              <div class="column-navigation{% if block.settings.hide_mobile %} hide-footer-nav{% endif %}">
+                <div class="footer-navigation">
+                  {%- if block.settings.title != blank -%}
+                  <p class="ftr-inr-title body_medium_bold">{{- block.settings.title -}}</p>
+                  {%- else -%}
+                  <p class="ftr-inr-title body_medium_bold">{{- block.settings.menu.title -}}</p>
+                  {%- endif -%}
+                  {%- if block.settings.menu != blank -%}
+                  <ul role="list">
+                    {%- for link in block.settings.menu.links -%}
+                    <li><a href="{{link.url}}" aria-label="{{ link.title }}"{% if link.url contains 'returnista' %} rel="nofollow"{% endif %}>{{- link.title -}}</a></li>
+                    {%- endfor -%}
+                  </ul>
+                  {%- endif -%}
+                </div>
+              </div>
+              {%- endif -%}
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+        {% if section.settings.bottom_image %}<a href="{{ section.settings.bottom_image_url }}" aria-label="{{ section.settings.bottom_image.alt }}" rel="nofollow"><img src="{{ section.settings.bottom_image_picker | image_url: width: 184 }}"  alt="{{ section.settings.bottom_image_picker.alt }}" height="{{ section.settings.bottom_image_picker.height }}" width="{{ section.settings.bottom_image_picker.width }}"></a>{% endif %}
       </div>
-      <div class="col-4 col-md-12 footer-social-icon">
-        <ul class="row">
-          {% if section.settings.instagram %}<li><a href="{{ section.settings.instagram_url }}" rel="nofollow">{% render 'instagram' %}</a></li>{% endif %}
-          {% if section.settings.facebook %}<li><a href="{{ section.settings.facebook_url }}" rel="nofollow">{% render 'facebook' %}</a></li>{% endif %}
-          {% if section.settings.tiktok %}<li><a href="{{ section.settings.tiktok_url }}" rel="nofollow">{% render 'tiktok' %}</a></li>{% endif %}
-          {% if section.settings.pintrest %}<li><a href="{{ section.settings.pintrest_url }}" rel="nofollow">{% render 'pintrest' %}</a></li>{% endif %}
-        </ul>
-      </div>
-      <div class="col-4 col-md-12 bottom_text">
-        {{ section.settings.bottom_text }}
+      <div class="footer-newsletter-wrap">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'newsletter' -%}
+            <div class="column-newsletter">
+              <div class="footer-newsletter">
+                <p class="ftr-inr-title body_medium_bold">{{- block.settings.news_title -}}</p>
+                <p class="h2">{{ block.settings.sub_title }}</p>
+                <span class="subtext">{{ block.settings.desc }}</span>
+                {% if localization.language.iso_code == 'nl' %}
+                  {{- block.settings.klaviyo_nl -}}
+                {% elsif localization.language.iso_code == 'fr' %}
+                  {{- block.settings.klaviyo_fr -}}
+                {% elsif localization.language.iso_code == 'de' %}
+                  {{- block.settings.klaviyo_de -}}
+                {% else %}
+                  {{- block.settings.klaviyo_en -}}
+                {% endif %}
+              </div>
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
       </div>
     </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        {%- if section.settings.logo != blank -%}<div class="footer-bottom-top text-center">{{ section.settings.logo }}</div>{%- endif -%}
+        <div class="footer-bottom-bottom row">
+          <div class="col-4 col-md-12 footer_copyright">
+            {%- if section.settings.copyright != blank or section.settings.enable_payment -%}
+              <div class="footer-copyright body_small_bold">
+                <div class="copyright-row">
+                  {%- if section.settings.copyright != blank -%}
+                  <div><p class="copyright">{{section.settings.copyright}}</p></div>
+                  {%- endif -%}
+                  {%- if section.settings.enable_payment -%}
+                    {%- render 'payments' -%}
+                  {%- endif -%}
+                </div>
+              </div>
+            {%- endif -%}
+          </div>
+          <div class="col-4 col-md-12 footer-social-icon">
+            <ul class="row">
+              {% if section.settings.instagram %}<li><a href="{{ section.settings.instagram_url }}" aria-label="{{ section.settings.instagram.alt }}" rel="nofollow">{% render 'instagram' %}</a></li>{% endif %}
+              {% if section.settings.facebook %}<li><a href="{{ section.settings.facebook_url }}" aria-label="{{ section.settings.facebook.alt }}" rel="nofollow">{% render 'facebook' %}</a></li>{% endif %}
+              {% if section.settings.tiktok %}<li><a href="{{ section.settings.tiktok_url }}" aria-label="{{ section.settings.tiktok.alt }}" rel="nofollow">{% render 'tiktok' %}</a></li>{% endif %}
+              {% if section.settings.pintrest %}<li><a href="{{ section.settings.pintrest_url }}" aria-label="{{ section.settings.pintrest.alt }}" rel="nofollow">{% render 'pintrest' %}</a></li>{% endif %}
+            </ul>
+          </div>
+          {%- if section.settings.bottom_text != blank -%}
+            <div class="col-4 col-md-12 body_small-wrap"><div class="body_small bottom_text">{{ section.settings.bottom_text }}</div></div>
+          {%- endif -%}
+        </div>
+      </div>
     </div>
   </div>
-
 </footer>
 {% schema %}
 {
   "name": "t:sections.footer.name",
   "settings": [
     {
-		"type":"text",
-		"id":"copyright",
-		"label":"t:sections.footer.settings.copyright.label"
-	},
-	{
-		"type":"checkbox",
-		"id":"enable_payment",
-		"label":"t:sections.footer.settings.enable_payment.label",
-		"default":true
-	},
+      "type":"text",
+      "id":"copyright",
+      "label":"t:sections.footer.settings.copyright.label"
+    },
+    {
+      "type":"checkbox",
+      "id":"enable_payment",
+      "label":"t:sections.footer.settings.enable_payment.label",
+      "default":true
+    },
     {
       "type":"html",
       "id":"logo",
@@ -71,15 +124,15 @@
       "label":"footer bottom right text"
     },
     {
-        "type": "image_picker",
-        "id":"bottom_image_picker",
-        "label":"image"
-      },
-      {
-        "type": "url",
-        "id":"bottom_image_url",
-        "label":"image url"
-      },
+      "type": "image_picker",
+      "id":"bottom_image_picker",
+      "label":"image"
+    },
+    {
+      "type": "url",
+      "id":"bottom_image_url",
+      "label":"image url"
+    },
     {
       "type": "checkbox",
       "id": "bottom_image",
@@ -132,68 +185,84 @@
     }
   ],
   "blocks":[
-	{
-		"name":"t:sections.footer.blocks.navigation.name",
-		"type":"navigation",
-		"settings":[
-			{
-				"type":"text",
-				"id":"title",
-				"label":"t:sections.footer.blocks.navigation.settings.title.label"
-			},
-			{
-				"type":"link_list",
-				"id":"menu",
-				"label":"t:sections.footer.blocks.navigation.settings.menu.label"
-			},
-			{
-				"type":"checkbox",
-				"id":"hide_mobile",
-				"label":"t:sections.footer.blocks.navigation.settings.hide_mobile.label"
-			}
-		]
-	},
-	{
-		"name":"t:sections.footer.blocks.newsletter.name",
-		"type":"newsletter",
-		"settings":[
-            {
-				"type":"text",
-				"id":"news_title",
-				"label":"Newsletter title"
-			},
-            {
-				"type":"text",
-				"id":"sub_title",
-				"label":"Newsletter sub title"
-			},
-            {
-				"type":"textarea",
-				"id":"desc",
-				"label":"Newsletter Description"
-			},
-			{
-				"type":"html",
-				"id":"klaviyo_nl",
-				"label":"klaviyo NL"
-			},
-			{
-				"type":"html",
-				"id":"klaviyo_en",
-				"label":"klaviyo EN"
-			},		
-            {
-				"type":"html",
-				"id":"klaviyo_fr",
-				"label":"klaviyo FR"
-			},			
-            {
-				"type":"html",
-				"id":"klaviyo_de",
-				"label":"klaviyo DE"
-			}          
-		]
-	}
+    {
+      "name":"t:sections.footer.blocks.navigation.name",
+      "type":"navigation",
+      "settings":[
+        {
+          "type":"text",
+          "id":"title",
+          "label":"t:sections.footer.blocks.navigation.settings.title.label"
+        },
+        {
+          "type":"link_list",
+          "id":"menu",
+          "label":"t:sections.footer.blocks.navigation.settings.menu.label"
+        },
+        {
+          "type":"checkbox",
+          "id":"hide_mobile",
+          "label":"t:sections.footer.blocks.navigation.settings.hide_mobile.label"
+        }
+      ]
+    },
+    {
+      "name":"t:sections.footer.blocks.newsletter.name",
+      "type":"newsletter",
+      "settings":[
+        {
+          "type":"text",
+          "id":"news_title",
+          "label":"Newsletter title"
+        },
+        {
+          "type":"text",
+          "id":"sub_title",
+          "label":"Newsletter sub title"
+        },
+        {
+          "type":"textarea",
+          "id":"desc",
+          "label":"Newsletter Description"
+        },
+        {
+          "type":"html",
+          "id":"klaviyo_nl",
+          "label":"klaviyo NL"
+        },
+        {
+          "type":"html",
+          "id":"klaviyo_en",
+          "label":"klaviyo EN"
+        },
+        {
+          "type":"html",
+          "id":"klaviyo_fr",
+          "label":"klaviyo FR"
+        },			
+        {
+          "type":"html",
+          "id":"klaviyo_de",
+          "label":"klaviyo DE"
+        }          
+      ]
+    },
+    {
+      "type":"usp",
+      "name":"USP",
+      "settings":[
+        {
+          "type":"text",
+          "id":"usp_subtitle",
+          "label":"Subtitle"
+        },
+        {
+          "type":"text",
+          "id":"usp_title",
+          "label":"Title"
+        },
+      ]
+    }
   ]
 }
 {% endschema %}
