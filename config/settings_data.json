@@ -15,14 +15,10 @@
     "heading_2": 40,
     "heading_3": 32,
     "heading_4": 26,
-    "heading_5": 22,
-    "heading_6": 20,
     "mob_heading_1": 50,
     "mob_heading_2": 36,
     "mob_heading_3": 28,
     "mob_heading_4": 24,
-    "mob_heading_5": 20,
-    "mob_heading_6": 16,
     "suggestion": "Lab diamonds\nOorbedels\nParels",
     "search_recommended_title": "Voorgesteld",
     "search_recommended_products": [
@@ -31,10 +27,6 @@
       "lab-diamonds-collier-lg3001w-14k-witgoud",
       "blush-oorbedel-800mopm-m-o-p"
     ],
-    "background_color": "#fff",
-    "text_color": "#000",
-    "button_background_color": "#B8F8D1",
-    "button_text_color": "#006929",
     "social_twitter_link": "#",
     "social_facebook_link": "#",
     "social_pinterest_link": "",
@@ -185,6 +177,14 @@
     "packaging_country_1": "BE,LU,NL,DK,DE,IE,SI,FR,PL,SE,IT,AT,PT,ES,FI,GR,LV,RO,HU,MT,SK,CZ,BG,CY,EE,LT,HR",
     "packaging_1": "<ul><li>Onze sieraden worden standaard geleverd in een cadeauverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar ook daarna als u de sieraden thuis veilig op wilt bergen.</li></ul>",
     "enable_snow_effect": false,
+    "heading_5": 22,
+    "heading_6": 20,
+    "mob_heading_5": 20,
+    "mob_heading_6": 16,
+    "background_color": "#fff",
+    "text_color": "#000",
+    "button_background_color": "#B8F8D1",
+    "button_text_color": "#006929",
     "checkout_logo_image": "shopify://shop_images/MicrosoftTeams-image_108.png",
     "checkout_logo_position": "center",
     "checkout_logo_size": "small",
@@ -281,7 +281,7 @@
         "settings": {
           "logo_type": "image",
           "svg_logo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"180\" height=\"56\" viewbox=\"0 0 180 56\" fill=\"none\">\n<path d=\"M16.2232 46.0856C16.2232 48.9804 18.0384 50.8944 19.5001 51.2646C21.1511 51.6822 22.818 51.9732 24.3585 51.9732C28.0647 51.9732 36.9229 51.4892 38.9433 40.5396C39.3158 38.5306 40.0514 26.3566 22.1929 26.79C20.6902 26.8248 19.459 26.7868 18.392 26.8375C17.325 26.8881 16.681 26.9197 16.0243 27.0494L16.2264 46.0856H16.2232ZM16.037 24.3698C16.9335 24.5501 17.808 24.6418 18.9602 24.7304C20.1125 24.8222 21.2427 24.7937 22.6254 24.7304C26.18 24.5691 34.6594 23.0726 35.4771 13.9326C35.7517 10.867 34.6089 3.34366 22.2339 3.27722C19.8095 3.26457 17.628 3.48286 15.6866 4.04917L16.0338 24.3698H16.037ZM33.6745 23.9901C37.0934 24.7684 46.4062 28.3814 46.2136 38.8027C46.1031 44.8327 41.5919 49.6574 36.2 52.1631C33.5514 53.3969 30.4103 54.0961 24.8573 54.0961H1.04493V52.6598L3.45363 52.2485C6.01702 51.8151 8.25525 51.1032 8.68775 50.0529C8.97187 49.3632 8.90557 47.7433 8.90557 44.7948L8.88032 10.7847C8.88032 7.5261 8.83296 4.7357 8.83296 4.7357C7.93009 4.54271 5.25937 4.25165 3.3463 4.14408L0 3.91629V2.47996C0 2.47996 15.6203 1.41379 19.5664 1.36001C25.053 1.28724 29.6526 1.45808 32.4907 2.22687C41.1405 4.57435 42.5674 11.0758 42.4064 14.1478C42.1539 19.0326 36.6041 22.9809 33.6682 23.987\" fill=\"#454545\"></path>\n<path d=\"M61.6475 0.230469V46.4904C61.6475 48.6734 61.7991 49.4517 62.1021 50.1635C62.4052 50.8753 62.8724 51.4132 63.5038 51.7802C64.1351 52.1472 69.1514 53.0014 70.8751 53.0014V54.3744H55.7347C55.7347 54.3744 55.8862 52.8021 56.0472 51.0588C56.123 50.2363 56.1672 48.6512 56.1672 46.4936V14.8121C56.1672 10.8764 56.0819 8.45615 55.9115 7.55765C55.741 6.65915 55.1254 4.70397 51.0151 4.08072V2.91014L60.0123 0.230469H61.6507H61.6475Z\" fill=\"#454545\"></path>\n<path d=\"M102.34 22.291V41.5454C102.34 45.2248 102.438 48.2557 102.637 49.0751C102.836 49.8977 102.896 49.9926 103.568 50.1602C104.095 50.2931 106.097 50.4481 108.161 50.657L108.202 51.8782L96.8028 55.0419V48.9011C93.6964 51.8623 90.9183 53.1341 89.2831 53.8998C87.651 54.6622 85.9273 55.045 84.1089 55.045C82.0822 55.045 80.3238 54.5294 78.8369 53.5011C77.35 52.4729 76.3146 51.1473 75.7369 49.5307C75.156 47.9108 74.8687 45.6235 74.8687 42.6622V28.4729C74.8687 26.9702 74.7993 25.9641 74.4331 25.3883C74.0637 24.8093 73.5492 24.6986 72.7631 24.4487C71.9613 24.1956 70.7048 23.9203 69.2905 23.5787V22.2942H79.8913V43.5607C79.8913 46.522 80.4785 48.4645 81.6497 49.3883C82.8209 50.3153 85.3464 50.8151 87.007 50.8151C88.1371 50.8151 90.0155 50.3817 91.2782 49.8407C92.7178 49.227 94.9655 48.3822 96.9385 46.6232V28.261C96.9385 26.4576 96.2535 25.0972 95.2654 24.6005C94.3878 24.1576 91.8433 23.6229 89.4756 23.5755V22.291H102.337H102.34Z\" fill=\"#454545\"></path>\n<path d=\"M132.895 22.3677L133.565 29.7771H132.04C129.533 23.6775 125.537 22.5449 123.305 22.5449C121.606 22.5449 120.539 23.0194 119.498 23.9179C118.456 24.8164 118.03 26.0661 117.957 27.1987C117.872 28.5591 118.017 29.4101 118.794 30.3814C119.545 31.378 121.073 32.4347 123.377 33.5515L128.69 36.1394C133.612 38.5438 135.557 42.0524 135.408 45.9849C135.118 53.5841 127.153 55.5868 123.901 55.5868C119.908 55.5868 116.634 54.451 116.082 54.258C115.555 54.0745 114.216 53.5272 114.216 53.5272L113.266 44.055L114.614 43.9095C115.867 47.5288 116.663 49.3194 118.579 51.0468C120.495 52.7711 122.538 53.7518 124.915 53.7518C126.588 53.7518 128.132 53.0938 129.246 52.1826C130.401 51.243 131.339 49.8288 131.339 48.4431C131.339 46.7663 130.869 45.2382 129.849 43.9569C128.261 41.967 125.865 40.692 122.235 39.1955C118.513 37.6611 116.42 36.4336 115.302 35.2757C114.077 34.0102 113.222 32.0866 113.222 29.9701C113.222 27.2208 114.664 20.5391 124.605 20.5391C129.925 20.5391 132.899 22.3677 132.899 22.3677\" fill=\"#454545\"></path>\n<path d=\"M150.646 0.00316372V28.9449C157.254 20.1213 163.138 21.1463 164.871 21.314C167.11 21.5323 171.766 23.2312 173.319 28.4039C173.812 30.0522 173.752 33.0862 173.752 37.449L173.319 51.4579C173.319 52.0844 173.777 51.9641 179.311 53.2676V54.2926H163.208V53.2075C167.432 52.2299 168.189 52.0875 168.262 51.0182C168.29 50.6006 168.442 48.9554 168.48 46.9307L168.783 37.6167C168.95 33.7253 168.391 30.6976 167.975 29.4922C167.561 28.2868 166.061 26.3823 164.148 25.6198C163.135 25.218 156.749 23.0319 150.646 31.5708L150.466 46.1144C150.466 48.5283 150.287 51.072 150.972 51.2871C151.792 51.5465 154.166 52.0654 157.677 53.0272V54.2895H139.13L139.149 53.1695C140.781 53.1695 143.07 52.4925 144.077 52.1729C145.63 51.6857 145.378 48.3322 145.378 46.1239L145.45 14.2146C145.45 10.184 145.254 7.88716 145.052 6.96652C144.85 6.04271 144.674 5.35618 139.294 4.14448L139.301 3.07197C139.301 3.07197 143.465 2.49934 148.44 0.0189823L150.65 0L150.646 0.00316372Z\" fill=\"#454545\"></path>\n</svg>",
-          "menu": "new-main-menu-2025",
+          "menu": "",
           "enable_search": true,
           "search_icon": "<svg width=\"18\" height=\"18\" viewbox=\"0 0 18 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M6.95769 11.6654C9.55768 11.6654 11.6654 9.55768 11.6654 6.95769C11.6654 4.35771 9.55768 2.25 6.95769 2.25C4.3577 2.25 2.25 4.35771 2.25 6.95769C2.25 9.55768 4.3577 11.6654 6.95769 11.6654Z\" stroke=\"#454545\" stroke-width=\"1.12\" stroke-miterlimit=\"10\"></path>\n<path d=\"M10.5859 10.4746L15.7506 15.6392\" stroke=\"#454545\" stroke-width=\"1.12\" stroke-miterlimit=\"10\"></path>\n</svg>",
           "search_placeholder": "Waar ben je naar op zoek?",
@@ -289,16 +289,37 @@
           "account_icon": "<svg width=\"18\" height=\"18\" viewbox=\"0 0 18 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.00043 7.20072C10.5238 7.20072 11.7587 5.99169 11.7587 4.50026C11.7587 3.00884 10.5238 1.7998 9.00043 1.7998C7.47709 1.7998 6.24219 3.00884 6.24219 4.50026C6.24219 5.99169 7.47709 7.20072 9.00043 7.20072Z\" stroke=\"#454545\" stroke-miterlimit=\"10\"></path>\n<path d=\"M15.8962 16.1998C15.8962 12.3883 12.7397 9.29785 8.84656 9.29785C4.95345 9.29785 1.79688 12.3883 1.79688 16.1998\" stroke=\"#454545\" stroke-miterlimit=\"10\"></path>\n<path d=\"M1.8125 15.7949H16.1975\" stroke=\"#454545\" stroke-miterlimit=\"10\"></path>\n</svg>",
           "wishlist_icon": "<svg width=\"18\" height=\"18\" viewbox=\"0 0 18 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M15.7002 6.82289C15.5372 7.90003 14.8144 8.6441 14.0703 9.38109C13.4396 10.0047 12.8019 10.6283 12.157 11.259C11.172 12.2298 10.187 13.2007 9.20196 14.1715L8.99646 14.377C8.92559 14.3061 8.84764 14.2353 8.78386 14.1715C7.79885 13.2007 6.81384 12.2298 5.82883 11.259C5.19105 10.6283 4.55327 10.0047 3.9155 9.38109C3.17142 8.6441 2.44152 7.90003 2.28562 6.82289C2.08011 5.48356 2.78167 4.13714 3.92967 3.44976C4.83673 2.91119 5.97764 2.86158 6.9414 3.2726C7.72799 3.59857 8.41537 4.27887 9.00354 4.92373C9.59172 4.28595 10.272 3.59857 11.0586 3.2726C12.0224 2.86158 13.1633 2.91119 14.0703 3.44976C15.2183 4.13714 15.9199 5.48356 15.7144 6.82289H15.7002Z\" stroke=\"#454545\" stroke-width=\"1.12\" stroke-miterlimit=\"10\"></path>\n</svg>",
           "mobile_menu_direction": "left",
-          "mobile_second_nav": "new-mobile-bottom-menu"
+          "mobile_second_nav": ""
         }
       },
       "footer": {
         "type": "footer",
         "blocks": {
+          "usp_tAxhi3": {
+            "type": "usp",
+            "settings": {
+              "usp_subtitle": "Always",
+              "usp_title": "Free Shipping"
+            }
+          },
+          "usp_hjefJn": {
+            "type": "usp",
+            "settings": {
+              "usp_subtitle": "Ordered before 15:00",
+              "usp_title": "Delivered tomorrow"
+            }
+          },
+          "usp_93UMAd": {
+            "type": "usp",
+            "settings": {
+              "usp_subtitle": "Until",
+              "usp_title": "30 days free return"
+            }
+          },
           "817b156b-6add-4bc5-b625-355e8051e8f2": {
             "type": "navigation",
             "settings": {
-              "title": "Account",
+              "title": "",
               "menu": "account",
               "hide_mobile": false
             }
@@ -306,33 +327,33 @@
           "4a50d0ca-4503-4361-b066-94d3bb0a876f": {
             "type": "navigation",
             "settings": {
-              "title": "Blush Jewels",
-              "menu": "blush-jewels-1",
+              "title": "",
+              "menu": "waai-silver",
               "hide_mobile": false
             }
           },
           "d5985fe3-d92f-447e-81f3-4ad71ee84834": {
             "type": "navigation",
             "settings": {
-              "title": "Hulp",
-              "menu": "hulp",
+              "title": "",
+              "menu": "help",
               "hide_mobile": false
             }
           },
           "f5103833-bf67-4a0b-85e8-897a094e9e25": {
             "type": "navigation",
             "settings": {
-              "title": "Juridisch",
-              "menu": "juridisch",
+              "title": "",
+              "menu": "legal",
               "hide_mobile": false
             }
           },
           "4eb53972-abdd-4c3d-8576-73c2e9f2c084": {
             "type": "newsletter",
             "settings": {
-              "news_title": "Nieuwsbrief",
+              "news_title": "Newsletter",
               "sub_title": "",
-              "desc": "Ik wil graag 2x per maand een e-mail met de nieuwe promoties en collecties van Blush Jewels ontvangen. Kijk voor meer informatie in onze privacy-en cookieverklaring.",
+              "desc": "I would like to receive the Waai Silver newsletter with information on promotions and collections twice per month. For more information please view our privacy and cookie policies.",
               "klaviyo_nl": "<div class=\"klaviyo-form-WaWJi5\"></div>",
               "klaviyo_en": "<div class=\"klaviyo-form-R8F784\"></div>",
               "klaviyo_fr": "<div class=\"klaviyo-form-RAsWMK\"></div>",
@@ -341,6 +362,9 @@
           }
         },
         "block_order": [
+          "usp_tAxhi3",
+          "usp_hjefJn",
+          "usp_93UMAd",
           "817b156b-6add-4bc5-b625-355e8051e8f2",
           "4a50d0ca-4503-4361-b066-94d3bb0a876f",
           "d5985fe3-d92f-447e-81f3-4ad71ee84834",
@@ -348,11 +372,11 @@
           "4eb53972-abdd-4c3d-8576-73c2e9f2c084"
         ],
         "settings": {
-          "copyright": "© Blush Jewels 2021 all rights reserved.",
+          "copyright": "© Waai Silver 2025 all rights reserved.",
           "enable_payment": false,
-          "logo": "<svg width=\"94\" height=\"114\" viewbox=\"0 0 94 114\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_276_1634)\">\n<path d=\"M84.5757 54.9671C78.3064 48.2706 71.2685 44.8825 62.006 44.0056C66.5361 41.1755 69.1248 37.9469 71.3494 34.9972C73.5336 32.0476 74.6661 28.3804 74.6661 23.9161C74.6661 17.0601 72.1179 11.3601 66.9811 6.81608C61.8038 2.27203 55.5344 0 47.9303 0H0V1.31538C10.9208 1.79371 13.0645 5.22168 13.0645 14.1902V98.2154C13.0645 109.934 10.9208 112.206 0 112.724V114.04H58.0826C67.9923 114.04 76.4862 110.612 83.4837 103.716C90.4811 96.8203 94 88.4895 94 78.7238C94 68.958 90.8451 61.7035 84.5757 55.0469V54.9671ZM39.7194 1.31538C45.9079 1.43497 50.9234 2.71049 54.7659 5.46084C58.6084 8.21119 61.1971 11.2007 62.4105 14.4294C63.6239 17.6182 64.2306 21.0063 64.2306 24.5937C64.2306 28.1811 62.451 34.2399 58.8511 39.2622C55.2513 44.2448 50.5189 47.6329 44.7349 51.3C38.8296 54.8077 31.185 59.9098 28.6773 62.7797C26.0482 65.7692 24.0663 68.7189 23.0551 71.9874V1.31538H39.7599H39.7194ZM76.6076 102.441C71.9966 109.376 65.8081 112.206 58.0826 112.206H23.0551V80.1189C23.0551 76.6511 23.7022 73.0238 25.037 70.1937C26.3718 67.3636 28.3537 64.5734 31.185 62.3014C34.0164 60.0294 36.4432 58.5147 38.4251 57.2392C40.4071 56.0035 59.3365 45.7594 59.741 45.4406C66.5766 45.9986 72.2393 48.6294 76.7694 55.3657C81.2995 62.1021 83.5646 69.8748 83.5646 78.6441C83.5646 87.4133 81.259 95.465 76.6076 102.441Z\" fill=\"#FEFEFC\"></path>\n</g>\n<defs>\n<clippath id=\"clip0_276_1634\">\n<rect width=\"94\" height=\"114\" fill=\"white\"></rect>\n</clippath>\n</defs>\n</svg>",
+          "logo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"72\" viewbox=\"0 0 512 72\" fill=\"none\">\n<g clip-path=\"url(#clip0_1_5)\">\n<path d=\"M0 22.666H10.1402L18.6344 53.4558L28.8662 24.4005H36.6309L46.8627 53.3641L55.2653 22.666H65.4971L51.5221 70.8142H42.8446L32.7044 41.6707L22.6559 70.8142H13.9784L0 22.666Z\" fill=\"white\"></path>\n<path d=\"M103.043 66.063L101.947 67.251L93.5441 71.5448H87.6969L81.4866 69.627L77.0103 66.976L71.7129 59.3015V53.728L73.0839 47.4248L79.9357 40.4801L88.8881 38.1957H94.9152L100.946 40.2051L101.312 40.4801V36.5529L100.583 34.7267L97.4774 32.6257L93.4593 31.6209H87.6121L84.5985 32.7173L82.1313 34.3601L79.5725 36.8278L72.8124 29.7914L76.4674 26.4107L80.5771 23.7597L86.6958 21.9336H95.19L101.309 23.4882L108.524 28.3319L111.082 34.7267V60.7644L114.917 66.3379L107.061 72.003L103.043 66.063ZM91.5317 61.8574L97.4706 59.573L100.576 56.284L101.305 54.2745V51.7152L99.8427 50.1606L97.7421 49.1559L93.5407 47.8763H89.9774L85.0465 49.2476L82.1246 52.2617L81.4866 54.6377V56.4639L83.7705 59.7529L85.413 60.666L88.9763 61.854H91.5351L91.5317 61.8574Z\" fill=\"white\"></path>\n<path d=\"M154.654 66.063L153.558 67.251L145.155 71.5448H139.308L133.098 69.627L128.622 66.976L123.324 59.3015V53.728L124.695 47.4248L131.547 40.4801L140.499 38.1957H146.526L152.557 40.2051L152.923 40.4801V36.5529L152.194 34.7267L149.089 32.6257L145.071 31.6209H139.223L136.21 32.7173L133.743 34.3601L131.184 36.8278L124.424 29.7914L128.079 26.4107L132.188 23.7597L138.307 21.9336H146.801L152.92 23.4882L160.135 28.3319L162.694 34.7267V60.7644L166.529 66.3379L158.672 72.003L154.654 66.063ZM143.146 61.8574L149.085 59.573L152.19 56.284L152.92 54.2745V51.7152L151.457 50.1606L149.357 49.1559L145.155 47.8763H141.592L136.661 49.2476L133.739 52.2617L133.101 54.6377V56.4639L135.385 59.7529L137.028 60.666L140.591 61.854H143.15L143.146 61.8574Z\" fill=\"white\"></path>\n<path d=\"M184.162 0C188.197 0 191.468 3.27211 191.468 7.30794V7.83066C191.468 11.8665 188.197 15.1386 184.162 15.1386C180.127 15.1386 176.855 11.8665 176.855 7.83066V7.30794C176.855 3.27211 180.127 0 184.162 0ZM179.323 22.6638H189.096V70.812H179.323V22.6638Z\" fill=\"white\"></path>\n<path d=\"M290.132 69.6231L285.747 66.059L282.825 62.77L289.677 56.1918L292.052 58.9344L294.062 60.489L299.359 61.9519H304.656L307.67 61.0389L309.496 59.7592L310.684 58.113V55.462L309.496 53.5442L307.487 52.1729L295.154 49.6136L289.036 46.3246L285.017 40.8428V32.2552L288.123 26.865L292.599 23.4843L298.08 21.9297H306.119L313.334 23.8475L319.819 28.2329L314.43 36.274L309.499 32.8933L305.115 31.522H299.725L296.437 32.4351L295.524 33.2565L294.703 34.7194V37.8252L295.982 39.4681L297.9 40.4728L311.237 43.1237L316.626 46.6877L320.372 52.7194V60.9438L316.809 66.334L312.15 69.7147L305.756 71.5409H297.716L290.135 69.6231H290.132Z\" fill=\"white\"></path>\n<path d=\"M331.969 1.92383H344.756V15.1718H331.969V1.92383ZM333.523 22.663H343.297V70.8112H333.523V22.663Z\" fill=\"white\"></path>\n<path d=\"M359.376 1.92383H369.15V70.8112H359.376V1.92383Z\" fill=\"white\"></path>\n<path d=\"M377.369 22.666H387.784L400.571 55.6485L413.45 22.666H423.861L404.769 70.8142H396.458L377.365 22.666H377.369Z\" fill=\"white\"></path>\n<path d=\"M435.927 66.976L429.808 58.7516L427.891 52.0818V41.5764L429.808 34.7233L435.927 26.5023L445.242 21.9336H453.465L462.781 26.5023L468.811 34.7233L471.003 41.0266V51.9902H437.661L438.574 54.1829L442.409 59.573L447.16 61.8574H451.819L457.3 60.3945L462.872 57.0137L467.986 64.8716L460.951 69.5319L452.912 71.5414H445.239L435.923 66.9726L435.927 66.976ZM461.138 42.3062L460.134 39.3837L456.387 34.1769L451.728 31.6175H446.793L442.317 33.9936L438.391 39.2921L437.753 42.3062H461.138Z\" fill=\"white\"></path>\n<path d=\"M482.059 22.6634H491.832V26.1357L492.928 25.0394L499.322 21.9336H505.624L511.196 23.4882L508.821 32.8972L504.161 31.6175H501.056L496.855 33.627L493.658 37.191L491.832 41.1182V70.8116H482.059V22.6634Z\" fill=\"white\"></path>\n</g>\n<defs>\n<clippath id=\"clip0_1_5\">\n<rect width=\"511.2\" height=\"71.9858\" fill=\"white\"></rect>\n</clippath>\n</defs>\n</svg>",
           "bottom_text": "<p>Blush Jewels Venson Amsterdam BV</p><p>Klaprozenweg 75E | 1033NN Amsterdam | C. Goldstoff | KvK-nummer: 34205938</p>",
-          "bottom_image_picker": "shopify://shop_images/Thuiswinkel_Waarborg_Kleur_Horizontaal.png",
+          "bottom_image_picker": "shopify://shop_images/e58e8ab8976a6cc5b95476341854f86309559b0a.png",
           "bottom_image_url": "https://www.thuiswinkel.org/leden/blush/certificaat/",
           "bottom_image": true,
           "instagram": true,
@@ -379,7 +403,7 @@
           "e4d491d3-5dd5-433f-bca7-6956768ae295": {
             "type": "service",
             "settings": {
-              "nav": "service",
+              "nav": "",
               "title": "Neem contact met ons op",
               "desc": "<p>Heb je een vraag? Bekijk dan onze veelgestelde vragen of neem contact met ons op. Onze klantenservice is geopend van 9.00 uur tot 17.30 uur. </p>",
               "btn": "Neem contact met ons op",
@@ -674,40 +698,8 @@
     },
     "content_for_index": [],
     "blocks": {
-      "1692329972272007824": {
-        "type": "shopify://apps/zepto-product-personalizer/blocks/product_personalizer_main/7411210d-7b32-4c09-9455-e129e3be4729",
-        "disabled": false,
-        "settings": {}
-      },
       "5946647744298494267": {
         "type": "shopify://apps/wishlist-plus/blocks/wishlist-app-embed/80c3b1fc-3a8f-407e-8367-ffdeebb8b612",
-        "disabled": false,
-        "settings": {}
-      },
-      "18146506648094396618": {
-        "type": "shopify://apps/langshop/blocks/sdk/84899e01-2b29-42af-99d6-46d16daa2111",
-        "disabled": false,
-        "settings": {}
-      },
-      "855628211100114053": {
-        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
-        "disabled": false,
-        "settings": {}
-      },
-      "10605408327587305396": {
-        "type": "shopify://apps/eg-auto-add-to-cart/blocks/app-embed/0f7d4f74-1e89-4820-aec4-6564d7e535d2",
-        "disabled": false,
-        "settings": {
-          "version": "v3"
-        }
-      },
-      "6251270934270006384": {
-        "type": "shopify://apps/stape-server-gtm/blocks/gtm/7e13c847-7971-409d-8fe0-29ec14d5f048",
-        "disabled": false,
-        "settings": {}
-      },
-      "13309252322759772734": {
-        "type": "shopify://apps/sortd-merchandiser/blocks/app-embed/5176d6ef-993f-4869-ba24-87a0a6bedcf9",
         "disabled": false,
         "settings": {}
       },
@@ -715,35 +707,6 @@
         "type": "shopify://apps/forms/blocks/forms/8744a304-fcb1-4347-b211-bb6b4759a76a",
         "disabled": false,
         "settings": {}
-      },
-      "15014643352720781508": {
-        "type": "shopify://apps/wrapped/blocks/app-embed/1714fc7d-e525-4a14-8c3e-1b6ed95734c5",
-        "disabled": false,
-        "settings": {
-          "extension_background_primary_color": "#f1efe9",
-          "extension_background_secondary_color": "#f3f3f3",
-          "extension_border_color": "rgba(0,0,0,0)",
-          "border_width": 1,
-          "border_radius": 0,
-          "spacing_scale": "--wrapped-spacing-scale-base",
-          "hover_style": "--wrapped-hover-style-light",
-          "font_color": "#454545",
-          "font_secondary_color": "#454545",
-          "font_scale": 75,
-          "form_element_text_color": "#454545",
-          "background_color": "#ffffff",
-          "border_color": "#0000000f",
-          "checkbox_radio_color": "#454545",
-          "primary_button_text": "#ffffff",
-          "primary_button_surface": "#454545",
-          "primary_button_border": "rgba(0,0,0,0)",
-          "secondary_button_text": "#454545",
-          "secondary_button_surface": "#0000000f",
-          "secondary_button_border": "rgba(0,0,0,0)",
-          "media_fit": "fill",
-          "gift_thumbnail_size": 60,
-          "gift_thumbnail_position": "--wrapped-thumbnail-position-start"
-        }
       },
       "15912215999290715800": {
         "type": "shopify://apps/orbe-geolocation/blocks/app-embed-modal/7cb09287-cd2b-4646-837c-f1f9b6ea703e",
@@ -772,13 +735,6 @@
           "style_colors_cta_text": "#ffffff",
           "style_colors_cta_button": "#000000",
           "style_colors_text": "#000000"
-        }
-      },
-      "13951170544780599758": {
-        "type": "shopify://apps/tapita-seo-speed/blocks/app-embed/cd37ca7a-40ad-4fdc-afd3-768701482209",
-        "disabled": false,
-        "settings": {
-          "hide_price": false
         }
       }
     }
