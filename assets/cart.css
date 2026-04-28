@@ -15,7 +15,7 @@
 /* .cart-remove a{background:rgba(0, 0, 0, 0.2);display:inline-block;min-width:18px;text-align:center;padding:4px;} */
 .cart-compare{text-decoration:line-through;}
 .quantity-box a{display:flex;align-items:center;}
-.quantity-input input{text-align:center;width:100%;padding:0;border:none;font-family:var(--font-secondary);font-size:12px;line-height:130%;color:var(--color-gblack)}
+.quantity-input input{text-align:center;width:100%;padding:0;border:none;font-family:var(--font-secondary);font-size:12px;line-height:130%;color:var(--primary-black)}
 .button-update{display:none;}
 
 /* changes */
@@ -40,7 +40,7 @@
 .bottom-shiping-details .tab-title li{cursor:pointer;line-height:180%;position:relative}
 .bottom-shiping-details .tab-decription li{display:none}
 .bottom-shiping-details .tab-decription li.active{display:block}
-.bottom-shiping-details .tab-title li.active:before{position: absolute;content: "";border-bottom: 1px solid var(--color-gblack);width: 100%;bottom: 0;}
+.bottom-shiping-details .tab-title li.active:before{position: absolute;content: "";border-bottom: 1px solid var(--primary-black);width: 100%;bottom: 0;}
 .bottom-shiping-details .tab-decription li p{margin-top:20px;}
 .bottom-shiping-details .tab-decription li p:first-child{margin-top:0px;}
 
@@ -97,7 +97,7 @@
   .also-like-slider .swiper-pagination-bullet{height:5px;width:5px;background:var(--color-cgrey);margin:0 7.5px}
   .also-like-slider .swiper-pagination-bullet:first-child{margin-left:0}
   .also-like-slider .swiper-pagination-bullet:last-child{margin-right:0}
-  .also-like-slider .swiper-pagination-bullet-active{background:var(--color-gblack);opacity:1)}
+  .also-like-slider .swiper-pagination-bullet-active{background:var(--primary-black);opacity:1)}
   .right-cart-top{margin-top:50px}
 }
 @media(max-width:767px){
@@ -107,7 +107,7 @@
   .cart-row-left{width:45%;}
   .cart-row-right{width:55%;}
   :not(.not-sticky) .cart-checkout-button{width:100%;}
-  .not-sticky{position:fixed;left:0;right:0;bottom:0;z-index:11;box-shadow: 2px -3px 20px 20px rgba(0, 0, 0, 0.05);background:var(--color-bgwhite);padding:16px}
+  .not-sticky{position:fixed;left:0;right:0;bottom:0;z-index:11;box-shadow: 2px -3px 20px 20px rgba(0, 0, 0, 0.05);background:var(--primary-white);;padding:16px}
   .final-total:not(.not-sticky) {padding-top:16px}
   .cart-row .card-product{width:100%}
   .cart-row .card-quantity{width:100%;margin-top:10px}

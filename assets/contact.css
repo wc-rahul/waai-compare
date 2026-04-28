@@ -9,10 +9,10 @@
 .cn-rgt-cls  h2 {margin-bottom: 30px;}
 .contact-main p a[href^="tel:"]{position:initial;}
 .contact-main p a[href^="tel:"]:after{content:none;}
-#ContactForm{padding: 30px;background-color: var(--color-bgwhite);}
+#ContactForm{padding: 30px;background-color: var(--primary-white);;}
 .form-fields-list > div {margin-bottom: 20px;}
 .form-fields-list .btn[disabled="disabled"]{background: var(--color-lcreme);pointer-events:none;}
-.form-fields-list .btn {background:var(--color-creme);padding: 13px 39px;color:var(--color-gblack);}
+.form-fields-list .btn {background:var(--color-creme);padding: 13px 39px;color:var(--primary-black);}
 .contact-form .form-status,.contact-form .form-status li a,.form-success.form-message{margin-bottom: 10px;font-family: var(--font-secondary);}
 .contact-form .form-status{font-size: 12px;}
 .suber_block {display: flex;align-items: center;justify-content: space-between;}

@@ -7,7 +7,7 @@
 .section-main-page .page-content ol {padding-left:15px;margin-bottom:80px;}
 .section-main-page .page-content ul li {position: relative;}
 .section-main-page .page-content p, .section-main-page .page-content li {line-height: 21.6px;}
-.section-main-page .page-content ul li:after {content: '';position: absolute;top:7px;left: -10px;width: 4px;height: 4px;background-color: var(--color-gblack);border-radius: 4px;}
+.section-main-page .page-content ul li:after {content: '';position: absolute;top:7px;left: -10px;width: 4px;height: 4px;background-color: var(--primary-black);border-radius: 4px;}
 .section-main-page .page-content p + ul {margin-top: -15px;margin-bottom:28px;}
 .section-main-page .page-content .page-inform h6 a:after{bottom:0;}
 .section-main-page .page-content .btn {padding: 13px 39px;background-color: var(--color-cgrey);margin-bottom: 50px;}

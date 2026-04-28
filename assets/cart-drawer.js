@@ -30,11 +30,7 @@ function load_cart(){
     .then((resp) => resp.json())
     .then(function(data) {
       var cart_count = data.item_count;
-      if(cart_count>0){
-      	document.querySelector('.cart-count').innerHTML = '(' + cart_count + ')';
-      }else{
-      	document.querySelector('.cart-count').innerHTML = '';
-      }
+      document.querySelector('.cart-count').innerHTML = cart_count;
     })
     .catch(function(error) {
       console.log(error);

@@ -131,7 +131,7 @@
   </ul>
 </div> {% endcomment %}
 
-<div class="snippet-header-nav">
+<div class="snippet-header-nav body_medium_bold">
   <ul class="list-menu list--inline" role="list">
   {%- for link in section.settings.menu.links -%}
     <li class="{% if link.active %}active {% endif %}{% if link.levels == 2 %}mega-list{% elsif link.levels == 1 %}dropdown-list{% endif %}">
@@ -225,7 +225,7 @@
                                 </a>
                                 {%- endif -%}
                                 {%- if mega_title != blank -%}
-                                <p class="mega_img_title">{{mega_title}}</p>
+                                <p class="mega_img_title body_medium_bold">{{mega_title}}</p>
                                 {%- endif -%}
                               </div>
                             </div>

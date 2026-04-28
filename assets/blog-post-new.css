@@ -1,8 +1,8 @@
-body:has(.blog_post.container) #shopify-section-header .section-header{background-color:var(--color-bgwhite)}
-body:has(.blog_post.container) .section-header *{color:var(--color-gblack);stroke:var(--color-gblack);}
-body:has(.blog_post.container) .header-logo a svg path{fill: var(--color-gblack);}
-body:has(.blog_post.container) .header-icons li a svg path,body:has(.blog_post.container) .header-icons li button svg path{stroke:var(--color-gblack)}
-body:has(.blog_post.container) .menu-burdger span{background:var(--color-gblack)}
+body:has(.blog_post.container) #shopify-section-header .section-header{background-color:var(--primary-white);}
+body:has(.blog_post.container) .section-header *{color:var(--primary-black);stroke:var(--primary-black);}
+body:has(.blog_post.container) .header-logo a svg path{fill: var(--primary-black);}
+body:has(.blog_post.container) .header-icons li a svg path,body:has(.blog_post.container) .header-icons li button svg path{stroke:var(--primary-black)}
+body:has(.blog_post.container) .menu-burdger span{background:var(--primary-black)}
 
 .blog_post {
     padding-top: 100px;

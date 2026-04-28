@@ -34,7 +34,7 @@
 }
 @media(max-width:767px){
   .media-row-new .media-row-left{padding:0 15px}
-  .media-row-new .snippet-media-inner .media-caption{position:unset;transform:unset;color:var(--color-gblack)}
+  .media-row-new .snippet-media-inner .media-caption{position:unset;transform:unset;color:var(--primary-black)}
   .media-row-new .snippet-media-inner .media-caption{padding:15px 0}
   .custom_block_section .media-row-new .media-caption-inner h3{margin-top:0;font-style:italic}
   .custom_block_section .media-row-new .media-caption-inner{max-width:100%}

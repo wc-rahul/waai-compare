@@ -11,7 +11,7 @@
 /* .outer-wrap{display:flex;flex-wrap:wrap;} */
 .customer-field input[type="checkbox"]{vertical-align:middle;margin:0;}
 .customer-field label{vertical-align:middle;}
-.address-list{width:calc(33.33% - 40px*2/3);padding:20px;background:var(--color-bgwhite)}
+.address-list{width:calc(33.33% - 40px*2/3);padding:20px;background:var(--primary-white);}
 .address-list-outer{display:flex;flex-wrap:wrap;gap:40px}
 .address-edit-form{display:none;}
 .address-edit-form.active-form{display:block;}
@@ -24,7 +24,7 @@
 .customer.login,.customer.register{background:var(--color-lcreme)}
 .main-login .left-img img,.main-reg .left-img img{width:100%}
 .main-login .left-img,.main-reg .left-img{position:relative}
-.main-login .left-img .image-text,.main-reg .left-img .image-text{position: absolute;top: 50%;left: 0px;transform: translateY(-50%);color: var(--color-bgwhite);text-align: center;width: 100%;padding: 0 20px;}
+.main-login .left-img .image-text,.main-reg .left-img .image-text{position: absolute;top: 50%;left: 0px;transform: translateY(-50%);color: var(--primary-white);;text-align: center;width: 100%;padding: 0 20px;}
 .main-login .left-login,.main-reg .left-reg{padding-right:16px}
 .acco-reg-text,.acc-log-text{margin-top:15px}
 .acco-reg-text a,a.back-login{font-style:italic;text-decoration:underline}
@@ -40,7 +40,7 @@ a.enable-forgot,.back-to-store a{margin-top:15px;font-size:10px;line-height:18px
 
 .personal-part .personal-title{margin-bottom:30px}
 .personal-part .personal-form label{margin:20px 0 5px;display:block;font-size:9px}
-.personal-form input{color:var(--color-gblack)}
+.personal-form input{color:var(--primary-black)}
 
 .main-login .left-img img:last-child {display: none;}
 .main-login .left-img img:first-child,
@@ -54,7 +54,7 @@ a.enable-forgot,.back-to-store a{margin-top:15px;font-size:10px;line-height:18px
 .left-nav{margin-top:15px}
 .left-nav li{padding:5px 0;width:max-content}
 .left-nav li a{color:var(--color-sgrey);width:max-content}
-.left-nav li.active a{color:var(--color-gblack);font-style:italic}
+.left-nav li.active a{color:var(--primary-black);font-style:italic}
 .log-out-btn, .delete-account-message {margin-top:20px}
 .delete-account-button {margin-top: 15px; font-size: 10px; line-height: 18px; color: var(--color-sgrey);font-style: italic;text-decoration: underline;}
 
@@ -154,7 +154,7 @@ a.enable-forgot,.back-to-store a{margin-top:15px;font-size:10px;line-height:18px
   display: grid;
   grid-template-columns: 4fr 2fr 1fr 1fr;
   gap: 20px;
-  background-color: var(--color-bgwhite);
+  background-color: var(--primary-white);;
   margin: 2rem 5rem 0 0;
   padding: 1.5rem;
   max-width: 75%;

@@ -11,16 +11,16 @@
 
 {% if block.settings.title != blank %}
 <div class="main-service-text">
-  {% if block.settings.title != blank  %}<p class="h3">{{ block.settings.title }}</p>{% endif %}
+  {% if block.settings.title != blank  %}<h4 class="h4_bold">{{ block.settings.title }}</h4>{% endif %}
   {% if block.settings.desc != blank %}{{ block.settings.desc }}{% endif %}
-  {% if block.settings.btn != blank %}<a class="btn btn_grey " href="{{ block.settings.btn_link }}">{{ block.settings.btn }}</a>{% endif %}
+  {% if block.settings.btn != blank %}<a class="btn btn_filled" href="{{ block.settings.btn_link }}">{{ block.settings.btn }}</a>{% endif %}
 </div>
 {% endif %}
 
 
 {% if block.settings.faq_main_title != blank %}
 <div class="service-faq">
-  <p class="main-faq-title h3">{{ block.settings.faq_main_title }}</p>
+  <h4 class="main-faq-title h4_bold">{{ block.settings.faq_main_title }}</h4>
   {% if block.settings.faq_title != blank %}
   <a class="singal-faq" href="{{ block.settings.faq_url }}">
     <span>{{ block.settings.faq_title }} {{ block.settings.svg }}</span>
@@ -49,7 +49,7 @@
 
   {% if block.settings.faq_btn != blank %}
   <div class="faq_btn">
-    <a class="btn btn_grey" href="{{ block.settings.faq_btn_url }}">{{ block.settings.faq_btn }}</a>
+    <a class="btn btn_filled" href="{{ block.settings.faq_btn_url }}">{{ block.settings.faq_btn }}</a>
   </div>
   {% endif %}
   

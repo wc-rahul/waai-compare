@@ -26,7 +26,7 @@
 {%- comment -%} Unique base for clip IDs to avoid collisions {%- endcomment -%}
 {% assign clip_base = 'clip-' | append: rating_value | replace: '.', '-' %}
 
-<div class="star-rating" style="display:inline-flex;align-items:center;margin-left:10px;">
+<div class="star-rating">
   <svg xmlns="http://www.w3.org/2000/svg" width="78" height="14" viewBox="0 0 78 14" fill="none" role="img" aria-label="{{ rating_value }}/5 rating">
     <defs>
       {% for i in (0..4) %}

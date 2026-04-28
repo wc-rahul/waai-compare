@@ -4,7 +4,7 @@
 </script>
 <noscript>{{ 'cust-media-row.css' | asset_url | stylesheet_tag }}</noscript>
 <style>
-	.section-id-{{section.id}} .media-caption{color: #fff;}
+	.section-id-{{section.id}} .media-caption{color: var(--primary-white);}
   @media(min-width:992px){
     .section-id-{{section.id}} .snippet-media-row{
     {%- case section.settings.desktop_height -%}

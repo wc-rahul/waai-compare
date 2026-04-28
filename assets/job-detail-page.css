@@ -4,7 +4,7 @@
 .jd_detail p,.jd_detail li {line-height: 21.6px;}
 .d_text {margin-bottom: 50px;}
 .d_text ul {margin-top: 14px;padding-left: 20px;margin-bottom: 50px;}
-.d_text ul li:after {content: "";position: absolute;top: 7px;left: -10px;width: 4px;height: 4px;background-color: var(--color-gblack);border-radius: 4px;}
+.d_text ul li:after {content: "";position: absolute;top: 7px;left: -10px;width: 4px;height: 4px;background-color: var(--primary-black);border-radius: 4px;}
 .d_text ul li {position: relative;}
 /* media query */
 @media screen and (min-width:768px){.jd_detail {max-width: 539px;}.jd_ttl{max-width: 300px;}}

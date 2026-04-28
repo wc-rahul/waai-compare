@@ -24,7 +24,7 @@
         "margin_top": 0,
         "margin_bottom": 0,
         "background_color": "#a83f21",
-        "text_color": "#ffffff",
+        "text_color": "var(--primary-white)",
         "text_size": 14,
         "padding_left": 0,
         "text_align": "center"

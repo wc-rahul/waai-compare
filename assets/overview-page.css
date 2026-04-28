@@ -6,7 +6,7 @@
 .ow_media, .ow_title,.ow_cnt {margin-bottom: 20px;}
 .ow_title {font-size: 12px;font-style: italic;line-height: 21.6px;}
 .ow_cnt p {line-height: 18px;}
-/* .ow_btn.btn {border: 1px solid var(--color-gblack);} */
+/* .ow_btn.btn {border: 1px solid var(--primary-black);} */
 /* media query */
 @media screen and (min-width:1401px){.ow_media {aspect-ratio: 1/1;max-height: 545px;}}
 @media screen and (max-width:991px){.ow_item {margin-bottom:60px;}}

@@ -33,7 +33,7 @@
         "caption_position": "above_image",
         "title": "Cookie beleid",
         "paragraph": "",
-        "caption_color": "#ffffff",
+        "caption_color": "var(--primary-white)",
         "text_alignment": "left",
         "horizontal_alignment": "left",
         "vertical_alignment": "bottom",

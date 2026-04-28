@@ -282,7 +282,7 @@
       {
         "type": "color",
         "id": "primary-white",
-        "default": "#FFFFFF",
+        "default": "var(--primary-white)",
         "label": "White"
       },
       {

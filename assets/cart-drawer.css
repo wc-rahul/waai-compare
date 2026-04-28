@@ -1,4 +1,4 @@
-.cart-sidebar{position:fixed;right:0;top:0;height:100%;overflow:auto;background:var(--color-bgwhite);z-index:99;width:375px;border-left:1px solid #efefef;transform: translateX(100%);transition: 0.4s;}
+.cart-sidebar{position:fixed;right:0;top:0;height:100%;overflow:auto;background:var(--primary-white);;z-index:99;width:375px;border-left:1px solid #efefef;transform: translateX(100%);transition: 0.4s;}
 .cart-sidebar::-webkit-scrollbar-track{background-color: #F5F5F5;}
 .cart-sidebar::-webkit-scrollbar{width: 3px;background-color: #efefef;}
 .cart-sidebar::-webkit-scrollbar-thumb{background-color: #999;}
@@ -44,7 +44,7 @@
 .drawer-total .total{line-height:18px}
 .drawer-total .price{line-height:22px}
 
-.drawer-footer{position: fixed;bottom: 0;left: 0;width: 100%;background:var(--color-bgwhite);box-shadow: 20px 20px 20px 20px rgba(0, 0, 0, 0.05);}
+.drawer-footer{position: fixed;bottom: 0;left: 0;width: 100%;background:var(--primary-white);;box-shadow: 20px 20px 20px 20px rgba(0, 0, 0, 0.05);}
 .drawer-footer.drawer-footer-empty{background:transparent;box-shadow:none}
 .drawer-footer.drawer-footer-empty .cart_payment{margin:0}
 .cart-sidebar form{height:calc(100% - 155px);overflow-y:auto}

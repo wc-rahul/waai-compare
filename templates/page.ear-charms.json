@@ -82,7 +82,7 @@
             "overlay": "",
             "title": "<p>We create 14k gold jewellery that is made to last and be loved a lifetime.</p>",
             "paragraph": "",
-            "caption_color": "#ffffff",
+            "caption_color": "var(--primary-white)",
             "button_label": "",
             "text_alignment": "center",
             "horizontal_alignment": "center",

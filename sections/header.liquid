@@ -7,10 +7,10 @@
 </noscript>
 <header class="section-header section-id-{{section.id}}">
   <div class="container">
-    <div class="main_header row align_center gap-40 gap-md-0">
+    <div class="main_header row align_center">
       <div class="d-block d-lg-none header-menu-icon col-2 col-xsm-3">
           <button class="menu-burdger">
-            <span></span><span></span><span></span><span></span>
+            {%- render 'icon-menu-burdger' -%}
           </button>	
           <button class="close-menu">
             {%- render 'icon-close' -%}
@@ -88,7 +88,7 @@
               {%- else -%}
                 {{- 'templates.cart.cart' | t -}}
               {%- endif -%}
-                <span class="cart-count">{%- if cart.item_count > 0 -%}({{cart.item_count}}){%- endif -%}</span>
+                <span class="cart-count">{{cart.item_count}}</span>
               </a>
             {%- else -%}
               {%- if template contains 'cart' -%}
@@ -98,7 +98,7 @@
                 {%- else -%}
                   {{- 'templates.cart.cart' | t -}}
                 {%- endif -%}
-                  <span class="cart-count">{%- if cart.item_count > 0 -%}({{cart.item_count}}){%- endif -%}</span>
+                  <span class="cart-count">{{cart.item_count}}</span>
                 </a>
               {%- else -%}
             	<span class="header-cart">
@@ -107,7 +107,7 @@
                 {%- else -%}
                   {{- 'templates.cart.cart' | t -}}
                 {%- endif -%}
-                  <span class="cart-count">{%- if cart.item_count > 0 -%}({{cart.item_count}}){%- endif -%}</span>
+                  <span class="cart-count">{{cart.item_count}}</span>
                 </span>
               {%- endif -%}              
             {%- endunless -%}

@@ -6,13 +6,13 @@
 /* ======= Changes ========= */
 
 .section-collection-banner{position:relative}
-.section-collection-banner .collection-banner-text{position:absolute;left:0;bottom:50px;width:100%;color:var(--color-bgwhite);column-gap:40px;align-items:flex-end;}
+.section-collection-banner .collection-banner-text{position:absolute;left:0;bottom:50px;width:100%;color:var(--primary-white);;column-gap:40px;align-items:flex-end;}
 .section-collection-banner .collection-description{max-width:358px;width:100%;}
 .section-collection-banner .collection-description{line-height:180%;}
 
 .section-collection-banner .collection-banner-text.only-text{
   position:unset;
-  color:var(--color-gblack);
+  color:var(--primary-black);
   padding:40px 40px;
   align-items:flex-end;
 }

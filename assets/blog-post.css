@@ -1,7 +1,7 @@
 body.blog main#MainContent {background-color: var(--color-creme);}
 .blog_post {padding-bottom: 100px;}
 .ar_bnr {position: relative;}
-.first_cls .ar_detail,.next_cls .ar_ttle,.next_cls .ar_publs{position: absolute;color: var(--color-white);}
+.first_cls .ar_detail,.next_cls .ar_ttle,.next_cls .ar_publs{position: absolute;color: var(--primary-white);}
 .first_cls .ar_detail {bottom: 40px;right:40px;left: 40px;max-width: 413px;}
 .ar_img {position:relative;display: block;}
 .ar_img,.news_inner{width:100%;}
@@ -14,7 +14,7 @@ body.blog main#MainContent {background-color: var(--color-creme);}
 .bl_sec_title {padding: 120px 0 100px;text-align: center;}
 .bl_sec_title span {font-style: italic;}
 .next_cls .ar_ttle {top: 20px;max-width: 403px;}
-.next_cls .ar_ttle,.next_cls .ar_publs {left: 20px;right:20px;color: var(--color-white);}
+.next_cls .ar_ttle,.next_cls .ar_publs {left: 20px;right:20px;color: var(--primary-white);}
 .next_cls .ar_publs {bottom: 20px;}
 .next_cls .ar_img .ar_bnr{margin-bottom: 20px;}
 .read_btn {font-style: italic;line-height: 18px;}
@@ -36,8 +36,8 @@ body.blog main#MainContent {background-color: var(--color-creme);}
 
 /* klaviyo form */
 .klvy_form .klaviyo-form [data-testid="form-component"] {padding: 0 !important;}
-.klvy_form .klaviyo-form button.needsclick.kl-private-reset-css-Xuajs1 {font-family: var(--font-tertiary) !important;font-size: 9px !important;color: var(--color-gblack) !important;line-height: 150% !important;}
-.klvy_form .klaviyo-form button.needsclick.kl-private-reset-css-Xuajs1:hover {background: var(--color-gblack) !important;color: var(--color-lcreme) !important;}
+.klvy_form .klaviyo-form button.needsclick.kl-private-reset-css-Xuajs1 {font-family: var(--font-tertiary) !important;font-size: 9px !important;color: var(--primary-black) !important;line-height: 150% !important;}
+.klvy_form .klaviyo-form button.needsclick.kl-private-reset-css-Xuajs1:hover {background: var(--primary-black) !important;color: var(--color-lcreme) !important;}
 .klvy_form .klaviyo-form [data-testid="form-component"]:has(>  button.needsclick.kl-private-reset-css-Xuajs1) {flex: unset !important;}
 .klvy_form .klaviyo-form input[type="email"],.klvy_form .klaviyo-form button.needsclick.kl-private-reset-css-Xuajs1 {height: 49px !important;padding: 0 20px !important;}
 .klvy_form .klaviyo-form input[type="email"],.klvy_form .klaviyo-form input[type="email"]::placeholder {color: var(--color-sgrey) !important;font-family: var(--font-secondary) !important;font-size: 14px !important;line-height: 220% !important;}

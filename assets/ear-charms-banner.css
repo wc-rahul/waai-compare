@@ -1,6 +1,6 @@
 .ear-charms-banner{position:relative;line-height:0;}
 .ear-charms-banner img{width:100%;object-fit:cover;}
-.ear-charms-bnr-cont{position:absolute;top:calc(50% + 20px);left:50%;transform:translate(-50%,-50%);width:100%;color:var(--color-white);text-align:center;display:grid;gap:15px;}
+.ear-charms-bnr-cont{position:absolute;top:calc(50% + 20px);left:50%;transform:translate(-50%,-50%);width:100%;color:var(--primary-white);text-align:center;display:grid;gap:15px;}
 .ear-charms-bnr-text{font-weight:350;line-height:150%;}
 @media(min-width:992px){
   .ear-charms-banner img{min-height:480px;}

@@ -1,7 +1,7 @@
-.submenu_main{background-color:var(--color-bgwhite);padding-left: 40px;}
+.submenu_main{background-color:var(--primary-white);;padding-left: 40px;}
 .sb_list {display: flex;overflow-x: auto;white-space: nowrap;}
 .sb_list li{margin-right: 30px;}
-.sb_list li.active a{color:var(--color-gblack);font-style: italic;}
+.sb_list li.active a{color:var(--primary-black);font-style: italic;}
 .sb_list a {padding: 19px 0;line-height: 21.6px;color:var(--color-sgrey);}
 .sb_list::-webkit-scrollbar {height:1px;}
 .sb_list::-webkit-scrollbar-thumb {background: var(--color-sgrey);}

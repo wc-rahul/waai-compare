@@ -70,7 +70,7 @@
             "vertical_alignment": "middle",
             "title": "<p>We create 14k gold jewellery that is made to last and be <em>loved</em> a lifetime.</p>",
             "content": "",
-            "caption_color": "#ffffff",
+            "caption_color": "var(--primary-white)",
             "button_label": "",
             "button_url": "",
             "ovarlay": "",
@@ -158,7 +158,7 @@
         "image": "shopify://shop_images/bg-image.png",
         "video": "",
         "mp4": "shopify://files/videos/Blush_homepage_banner_video_SS23.mp4",
-        "txt_clr": "#ffffff",
+        "txt_clr": "var(--primary-white)",
         "title": "A symbol of connection",
         "cnt": "<p>Jewellery is a symbol of love and connection. We wear it on our skin, on our person, it’s very intimate. For too long people only show their perfect selves. We invite you to show the strength of your feelings; to dare to be seen, and therefore to connect on a deeper level.<br/><br/>With great appreciation for detail, wearability and the highest quality standard, we create 14k gold jewellery that is made to last and be loved a lifetime. Simple, beautiful pieces that are not just a symbol of our feelings, but a bridge for connection.<br/><br/>“We believe connection is why we are here. It’s what brings joy and meaning to our lives”.</p>"
       }
