@@ -51,7 +51,7 @@
     "show_size_Selector": true,
     "size_selector": "go_to_cart",
     "show_quickbuy_mobile": false,
-    "badge_text_outlet": "var(--primary-white)",
+    "badge_text_outlet": "#ffffff",
     "badge_background_outlet": "#a83f21",
     "badge_alpha_outlet": 5,
     "tag_1": "Natuurlijke diamant",
@@ -404,9 +404,9 @@
           "e4d491d3-5dd5-433f-bca7-6956768ae295": {
             "type": "service",
             "settings": {
-              "nav": "",
-              "title": "Neem contact met ons op",
-              "desc": "<p>Heb je een vraag? Bekijk dan onze veelgestelde vragen of neem contact met ons op. Onze klantenservice is geopend van 9.00 uur tot 17.30 uur. </p>",
+              "nav": "customer-service",
+              "title": "Contact us",
+              "desc": "<p>Do you have a question? Take a look at our frequently asked questions or contact us. Our customer service is available from 9:00 a.m. to 6:00 p.m.</p>",
               "btn": "Neem contact met ons op",
               "btn_link": "shopify://pages/neem-contact-op",
               "faq_main_title": "FAQ",
@@ -618,6 +618,7 @@
           "c355e5f6-49db-499e-b164-8a167cad78bc"
         ],
         "settings": {
+          "bg_color": "#A7D41F",
           "enable_animation": false,
           "speed": 8,
           "text_1": "Onze dealers",
@@ -731,9 +732,9 @@
           "title_font_size": 18,
           "text_font_size": 14,
           "show_blurred_background": false,
-          "style_colors_background": "var(--primary-white)",
+          "style_colors_background": "#ffffff",
           "style_colors_closeButton": "#5c5f62",
-          "style_colors_cta_text": "var(--primary-white)",
+          "style_colors_cta_text": "#ffffff",
           "style_colors_cta_button": "#000000",
           "style_colors_text": "#000000"
         }
