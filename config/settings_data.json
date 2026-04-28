@@ -20,13 +20,13 @@
     "mob_heading_2": 24,
     "mob_heading_3": 24,
     "mob_heading_4": 24,
-    "suggestion": "Lab diamonds\nOorbedels\nParels",
-    "search_recommended_title": "Voorgesteld",
+    "suggestion": "Lab diamonds\nEar charms\nParels",
+    "search_recommended_title": "Ear charms",
     "search_recommended_products": [
-      "blush-armband-2166rzi-rosegoud-14krt-met-zirconia",
-      "blush-ring-14k-1204ygp-geelgoud-met-groene-peridot",
-      "lab-diamonds-collier-lg3001w-14k-witgoud",
-      "blush-oorbedel-800mopm-m-o-p"
+      "stud-earrings-7639ydi-14k-gold-diamond",
+      "letter-collier-3155ygo-14k-geelgoud",
+      "online-giftcard",
+      "ring-with-five-lab-grown-diamonds-o-1-7-mm-14k-gold"
     ],
     "social_twitter_link": "#",
     "social_facebook_link": "#",
@@ -619,7 +619,7 @@
           "c355e5f6-49db-499e-b164-8a167cad78bc"
         ],
         "settings": {
-          "bg_color": "#A7D41F",
+          "bg_color": "#a7d41f",
           "enable_animation": false,
           "speed": 8,
           "text_1": "Onze dealers",
