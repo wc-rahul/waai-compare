@@ -440,7 +440,7 @@
             "type": "rating",
             "settings": {
               "rating_text": "Beoordeeld met een 4.84",
-              "rating_score": 5,
+              "rating_score": 4.8,
               "link": ""
             }
           },
