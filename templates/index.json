@@ -62,37 +62,32 @@
         "69f93caf-1e00-4dd1-8bcc-de29b5dbadd3": {
           "type": "collection",
           "settings": {
-            "cust_title": "Geel goud",
-            "collection_url": "shopify://collections/geelgouden-sieraden"
+            "img": "shopify://shop_images/4196a8eafc5ce8294d2be3a48815711574dae028.png",
+            "cust_title": "Earrings",
+            "collection_url": ""
           }
         },
         "b27008db-8ca9-4712-bdde-d5584a7d8a7d": {
           "type": "collection",
           "settings": {
-            "cust_title": "Wit goud",
+            "img": "shopify://shop_images/8402d0a0e0635ae9e29e9ba59f4c7cd5f000aef3.png",
+            "cust_title": "Bracelets",
             "collection_url": "shopify://collections/witgouden-sieraden"
           }
         },
         "1bf29958-dd16-45d3-8450-f6a0d0db198f": {
           "type": "collection",
           "settings": {
+            "img": "shopify://shop_images/b0e7bc96dd4c87559034635e752a2439cb80da0a.png",
             "cust_title": "Rosé goud",
             "collection_url": "shopify://collections/rose-gouden-sieraden"
           }
         },
         "c34ca1d8-8d24-467f-b590-29d5d8ab4187": {
           "type": "collection",
-          "disabled": true,
           "settings": {
+            "img": "shopify://shop_images/b4331caa7ba279f1c92d5875ae2b7c298ccc6efd.png",
             "cust_title": "Diamanten",
-            "collection_url": ""
-          }
-        },
-        "367bfc21-9a26-4c8d-a0fd-c9008c04a004": {
-          "type": "collection",
-          "disabled": true,
-          "settings": {
-            "cust_title": "Veelkleurig",
             "collection_url": ""
           }
         }
@@ -101,8 +96,7 @@
         "69f93caf-1e00-4dd1-8bcc-de29b5dbadd3",
         "b27008db-8ca9-4712-bdde-d5584a7d8a7d",
         "1bf29958-dd16-45d3-8450-f6a0d0db198f",
-        "c34ca1d8-8d24-467f-b590-29d5d8ab4187",
-        "367bfc21-9a26-4c8d-a0fd-c9008c04a004"
+        "c34ca1d8-8d24-467f-b590-29d5d8ab4187"
       ],
       "settings": {
         "horizontal_alignment": "text-center",
