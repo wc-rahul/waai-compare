@@ -154,10 +154,10 @@
     "1648018356baa2c859": {
       "type": "product-carousel",
       "settings": {
-        "title": "<p>Sprankelende oorbellen</p>",
+        "title": "<p>Pure 925 silver rings</p>",
         "btn": "Bekijk alles",
         "btn_url": "shopify://collections/festive-oorbellen",
-        "heading_selector": "h3",
+        "heading_selector": "h4",
         "collection": "festive-oorbellen",
         "loop_infinite": false,
         "amount_of_products": 12,
