@@ -15,24 +15,24 @@
         "media_slider_fmhh8e": {
           "type": "media-slider",
           "settings": {
-            "media_type": "mp4",
+            "media_type": "image",
             "video": "",
-            "mp4": "https://cdn.shopify.com/videos/c/o/v/bd6b7d6916244a12858dc495697b2d24.mp4",
+            "mp4": "",
             "unmute_video": false,
             "text_alignment": "left",
             "horizontal_alignment": "left",
             "vertical_alignment": "bottom",
             "title": "<h1>Stralende sieraden voor het voorjaar</h1>",
             "content": "<h3><em>Lab Grown Diamonds</em></h3>",
-            "caption_color": "var(--primary-white)",
+            "caption_color": "#ffffff",
             "button_label": "Shop de collectie",
             "button_url": "shopify://collections/alle-lab-diamonds-sieraden",
             "enable_custom_button_design": true,
             "design_options": "no-hover",
-            "custom_button_color": "var(--primary-white)",
-            "custom_button_hover_text_color": "var(--primary-white)",
-            "custom_button_hover_color_after": "var(--primary-white)",
-            "custom_button_hover_text_color_after": "var(--primary-white)",
+            "custom_button_color": "#ffffff",
+            "custom_button_hover_text_color": "#ffffff",
+            "custom_button_hover_color_after": "#ffffff",
+            "custom_button_hover_text_color_after": "#ffffff",
             "ovarlay": "",
             "mobile_video": "",
             "mobile_mp4": "https://cdn.shopify.com/videos/c/o/v/fae6be2abbe34ea7849999db457a081b.mov",
@@ -61,7 +61,6 @@
         "69f93caf-1e00-4dd1-8bcc-de29b5dbadd3": {
           "type": "collection",
           "settings": {
-            "img": "shopify://shop_images/Blush_Web_Yellow_Gold_Tones.jpg",
             "cust_title": "Geel goud",
             "collection_url": "shopify://collections/geelgouden-sieraden"
           }
@@ -69,7 +68,6 @@
         "b27008db-8ca9-4712-bdde-d5584a7d8a7d": {
           "type": "collection",
           "settings": {
-            "img": "shopify://shop_images/Blush_Web_White_Gold_Tones.jpg",
             "cust_title": "Wit goud",
             "collection_url": "shopify://collections/witgouden-sieraden"
           }
@@ -77,7 +75,6 @@
         "1bf29958-dd16-45d3-8450-f6a0d0db198f": {
           "type": "collection",
           "settings": {
-            "img": "shopify://shop_images/Blush_Web_Rose_Gold_Tones.jpg",
             "cust_title": "Rosé goud",
             "collection_url": "shopify://collections/rose-gouden-sieraden"
           }
@@ -86,7 +83,6 @@
           "type": "collection",
           "disabled": true,
           "settings": {
-            "img": "shopify://shop_images/3057YZI_3091YGO_4_1.png",
             "cust_title": "Diamanten",
             "collection_url": ""
           }
@@ -95,7 +91,6 @@
           "type": "collection",
           "disabled": true,
           "settings": {
-            "img": "shopify://shop_images/3057YZI_3091YGO_4_2.png",
             "cust_title": "Veelkleurig",
             "collection_url": ""
           }
@@ -143,12 +138,11 @@
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "image": "shopify://shop_images/beelden_blokken_website_HP5.jpg",
             "url": "shopify://collections/colliers",
             "overlay": "",
             "title": "<h2>Kettingen</h2>",
             "paragraph": "",
-            "caption_color": "var(--primary-white)",
+            "caption_color": "#ffffff",
             "button_label": "",
             "text_alignment": "center",
             "horizontal_alignment": "center",
@@ -164,12 +158,11 @@
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "image": "shopify://shop_images/beelden_blokken_website_HP3_1.jpg",
             "url": "shopify://collections/oorbellen",
             "overlay": "",
             "title": "<h2>Oorsieraden</h2>",
             "paragraph": "",
-            "caption_color": "var(--primary-white)",
+            "caption_color": "#ffffff",
             "button_label": "",
             "text_alignment": "center",
             "horizontal_alignment": "center",
@@ -185,12 +178,11 @@
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "image": "shopify://shop_images/beelden_blokken_website_HP2.jpg",
             "url": "shopify://collections/ringen",
             "overlay": "",
             "title": "<h2>Ringen</h2>",
             "paragraph": "",
-            "caption_color": "var(--primary-white)",
+            "caption_color": "#ffffff",
             "button_label": "",
             "text_alignment": "center",
             "horizontal_alignment": "center",
@@ -206,12 +198,11 @@
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "image": "shopify://shop_images/beelden_blokken_website_HP4.jpg",
             "url": "shopify://collections/armbanden",
             "overlay": "",
             "title": "<h2>Armbanden</h2>",
             "paragraph": "",
-            "caption_color": "var(--primary-white)",
+            "caption_color": "#ffffff",
             "button_label": "",
             "text_alignment": "center",
             "horizontal_alignment": "center",
@@ -245,12 +236,11 @@
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "image": "shopify://shop_images/banner_nieuwsletter.jpg",
             "url": "shopify://blogs/journal/de-kleine-erfstukken-die-de-bijzondere-momenten-samen-vereeuwigen",
             "overlay": "",
             "title": "<p>Erfstukken </p>",
             "paragraph": "<p>die bijzondere momenten vereeuwigen</p>",
-            "caption_color": "var(--primary-white)",
+            "caption_color": "#ffffff",
             "button_label": "",
             "text_alignment": "center",
             "horizontal_alignment": "center",
@@ -266,12 +256,11 @@
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "image": "shopify://shop_images/Journal_HR_5.jpg",
             "url": "shopify://blogs/journal/vragen-aan-paul-bellaart",
             "overlay": "",
             "title": "<p>Vragen aan</p>",
             "paragraph": "<p>Fotograaf Paul Bellaart</p>",
-            "caption_color": "var(--primary-white)",
+            "caption_color": "#ffffff",
             "button_label": "",
             "text_alignment": "center",
             "horizontal_alignment": "center",
@@ -287,7 +276,6 @@
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "image": "shopify://shop_images/FOTO16_015_1.jpg",
             "url": "shopify://blogs/journal/wat-zijn-lab-grown-diamanten",
             "overlay": "",
             "title": "<p>Lab diamonds</p>",
@@ -340,7 +328,6 @@
           "type": "svg",
           "settings": {
             "svg": "",
-            "png": "shopify://shop_images/Vogue.png",
             "url": ""
           }
         },
@@ -348,7 +335,6 @@
           "type": "svg",
           "settings": {
             "svg": "",
-            "png": "shopify://shop_images/Marie_Claire.png",
             "url": ""
           }
         },
@@ -356,7 +342,6 @@
           "type": "svg",
           "settings": {
             "svg": "",
-            "png": "shopify://shop_images/Jan.png",
             "url": ""
           }
         },
@@ -364,7 +349,6 @@
           "type": "svg",
           "settings": {
             "svg": "",
-            "png": "shopify://shop_images/Harper_s_Bazaar.png",
             "url": ""
           }
         },
@@ -372,7 +356,6 @@
           "type": "svg",
           "settings": {
             "svg": "",
-            "png": "shopify://shop_images/Barts_Boekje.png",
             "url": ""
           }
         },
@@ -380,7 +363,6 @@
           "type": "svg",
           "settings": {
             "svg": "",
-            "png": "shopify://shop_images/C.png",
             "url": ""
           }
         },
@@ -388,7 +370,6 @@
           "type": "svg",
           "settings": {
             "svg": "",
-            "png": "shopify://shop_images/Elegance.png",
             "url": ""
           }
         },
@@ -396,7 +377,6 @@
           "type": "svg",
           "settings": {
             "svg": "",
-            "png": "shopify://shop_images/Elle.png",
             "url": ""
           }
         },
@@ -404,7 +384,6 @@
           "type": "svg",
           "settings": {
             "svg": "",
-            "png": "shopify://shop_images/Linda..png",
             "url": ""
           }
         },
@@ -412,7 +391,6 @@
           "type": "svg",
           "settings": {
             "svg": "",
-            "png": "shopify://shop_images/Residence.png",
             "url": ""
           }
         },
@@ -420,7 +398,6 @@
           "type": "svg",
           "settings": {
             "svg": "",
-            "png": "shopify://shop_images/Volkskrant.png",
             "url": ""
           }
         }
