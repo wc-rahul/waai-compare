@@ -104,16 +104,55 @@
         "desc": "<p>We create pure 925 silver jewellery that is made to last and be loved a lifetime.</p>"
       }
     },
-    "custom_code_PLcARj": {
-      "type": "custom-code",
-      "name": "Custom code",
+    "media_slider_BKdwVf": {
+      "type": "media-slider",
+      "blocks": {
+        "media_slider_TX9jRJ": {
+          "type": "media-slider",
+          "settings": {
+            "media_type": "image",
+            "image": "shopify://shop_images/505f11acd9a9c4c6046450ad3d3ae2281d7ca0c9.png",
+            "video": "",
+            "mp4": "",
+            "unmute_video": false,
+            "text_alignment": "left",
+            "horizontal_alignment": "left",
+            "vertical_alignment": "bottom",
+            "title": "<p>Discover our engraved pure 925 silver jewellery.</p>",
+            "content": "<p>Personalise your gift</p>",
+            "caption_color": "#ffffff",
+            "button_label": "shop now",
+            "button_url": "",
+            "enable_custom_button_design": true,
+            "design_options": "hover",
+            "custom_button_color": "#ffffff",
+            "custom_button_hover_text_color": "#ffffff",
+            "custom_button_hover_color_after": "#ffffff",
+            "custom_button_hover_text_color_after": "#000000",
+            "ovarlay": "",
+            "mobile_video": "",
+            "mobile_mp4": "",
+            "mobile_text_alignment": "center",
+            "mobile_horizontal_alignment": "center",
+            "mobile_vertical_alignment": "bottom"
+          }
+        }
+      },
+      "block_order": [
+        "media_slider_TX9jRJ"
+      ],
+      "name": "t:sections.media-slider.presets.name",
       "settings": {
-        "code": "<br>\n<br>"
+        "draggable_slider": true,
+        "show_arrows": true,
+        "autoplay_time": 0,
+        "heading_selector": "h2",
+        "zone_restriction": "none",
+        "zones": ""
       }
     },
     "1648018356baa2c859": {
       "type": "product-carousel",
-      "disabled": true,
       "settings": {
         "title": "<p>Sprankelende oorbellen</p>",
         "btn": "Bekijk alles",
@@ -418,7 +457,7 @@
   "order": [
     "media_slider_qTtaWy",
     "25fb1406-dada-4ea1-a8f2-f8bf6d031731",
-    "custom_code_PLcARj",
+    "media_slider_BKdwVf",
     "1648018356baa2c859",
     "1647860653cbe5f54e",
     "2f6ba7df-6cfc-490e-bf93-c63287540896",
