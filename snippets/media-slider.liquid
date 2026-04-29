@@ -29,20 +29,20 @@
   </style>
 {% endif %}
 
-<div class="swiper-slide snippet-media-slider snippet-media{{block.id}} {% unless media_type == 'video' %}snippet-video{% endunless %}" data-number="{{forloop}}" {{ block.shopify_attributes }} {% if unmute_video %}data-unmute-video="true"{% endif %}>
+<div class="swiper-slide snippet-media-slider snippet-media{{block.id}} {% if media_type == 'video' %}snippet-video{% endif %}" data-number="{{forloop}}" {{ block.shopify_attributes }} {% if unmute_video %}data-unmute-video="true"{% endif %}>
   {%- if block.settings.caption_color != blank or block.settings.ovarlay != blank -%}
   <style>
     {%- if block.settings.caption_color != blank -%}
-    {%- unless block.settings.caption_color == 'rgba(0,0,0,0)' -%}
-    .snippet-media{{block.id}}{color:{{block.settings.caption_color}};}
-    {%- endunless -%}
+      {%- unless block.settings.caption_color == 'rgba(0,0,0,0)' -%}
+      .snippet-media{{block.id}}{color:{{block.settings.caption_color}};}
+      {%- endunless -%}
     {%- endif -%}
     {%- if block.settings.ovarlay != blank -%}
     .snippet-media{{block.id}} .media-list:after{background:{{block.settings.ovarlay}};}
     {%- endif -%}
   </style>
   {%- endif -%}
-    {%- if block.settings.button_url != blank -%}
+  {%- if block.settings.button_url != blank -%}
     <div class="media-list">
     {%- else -%}
     <div class="media-list">
@@ -134,10 +134,10 @@
     <div class="media-caption vertical-{{vertical}} mobile-vertical-{{mob_vertical}}">
       <div class="media-caption-inner mediatext-{{text-alignment}} mobile-mediatext-{{mob_text_alignment}} horizontal-{{horizontal}} mobile-horizontal-{{mob_horizontal}}">
       {%- if block.settings.content != blank -%}
-        <div class="sub_text"><p class="h3">{{- block.settings.content |  strip_html -}}</p></div>
+        <div class="sub_text"><h5 class="h5_bold">{{- block.settings.content |  strip_html -}}</h5></div>
       {%- endif -%}
       {%- if block.settings.title != blank -%}
-        <div class="banner_title"><{{section.settings.heading_selector}}>{{- block.settings.title | strip_html -}}</{{section.settings.heading_selector}}></div>
+        <div class="banner_title"><{{section.settings.heading_selector}} class="bold">{{- block.settings.title | strip_html -}}</{{section.settings.heading_selector}}></div>
       {%- endif -%}
       {%- if block.settings.button_url != blank and block.settings.button_label != blank -%}
         <div class="banner_btn">
@@ -158,7 +158,7 @@
     </div>
     {%- if block.settings.button_url == blank -%}
     </div>
-    {%- else -%}
-    </div>
-    {%- endif -%}
+  {%- else -%}
+  </div>
+  {%- endif -%}
 </div>

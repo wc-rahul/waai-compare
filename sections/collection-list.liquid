@@ -1,41 +1,65 @@
 {{ 'collection-list.css' | asset_url | stylesheet_tag }}
-
-
 <section class="section-collection-list section-id-{{section.id}} container">
   <div class="main_collection_list">
+    {%- if section.settings.icon != blank or section.settings.desc != blank -%}
     <div class="collection_list_top {{ section.settings.horizontal_alignment }} animatable fadeInUp">
-      <span class="collection_list_icon">{{ section.settings.icon }}</span>
-      <h3 class="collection_list_desc">{{ section.settings.desc }}</h3>
+      {%- if section.settings.icon != blank -%}<span class="collection_list_icon">{{ section.settings.icon }}</span>{%- endif -%}
+      {%- if section.settings.desc != blank -%}<h4 class="collection_list_desc">{{ section.settings.desc }}</h4>{%- endif -%}
     </div>
+    {%- endif -%}
+    {%- if section.blocks.size > 0 -%}
     <div class="collection-slider swiper">
       <ul class="collection_list_bottom row swiper-wrapper">
         {% for block in section.blocks %}
+          {%- if block.settings.img != blank or block.settings.cust_title != blank -%}
           <li class="singal_collection text-center swiper-slide">
             <a href="{{ block.settings.collection_url }}">
-              {%- liquid
-                assign sizes = '100vw'
-                assign widths = '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840'
-                assign image_height = block.settings.img.width | divided_by: block.settings.img.aspect_ratio
-              -%}
-              {{ block.settings.img | image_url: width: 350 | image_tag:
-                loading: 'lazy',
-                width: block.settings.img.width,
-                height: image_height,
-                class: image_class,
-                sizes: sizes,
-                widths: width
-              }}
-              <p>{{ block.settings.cust_title }}</p>
+              {%- if block.settings.img != blank -%}
+                {%- liquid
+                  assign sizes = '100vw'
+                  assign widths = '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840'
+                  assign image_height = block.settings.img.width | divided_by: block.settings.img.aspect_ratio
+                -%}
+                {{ block.settings.img | image_url: width: 350 | image_tag:
+                  loading: 'lazy',
+                  width: block.settings.img.width,
+                  height: image_height,
+                  class: image_class,
+                  sizes: sizes,
+                  widths: width
+                }}
+              {%- endif -%}
+              {%- if block.settings.cust_title != blank -%}<p>{{ block.settings.cust_title }}</p>{%- endif -%}
             </a>
           </li>
+          {%- endif -%}
         {% endfor %}
       </ul>
     </div>
+    {%- endif -%}
   </div>
 </section>
-
-
 <script>
+    {% comment %} var init = false;
+    var swiper;
+    function swiperCard() {
+      if (window.innerWidth <= 991) {
+        if (!init) {
+          init = true;
+          swiper = new Swiper(".collection-slider.swiper", {
+            slidesPerView: "auto",
+            loop: false,
+            enabled:true,
+          });
+        }
+      } else if (init) {
+        swiper.destroy();
+        init = false;
+      }
+    }
+    swiperCard();
+    window.addEventListener("resize", swiperCard); {% endcomment %}
+
     var init = false;
     var swiper;
     function swiperCard() {
@@ -43,26 +67,9 @@
         if (!init) {
           init = true;
           swiper = new Swiper(".collection-slider.swiper", {
-            slidesPerView: 4.5,
-            spaceBetween: 10,
+            slidesPerView: "auto",
             loop: false,
-            breakpoints: {
-              0: {
-                slidesPerView: 2.13,
-                spaceBetween: 10,
-                enabled:true,
-              },
-              576: {
-                slidesPerView: 3.2,
-                spaceBetween: 20,
-                enabled:true,
-              },
-              768: {
-                slidesPerView: 4.2,
-                spaceBetween: 20,
-                enabled:true,
-              }
-            }
+            enabled:true,
           });
         }
       } else if (init) {
@@ -73,16 +80,14 @@
     swiperCard();
     window.addEventListener("resize", swiperCard);
 </script>
-
-
 {% schema %}
   {
-    "name": "collection list",
+    "name": "Collection List",
     "settings": [
       {
         "type": "select",
         "id": "horizontal_alignment",
-        "label": "horizontal alignment",
+        "label": "Horizontal Alignment",
         "options": [
           {
             "value": "text-left",
@@ -102,41 +107,41 @@
       {
         "type":"html",
         "id":"icon",
-        "label":"top svg icon"
+        "label":"Top SCG icon"
       },
       {
         "type":"richtext",
         "id":"desc",
-        "label":"top description"
+        "label":"Top Description"
       }
     ],
     "blocks":[
       {
         "type":"collection",
-        "name":"collection",
+        "name":"Collection",
         "limit":5,
         "settings":[
           {
             "type":"image_picker",
             "id":"img",
-            "label":"collection image"
+            "label":"Collection Image"
           },
           {
             "type":"text",
             "id":"cust_title",
-            "label":"collection title"
+            "label":"Collection Title"
           },
           {
             "type":"url",
             "id":"collection_url",
-            "label":"collection url"
+            "label":"Collection URL"
           }
         ]
       }
     ],
     "presets":[
       {
-        "name":"collection list"
+        "name":"Collection List"
       }
     ]
   }

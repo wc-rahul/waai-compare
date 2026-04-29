@@ -3,13 +3,13 @@
 <div class="container">
   {%- if predictive_search.resources.products.size > 0 -%} 
     <div class="pre-results">
-      <div class="rs_txt">“{{ predictive_search.terms }}”</div>
+      <div class="rs_txt body_large">“{{ predictive_search.terms }}”</div>
       <div class="bottom-search-button">    
         <form action="{{ routes.search_url }}" method="get" role="search" class="hidden-search">
           <input id="SearchValue" type="hidden" name="q" value="{{ search.terms | escape }}" role="combobox" aria-expanded="false" aria-owns="predictive-search-results-list" aria-controls="predictive-search-results-list" aria-haspopup="listbox" aria-autocomplete="list" autocorrect="off" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="{{section.settings.search_placeholder}}">
           <input name="options[prefix]" type="hidden" value="last">
           <input type="hidden" name="type" value="product" />
-          <button type="submit" class="button btn">{{- 'general.search.search_button_label' | t -}}</button>
+          <button type="submit" class="btn btn_filled">{{- 'general.search.search_button_label' | t -}}</button>
         </form>
       </div>
     </div>
@@ -29,7 +29,7 @@
       <input id="SearchValues" type="hidden" name="q" value="{{ search.terms | escape }}" role="combobox" aria-expanded="false" aria-owns="predictive-search-results-list" aria-controls="predictive-search-results-list" aria-haspopup="listbox" aria-autocomplete="list" autocorrect="off" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="{{section.settings.search_placeholder}}">
       <input name="options[prefix]" type="hidden" value="last">
       <input type="hidden" name="type" value="product" />
-      <button type="submit" class="button btn">{{- 'general.search.search_button_label' | t -}}</button>
+      <button type="submit" class="btn btn_filled">{{- 'general.search.search_button_label' | t -}}</button>
     </form>
   </div>
   {%- endif -%}

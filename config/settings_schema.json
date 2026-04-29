@@ -179,6 +179,12 @@
       },
       {
         "type": "number",
+        "id": "body_large",
+        "label": "Body Large",
+        "default": 16
+      },
+      {
+        "type": "number",
         "id": "body_medium",
         "label": "Body Medium",
         "default": 14
@@ -282,7 +288,7 @@
       {
         "type": "color",
         "id": "primary-white",
-        "default": "var(--primary-white)",
+        "default": "#ffffff",
         "label": "White"
       },
       {
@@ -306,6 +312,12 @@
         "id": "secondary-dark-grey",
         "default": "#8E8E8E",
         "label": "Dark Grey"
+      },
+      {
+        "type": "color",
+        "id": "secondary-light-grey",
+        "default": "#FAFAF9",
+        "label": "Light Grey"
       },
       {
         "type": "color",

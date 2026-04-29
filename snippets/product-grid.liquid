@@ -1,4 +1,4 @@
-<div class="snippet-product-grid {{ search_class }} product-grid.liquid">
+<div class="snippet-product-grid {{ search_class }}">
   {%- assign first_variant = product.selected_or_first_available_variant -%}
     <div class="grid-imagebox">
 
@@ -167,7 +167,7 @@
             <a
               href="javascript:void(0)"
               data-id="{{first_variant.id}}"
-              class="variant-grid quick-add btn w-100">{{ 'products.product.add' | t }}</a>
+              class="variant-grid quick-add btn btn_light_beige w-100">{{ 'products.product.add' | t }}</a>
           {% else %}
             <p class="sold-out-btn btn w-100">{{ 'products.product.sold_out' | t }}</p>
           {% endif %}
@@ -177,7 +177,7 @@
         {%- assign optionname = option | downcase -%}
         {% if optionname contains 'Choose your letter' or optionname contains 'choose your letter' %}
           <div class="grid-variant-outer {% unless settings.show_quickbuy_mobile %}hide-variant-mobile{% endunless %}">
-            <a href="{{ product.url }}" class="variant-grid quick-add btn w-100">Kies letter</a>
+            <a href="{{ product.url }}" class="variant-grid quick-add btn btn_light_beige w-100">Kies letter</a>
           </div>
         {% endif %}
       {% endfor %}
@@ -190,13 +190,6 @@
       <p class="pro_title first">
         <a href="{{ product.url }}">{{- product.title-}}</a>
       </p>
-      {% if product.metafields.custom.sku_frontend != blank %}
-        <p class="pro_title last">{{- product.metafields.custom.sku_frontend.value -}}</p>
-      {% else %}
-        <p class="pro_title last">{{- product.variants[0].sku | split: "/" | first -}}</p>
-      {% endif %}
-    </div>
-    <div class="desc_right">
       <p class="pro_price">
         {%- if product.compare_at_price > product.price -%}
           {% if shop.currency == 'EUR' and localization.country.iso_code != "DE" and localization.country.iso_code != "AT" %}
@@ -211,6 +204,13 @@
           {{- product.price | money -}}
         {% endif %}
       </p>
+    </div>
+    <div class="desc_right">
+      {% if product.metafields.custom.sku_frontend != blank %}
+        <p class="pro_title last">{{- product.metafields.custom.sku_frontend.value -}}</p>
+      {% else %}
+        <p class="pro_title last">{{- product.variants[0].sku | split: "/" | first -}}</p>
+      {% endif %}
   </div>
     {%- comment -%}<!----------------Color List---------------------->{%- endcomment -%}
     {%- assign colorlist = false -%}

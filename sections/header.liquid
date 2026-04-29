@@ -136,20 +136,21 @@
               </ul>
             </div>
             <div class="search_recommended_wrap">
-              {%- if settings.search_recommended_title != blank -%}
-              <div class="acc_wrapr search_recommended_head">
-                <p class="h3">{{settings.search_recommended_title}}</p class="h3">
-              </div>
-              {%- endif -%}
-              <div class="search_recommended_inr swiper ">
-                <div class="search_recommended_slider swiper-wrapper">
-                    {%- for product in settings.search_recommended_products -%}
-                         {%- render 'product-grid' , product:product , search_class:'swiper-slide' -%}    
-                    {%- endfor -%}
+              <div class="search_recommended_wrap_inr">
+                {%- if settings.search_recommended_title != blank -%}
+                <div class="acc_wrapr search_recommended_head">
+                  <h4 class="h4_bold dot-title">{{settings.search_recommended_title}}</h4>
                 </div>
-                <div class="swiper-scrollbar block_767"></div>
+                {%- endif -%}
+                <div class="search_recommended_inr swiper ">
+                  <div class="search_recommended_slider swiper-wrapper">
+                      {%- for product in settings.search_recommended_products -%}
+                          {%- render 'product-grid' , product:product , search_class:'swiper-slide' -%}    
+                      {%- endfor -%}
+                  </div>
+                  <div class="swiper-scrollbar block_767"></div>
+                </div>
               </div>
-              
             </div>
           </div>
       </div>

@@ -6,14 +6,7 @@
       <input type="hidden" name="type" value="product" />
       {%- if section.settings.search_icon != blank -%}
       <div class="search-icon">
-        <div class="">
-          <button type="submit" class="search-Button" disabled>{{-section.settings.search_icon-}}</button>
-        </div>
-        {% comment %}
-        <div class="d-block d-lg-none">
-          <a href="javascript:void(0)" class="mobile-search">{%- render 'icon-close' -%}</a>
-        </div>
-        {% endcomment %}
+        <button type="submit" class="search-Button" disabled>{{-section.settings.search_icon-}}</button>
       </div>
       {%- endif -%}
       <div class="search_close">{% render 'close-icon' %}</div>
