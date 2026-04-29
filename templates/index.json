@@ -129,11 +129,11 @@
             "custom_button_hover_text_color": "#ffffff",
             "custom_button_hover_color_after": "#ffffff",
             "custom_button_hover_text_color_after": "#000000",
-            "ovarlay": "",
+            "ovarlay": "rgba(0, 0, 0, 0.08)",
             "mobile_video": "",
             "mobile_mp4": "",
-            "mobile_text_alignment": "center",
-            "mobile_horizontal_alignment": "center",
+            "mobile_text_alignment": "left",
+            "mobile_horizontal_alignment": "left",
             "mobile_vertical_alignment": "bottom"
           }
         }
