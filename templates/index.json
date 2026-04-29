@@ -155,8 +155,8 @@
       "type": "product-carousel",
       "settings": {
         "title": "<p>Pure 925 silver rings</p>",
-        "btn": "Bekijk alles",
-        "btn_url": "shopify://collections/festive-oorbellen",
+        "btn": "view all",
+        "btn_url": "",
         "heading_selector": "h4",
         "collection": "festive-oorbellen",
         "loop_infinite": false,
