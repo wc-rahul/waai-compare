@@ -37,8 +37,8 @@
             "ovarlay": "",
             "mobile_video": "",
             "mobile_mp4": "",
-            "mobile_text_alignment": "center",
-            "mobile_horizontal_alignment": "center",
+            "mobile_text_alignment": "left",
+            "mobile_horizontal_alignment": "left",
             "mobile_vertical_alignment": "bottom"
           }
         }
