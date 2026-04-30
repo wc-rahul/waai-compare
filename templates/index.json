@@ -122,7 +122,7 @@
             "content": "<p>Personalise your gift</p>",
             "caption_color": "#ffffff",
             "button_label": "shop now",
-            "button_url": "",
+            "button_url": "shopify://collections/all",
             "enable_custom_button_design": true,
             "design_options": "hover",
             "custom_button_color": "#ffffff",
