@@ -364,10 +364,6 @@
             "zone_restriction": "include",
             "zones": "SE"
           }
-        },
-        "wishlist_plus_advanced_pdp_button_yFqnTc": {
-          "type": "shopify://apps/wishlist-plus/blocks/advanced-pdp-button/80c3b1fc-3a8f-407e-8367-ffdeebb8b612",
-          "settings": {}
         }
       },
       "block_order": [
@@ -405,8 +401,7 @@
         "product_tab_afTbnE",
         "product_tab_6tVMUx",
         "product_tab_hiYGbw",
-        "product_tab_EQKJpJ",
-        "wishlist_plus_advanced_pdp_button_yFqnTc"
+        "product_tab_EQKJpJ"
       ],
       "settings": {
         "enable_zoom": false,
