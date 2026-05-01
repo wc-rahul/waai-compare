@@ -204,12 +204,11 @@
           "mega_images_CYdqMU": {
             "type": "mega-images",
             "settings": {
-              "media_type": "image",
+              "media_type": "mp4",
               "title": "Earrings",
               "image_1": "shopify://shop_images/de7295a7c0acc73a2d09a3649decf7605e752a98.png",
               "title_1": "We create 14k silver jewellery that is made to last and be loved a lifetime.",
               "url_1": "",
-              "image_2": "shopify://shop_images/a93121b5c6f834e5f24d3b7958ca8ae53bc0a015.png",
               "title_2": "",
               "url_2": "",
               "title_3": "",
