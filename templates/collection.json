@@ -17,14 +17,14 @@
       ],
       "settings": {
         "collection_list": [
-          "outlet"
+          "earrings"
         ],
         "text_content": "• Tot 25% korting •",
         "banner_height": 40,
         "margin_top": 0,
         "margin_bottom": 0,
         "background_color": "#a83f21",
-        "text_color": "var(--primary-white)",
+        "text_color": "#ffffff",
         "text_size": 14,
         "padding_left": 0,
         "text_align": "center"
@@ -45,36 +45,6 @@
     "product-grid": {
       "type": "collection-section",
       "blocks": {
-        "promo_image_RXfxQA": {
-          "type": "promo_image",
-          "settings": {
-            "collection": [],
-            "show_on_all_collections": true,
-            "video": "shopify://files/videos/In grid video LR.mov",
-            "url": "shopify://collections/alle-lab-diamonds-sieraden",
-            "overlay": "",
-            "title": "Lab Diamonds",
-            "paragraph": "<h3>Echte diamanten, </h3><h3>ontwikkeld met moderne techniek.</h3>",
-            "caption_color": "#454545",
-            "button_label": "",
-            "text_alignment": "center",
-            "horizontal_alignment": "middle",
-            "vertical_alignment": "bottom",
-            "mob_video": "shopify://files/videos/In grid video LR.mov",
-            "mobile_text_alignment": "center",
-            "mobile_horizontal_alignment": "middle",
-            "mobile_vertical_alignment": "bottom",
-            "grid_column_placement": 1,
-            "grid_row_placement": 4,
-            "grid_span": 2,
-            "row_span": 2,
-            "margin_bottom": 0,
-            "mob_grid_column_placement": 1,
-            "mob_grid_row_placement": 7,
-            "mob_grid_span": 2,
-            "mob_margin_bottom": 0
-          }
-        },
         "1d8fb57a-3ddf-4442-b650-7d4a085090ee": {
           "type": "promo_image",
           "disabled": true,
@@ -86,17 +56,15 @@
               "ringen"
             ],
             "show_on_all_collections": true,
-            "image": "shopify://shop_images/FOTO23_803_bigger3.png",
             "url": "shopify://products/sieraden-travelcase",
             "overlay": "",
-            "title": "Festive 1",
-            "paragraph": "<p>Festive</p>",
+            "title": "Gratis reis etui bij bestellingen over 219 euro",
+            "paragraph": "",
             "caption_color": "",
             "button_label": "Ontdek het etui",
             "text_alignment": "center",
             "horizontal_alignment": "middle",
             "vertical_alignment": "middle",
-            "mobile_image": "shopify://shop_images/FOTO23_803_bigger3.png",
             "mobile_text_alignment": "center",
             "mobile_horizontal_alignment": "middle",
             "mobile_vertical_alignment": "middle",
@@ -113,38 +81,16 @@
         }
       },
       "block_order": [
-        "promo_image_RXfxQA",
         "1d8fb57a-3ddf-4442-b650-7d4a085090ee"
       ],
       "settings": {
-        "menu": "new-main-menu-2025",
-        "desktop_grid": 4,
+        "menu": "",
+        "desktop_grid": 3,
         "mob_grid": "two_column",
         "gridswap": false,
-        "product_limit": 16,
+        "product_limit": 12,
         "enable_filter": true,
         "enable_sort": true
-      }
-    },
-    "empty_collection_erQjmB": {
-      "type": "empty-collection",
-      "name": "Empty Collection",
-      "settings": {
-        "show_klaviyo_signup": true,
-        "klaviyo_title": "<p>Stay Updated</p>",
-        "klaviyo_heading_selector": "h2",
-        "klaviyo_nl": "",
-        "klaviyo_en": "",
-        "klaviyo_fr": "",
-        "klaviyo_de": "",
-        "show_bestseller_carousel": false,
-        "bestseller_title": "<p>Best Sellers</p>",
-        "bestseller_heading_selector": "h2",
-        "collection": "",
-        "sort_by": "best-selling",
-        "products_to_show": 8,
-        "show_view_all": true,
-        "view_all_text": "View All"
       }
     },
     "36adcf1b-5aa1-4371-85bb-f8181f1c6867": {
@@ -216,7 +162,6 @@
     "promotional_banner_6H4tPm",
     "banner",
     "product-grid",
-    "empty_collection_erQjmB",
     "36adcf1b-5aa1-4371-85bb-f8181f1c6867",
     "cbcfd024-9bfb-40d6-b36f-e04e7608cb40",
     "31bbc4bb-f546-443f-93de-eaa81f830707",
