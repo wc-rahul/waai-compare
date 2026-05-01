@@ -33,6 +33,8 @@
       "settings": {
         "enable_section": true,
         "enable_banner": true,
+        "image": "shopify://shop_images/Frame_4512.png",
+        "mobile_image": "shopify://shop_images/Frame_4512_172798fb-4f39-4368-96f4-38dc4a6bbd9a.png",
         "desktop_fix_height": true,
         "desktop_height": 400,
         "mobile_fix_height": true,
