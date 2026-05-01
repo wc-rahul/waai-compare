@@ -55,6 +55,37 @@
     },
     "job_page_rUQzrb": {
       "type": "job-page",
+      "blocks": {
+        "shipping_NTVRMc": {
+          "type": "shipping",
+          "settings": {
+            "question": "Retail",
+            "title1": "Shopmanagers Waai Silver, Ti Sento en Guess (m/v)",
+            "first_txt1": "<p>Location | Bijenkorf Amsterdam & Bijenkorf Den Haag</p>",
+            "sec_txt1": "<p>Hours | 32 - 40 hours</p>",
+            "btn_txt1": "more information",
+            "btn_url1": "#",
+            "title2": "",
+            "first_txt2": "",
+            "sec_txt2": "",
+            "btn_txt2": "",
+            "btn_url2": "",
+            "title3": "",
+            "first_txt3": "",
+            "sec_txt3": "",
+            "btn_txt3": "",
+            "btn_url3": "",
+            "title4": "",
+            "first_txt4": "",
+            "sec_txt4": "",
+            "btn_txt4": "",
+            "btn_url4": ""
+          }
+        }
+      },
+      "block_order": [
+        "shipping_NTVRMc"
+      ],
       "name": "Job page",
       "settings": {
         "text": "<p>We are always looking for new colleagues for Waai Silver for our head office and for our retail locations at Bijenkorf. If you are interested in joining us, please send your cover letter and CV to the email address below. Acquisition is not appreciated.</p>",
