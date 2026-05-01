@@ -86,8 +86,8 @@
           "type": "shipping",
           "settings": {
             "question": "Ecommerce",
-            "title1": "",
-            "first_txt1": "<p>We are always looking for new colleagues for Waai Silver for our head office and for our retail locations at Bijenkorf. If you are interested in joining us, please send your cover letter and CV to the email address below. Acquisition is not appreciated.<br/></p>",
+            "title1": "We are always looking for new colleagues for Waai Silver for our head office and for our retail locations at Bijenkorf. If you are interested in joining us, please send your cover letter and CV to the email address below. Acquisition is not appreciated.",
+            "first_txt1": "",
             "sec_txt1": "",
             "btn_txt1": "",
             "btn_url1": "",
