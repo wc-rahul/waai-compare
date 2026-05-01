@@ -16,13 +16,23 @@
         "menu": "header-about-submenu"
       }
     },
+    "rich_text_Uzg7LK": {
+      "type": "rich-text",
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "title_format": "h1",
+        "title": "Vacancies",
+        "paragraph": "",
+        "button_label": "",
+        "button_url": "",
+        "text_alignment": "left"
+      }
+    },
     "f43f4013-962b-4c06-977f-0069134ee8fe": {
       "type": "blog-banner",
       "settings": {
         "enable_section": true,
         "enable_banner": true,
-        "image": "shopify://shop_images/Vacatures_AW25_desktop.jpg",
-        "mobile_image": "shopify://shop_images/Vacatures_AW25_kopie.jpg",
         "desktop_fix_height": true,
         "desktop_height": 400,
         "mobile_fix_height": true,
@@ -32,7 +42,7 @@
         "caption_position": "above_image",
         "title": "Vacatures",
         "paragraph": "",
-        "caption_color": "var(--primary-white)",
+        "caption_color": "#ffffff",
         "text_alignment": "left",
         "horizontal_alignment": "left",
         "vertical_alignment": "bottom",
@@ -142,6 +152,7 @@
   },
   "order": [
     "header_submenu_HdQmU8",
+    "rich_text_Uzg7LK",
     "f43f4013-962b-4c06-977f-0069134ee8fe",
     "main"
   ]
