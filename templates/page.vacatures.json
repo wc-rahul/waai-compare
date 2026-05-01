@@ -111,11 +111,11 @@
         "shipping_RjPcjV": {
           "type": "shipping",
           "settings": {
-            "question": "",
+            "question": "Marketing",
             "title1": "",
             "first_txt1": "",
             "sec_txt1": "",
-            "btn_txt1": "Marketing",
+            "btn_txt1": "",
             "btn_url1": "",
             "title2": "",
             "first_txt2": "",
