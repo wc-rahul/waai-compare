@@ -53,6 +53,17 @@
         "mobile_vertical_alignment": "middle"
       }
     },
+    "job_page_rUQzrb": {
+      "type": "job-page",
+      "name": "Job page",
+      "settings": {
+        "text": "<p>We are always looking for new colleagues for Waai Silver for our head office and for our retail locations at Bijenkorf. If you are interested in joining us, please send your cover letter and CV to the email address below. Acquisition is not appreciated.</p>",
+        "question_title_select": "h5",
+        "title": "",
+        "paragraph": "",
+        "email": ""
+      }
+    },
     "main": {
       "type": "job-page",
       "blocks": {
@@ -156,6 +167,7 @@
     "header_submenu_HdQmU8",
     "rich_text_Uzg7LK",
     "f43f4013-962b-4c06-977f-0069134ee8fe",
+    "job_page_rUQzrb",
     "main"
   ]
 }
