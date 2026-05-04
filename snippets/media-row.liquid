@@ -61,7 +61,7 @@
   <div class="media-caption vertical-{{vertical}} mobile-vertical-{{mob_vertical}}">
     <div class="media-caption-inner animatable fadeInUp  mediatext-{{text-alignment}} mobile-mediatext-{{mob_text_alignment}} horizontal-{{horizontal}} mobile-horizontal-{{mob_horizontal}}">
       {%- if block.settings.title != blank -%}
-      <{{section.settings.heading_selector}}>{{block.settings.title}}</{{section.settings.heading_selector}}>
+      <{{section.settings.heading_selector}} class="bold">{{block.settings.title | strip_html}}</{{section.settings.heading_selector}}>
       {%- endif -%}
       {%- if block.settings.paragraph != blank -%}
       <div class="rte">{{block.settings.paragraph}}</div>

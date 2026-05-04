@@ -17,14 +17,14 @@
 
 {% if block.settings.enable_custom_button_design and block.settings.design_options == 'hover' %}
   <style>
-    .btn.btn_p_outline {
-      border: 1px solid {{ block.settings.custom_button_hover_text_color }}; 
+    .btn.btn_outline_white {
+      border: 2px solid {{ block.settings.custom_button_hover_text_color }}; 
       color: {{ block.settings.custom_button_hover_text_color }};
     }
-    .btn.btn_p_outline:hover {
+    .btn.btn_outline_white:hover {
       color: {{ block.settings.custom_button_hover_text_color_after }}!important; 
       background: {{ block.settings.custom_button_hover_color_after }}!important; 
-      border: 1px solid {{ block.settings.custom_button_hover_color_after }}!important; 
+      border: 2px solid {{ block.settings.custom_button_hover_color_after }}!important; 
     }
   </style>
 {% endif %}
@@ -143,10 +143,10 @@
         <div class="banner_btn">
           <a 
           href="{{block.settings.button_url}}" 
-          class="btn{% unless block.settings.enable_custom_button_design and block.settings.design_options == 'no-hover' %} btn_p_outline{% endunless %}"
+          class="btn{% unless block.settings.enable_custom_button_design and block.settings.design_options == 'no-hover' %} btn_outline_white{% endunless %}"
           {% if block.settings.enable_custom_button_design %} 
             {% if block.settings.design_options == 'no-hover' %}
-              style="border: 1px solid {{ block.settings.custom_button_color }}!important; color: {{ block.settings.custom_button_color }}!important;"
+              style="border: 2px solid {{ block.settings.custom_button_color }}!important; color: {{ block.settings.custom_button_color }}!important;"
             {% endif %}
           {% endif %}
           >

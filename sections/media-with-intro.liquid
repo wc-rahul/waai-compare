@@ -23,7 +23,7 @@
         <p class="h1">{{ section.settings.heading | strip_html }}</p>
         <div class="text">{{ section.settings.text | raw }}</div>
         {%- if section.settings.button_text != blank and section.settings.button_link != blank -%}
-            <a href="{{ section.settings.button_link }}" class="btn btn_s_outline">{{ section.settings.button_text }}</a>
+            <a href="{{ section.settings.button_link }}" class="btn btn_outline">{{ section.settings.button_text }}</a>
         {%- endif -%}
     </div>
 </section>

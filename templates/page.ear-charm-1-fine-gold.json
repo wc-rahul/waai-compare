@@ -102,7 +102,7 @@
             "overlay": "",
             "title": "",
             "paragraph": "",
-            "caption_color": "var(--primary-white)",
+            "caption_color": "#ffffff",
             "button_label": "",
             "text_alignment": "center",
             "horizontal_alignment": "center",

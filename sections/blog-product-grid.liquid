@@ -41,7 +41,7 @@
   {%- if section.settings.title != blank -%}
   <div class="product_top_text row space_between align_center">
     {% if section.settings.title != blank %}<{{section.settings.heading_selector}}>{{section.settings.title}}</{{section.settings.heading_selector}}>{% endif %}
-    {% if section.settings.btn != blank %}<a class="btn btn_s_outline none_767" href="{% if section.settings.btn_url == blank %} {{ section.settings.collection.url }} {% else %}{{ section.settings.btn_url }}{% endif %}">{{ section.settings.btn }}</a>{% endif %}
+    {% if section.settings.btn != blank %}<a class="btn btn_outline none_767" href="{% if section.settings.btn_url == blank %} {{ section.settings.collection.url }} {% else %}{{ section.settings.btn_url }}{% endif %}">{{ section.settings.btn }}</a>{% endif %}
     </div>
   {%- endif -%}
   <div class="container">
@@ -84,7 +84,7 @@
     {% endif %}
 
     <!-- mobile btn -->
-    {% if section.settings.btn != blank %}<a class="btn btn_s_outline block_767 mob_shop_all_btn" href="{% if section.settings.btn_url == blank %} {{ section.settings.collection.url }} {% else %}{{ section.settings.btn_url }}{% endif %}">{{ section.settings.btn }}</a>{% endif %}
+    {% if section.settings.btn != blank %}<a class="btn btn_outline block_767 mob_shop_all_btn" href="{% if section.settings.btn_url == blank %} {{ section.settings.collection.url }} {% else %}{{ section.settings.btn_url }}{% endif %}">{{ section.settings.btn }}</a>{% endif %}
   </div>
 </div>
 

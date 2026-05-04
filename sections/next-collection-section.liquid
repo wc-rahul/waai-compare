@@ -15,7 +15,7 @@
 <section class="section-next-collection section-id-{{section.id}} container">
   <div class="next_collection_section text-center">
     <p>{{ section.settings.text }}</p>
-    {% if collection.metafields.custom.next_collection.value != blank %}<a class="btn btn_s_outline" href="{{ collection.metafields.custom.next_collection.value.url }}">{{ collection.metafields.custom.next_collection.value.title }}</a>{% endif %}
+    {% if collection.metafields.custom.next_collection.value != blank %}<a class="btn btn_outline" href="{{ collection.metafields.custom.next_collection.value.url }}">{{ collection.metafields.custom.next_collection.value.title }}</a>{% endif %}
   </div>
 </section>
 {% endif %}

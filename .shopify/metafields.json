@@ -512,6 +512,36 @@
         "name": "list.product_reference",
         "category": "REFERENCE"
       }
+    },
+    {
+      "key": "kleurenproductlabel",
+      "namespace": "custom",
+      "name": "kleurenproductlabel",
+      "description": "",
+      "type": {
+        "name": "single_line_text_field",
+        "category": "TEXT"
+      }
+    },
+    {
+      "key": "selecteer_uw_kleurproducten",
+      "namespace": "custom",
+      "name": "Selecteer uw kleurproducten",
+      "description": "",
+      "type": {
+        "name": "list.product_reference",
+        "category": "REFERENCE"
+      }
+    },
+    {
+      "key": "selecteer_uw_kleurenafbeelding",
+      "namespace": "custom",
+      "name": "Selecteer uw kleurenafbeelding",
+      "description": "",
+      "type": {
+        "name": "file_reference",
+        "category": "REFERENCE"
+      }
     }
   ],
   "variant": [],

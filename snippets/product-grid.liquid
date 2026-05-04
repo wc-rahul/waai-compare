@@ -190,6 +190,13 @@
       <p class="pro_title first">
         <a href="{{ product.url }}">{{- product.title-}}</a>
       </p>
+      {% if product.metafields.custom.sku_frontend != blank %}
+        <p class="pro_title last">{{- product.metafields.custom.sku_frontend.value -}}</p>
+      {% else %}
+        <p class="pro_title last">{{- product.variants[0].sku | split: "/" | first -}}</p>
+      {% endif %}
+    </div>
+    <div class="desc_right">
       <p class="pro_price">
         {%- if product.compare_at_price > product.price -%}
           {% if shop.currency == 'EUR' and localization.country.iso_code != "DE" and localization.country.iso_code != "AT" %}
@@ -205,13 +212,6 @@
         {% endif %}
       </p>
     </div>
-    <div class="desc_right">
-      {% if product.metafields.custom.sku_frontend != blank %}
-        <p class="pro_title last">{{- product.metafields.custom.sku_frontend.value -}}</p>
-      {% else %}
-        <p class="pro_title last">{{- product.variants[0].sku | split: "/" | first -}}</p>
-      {% endif %}
-  </div>
     {%- comment -%}<!----------------Color List---------------------->{%- endcomment -%}
     {%- assign colorlist = false -%}
     {%- for i in (1..10) -%}

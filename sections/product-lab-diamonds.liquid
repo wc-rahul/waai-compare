@@ -16,7 +16,7 @@
         {%- if section.settings.title != blank or section.settings.btn-label != blank or section.settings.btn-link != blank -%}
         <div class="pld-cont-left">
           {%- if section.settings.title != blank -%}<h2 class="pld-cont-title">{{ section.settings.title }}</h2>{%- endif -%}
-          {%- if section.settings.btn-label != blank or section.settings.btn-link != blank -%}<div class="pld-btn d-none d-lg-block"><a href="{{ section.settings.btn-link }}" class="btn btn_p_outline">{{ section.settings.btn-label }}</a></div>{%- endif -%}
+          {%- if section.settings.btn-label != blank or section.settings.btn-link != blank -%}<div class="pld-btn d-none d-lg-block"><a href="{{ section.settings.btn-link }}" class="btn btn_outline_white">{{ section.settings.btn-label }}</a></div>{%- endif -%}
         </div>
         {%- endif -%}
         {%- if section.settings.text != blank -%}<div class="pld-cont-right"><div class="pld-cont-text">{{ section.settings.text }}</div></div>{%- endif -%}
@@ -24,7 +24,7 @@
     </div>
     {%- endif -%}
   </div>
-  {%- if section.settings.btn-label != blank or section.settings.btn-link != blank -%}<div class="pld-btn d-lg-none"><a href="{{ section.settings.btn-link }}" class="btn btn_s_outline">{{ section.settings.btn-label }}</a></div>{%- endif -%}
+  {%- if section.settings.btn-label != blank or section.settings.btn-link != blank -%}<div class="pld-btn d-lg-none"><a href="{{ section.settings.btn-link }}" class="btn btn_outline">{{ section.settings.btn-label }}</a></div>{%- endif -%}
 </section>
 <script>
   document.querySelector('.prod-labgrown-btn a').addEventListener('click', function(e){

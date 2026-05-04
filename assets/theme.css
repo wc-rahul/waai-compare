@@ -56,10 +56,12 @@ button{border: inherit;background: inherit;cursor:pointer;padding:0;}
 .btn_light_beige{background:var(--secondary-light-beige);color:var(--primary-black);}
 .btn_light_beige:hover{background:var(--primary-black);color:var(--primary-white);}
 
-.btn.btn_p_outline{border:1px solid var(--primary-white);color:var(--primary-white);}
-.btn.btn_p_outline:hover{background:var(--primary-white);color:var(--primary-black)}
-.btn.btn_s_outline{border:1px solid var(--primary-black)}
-.btn.btn_s_outline:hover{background:var(--primary-black);color:var(--color-lcreme)}
+.btn_outline{border:2px solid var(--primary-black);color:var(--primary-black);background:transparent;}
+.btn_outline:hover{background:var(--primary-black);color:var(--primary-white);}
+
+.btn.btn_outline_white{border:2px solid var(--primary-white);color:var(--primary-white);}
+.btn.btn_outline_white:hover{background:var(--primary-white);color:var(--primary-black)}
+
 .btn.btn_grey{background:var(--color-cgrey);padding:13px 40px;color:var(--primary-black)}
 .btn.btn_grey:hover{background:var(--primary-black);color:var(--color-lcreme)}
 .btn.btn_grey.creme{background:var(--color-creme);}
@@ -196,10 +198,5 @@ input:focus,textarea:focus {border-color: var(--primary-black);color: var(--prim
 @media screen and (max-width: 767px){
   .offer_wrapper{margin: 15px 0 -14px 0;padding: 0;}
   .sale_black_friday{max-width: 345px;}
-  .snippet-product-grid:not(.custom) .grid-meta.product_description {display: block;}
-  .snippet-product-grid:not(.custom) .product_description .desc_right {width:unset;text-align: unset;}
-  .snippet-product-grid:not(.custom) .product_description .desc_left {width:unset;text-align: unset;}
-  .snippet-product-grid:not(.custom) .pro_title a, .snippet-product-grid:not(.custom) .pro_price, .snippet-product-grid:not(.custom) p.pro_title.last {line-height:160%}
-  .snippet-product-grid:not(.custom) .pro_price, .snippet-product-grid:not(.custom) p.pro_title.last {margin-top:4px!important}
 }
 .llm-accessible {position: absolute; clip: rect(1px, 1px, 1px, 1px); clip-path: inset(50%); height: 1px; width: 1px; overflow: hidden; white-space: nowrap;}
