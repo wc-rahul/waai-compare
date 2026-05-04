@@ -151,9 +151,7 @@
         "heading_selector": "h3",
         "collection": "feestelijke-sieraden",
         "loop_infinite": false,
-        "amount_of_products": 12,
-        "desktop_grid": 4,
-        "mob_grid": "two_column"
+        "amount_of_products": 12
       }
     },
     "media_slider_CgJiGa": {

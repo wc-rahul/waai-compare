@@ -158,11 +158,9 @@
         "btn": "view all",
         "btn_url": "",
         "heading_selector": "h4",
-        "collection": "festive-oorbellen",
+        "collection": "frontpage",
         "loop_infinite": false,
-        "amount_of_products": 12,
-        "desktop_grid": 4,
-        "mob_grid": "two_column"
+        "amount_of_products": 12
       }
     },
     "1647860653cbe5f54e": {

@@ -54,9 +54,7 @@
         "heading_selector": "h3",
         "collection": "mini-natuurstenen-oorbedels",
         "loop_infinite": true,
-        "amount_of_products": 12,
-        "desktop_grid": 4,
-        "mob_grid": "two_column"
+        "amount_of_products": 12
       }
     },
     "ac33534d-817f-45d1-8040-0e89151f2377": {
@@ -90,9 +88,7 @@
         "heading_selector": "h3",
         "collection": "oorbellen-voor-mini-natuurstenen-oorbedels",
         "loop_infinite": true,
-        "amount_of_products": 12,
-        "desktop_grid": 4,
-        "mob_grid": "two_column"
+        "amount_of_products": 12
       }
     },
     "0366461d-2f25-4363-a675-e003f1b49ebe": {
