@@ -44,20 +44,8 @@
       },
       {
         "type": "number",
-        "id": "heading_1_bold",
-        "label": "Heading 1 Bold",
-        "default": 40
-      },
-      {
-        "type": "number",
         "id": "heading_2",
         "label": "Heading 2",
-        "default": 32
-      },
-      {
-        "type": "number",
-        "id": "heading_2_bold",
-        "label": "Heading 2 Bold",
         "default": 32
       },
       {
@@ -74,12 +62,6 @@
       },
       {
         "type": "number",
-        "id": "heading_4_bold",
-        "label": "Heading 4 Bold",
-        "default": 18
-      },
-      {
-        "type": "number",
         "id": "heading_5_bold",
         "label": "Heading 5 Bold",
         "default": 14
@@ -88,12 +70,6 @@
         "type": "number",
         "id": "body_small",
         "label": "Body Small",
-        "default": 12
-      },
-      {
-        "type": "number",
-        "id": "body_small_bold",
-        "label": "Body Small Bold",
         "default": 12
       },
       {
@@ -108,20 +84,8 @@
       },
       {
         "type": "number",
-        "id": "mob_heading_1_bold",
-        "label": "Heading 1 Bold",
-        "default": 32
-      },
-      {
-        "type": "number",
         "id": "mob_heading_2",
         "label": "Heading 2",
-        "default": 24
-      },
-      {
-        "type": "number",
-        "id": "mob_heading_2_bold",
-        "label": "Heading 2 Bold",
         "default": 24
       },
       {
@@ -138,12 +102,6 @@
       },
       {
         "type": "number",
-        "id": "mob_heading_4_bold",
-        "label": "Heading 4 Bold",
-        "default": 18
-      },
-      {
-        "type": "number",
         "id": "mob_heading_5_bold",
         "label": "Heading 5 Bold",
         "default": 14
@@ -152,12 +110,6 @@
         "type": "number",
         "id": "mob_body_small",
         "label": "Body Small",
-        "default": 10
-      },
-      {
-        "type": "number",
-        "id": "mob_body_small_bold",
-        "label": "Body Small Bold",
         "default": 10
       },
       {
@@ -190,20 +142,8 @@
       },
       {
         "type": "number",
-        "id": "body_medium_bold",
-        "label": "Body Medium Bold",
-        "default": 14
-      },
-      {
-        "type": "number",
         "id": "body_extra_small",
         "label": "Body Extra Small",
-        "default": 10
-      },
-      {
-        "type": "number",
-        "id": "body_extra_small_bold",
-        "label": "Body Extra Small Bold",
         "default": 10
       },
       {

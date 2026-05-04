@@ -110,7 +110,7 @@
           </div>
           {%- if link.links != blank -%}
           <ul class="navmobile-dropdown nav-drop-2nd">
-          <li class="back_btn body_medium_bold">
+          <li class="back_btn bold">
             <span class="nav-i-arrow">{%- render 'icon-chevron' -%}</span>
             <span>{{ link.title }}</span>
             <div class="nav-i-close">{%- render 'icon-close' -%}</div>
@@ -120,7 +120,7 @@
             {%- for grand in child.links -%}  {% assign grandchild = grandchild | plus : 1 %}{% endfor %}
             <li class="level-2" {% if child.links != blank %} class="inner-menu level-2"{% endif %}>
               <div {% if child.links != blank %}class="nav-wrap"{% endif %}>
-              <a href="#" class="sub-nav-title body_medium_bold">{{child.title}}</a>
+              <a href="#" class="sub-nav-title bold">{{child.title}}</a>
             {% comment %}
                 <a href="{% if grandchild > 0 %}#{% else %}{{ child.url }}{% endif %}" class="sub-nav-title">{{child.title}}</a>
                 {%- if child.links != blank -%}
@@ -191,7 +191,7 @@
                             {%- if mega_image != blank or mega_title != blank or mega_url != blank or mega_mp != blank -%}
                             {%- if mega_image != blank or mega_mp != blank -%}
                               <div class="mega-image-grid">
-                                  <p class="mob-menu-img-title body_medium_bold">{{ 'sections.header.trending' | t }}</p>
+                                  <p class="mob-menu-img-title bold">{{ 'sections.header.trending' | t }}</p>
                                   <div class="tr-product">
                                     {%- assign mobile_collection = collections[block.settings.collection]  -%}
                                     {%- if mobile_collection != blank -%}
@@ -209,7 +209,7 @@
                                   </div>
                                 </div>
                               <div class="mega-image-grid">
-                                <p class="mob-menu-img-title body_medium_bold">{{ 'sections.header.explore' | t }}</p>
+                                <p class="mob-menu-img-title bold">{{ 'sections.header.explore' | t }}</p>
                                 <div class="mega-image-box">
                                   {%- if mega_url != blank -%}
                                   <a href="{{mega_url}}" class="mega-image">
@@ -265,7 +265,7 @@
       <div class="mobile-nav second-mobile-nav">
         {%- for link in linklists[section.settings.mobile_second_nav].links -%}
         <div class="main-m-li">
-          <a href="{{link.url}}" class="mn-title body_medium_bold">{{link.title}}</a>
+          <a href="{{link.url}}" class="mn-title bold">{{link.title}}</a>
           <ul class="main-m-ul"> 
             {%- for child in link.links -%}
               <li><a href="{{ child.url }}">{{ child.title }}</a></li>

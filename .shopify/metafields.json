@@ -542,6 +542,26 @@
         "name": "file_reference",
         "category": "REFERENCE"
       }
+    },
+    {
+      "key": "shop_de_look_bannerafbeelding",
+      "namespace": "custom",
+      "name": "shop de look bannerafbeelding",
+      "description": "",
+      "type": {
+        "name": "file_reference",
+        "category": "REFERENCE"
+      }
+    },
+    {
+      "key": "shop_de_look_selecteer_producten",
+      "namespace": "custom",
+      "name": "shop de look selecteer producten",
+      "description": "",
+      "type": {
+        "name": "list.product_reference",
+        "category": "REFERENCE"
+      }
     }
   ],
   "variant": [],

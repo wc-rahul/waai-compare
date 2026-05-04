@@ -1,13 +1,14 @@
 .banner-height img{width:100%;height:100%;object-fit:cover;object-position:center;}
 .article-image img{width:100%;}
 
-.section-article-template .container {padding-top: 108px;padding-bottom: 100px;background-color: var(--color-creme);}
-.section-article-template .col-6 {margin: 0 auto;max-width: 640px;}
-.ar_content p {font-size: 14px;line-height: 22.4px;}
-.ar_content blockquote{margin: 50px 0 0;}
-.ar_content blockquote,.ar_content blockquote span {font-family: var(--font-primary);font-size: 24px;line-height: 33.6px;}
-.ar_content h5 {font-size: 12px;font-style: italic;margin:70px 0 15px;}
-.ar_content img {margin: 50px auto 0;display: block;}
+.section-article-template .container {padding-top: 100px;padding-bottom: 100px;background-color: var(--color-creme);}
+.section-article-template .col-6 {margin: 0 auto;max-width: 670px;}
+.section-article-template .ar_content p {font-size: 14px;line-height: 22.4px;}
+.section-article-template .ar_content h1,.section-article-template .ar_content h2,.section-article-template .ar_content h3,.section-article-template .ar_content h4,.section-article-template .ar_content h6{font-size: 18px;font-weight: 700;}
+.section-article-template .ar_content blockquote{margin: 50px 0 0;}
+.section-article-template .ar_content blockquote,.section-article-template .ar_content blockquote span {font-family: var(--font-primary);font-size: 24px;line-height: 33.6px;}
+.section-article-template .ar_content h5 {font-size: 12px;font-style: italic;margin:70px 0 15px;}
+.section-article-template .ar_content img {margin: 50px auto 0;display: block;}
 .section-article-template .ar_inner a {
     border-bottom: 1px solid #454545;
     line-height: normal;
@@ -16,5 +17,5 @@
     white-space: pre-wrap;
 }
 /* media query */
-@media screen and (max-width:991px){.section-article-template .container{padding: 50px 40px 100px;}.ar_content h5{margin-bottom: 12px;}}
+@media screen and (max-width:991px){.section-article-template .container{padding: 40px;}.ar_content h5{margin-bottom:12px;}}
 @media screen and (max-width:350px){.ar_content blockquote, .ar_content blockquote span{font-size:20px;}}

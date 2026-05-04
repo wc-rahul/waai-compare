@@ -10,7 +10,7 @@
               <a href="{{ article.url }}" class="ar_img">
                 <img src="{{ article.image | img_url:'master' }}" alt="{{ article.image.alt | escape }}">
                 <div class="ar_detail">
-                  <h2 class="ar_ttle">{{ article.title }}</h2>
+                  <h3 class="ar_ttle">{{ article.title }}</h3>
                   <p class="ar_excerpt">{{ article.excerpt }}</p>
                   {% if article.metafields.custom.real_time != blank %}
                     <div class="ar_publs">
@@ -44,7 +44,7 @@
                         </div>
                       {% endif %}
                     </div>
-                    <h2 class="ar_ttle">{{ block.settings.article_post.title }}</h2>
+                    <h3 class="ar_ttle">{{ block.settings.article_post.title }}</h3>
                     <div class="ar_detail">
                       <p class="ar_excerpt">{{ block.settings.article_post.excerpt |  strip_html | truncate: 140 }}</p>
                       <div class="read_btn">{{ 'blogs.article.read_more' | t }}</div>

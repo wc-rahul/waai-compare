@@ -3,35 +3,35 @@
 <script src="{{ 'blog.js' | asset_url }}" defer="defer"></script>
 <div class="featured-blog section-id-{{section.id}}">
   <div class="container">
-      {%- liquid
-        assign desktop_grid = section.settings.desktop_grid
-        if section.settings.mob_grid == 'two_column'
-          assign mobile_grid = 2
-        else
-          assign mobile_grid = 1
-        endif
-      -%}
-      {%- if section.settings.title != blank -%}
-        <div class="text-{{section.settings.title_alignment}}">
-          <h2>{{- section.settings.title -}}</h2>
-        </div>
-      {%- endif -%}
-      <div class="row gap-40 blog_slider swiper">
-        <div class="swiper-wrapper">
-        {%- for article in blog.articles limit: section.settings.limit -%}
-            {%- render 'article-card-new', article: article, section: section -%}
-        {%- endfor -%}
-        </div>
-        {% comment %} <div class="swiper-pagination"></div> {% endcomment %}
-		<div class="swiper-scrollbar"></div>
+    {%- liquid
+      assign desktop_grid = section.settings.desktop_grid
+      if section.settings.mob_grid == 'two_column'
+        assign mobile_grid = 2
+      else
+        assign mobile_grid = 1
+      endif
+    -%}
+    {%- if section.settings.title != blank -%}
+      <div class="text-{{section.settings.title_alignment}} featured-blog-mheading ">
+        <h2 class="bold dot-title">{{- section.settings.title -}}</h2>
       </div>
+    {%- endif -%}
+    <div class="row gap-40 blog_slider swiper">
+      <div class="swiper-wrapper">
+        {%- for article in blog.articles limit: section.settings.limit -%}
+          {%- render 'article-card-new', article: article, section: section -%}
+        {%- endfor -%}
+      </div>
+      {% comment %} <div class="swiper-pagination"></div> {% endcomment %}
+      <div class="swiper-scrollbar"></div>
+    </div>
   </div>
 </div>
 
 {% schema %}
- {
-   "name": "t:sections.featured-blog.name",
-   "settings": [
+	{
+	"name": "t:sections.featured-blog.name",
+	"settings": [
 	{
 		"type":"text",
 		"id":"title",
@@ -41,20 +41,20 @@
 		"type":"select",
 		"id":"title_alignment",
 		"label":"t:sections.all.text_alignment.name",
-           "options":[
-             {
-               "label":"t:sections.all.text_alignment.left.label",
-               "value":"left"
-             },
-             {
-               "label":"t:sections.all.text_alignment.center.label",
-               "value":"center"
-             },
-             {
-               "label":"t:sections.all.text_alignment.right.label",
-               "value":"right"
-             }
-           ]
+		"options":[
+				{
+					"label":"t:sections.all.text_alignment.left.label",
+					"value":"left"
+				},
+				{
+					"label":"t:sections.all.text_alignment.center.label",
+					"value":"center"
+				},
+				{
+					"label":"t:sections.all.text_alignment.right.label",
+					"value":"right"
+				}
+			]
 	},
 	{
 		"type":"range",
