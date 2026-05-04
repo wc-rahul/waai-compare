@@ -301,6 +301,31 @@
         "heading_selector": "h3"
       }
     },
+    "blog_banner_nwPie4": {
+      "type": "blog-banner",
+      "name": "t:sections.blog-banner.name",
+      "settings": {
+        "enable_section": true,
+        "enable_banner": true,
+        "image": "shopify://shop_images/6418212f8cba9764ac5da81b54aa6e2f1075e67b.png",
+        "desktop_fix_height": true,
+        "desktop_height": 600,
+        "mobile_fix_height": false,
+        "mobile_height": 200,
+        "ovarlay": "",
+        "margin_bottom": 0,
+        "caption_position": "above_image",
+        "title": "We create 14k silver jewellery that is made to last and be loved a lifetime.",
+        "paragraph": "",
+        "caption_color": "",
+        "text_alignment": "center",
+        "horizontal_alignment": "left",
+        "vertical_alignment": "top",
+        "mobile_text_alignment": "left",
+        "mobile_horizontal_alignment": "left",
+        "mobile_vertical_alignment": "top"
+      }
+    },
     "blog_post_feed_DxAFaU": {
       "type": "blog-post-feed",
       "settings": {
@@ -419,6 +444,7 @@
     "1648018356baa2c859",
     "1647860653cbe5f54e",
     "2f6ba7df-6cfc-490e-bf93-c63287540896",
+    "blog_banner_nwPie4",
     "blog_post_feed_DxAFaU",
     "f190101e-4023-48d7-bcd9-78cacbf6777c"
   ]
