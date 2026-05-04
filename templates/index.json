@@ -170,9 +170,10 @@
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "url": "shopify://collections/colliers",
-            "overlay": "",
-            "title": "<h2>Kettingen</h2>",
+            "image": "shopify://shop_images/a93121b5c6f834e5f24d3b7958ca8ae53bc0a015.png",
+            "url": "",
+            "overlay": "rgba(0, 0, 0, 0.20)",
+            "title": "<p><strong>Letter earrings</strong></p>",
             "paragraph": "",
             "caption_color": "#ffffff",
             "button_label": "",
@@ -190,49 +191,10 @@
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "url": "shopify://collections/oorbellen",
-            "overlay": "",
+            "image": "shopify://shop_images/c03f16c2e567bd2b34853d0fed6125a9d9890ea4.png",
+            "url": "",
+            "overlay": "rgba(0, 0, 0, 0.20)",
             "title": "<h2>Oorsieraden</h2>",
-            "paragraph": "",
-            "caption_color": "#ffffff",
-            "button_label": "",
-            "text_alignment": "center",
-            "horizontal_alignment": "center",
-            "vertical_alignment": "middle",
-            "mobile_text_alignment": "center",
-            "mobile_horizontal_alignment": "center",
-            "mobile_vertical_alignment": "middle",
-            "advanced": false,
-            "column_count": 1
-          }
-        },
-        "image_YCUcYK": {
-          "type": "image",
-          "settings": {
-            "reposnsive_option": "show_all",
-            "url": "shopify://collections/ringen",
-            "overlay": "",
-            "title": "<h2>Ringen</h2>",
-            "paragraph": "",
-            "caption_color": "#ffffff",
-            "button_label": "",
-            "text_alignment": "center",
-            "horizontal_alignment": "center",
-            "vertical_alignment": "middle",
-            "mobile_text_alignment": "center",
-            "mobile_horizontal_alignment": "center",
-            "mobile_vertical_alignment": "middle",
-            "advanced": false,
-            "column_count": 1
-          }
-        },
-        "38420456-928a-423e-aef6-618683c90a37": {
-          "type": "image",
-          "settings": {
-            "reposnsive_option": "show_all",
-            "url": "shopify://collections/armbanden",
-            "overlay": "",
-            "title": "<h2>Armbanden</h2>",
             "paragraph": "",
             "caption_color": "#ffffff",
             "button_label": "",
@@ -249,9 +211,7 @@
       },
       "block_order": [
         "bf304acf-0362-4123-9e46-f0f7b9946787",
-        "image_F6Yjqb",
-        "image_YCUcYK",
-        "38420456-928a-423e-aef6-618683c90a37"
+        "image_F6Yjqb"
       ],
       "settings": {
         "container": true,
