@@ -62,8 +62,8 @@
       },
       {
         "type": "number",
-        "id": "heading_5_bold",
-        "label": "Heading 5 Bold",
+        "id": "heading_5",
+        "label": "Heading 5",
         "default": 14
       },
       {
@@ -102,8 +102,8 @@
       },
       {
         "type": "number",
-        "id": "mob_heading_5_bold",
-        "label": "Heading 5 Bold",
+        "id": "mob_heading_5",
+        "label": "Heading 5",
         "default": 14
       },
       {
