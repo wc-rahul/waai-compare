@@ -317,13 +317,13 @@
         "caption_position": "above_image",
         "title": "We create 14k silver jewellery that is made to last and be loved a lifetime.",
         "paragraph": "",
-        "caption_color": "",
+        "caption_color": "#ffffff",
         "text_alignment": "center",
-        "horizontal_alignment": "left",
-        "vertical_alignment": "top",
-        "mobile_text_alignment": "left",
-        "mobile_horizontal_alignment": "left",
-        "mobile_vertical_alignment": "top"
+        "horizontal_alignment": "center",
+        "vertical_alignment": "middle",
+        "mobile_text_alignment": "center",
+        "mobile_horizontal_alignment": "center",
+        "mobile_vertical_alignment": "middle"
       }
     },
     "blog_post_feed_DxAFaU": {
