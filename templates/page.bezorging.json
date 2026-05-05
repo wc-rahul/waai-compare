@@ -97,13 +97,13 @@
             "sec_txt4": ""
           }
         },
-        "e2a2c729-08cc-4c7f-b989-e20a27ec60ec": {
+        "shipping_RDgfax": {
           "type": "shipping",
           "settings": {
-            "question": "België",
+            "question": "Belgium",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 1 tot 2 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 1 to 2 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -115,13 +115,13 @@
             "sec_txt4": ""
           }
         },
-        "fb903424-5f4c-45cd-8df7-bbe013c3221e": {
+        "shipping_366QUL": {
           "type": "shipping",
           "settings": {
-            "question": "Bulgarije",
+            "question": "Bulgaria",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 4 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Transit time | 4 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -133,13 +133,13 @@
             "sec_txt4": ""
           }
         },
-        "b354eae5-233c-4601-b540-9ec0a762778d": {
+        "shipping_XFRPM4": {
           "type": "shipping",
           "settings": {
             "question": "Cyprus",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 4 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Transit time | 4 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -151,13 +151,13 @@
             "sec_txt4": ""
           }
         },
-        "a843ef35-bb0a-4c1e-a5e1-8a76da4a9526": {
+        "shipping_drTUGJ": {
           "type": "shipping",
           "settings": {
-            "question": "Denemarken",
+            "question": "Denmark",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 2 tot 3 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 2 to 3 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -169,13 +169,13 @@
             "sec_txt4": ""
           }
         },
-        "d7dcb7b6-93ed-45f6-8572-58236f644a5c": {
+        "shipping_d4xEUy": {
           "type": "shipping",
           "settings": {
-            "question": "Duitsland",
+            "question": "Germany",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 2 tot 3 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 2 to 3 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -187,13 +187,13 @@
             "sec_txt4": ""
           }
         },
-        "9cc8b9f6-5a28-41ef-9839-748aa30c637a": {
+        "shipping_PHw9iG": {
           "type": "shipping",
           "settings": {
-            "question": "Estland",
+            "question": "Estonia",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 4 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Transit time | 4 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -205,13 +205,13 @@
             "sec_txt4": ""
           }
         },
-        "bcd0fd03-052b-4ab3-941e-ca1830045a76": {
+        "shipping_tTgFpV": {
           "type": "shipping",
           "settings": {
             "question": "Finland",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 3 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Transit time | 3 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -223,13 +223,13 @@
             "sec_txt4": ""
           }
         },
-        "a6015803-b611-4c09-9e63-8a5f82b28773": {
+        "shipping_aPQtUp": {
           "type": "shipping",
           "settings": {
-            "question": "Frankrijk",
+            "question": "France",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 2 tot 4 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 2 to 4 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -241,13 +241,13 @@
             "sec_txt4": ""
           }
         },
-        "79fcdbb7-654f-4ed1-9601-a5db78f4d7ea": {
+        "shipping_Xmgcxt": {
           "type": "shipping",
           "settings": {
-            "question": "Griekenland",
+            "question": "Greece",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 3 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Transit time | 3 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -259,13 +259,13 @@
             "sec_txt4": ""
           }
         },
-        "2b7aa2eb-ebc5-4e6d-af9b-b797e72324b9": {
+        "shipping_nLQzEL": {
           "type": "shipping",
           "settings": {
-            "question": "Hongarije",
+            "question": "Hungary",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 3 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 3 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -277,13 +277,13 @@
             "sec_txt4": ""
           }
         },
-        "f63764bf-e330-40f4-b5a0-4c4cfd8f3a03": {
+        "shipping_qVbeHH": {
           "type": "shipping",
           "settings": {
-            "question": "Ierland",
+            "question": "Ireland",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 2 tot 4 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Transit time | 2 to 4 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -295,13 +295,13 @@
             "sec_txt4": ""
           }
         },
-        "98aaa1ae-bea6-4a6a-961b-849da0d679b2": {
+        "shipping_P9t6zA": {
           "type": "shipping",
           "settings": {
-            "question": "Italië",
+            "question": "Italy",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 2 tot 5 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 2 to 5 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -313,13 +313,13 @@
             "sec_txt4": ""
           }
         },
-        "66fb6b01-444c-4476-ae57-c0020864d1e6": {
+        "shipping_VCmh3g": {
           "type": "shipping",
           "settings": {
-            "question": "Kroatië",
+            "question": "Croatia",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 5 tot 8 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Transit time | 5 to 8 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -331,13 +331,13 @@
             "sec_txt4": ""
           }
         },
-        "7dd91735-225d-413c-b90d-cd23a3f4b097": {
+        "shipping_nXMqN7": {
           "type": "shipping",
           "settings": {
-            "question": "Letland",
+            "question": "Latvia",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 3 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Transit time | 3 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -349,13 +349,13 @@
             "sec_txt4": ""
           }
         },
-        "1a677d3b-622e-4f79-a00a-c7d3d9690831": {
+        "shipping_keaUbj": {
           "type": "shipping",
           "settings": {
-            "question": "Litouwen",
+            "question": "Lithuania",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 4 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Costs | 4 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -367,13 +367,13 @@
             "sec_txt4": ""
           }
         },
-        "1aab153f-65d4-4e71-b72f-39de61aced02": {
+        "shipping_kFL8Qn": {
           "type": "shipping",
           "settings": {
-            "question": "Luxemburg",
+            "question": "Luxembourg",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 1 tot 2 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 1 to 2 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -628,22 +628,22 @@
         "faq_FAkbad",
         "daa7c415-b2b3-47fa-8fdd-d1f862536c25",
         "6f2e9a4d-6205-4f81-8cce-cfd17bd34413",
-        "e2a2c729-08cc-4c7f-b989-e20a27ec60ec",
-        "fb903424-5f4c-45cd-8df7-bbe013c3221e",
-        "b354eae5-233c-4601-b540-9ec0a762778d",
-        "a843ef35-bb0a-4c1e-a5e1-8a76da4a9526",
-        "d7dcb7b6-93ed-45f6-8572-58236f644a5c",
-        "9cc8b9f6-5a28-41ef-9839-748aa30c637a",
-        "bcd0fd03-052b-4ab3-941e-ca1830045a76",
-        "a6015803-b611-4c09-9e63-8a5f82b28773",
-        "79fcdbb7-654f-4ed1-9601-a5db78f4d7ea",
-        "2b7aa2eb-ebc5-4e6d-af9b-b797e72324b9",
-        "f63764bf-e330-40f4-b5a0-4c4cfd8f3a03",
-        "98aaa1ae-bea6-4a6a-961b-849da0d679b2",
-        "66fb6b01-444c-4476-ae57-c0020864d1e6",
-        "7dd91735-225d-413c-b90d-cd23a3f4b097",
-        "1a677d3b-622e-4f79-a00a-c7d3d9690831",
-        "1aab153f-65d4-4e71-b72f-39de61aced02",
+        "shipping_RDgfax",
+        "shipping_366QUL",
+        "shipping_XFRPM4",
+        "shipping_drTUGJ",
+        "shipping_d4xEUy",
+        "shipping_PHw9iG",
+        "shipping_tTgFpV",
+        "shipping_aPQtUp",
+        "shipping_Xmgcxt",
+        "shipping_nLQzEL",
+        "shipping_qVbeHH",
+        "shipping_P9t6zA",
+        "shipping_VCmh3g",
+        "shipping_nXMqN7",
+        "shipping_keaUbj",
+        "shipping_kFL8Qn",
         "54a853aa-1e12-4ef5-a15b-fe5a1e145fe9",
         "bda60d0d-b68a-436c-9c3f-54179947b32f",
         "13b6d033-3103-450e-a2af-7b724692c268",
