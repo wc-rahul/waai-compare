@@ -13,7 +13,7 @@
     "6ffb7bcc-b79b-47ee-b977-b5d7183ee953": {
       "type": "header-submenu",
       "settings": {
-        "menu": "header-submenu"
+        "menu": ""
       }
     },
     "form": {
@@ -23,31 +23,31 @@
           "type": "address",
           "settings": {
             "title": "Contact",
-            "desc": "<p><em>Klantenservice openingstijden</em></p><p>Maandag t/m Vrijdag 09:00 - 17:30<br/><br/></p><p><em>Bedrijfsgegevens</em></p><p>Venson Amsterdam B.V.<br/>B.V Klaprozenweg 75E<br/>1033NN Amsterdam<br/><br/></p><p>Telefoon/Whatsapp: <a href=\"tel:310203428040\" target=\"_blank\" title=\"tel:310203428040\">+31 (0)20 342 80 40</a></p><p>KvK-nummer: 34205938<br/>Btw-nummer: NL813075713B01</p>"
+            "desc": "<p><strong>Customer service hours</strong></p><p>Monday to Friday 09:00 - 17:30<br/><br/></p><p><strong>Company data</strong></p><p>Venson Amsterdam B.V. <br/>B.V Klaprozenweg 75E <br/>1033NN Amsterdam<br/><br/></p><p>Phone / Whatsapp: +31 (0)20 342 80 40                         <br/>Chamber of Commerce number: 34205938 <br/>VAT number: NL813075713B01</p>"
           }
         },
         "e6c463d3-eb4c-4114-814a-9662d9c18c4d": {
           "type": "text_field",
           "settings": {
-            "title": "Naam*"
+            "title": "Name*"
           }
         },
         "email_field_BGhWkx": {
           "type": "email_field",
           "settings": {
-            "title": "Email adres*"
+            "title": "E-mail address*"
           }
         },
         "1100bbc9-91b6-431c-9115-8f046f21eec9": {
           "type": "number_field",
           "settings": {
-            "title": "Onderwerp/order nr."
+            "title": "Order nr.*"
           }
         },
         "c292dbdc-a004-484f-bf77-726a97ab12f6": {
           "type": "textarea_field",
           "settings": {
-            "title": "Je bericht*"
+            "title": "Your message*"
           }
         }
       },
@@ -60,8 +60,8 @@
       ],
       "settings": {
         "enable_title": true,
-        "title": "Neem contact met ons op",
-        "desc": "<p>Heb je vragen of opmerkingen. Bekijk onze <a href=\"/pages/frequently-asked-questions\" target=\"_blank\" title=\"Veelgestelde vragen\"><em>veelgestelde vragen pagina</em></a>. Staat je vraag er niet bij, neem dan contact op met onze klanten service via <a href=\"tel:310203428040\" target=\"_blank\" title=\"+31 (0)20 342 80 40\">+31 (0)20 342 80 40</a> of via het formulier hieronder.</p>",
+        "title": "Contact us",
+        "desc": "<p>Do you have any questions or comments. Check out our <a href=\"https://blush-webstore.myshopify.com/en/pages/frequently-asked-questions\" target=\"_blank\" title=\"Veelgestelde vragen\">page frequently asked questions.</a>. If your question is not listed, please contact our customer service at <a href=\"tel:310203428040\" target=\"_blank\" title=\"+31 (0)20 342 80 40\">+31 (0)20 342 80 40</a> or via the form below.</p>",
         "text_alignment": "left",
         "enable_page_content": false,
         "enable_gorgias": false,
