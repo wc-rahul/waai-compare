@@ -1,7 +1,7 @@
 {{ 'link-underline.css' | asset_url | stylesheet_tag }}
-{{ 'main-page.css ' | asset_url | stylesheet_tag }}
+{{ 'main-page.css' | asset_url | stylesheet_tag }}
 {{ 'accordion.css' | asset_url | stylesheet_tag }}
-{{ 'ship-faq.css ' | asset_url | stylesheet_tag }}
+{{ 'ship-faq.css' | asset_url | stylesheet_tag }}
 <script src="{{ 'accordion.js' | asset_url }}" defer="defer"></script>
 <div class="section-main-page section-{{section.id}} container">
   <div class="row gap-40">
@@ -10,7 +10,22 @@
     </div>
     <div class="page-content col col-8 col-sm-12">
       <div class="page-inform">
-        {{ page.content }}
+        {% unless section.settings.hide_page_content %}{{ page.content }}{% endunless %}
+        {% for block in section.blocks %}
+          {% if block.type == 'content' %}
+            <div class="content-wrap" {{ block.shopify_attributes }}>
+              {% if block.settings.title != blank %}
+              <p class="content__title">{{ block.settings.title }}</p>
+              {% endif %}
+              {% if block.settings.description != blank %}
+              <div class="content__description">{{ block.settings.description }}</div>
+              {% endif %}
+              {% if block.settings.btn_url != blank and block.settings.btn_txt != blank %}
+                <a href="{{ block.settings.btn_url }}" class="btn">{{ block.settings.btn_txt }}</a>
+              {% endif %}
+            </div>
+          {% endif %}
+        {% endfor %}
 {% comment %}
         {% if page.url contains 'whats-my-blush-size' %}
           {% if request.path contains '/en/' %}
@@ -24,7 +39,8 @@
       {% if section.blocks.size > 0 %}
         <div class="faq_main">
           {% if section.settings.faq_title != blank %}
-            <h3 class="cm-title">{{ section.settings.faq_title }}</h3>
+            <h3 class="h3 cm-title none_991">{{ section.settings.faq_title }}</h3>
+            <h3 class="h4 cm-title block_991">{{ section.settings.faq_title }}</h3>
           {% endif %}
           <div class="faq-wrap">
             {%- render 'faq-page-block', block: block -%}
@@ -52,6 +68,11 @@
         "id": "hide_page_title",
         "label": "Hide page title",
         "default": false
+      },
+      {
+        "type": "checkbox",
+        "id": "hide_page_content",
+        "label": "Hide page Content"
       },
       {
         "type":"select",
@@ -120,6 +141,32 @@
       }
     ],
     "blocks":[
+      {
+        "name":"Content",
+        "type":"content",
+        "settings": [
+          {
+            "type": "inline_richtext",
+            "id": "title",
+            "label": "Title"
+          },
+          {
+            "type": "richtext",
+            "id": "description",
+            "label": "Description"
+          },
+          {
+            "type": "text",
+            "id": "btn_txt",
+            "label": "Button text"
+          },
+          {
+            "type": "url",
+            "id": "btn_url",
+            "label": "Button"
+          }
+        ]
+      },
       {
         "name":"FAQ",
         "type":"faq",

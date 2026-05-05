@@ -13,7 +13,7 @@
            name="contact[email]"
            spellcheck="false"
            autocapitalize="off"
-           value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}"
+           {% comment %} value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}" {% endcomment %}
            aria-required="true"
            {% if form.errors contains 'email' %}
            aria-invalid="true"
@@ -30,8 +30,8 @@
     {%- endif -%}
   </div>
   {%- when 'textarea_field' -%}
-  <div>
-    <textarea class="in_field" rows="5" id="ContactForm-{{block.settings.title | handle}}" name="contact[description]" placeholder="{{block.settings.title}}" required>{{- form.body -}}</textarea>
+  <div class="contact_textarea">
+    <textarea class="in_field" rows="4" id="ContactForm-{{block.settings.title | handle}}" name="contact[description]" placeholder="{{block.settings.title}}" required>{{- form.body -}}</textarea>
   </div>
   {%- when 'number_field' -%}
   <div>

@@ -191,7 +191,7 @@ body:has(.blog_post.container) .menu-burdger span {
   }
   .blog_post_header{padding:72px 0;}
   .blog_post_title {
-    font-size: var(--heading_2_bold);
+    font-size: var(--heading_2);
   }
   /* .blog-tags-filter {
     display: flex;

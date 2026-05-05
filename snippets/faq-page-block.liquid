@@ -1,14 +1,17 @@
+{%- assign faq_count = 0 -%}
 {%- for block in section.blocks -%}
   {% if block.type == 'faq' %}
+    {%- assign faq_count = faq_count | plus: 1 -%}
     {%- if block.settings.question != blank or block.settings.answer != blank -%}
-      <div class="accordian-wrap{% if forloop.index == 1 %} active{% endif %}">
+      <div class="accordian-wrap{% if faq_count == 1 %} active{% endif %}" data-index="{{faq_count}}">
         {%- if block.settings.question != blank -%}
           <{{ section.settings.question_title_select }} class="accordian-title">
             {{- block.settings.question }}
-            <svg width="13" height="8" viewBox="0 0 13 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12.3984 1.15723L6.41974 7.14202" stroke="#454545" stroke-width="0.7" stroke-miterlimit="10"></path>
-              <path d="M6.65109 7.38549L0.398438 1.13281" stroke="#454545" stroke-width="0.7" stroke-miterlimit="10"></path>
-            </svg>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 6L8 10L12 6" stroke="black" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>              
+            </span>
           </{{ section.settings.question_title_select }}>
         {%- endif -%}
         {% if block.settings.answer != blank or block.settings.image != blank %}

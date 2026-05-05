@@ -1,5 +1,5 @@
 {{ 'header-submenu.css' | asset_url | stylesheet_tag }}
-<div class="submenu_main">
+<div class="submenu_main mobile-scroll-parent">
   <ul class="sb_list mobile-scroll">
     {%- for link in section.settings.menu.links -%}
       <li {% if request.path contains link.url %}class="active"{% endif %}>

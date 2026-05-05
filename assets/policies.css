@@ -1,38 +1,10 @@
-.shopify-policy__container {
-  max-width: 100%;
-  margin: 0;
-  padding: 30px 15px;
-  background: var(--color-lcreme);
-}
-.shopify-policy__container a {
-text-decoration: underline;  
-}
+.shopify-policy__container{max-width:100%;margin:0;padding:30px 15px;background:var(--color-lcreme);}
+.shopify-policy__container a{text-decoration:underline;}
+.shopify-policy__title{text-align:left;}
+.shopify-policy__title>h1{max-width:325px;width:100%;}
+.shopify-policy__container ul,.shopify-policy__container ol{list-style-position:outside;margin-left:15px;}
 
-
-.shopify-policy__title {
-  text-align: left;
+@media(min-width:768px){
+.shopify-policy__container{display:grid;grid-template-columns:1fr 1fr 1fr;padding:60px 40px;}
+.shopify-policy__body{max-width:539px;grid-column:span 2;}
 }
-
-.shopify-policy__title > h1 {
-  font-size: 18px;
-  margin-bottom: 30px;
-  text-transform: lowercase;
-}
-.shopify-policy__container ul, .shopify-policy__container ol {
-list-style-position: outside;
-margin-left: 15px;
-}
-
-@media(min-width: 768px) {
-  .shopify-policy__container {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    padding: 60px 40px;
-  }
-  
-  .shopify-policy__body {
-    max-width: 539px;
-    grid-column: span 2;
-  }
-}
-

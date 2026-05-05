@@ -2,16 +2,20 @@
 .accordian-wrap.active .accordian-content{opacity:1;}
 .section-faq {background-color: var(--color-lcreme);padding-top: 60px;padding-bottom: 91px;}
 .faq-main .text-left h1{font-size: 18px;}
-.faq-cat-title {font-style: italic;margin-bottom: 15px;line-height:21.6px;}
-.faq-cat-title, .section-main-page .page-content h6:not(.accordian-title){font-family: var(--font-secondary);font-size: 12px;}
-.accordian-title{font-size: 12px;font-family: var(--font-secondary);line-height:18px;display: flex;align-items: center;justify-content: space-between;cursor:pointer;}
-.snippet-faq-block{margin-bottom: 60px;}
-.accordian-content p {margin-bottom: 20px;}
-.accordian-wrap.active .accordian-title svg {transform: rotate(-180deg);}
-.accordian-wrap .accordian-title svg {transition: all 0.5s;}
-.accordian-wrap{margin-bottom: 20px;}
-.accordian-wrap.active .accordian-title{margin-bottom: 15px;}
-.ship_faq .accordian-wrap.active .accordian-title{margin-bottom: 30px;}
-/* media query */
-@media screen and (min-width:768px){.snippet-faq-block{max-width:532px;}}
-@media screen and (max-width:767px){.section-faq {background-color: var(--color-lcreme);padding-top: 30px;padding-bottom: 40px;}.faq-main .text-left h1{margin-bottom: 50px;}.accordian-wrap{margin-bottom:30px;}}
+.faq-cat-title {font-style: italic;margin-bottom: 15px;line-height: 21.6px;}
+.faq-cat-title,.section-main-page .page-content h6:not(.accordian-title){font-family:var(--font-secondary);font-size:12px;}
+.accordian-title{display:flex;align-items:center;justify-content:space-between;cursor:pointer;}
+.snippet-faq-block{margin-bottom:60px;}
+.accordian-content p{margin-bottom:20px;}
+.accordian-wrap.active .accordian-title svg{transform:rotate(-180deg);}
+.accordian-wrap .accordian-title svg{transition:all 0.5s;}
+.section-main-page .page-content .accordian-wrap.active .accordian-title{margin-bottom:16px;}
+.section-main-page .page-content .ship_faq .accordian-wrap.active .accordian-title{margin-bottom:16px;}
+@media screen and (min-width:768px){
+.snippet-faq-block{max-width:532px;}
+}
+@media screen and (max-width:767px){
+.section-faq{background-color:var(--color-lcreme);padding-top:30px;padding-bottom:40px;}
+.faq-main .text-left h1{margin-bottom:50px;}
+.section-main-page .page-content .accordian-wrap.active .accordian-title{margin-bottom:20px;}
+}

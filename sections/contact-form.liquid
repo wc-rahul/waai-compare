@@ -73,14 +73,14 @@
                   </ul>
                 </div>
               {%- endif -%}
-              <h3 class="form-title">{{ 'templates.contact.form.title' | t }}</h3>
+              <h4 class="form-title">{{ 'templates.contact.form.title' | t }}</h4>
               <div class="form-fields-list">
                 {%- for block in section.blocks -%}
                   {%- render 'contact-fields', block: block -%}
                 {%- endfor -%}
               <div class="suber_block">
                 <button type="submit" class="btn" disabled="disabled">{{ 'templates.contact.form.send' | t }}</button>
-                <div class="err_msg">{{ 'templates.contact.form.error_msg' | t }}</div>
+                <div class="err_msg body_small">{{ 'templates.contact.form.error_msg' | t }}</div>
               </div>
               </div>
             {%- endform -%}

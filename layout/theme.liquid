@@ -214,7 +214,7 @@ i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)
     })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
 </script>
   </head>
-  <body class="{{ template.suffix }} {% if template == 'index' or page.handle == 'over' or page.handle == 'fijne-gouden-oorbedels' or template == 'blog' or template == 'article' or page.handle == 'ear-charms' or page.handle == 'birthstone' %}home-index{% elsif template == 'collection' and collection.metafields.custom.collection_banner_image != blank %} home-index{% else %} top-100{% endif %} {% if settings.sticky_header %}sticky-header{% endif %} {% if template == 'collection.3grid_collection_template' %}collection{% else %}{{ template | handle }}{% endif %} ">
+  <body class="template--{{ page.handle }} {{ template.suffix }} {% if template == 'index' or page.handle == 'over' or page.handle == 'fijne-gouden-oorbedels' or template == 'blog' or template == 'article' or page.handle == 'ear-charms' or page.handle == 'birthstone' %}home-index{% elsif template == 'collection' and collection.metafields.custom.collection_banner_image != blank %} home-index{% else %} top-100{% endif %} {% if settings.sticky_header %}sticky-header{% endif %} {% if template == 'collection.3grid_collection_template' %}collection{% else %}{{ template | handle }}{% endif %} ">
     <!-- Google Tag Manager (noscript) -->
     <noscript>
       <iframe

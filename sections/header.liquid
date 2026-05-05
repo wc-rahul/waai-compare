@@ -230,56 +230,86 @@
   </script>
 {%- endif -%}
 
-{% if template.name == 'page' or template.name == 'blog' %}
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      if (window.innerWidth <= 767) {
-        let ticking = false;
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    let ticking = false;
+    
+    const updateScrollbar = (el) => {
+      if (window.innerWidth > 767) return;
+      
+      const scrollWidth = el.scrollWidth;
+      const clientWidth = el.clientWidth;
+      const scrollLeft = el.scrollLeft;
+      const parent = el.parentElement;
+      
+      if (scrollWidth > clientWidth) {
+        parent.classList.remove('no-overflow');
         
-        const updateScrollbar = (el) => {
-          const scrollWidth = el.scrollWidth;
-          const clientWidth = el.clientWidth;
-          const scrollLeft = el.scrollLeft;
-          const parent = el.parentElement;
-          
-          if (scrollWidth > clientWidth) {
-            parent.classList.remove('no-overflow');
-            const thumbWidthPercent = (clientWidth / scrollWidth) * 100;
-            const scrollPercent = scrollLeft / (scrollWidth - clientWidth);
-            
-            // Detect left offset from parent's computed styles or data attribute
-            const hasLeftOffset = parent.classList.contains('submenu_main');
-            const trackWidth = hasLeftOffset ? parent.offsetWidth - 15 : parent.offsetWidth;
-            const thumbWidthPx = (trackWidth * thumbWidthPercent) / 100;
-            const maxTranslate = trackWidth - thumbWidthPx;
-            const thumbPositionPx = Math.max(0, Math.min(maxTranslate, scrollPercent * maxTranslate));
-            
-            parent.style.setProperty('--scrollbar-width', `${thumbWidthPercent}%`);
-            parent.style.setProperty('--scrollbar-position', `${thumbPositionPx}px`);
-          } else {
-            parent.classList.add('no-overflow');
-          }
-        };
+        const computedStyle = window.getComputedStyle(parent);
+        const paddingLeft = parseFloat(computedStyle.paddingLeft) || 0;
         
-        const lists = document.querySelectorAll('.mobile-scroll');
-        if (lists.length) {
-          lists.forEach((list) => {
-            updateScrollbar(list);
-            list.addEventListener('scroll', () => {
-              if (!ticking) {
-                requestAnimationFrame(() => {
-                  updateScrollbar(list);
-                  ticking = false;
-                });
-                ticking = true;
-              }
-            }, { passive: true });
-          });
-        }
+        // Track starts at paddingLeft and ends 16px before the right edge
+        const trackPaddingLeft = paddingLeft;
+        const trackPaddingRight = 16; 
+        const trackWidth = parent.clientWidth - trackPaddingLeft - trackPaddingRight;
+        
+        // Visibility ratio
+        const visibleRatio = clientWidth / scrollWidth;
+        
+        // Indicator width in pixels relative to track
+        const thumbWidthPx = trackWidth * visibleRatio;
+        
+        // Indicator width as % of parent (for CSS width)
+        const thumbWidthPercent = (thumbWidthPx / parent.clientWidth) * 100;
+        
+        const maxScroll = scrollWidth - clientWidth;
+        const scrollRatio = maxScroll > 0 ? scrollLeft / maxScroll : 0;
+        
+        const maxTranslate = trackWidth - thumbWidthPx;
+        const thumbPositionPx = scrollRatio * maxTranslate;
+        
+        parent.style.setProperty('--scrollbar-width', `${thumbWidthPercent}%`);
+        parent.style.setProperty('--scrollbar-position', `${thumbPositionPx}px`);
+      } else {
+        parent.classList.add('no-overflow');
       }
+    };
+    
+    const initScrollbars = () => {
+      const lists = document.querySelectorAll('.mobile-scroll');
+      if (lists.length) {
+        lists.forEach((list) => {
+          if (list.dataset.scrollbarInitialized) return;
+          list.dataset.scrollbarInitialized = 'true';
+
+          list.addEventListener('scroll', () => {
+            if (!ticking) {
+              requestAnimationFrame(() => {
+                updateScrollbar(list);
+                ticking = false;
+              });
+              ticking = true;
+            }
+          }, { passive: true });
+          
+          updateScrollbar(list);
+        });
+      }
+    };
+
+    initScrollbars();
+    
+    window.addEventListener('resize', () => {
+      const lists = document.querySelectorAll('.mobile-scroll');
+      lists.forEach(list => updateScrollbar(list));
     });
-  </script>
-{% endif %}
+
+    setTimeout(() => {
+      const lists = document.querySelectorAll('.mobile-scroll');
+      lists.forEach(list => updateScrollbar(list));
+    }, 1000);
+  });
+</script>
 
 {% schema %}
 {
