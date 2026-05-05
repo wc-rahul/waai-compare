@@ -19,6 +19,24 @@
     "main": {
       "type": "main-page",
       "blocks": {
+        "content_JDEBY6": {
+          "type": "content",
+          "settings": {
+            "title": "<strong>Delivery to the Netherlands and Belgium</strong>",
+            "description": "<p>Your order will be delivered in the Netherlands and Belgium by PostNL. If you place your order on these days before 15:00 pm with delivery by PostNL, your package will still be shipped the same day.</p>",
+            "btn_txt": "",
+            "btn_url": ""
+          }
+        },
+        "content_4789Lq": {
+          "type": "content",
+          "settings": {
+            "title": "<strong>General delivery information</strong>",
+            "description": "<p>If you wish you track the status of your package's shipping, this is possible using the Track & Trace link.  If you see the message “No reports were found for this combination”, it is possible the Track & Trace has not yet been processed. You can then call up the status of your package's shipping on the following business day. <br/>If you have not yet received your order two business days after the shipping confirmation, and you still see this message, please contact our customer service, and we will be pleased to assist you.</p>",
+            "btn_txt": "",
+            "btn_url": ""
+          }
+        },
         "c5898ac2-7e03-4a99-a24e-4d4cd9799cee": {
           "type": "faq",
           "disabled": true,
@@ -27,18 +45,18 @@
             "answer": "<p>Als u de status van de verzending van uw pakket wilt volgen, is dit mogelijk via Track & Trace link. <br/><br/>Krijgt u de melding “Er zijn geen meldingen aangetroffen voor deze combinatie”, dan kan het zijn dat de Track & Trace nog niet verwerkt is. U kunt de status van de verzending van uw pakket in dat geval de volgende werkdag opvragen. <br/><br/>Heeft u uw bestelling twee werkdagen na verzendbericht nog niet ontvangen en ziet u nog steeds deze melding? Neem dan contact op met onze klantenservice, we helpen u graag verder.</p>"
           }
         },
-        "5e756d21-7d65-4bb5-a62f-a8a324ab8200": {
+        "faq_EADcCH": {
           "type": "faq",
           "settings": {
-            "question": "Niet thuis bij bezorgpoging?",
-            "answer": "<p>Dan probeert de bezorger uw pakket af te geven bij de buren. Lukt dit niet, dan laat de bezorger een kaartje met een ‘niet-thuis code’ achter. Met deze code kunt u bij PostNL zelf een <a href=\"https://jouw.postnl.nl/\" title=\"Nieuw bezorgmoment kiezen\"><span style=\"text-decoration:underline\"><em>nieuw bezorgmoment kiezen</em></span></a>. Dit kan tot 22.00 uur. Als u niets doet, komt PostNL in de meeste gevallen op de eerstvolgende bezorgdag (maandag t/m zaterdag) nog een keer langs. Bij bezorging met Trunkrs zal de bezorger de volgende werkdag in de avond opnieuw langskomen.</p>"
+            "question": "Not at home on delivery attempt?",
+            "answer": "<p>In that case, the courier will try to deliver your parcel to the neighbours. If this fails, the courier will leave a card with a \"not at home code\". You can use this code to choose a <a href=\"https://jouw.postnl.nl/\" title=\"Nieuw bezorgmoment kiezen\"><span style=\"text-decoration:underline\"><em>new delivery time</em></span></a> with PostNL. You can do this until 10 pm. If you don't do anything, PostNL will in most cases come back on the next delivery day (Monday to Saturday). For deliveries using Trunkrs, the delivery driver will drop by again the next working day in the evening.</p>"
           }
         },
-        "684ed9d3-e36c-49d1-9554-6a1b3c7282c1": {
+        "faq_FAkbad": {
           "type": "faq",
           "settings": {
-            "question": "Pakket afgeleverd bij een PostNL-locatie?",
-            "answer": "<p>Uw pakket wordt twee weken bewaard op de PostNL-locatie. Daarna wordt het pakket retour gestuurd aan de afzender.</p>"
+            "question": "Parcel delivered to a PostNL location?",
+            "answer": "<p>Your parcel will be kept for a fortnight at the PostNL location. After that, the parcel will be returned to the sender.</p>"
           }
         },
         "daa7c415-b2b3-47fa-8fdd-d1f862536c25": {
@@ -603,9 +621,11 @@
         }
       },
       "block_order": [
+        "content_JDEBY6",
+        "content_4789Lq",
         "c5898ac2-7e03-4a99-a24e-4d4cd9799cee",
-        "5e756d21-7d65-4bb5-a62f-a8a324ab8200",
-        "684ed9d3-e36c-49d1-9554-6a1b3c7282c1",
+        "faq_EADcCH",
+        "faq_FAkbad",
         "daa7c415-b2b3-47fa-8fdd-d1f862536c25",
         "6f2e9a4d-6205-4f81-8cce-cfd17bd34413",
         "e2a2c729-08cc-4c7f-b989-e20a27ec60ec",
