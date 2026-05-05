@@ -15,6 +15,7 @@
       "disabled": true,
       "settings": {
         "hide_page_title": false,
+        "hide_page_content": false,
         "text_alignment": "left",
         "question_title_select": "h5",
         "faq_title": "",
@@ -25,7 +26,7 @@
       "type": "header-submenu",
       "name": "Header submenu",
       "settings": {
-        "menu": "header-submenu"
+        "menu": "service-menu"
       }
     },
     "rich_text_9tFHVn": {
