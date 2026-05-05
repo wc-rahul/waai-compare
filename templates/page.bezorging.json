@@ -19,22 +19,18 @@
     "main": {
       "type": "main-page",
       "blocks": {
-        "content_JDEBY6": {
+        "content_h7bYqa": {
           "type": "content",
           "settings": {
             "title": "<strong>Delivery to the Netherlands and Belgium</strong>",
-            "description": "<p>Your order will be delivered in the Netherlands and Belgium by PostNL. If you place your order on these days before 15:00 pm with delivery by PostNL, your package will still be shipped the same day.</p>",
-            "btn_txt": "",
-            "btn_url": ""
+            "description": "<p>Your order will be delivered in the Netherlands and Belgium by PostNL. If you place your order on these days before 15:00 pm with delivery by PostNL, your package will still be shipped the same day.</p>"
           }
         },
-        "content_4789Lq": {
+        "content_XC9DYj": {
           "type": "content",
           "settings": {
             "title": "<strong>General delivery information</strong>",
-            "description": "<p>If you wish you track the status of your package's shipping, this is possible using the Track & Trace link.  If you see the message “No reports were found for this combination”, it is possible the Track & Trace has not yet been processed. You can then call up the status of your package's shipping on the following business day. <br/>If you have not yet received your order two business days after the shipping confirmation, and you still see this message, please contact our customer service, and we will be pleased to assist you.</p>",
-            "btn_txt": "",
-            "btn_url": ""
+            "description": "<p>If you wish you track the status of your package's shipping, this is possible using the Track & Trace link.  If you see the message “No reports were found for this combination”, it is possible the Track & Trace has not yet been processed. You can then call up the status of your package's shipping on the following business day. <br/>If you have not yet received your order two business days after the shipping confirmation, and you still see this message, please contact our customer service, and we will be pleased to assist you.</p>"
           }
         },
         "c5898ac2-7e03-4a99-a24e-4d4cd9799cee": {
@@ -45,14 +41,14 @@
             "answer": "<p>Als u de status van de verzending van uw pakket wilt volgen, is dit mogelijk via Track & Trace link. <br/><br/>Krijgt u de melding “Er zijn geen meldingen aangetroffen voor deze combinatie”, dan kan het zijn dat de Track & Trace nog niet verwerkt is. U kunt de status van de verzending van uw pakket in dat geval de volgende werkdag opvragen. <br/><br/>Heeft u uw bestelling twee werkdagen na verzendbericht nog niet ontvangen en ziet u nog steeds deze melding? Neem dan contact op met onze klantenservice, we helpen u graag verder.</p>"
           }
         },
-        "faq_EADcCH": {
+        "5e756d21-7d65-4bb5-a62f-a8a324ab8200": {
           "type": "faq",
           "settings": {
             "question": "Not at home on delivery attempt?",
             "answer": "<p>In that case, the courier will try to deliver your parcel to the neighbours. If this fails, the courier will leave a card with a \"not at home code\". You can use this code to choose a <a href=\"https://jouw.postnl.nl/\" title=\"Nieuw bezorgmoment kiezen\"><span style=\"text-decoration:underline\"><em>new delivery time</em></span></a> with PostNL. You can do this until 10 pm. If you don't do anything, PostNL will in most cases come back on the next delivery day (Monday to Saturday). For deliveries using Trunkrs, the delivery driver will drop by again the next working day in the evening.</p>"
           }
         },
-        "faq_FAkbad": {
+        "684ed9d3-e36c-49d1-9554-6a1b3c7282c1": {
           "type": "faq",
           "settings": {
             "question": "Parcel delivered to a PostNL location?",
@@ -97,7 +93,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_RDgfax": {
+        "e2a2c729-08cc-4c7f-b989-e20a27ec60ec": {
           "type": "shipping",
           "settings": {
             "question": "Belgium",
@@ -115,7 +111,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_366QUL": {
+        "fb903424-5f4c-45cd-8df7-bbe013c3221e": {
           "type": "shipping",
           "settings": {
             "question": "Bulgaria",
@@ -133,7 +129,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_XFRPM4": {
+        "b354eae5-233c-4601-b540-9ec0a762778d": {
           "type": "shipping",
           "settings": {
             "question": "Cyprus",
@@ -151,7 +147,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_drTUGJ": {
+        "a843ef35-bb0a-4c1e-a5e1-8a76da4a9526": {
           "type": "shipping",
           "settings": {
             "question": "Denmark",
@@ -169,7 +165,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_d4xEUy": {
+        "d7dcb7b6-93ed-45f6-8572-58236f644a5c": {
           "type": "shipping",
           "settings": {
             "question": "Germany",
@@ -187,7 +183,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_PHw9iG": {
+        "9cc8b9f6-5a28-41ef-9839-748aa30c637a": {
           "type": "shipping",
           "settings": {
             "question": "Estonia",
@@ -205,7 +201,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_tTgFpV": {
+        "bcd0fd03-052b-4ab3-941e-ca1830045a76": {
           "type": "shipping",
           "settings": {
             "question": "Finland",
@@ -223,7 +219,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_aPQtUp": {
+        "a6015803-b611-4c09-9e63-8a5f82b28773": {
           "type": "shipping",
           "settings": {
             "question": "France",
@@ -241,7 +237,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_Xmgcxt": {
+        "79fcdbb7-654f-4ed1-9601-a5db78f4d7ea": {
           "type": "shipping",
           "settings": {
             "question": "Greece",
@@ -259,7 +255,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_nLQzEL": {
+        "2b7aa2eb-ebc5-4e6d-af9b-b797e72324b9": {
           "type": "shipping",
           "settings": {
             "question": "Hungary",
@@ -277,7 +273,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_qVbeHH": {
+        "f63764bf-e330-40f4-b5a0-4c4cfd8f3a03": {
           "type": "shipping",
           "settings": {
             "question": "Ireland",
@@ -295,7 +291,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_P9t6zA": {
+        "98aaa1ae-bea6-4a6a-961b-849da0d679b2": {
           "type": "shipping",
           "settings": {
             "question": "Italy",
@@ -313,7 +309,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_VCmh3g": {
+        "66fb6b01-444c-4476-ae57-c0020864d1e6": {
           "type": "shipping",
           "settings": {
             "question": "Croatia",
@@ -331,7 +327,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_nXMqN7": {
+        "7dd91735-225d-413c-b90d-cd23a3f4b097": {
           "type": "shipping",
           "settings": {
             "question": "Latvia",
@@ -349,7 +345,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_keaUbj": {
+        "1a677d3b-622e-4f79-a00a-c7d3d9690831": {
           "type": "shipping",
           "settings": {
             "question": "Lithuania",
@@ -367,7 +363,7 @@
             "sec_txt4": ""
           }
         },
-        "shipping_kFL8Qn": {
+        "1aab153f-65d4-4e71-b72f-39de61aced02": {
           "type": "shipping",
           "settings": {
             "question": "Luxembourg",
@@ -390,8 +386,8 @@
           "settings": {
             "question": "Malta",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 3 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 3 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -406,10 +402,10 @@
         "bda60d0d-b68a-436c-9c3f-54179947b32f": {
           "type": "shipping",
           "settings": {
-            "question": "Nederland",
+            "question": "The Netherlands",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 1 tot 2 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 1 to 2 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -424,10 +420,10 @@
         "13b6d033-3103-450e-a2af-7b724692c268": {
           "type": "shipping",
           "settings": {
-            "question": "Oostenrijk",
+            "question": "Austria",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 3 tot 5 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 3 to 5 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -442,10 +438,10 @@
         "b14a94b5-0de5-4c95-b80f-cc028bd64ac6": {
           "type": "shipping",
           "settings": {
-            "question": "Polen",
+            "question": "Poland",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 2 tot 4 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 2 to 4 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -462,8 +458,8 @@
           "settings": {
             "question": "Portugal",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 3 tot 5 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 3 to 5 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -478,10 +474,10 @@
         "1a52dda2-1192-47cd-83c6-6ff1e1c8e0f9": {
           "type": "shipping",
           "settings": {
-            "question": "Roemenië",
+            "question": "Romania",
             "title1": "",
-            "first_txt1": "<p>Kosten |  Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 3 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs |  Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Transit time | 3 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -496,10 +492,10 @@
         "855cf9d4-f6e4-4a71-a0f8-9cae844ce7ae": {
           "type": "shipping",
           "settings": {
-            "question": "Slovenië",
+            "question": "Slovenia",
             "title1": "",
-            "first_txt1": "<p>Kosten |  Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 2 tot 4 werkdagen</p>",
+            "first_txt1": "<p>Costs |  Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Transit time | 2 to 4 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -514,10 +510,10 @@
         "5555f981-f1b5-41f8-a1fd-39be5065b80c": {
           "type": "shipping",
           "settings": {
-            "question": "Slowakije",
+            "question": "Slovakia",
             "title1": "",
-            "first_txt1": "<p>Kosten |  Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 3 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs |  Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 3 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -532,10 +528,10 @@
         "9c2c338d-3470-49d1-9885-d5abe3ae4d02": {
           "type": "shipping",
           "settings": {
-            "question": "Spanje",
+            "question": "Spain",
             "title1": "",
-            "first_txt1": "<p>Kosten |  Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 3 tot 5 werkdagen</p>",
+            "first_txt1": "<p>Costs |  Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 3 to 5 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -550,10 +546,10 @@
         "67d8b83d-f0ff-43f6-a51e-d8bae6941df1": {
           "type": "shipping",
           "settings": {
-            "question": "Tsjechische Republiek",
+            "question": "Czech Republic",
             "title1": "",
-            "first_txt1": "<p>Kosten |  Bezorging: Gratis</p>",
-            "sec_txt1": "<p>Tijd | 3 tot 6 werkdagen</p>",
+            "first_txt1": "<p>Costs |  Delivery: Free</p>",
+            "sec_txt1": "<p>Transit time | 3 to 6 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -568,10 +564,10 @@
         "bcae8f4e-d991-4f43-8d52-45256a3a8b29": {
           "type": "shipping",
           "settings": {
-            "question": "Verenigd Koninkrijk",
+            "question": "United Kingdom",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: €25</p>",
-            "sec_txt1": "<p>Tijd | 2 tot 4 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: €25</p>",
+            "sec_txt1": "<p>Transit time | 2 to 4 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -586,10 +582,10 @@
         "shipping_fyFRyE": {
           "type": "shipping",
           "settings": {
-            "question": "Verenigde staten",
+            "question": "United States",
             "title1": "",
-            "first_txt1": "<p>Kosten | Bezorging: €25</p>",
-            "sec_txt1": "<p>Tijd | 2 tot 4 werkdagen</p>",
+            "first_txt1": "<p>Costs | Delivery: €25</p>",
+            "sec_txt1": "<p>Transit time | 2 to 4 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -604,10 +600,10 @@
         "67f8e4f5-cc6b-44e6-a17e-c6971a044cc8": {
           "type": "shipping",
           "settings": {
-            "question": "Zweden",
+            "question": "Sweden",
             "title1": "",
-            "first_txt1": "<p>Kosten |  Bezorging: Gratis vanaf €100<br/>Bestelwaarde €0 - €100 = €14,95</p>",
-            "sec_txt1": "<p>Tijd | 2 tot 5 werkdagen</p>",
+            "first_txt1": "<p>Costs |  Delivery: Free from €100<br/>Ordervalue €0 - €100 = €14,95</p>",
+            "sec_txt1": "<p>Transit time | 2 to 5 Business days</p>",
             "title2": "",
             "first_txt2": "",
             "sec_txt2": "",
@@ -621,29 +617,29 @@
         }
       },
       "block_order": [
-        "content_JDEBY6",
-        "content_4789Lq",
+        "content_h7bYqa",
+        "content_XC9DYj",
         "c5898ac2-7e03-4a99-a24e-4d4cd9799cee",
-        "faq_EADcCH",
-        "faq_FAkbad",
+        "5e756d21-7d65-4bb5-a62f-a8a324ab8200",
+        "684ed9d3-e36c-49d1-9554-6a1b3c7282c1",
         "daa7c415-b2b3-47fa-8fdd-d1f862536c25",
         "6f2e9a4d-6205-4f81-8cce-cfd17bd34413",
-        "shipping_RDgfax",
-        "shipping_366QUL",
-        "shipping_XFRPM4",
-        "shipping_drTUGJ",
-        "shipping_d4xEUy",
-        "shipping_PHw9iG",
-        "shipping_tTgFpV",
-        "shipping_aPQtUp",
-        "shipping_Xmgcxt",
-        "shipping_nLQzEL",
-        "shipping_qVbeHH",
-        "shipping_P9t6zA",
-        "shipping_VCmh3g",
-        "shipping_nXMqN7",
-        "shipping_keaUbj",
-        "shipping_kFL8Qn",
+        "e2a2c729-08cc-4c7f-b989-e20a27ec60ec",
+        "fb903424-5f4c-45cd-8df7-bbe013c3221e",
+        "b354eae5-233c-4601-b540-9ec0a762778d",
+        "a843ef35-bb0a-4c1e-a5e1-8a76da4a9526",
+        "d7dcb7b6-93ed-45f6-8572-58236f644a5c",
+        "9cc8b9f6-5a28-41ef-9839-748aa30c637a",
+        "bcd0fd03-052b-4ab3-941e-ca1830045a76",
+        "a6015803-b611-4c09-9e63-8a5f82b28773",
+        "79fcdbb7-654f-4ed1-9601-a5db78f4d7ea",
+        "2b7aa2eb-ebc5-4e6d-af9b-b797e72324b9",
+        "f63764bf-e330-40f4-b5a0-4c4cfd8f3a03",
+        "98aaa1ae-bea6-4a6a-961b-849da0d679b2",
+        "66fb6b01-444c-4476-ae57-c0020864d1e6",
+        "7dd91735-225d-413c-b90d-cd23a3f4b097",
+        "1a677d3b-622e-4f79-a00a-c7d3d9690831",
+        "1aab153f-65d4-4e71-b72f-39de61aced02",
         "54a853aa-1e12-4ef5-a15b-fe5a1e145fe9",
         "bda60d0d-b68a-436c-9c3f-54179947b32f",
         "13b6d033-3103-450e-a2af-7b724692c268",
