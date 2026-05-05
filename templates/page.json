@@ -10,6 +10,13 @@
 {
   "wrapper": ".template-page",
   "sections": {
+    "header_submenu_97YCCh": {
+      "type": "header-submenu",
+      "name": "Header submenu",
+      "settings": {
+        "menu": "legal-navigation"
+      }
+    },
     "main": {
       "type": "main-page",
       "settings": {
@@ -29,6 +36,7 @@
     }
   },
   "order": [
+    "header_submenu_97YCCh",
     "main",
     "custom_code_8PM6U6"
   ]
