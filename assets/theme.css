@@ -191,7 +191,7 @@ input:focus,textarea:focus {border-color: var(--primary-black);color: var(--prim
 .llm-accessible {position: absolute; clip: rect(1px, 1px, 1px, 1px); clip-path: inset(50%); height: 1px; width: 1px; overflow: hidden; white-space: nowrap;}
 /* Global Mobile Scrollbar */
 @media screen and (max-width: 767px) {
-  .mobile-scroll-parent{position: relative;padding-bottom: 2px;}
+  .mobile-scroll-parent{position: relative;}
   .mobile-scroll-parent::after{content: '';position: absolute;bottom: 0;left: 0;right: 0;height: 1px;background: var(--secondary-grey);pointer-events: none;}
   .mobile-scroll-parent::before{content: '';position: absolute;z-index: 1;bottom: 0;left: 0;width: var(--scrollbar-width, 0%);height: 1px;background: var(--secondary-deep-blue);transform: translateX(var(--scrollbar-position, 0));will-change: transform;pointer-events: none;}
   .mobile-scroll-parent.no-overflow::before,
