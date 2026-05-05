@@ -34,8 +34,8 @@
       "name": "t:sections.rich-text.presets.name",
       "settings": {
         "title_format": "h1",
-        "title": "Onze dealers",
-        "paragraph": "<p>Vind een Blush verkooppunt bij jou in de buurt.</p>",
+        "title": "Our dealers",
+        "paragraph": "<p>Find a Waai Silver dealer of sale in your area.</p>",
         "button_label": "",
         "button_url": "",
         "text_alignment": "left"
