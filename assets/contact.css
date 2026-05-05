@@ -8,6 +8,7 @@
 .adrs-cnt p,.cn-desc p {margin-bottom: 16px;}
 .contact-main .cn-form-inner h1{margin-bottom: 16px;}
 .adrs-cnt strong{font-weight: 700;}
+.contact-main .adrs-cnt p:last-child{margin-bottom:0;}
 .cn-rgt-cls  h2 {margin-bottom: 30px;}
 .contact-main p a[href^="tel:"]{position:initial; text-decoration: underline;}
 .contact-main p a[href^="tel:"]:after{content:none;}
