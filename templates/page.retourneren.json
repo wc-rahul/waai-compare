@@ -13,83 +13,114 @@
     "92c1413a-f943-4ccd-99f5-19c13d8e7955": {
       "type": "header-submenu",
       "settings": {
-        "menu": "header-submenu"
+        "menu": ""
       }
     },
     "main": {
       "type": "main-page",
       "blocks": {
-        "397ff9ad-507e-4eba-a128-5024e6227c4e": {
-          "type": "faq",
+        "content_mRapBA": {
+          "type": "content",
           "settings": {
-            "question": "Kan ik de artikelen terugsturen met een zelfgekozen vervoerder?",
-            "answer": "<p>Via ons retour portaal is het mogelijk om gratis de producten retour te sturen met meerdere vervoerders. Indien u ervoor kiest om via een zelfgekozen vervoerder de producten retour te sturen, bent u zelf verantwoordelijk voor de kosten van de retourzending en draagt u ook het risico voor de verzending. </p>"
+            "title": "",
+            "description": "<p>Your satisfaction with your Waai Silver jewellery is important to us. Are you not 100% satisfied with your purchase? No problem, you can revoke your agreement with Waai Silver Jewels within 30 days of receiving your order. <br/>During the 30 day period, you may try on the item just like you would in a store. Do not use the item more than necessary if you are not yet sure whether you want to keep the item(s). You are liable for the depreciation in value if you have used the item in a different way than what is permitted and/or how you would be allowed to use the item in a shop, for example if the item has an attached label and you have removed this label. If you wish to return an order, you may return the item in (if possible) its original state and original packaging.<br/>For more information about the return conditions, please contact our customer service, which you can reach by telephone at +31 (020) 3428040 or email info@Waai Silver-jewels.com.</p>",
+            "btn_txt": "",
+            "btn_url": ""
           }
         },
-        "365a1f5a-6063-4c3e-aa8f-28bf9714d466": {
-          "type": "faq",
+        "content_bFPDE3": {
+          "type": "content",
           "settings": {
-            "question": "Hoe snel word ik terugbetaald na retourneren?",
-            "answer": "<p>Op het moment dat wij uw retourzending in goede orde hebben ontvangen, krijgt u van ons een ontvangstbevestiging. Wij betalen het gehele aankoopbedrag (inclusief eventuele verzend- en betaalkosten) zo snel mogelijk, maar uiterlijk binnen 14 dagen terug na ontvangst van de herroeping-mededeling. Wij mogen echter wel wachten met terugbetaling totdat we de producten hebben ontvangen, of tot het moment dat u aangetoond heeft deze te hebben opgestuurd.</p><p>Het aankoopbedrag wordt terugbetaald met hetzelfde betaalmiddel als waarmee u de aankoop heeft gedaan (voor zover technische mogelijk).</p>"
+            "title": "<strong>How can I return an item?</strong>",
+            "description": "<p>Would you like to return an item? You can register your return online via the portal, after which you can drop off the shipment at the service point free of charge.</p>",
+            "btn_txt": "request return",
+            "btn_url": "https://blush-jewels.returnista.com"
           }
         },
-        "bab948e4-aec3-4166-ac33-a21987c0523e": {
-          "type": "faq",
+        "content_8bmAbF": {
+          "type": "content",
           "settings": {
-            "question": "Binnen welke termijn kan ik een artikel retourneren?",
-            "answer": "<p>U heeft het recht om binnen een termijn van 30 de overeenkomst te herroepen.</p><p>De herroepingstermijn verstrijkt 30 dagen na de dag waarop u of een door u aangewezen derde, die niet de vervoerder is, het goed fysiek in bezit krijgt. Om de herroepingstermijn na te leven volstaat het om uw mededeling betreffende uw uitoefening van het herroepingsrecht te verzenden voordat de herroepingstermijn is verstreken.</p><p>U dient de goederen onverwijld, doch in ieder geval niet later dan 30 dagen na de dag waarop u het besluit de overeenkomst te herroepen aan ons heeft medegedeeld, aan ons terug te zenden of te overhandigen. U bent op tijd als u de goederen terugstuurt voordat de termijn van 30 dagen is verstreken.</p>"
+            "title": "You can register the return with the simple steps below:",
+            "description": "<ol><li>Register the return in the returns portal using the order number and email address.</li><li>Select the products you want to return</li><li>Choose the carrier you want to send the return with</li><li>Confirm the return</li><li>Print the label and attach it to the box</li><li>Drop off the package at your selected service point. Keep the shipping receipt safe until the refund has been issued.</li></ol>",
+            "btn_txt": "",
+            "btn_url": ""
           }
         },
-        "49568cfa-76bf-4fa9-877a-e9135459a24f": {
+        "faq_QMY4WU": {
           "type": "faq",
           "settings": {
-            "question": "Kan ik gebruikmaken van het herroepingsrecht?",
-            "answer": "<p>Indien u gebruik maakt van uw herroepingsrecht, zal het product in de originele staat en verpakking aan ons geretourneerd worden (indien redelijkerwijs mogelijk).</p><p>U bent alleen aansprakelijk voor de waardevermindering van de goederen die het gevolg zijn van het gebruik van de goederen, dat verder gaat dan nodig is om de aard, de kenmerken en de werking van de goederen vast te stellen. Wij zullen ook een waardevermindering in rekening brengen wanneer accessoires ontbreken.</p><p>U kunt <a href=\"https://cdn.shopify.com/s/files/1/0036/5805/5791/files/Modelformulier_voor_herroeping.doc?2911\"><em><strong>hier</strong></em></a> het Europees modelformulier voor herroeping printen.</p>"
+            "question": "Can I return the items with a carrier of my choice?",
+            "answer": "<p>Through our returns portal it is possible to return products free of charge with multiple carriers. If you choose to return the products via a carrier of your choice, you are responsible for the costs of the return shipment and you also bear the risk of shipping.</p>"
           }
         },
-        "662da9a3-2921-49a9-bd57-cc25105e1d19": {
+        "faq_ifEWrV": {
           "type": "faq",
           "settings": {
-            "question": "Wat is het retouradres?",
-            "answer": "<p>Elements Logistics Bv.<br/>Lemelerbergweg 42,<br/>1101 AM Amsterdam</p>",
+            "question": "How quickly will I be refunded after returning the products?",
+            "answer": "<p>Once we have received your return shipment in good order, you will receive a confirmation of receipt from us. We will refund the entire purchase amount (including any shipping and payment costs) as soon as possible, but no later than within 14 days of receipt of the cancellation notice. However, we may wait with reimbursement until we have received the products, or until you have demonstrated that you have sent them. The purchase amount will be refunded using the same payment method you used to make the purchase (as far as technically possible).</p>"
+          }
+        },
+        "faq_A9MVtF": {
+          "type": "faq",
+          "settings": {
+            "question": "Within what period can I return an item?",
+            "answer": "<p>You have the right to withdraw from the agreement within 30 days. The withdrawal period expires 30 days after the day on which you or a third party designated by you, who is not the carrier, acquires physical possession of the goods. To comply with the withdrawal period, it is sufficient to send your communication regarding your exercise of the right of withdrawal before the withdrawal period has expired. You must return or hand over the goods to us without delay, but in any case no later than 30 days after the day on which you communicate your decision to withdraw from the contract to us. You are on time if you return the goods before the 30-day period has expired.</p>"
+          }
+        },
+        "faq_UY8fXL": {
+          "type": "faq",
+          "settings": {
+            "question": "Can I use the right of withdrawal?",
+            "answer": "<p>If you exercise your right of withdrawal, the product will be returned to us in its original condition and packaging (if reasonably possible). You are only liable for any diminished value of the goods resulting from use of the goods that goes beyond what is necessary to establish the nature, characteristics and functioning of the goods. We will also charge a depreciation if accessories are missing.</p><p>You can <a href=\"https://cdn.shopify.com/s/files/1/0036/5805/5791/files/Modelformulier_voor_herroeping.doc?2911\"><em><strong>hier</strong></em></a> print the European model withdrawal from here.</p>"
+          }
+        },
+        "faq_FfxnQU": {
+          "type": "faq",
+          "settings": {
+            "question": "What is the return address?",
+            "answer": "<p>Elements Logistics Bv. Lemelerbergweg 42, 1101 AM Amsterdam, The Netherlands</p>",
             "image": "shopify://shop_images/story.png"
           }
         },
-        "faq_cM7WpV": {
+        "faq_hbgDE4": {
           "type": "faq",
           "settings": {
-            "question": "Waar kan ik terecht met een klacht?",
-            "answer": "<p>Indien je een klacht hebt over onze producten of onze service, dan kun je contact met ons opnemen via het <a href=\"/pages/neem-contact-op\">contactformulier</a>. Je krijgt van ons binnen 14 dagen na ontvangst van jouw klacht een inhoudelijke reactie. Indien je niet tevreden bent met de afhandeling van uw klacht dan kun je deze ook voorleggen aan de Geschillencommissie Thuiswinkel (www.sgc.nl).</p>"
+            "question": "Where can I make a cWhere can I make a complaint?omplaint?",
+            "answer": "<p>If you have a complaint about our products or our service, you can contact us via the <a href=\"https://blush-jewels.com/en/pages/contactus\">contactform</a>. You will receive a substantive response from us within 14 days of receiving your complaint. If you are not satisfied with the handling of your complaint, you can also submit it to the Disputes Committee for Home Shopping (www.sgc.nl).</p>"
           }
         }
       },
       "block_order": [
-        "397ff9ad-507e-4eba-a128-5024e6227c4e",
-        "365a1f5a-6063-4c3e-aa8f-28bf9714d466",
-        "bab948e4-aec3-4166-ac33-a21987c0523e",
-        "49568cfa-76bf-4fa9-877a-e9135459a24f",
-        "662da9a3-2921-49a9-bd57-cc25105e1d19",
-        "faq_cM7WpV"
+        "content_mRapBA",
+        "content_bFPDE3",
+        "content_8bmAbF",
+        "faq_QMY4WU",
+        "faq_ifEWrV",
+        "faq_A9MVtF",
+        "faq_UY8fXL",
+        "faq_FfxnQU",
+        "faq_hbgDE4"
       ],
       "settings": {
         "hide_page_title": false,
+        "hide_page_content": true,
         "text_alignment": "left",
         "question_title_select": "h6",
         "faq_title": "Veelgestelde vragen",
         "ship_title": ""
       }
     },
-    "bafb7baa-033a-4dc4-aad0-68db6f1e15aa": {
+    "customer_service_XHdtHP": {
       "type": "customer-service",
       "blocks": {
-        "d9539a18-80f3-4ec4-8d1b-bc652ee48448": {
+        "contact_bVwB4X": {
           "type": "contact",
           "settings": {
-            "title": "Telefoon",
+            "title": "Phone",
             "cnt": "<p><a href=\"tel:310203428040\" title=\"+31 (020) 3428040\">+31 (020) 3428040</a></p>"
           }
         },
-        "e44ddcdb-84c1-4ac2-ad4d-c10e14e08b40": {
+        "contact_tWYNFQ": {
           "type": "contact",
           "disabled": true,
           "settings": {
@@ -99,13 +130,13 @@
         }
       },
       "block_order": [
-        "d9539a18-80f3-4ec4-8d1b-bc652ee48448",
-        "e44ddcdb-84c1-4ac2-ad4d-c10e14e08b40"
+        "contact_bVwB4X",
+        "contact_tWYNFQ"
       ],
       "settings": {
-        "title": "Klantenservice",
-        "cnt": "Heb je een vraag? Bekijk dan onze veelgestelde vragen of neem contact met ons op. Onze klantenservice is geopend van 9.00 uur tot 18.00 uur.",
-        "btn": "Neem contact op",
+        "title": "Customer service",
+        "cnt": "Do you have a question? Take a look at our frequently asked questions or contact us. Our customer service is open from 9:00 a.m. to 6:00 p.m.",
+        "btn": "contact us",
         "url": "shopify://pages/neem-contact-op",
         "en_border": false
       }
@@ -114,6 +145,6 @@
   "order": [
     "92c1413a-f943-4ccd-99f5-19c13d8e7955",
     "main",
-    "bafb7baa-033a-4dc4-aad0-68db6f1e15aa"
+    "customer_service_XHdtHP"
   ]
 }
