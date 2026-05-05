@@ -12,10 +12,11 @@
   "sections": {
     "main": {
       "type": "main-page",
-      "disabled": true,
       "settings": {
+        "hide_page_title": false,
+        "hide_page_content": false,
         "text_alignment": "left",
-        "question_title_select": "h5",
+        "question_title_select": "p",
         "faq_title": "",
         "ship_title": ""
       }
