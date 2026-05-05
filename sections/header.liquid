@@ -62,13 +62,7 @@
             </a>
           </li>
           {% endif %}
-          {%- if section.settings.wishlist_icon != blank -%}
-          <li class="wishlist">
-            <a href="/pages/verlanglijstje">
-              {{- section.settings.wishlist_icon -}}
-            </a>
-          </li>
-          {%- endif -%}
+          <li class="wishlist"><a href="#" class="wishlist-btn"></a></li>
           {%- if shop.customer_accounts_enabled -%}
           <li class="userlist">
             <a href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}">
@@ -376,11 +370,6 @@
       "type":"html",
       "id":"account_icon",
       "label":"t:sections.header.settings.account_icon.label"
-	},
-	{
-      "type":"html",
-      "id":"wishlist_icon",
-      "label":"Wishlist Icon"
 	},
 	{
       "type":"header",

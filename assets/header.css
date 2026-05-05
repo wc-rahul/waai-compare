@@ -42,7 +42,6 @@
 .mobile-nav li.active > .navmobile-dropdown{transform:translate(0);}
 .mobile-nav li.active > .nav-wrap .nav-arrow svg{transform:rotate(180deg);}
 .open-menu{overflow:hidden;}
-.custom-search-btn{opacity:0.7;}
 
 .header-icons li a{cursor:pointer;display:flex;flex-wrap:nowrap;}
 .header-icons li .header-cart{align-items:flex-start;cursor:pointer;display:flex;flex-wrap:nowrap;}
@@ -63,6 +62,10 @@
 
 .fixed_header #shopify-section-header.fixed .section-header,.home-index header.section-header:hover{background-color:var(--primary-white);}
 
+.wishlist .wishlist-btn,.wishlist #swym-advanced-header-icon svg{display:none;}
+.wishlist #swym-advanced-header-icon{width:36px;height:36px;}
+.wishlist #swym-advanced-header-icon:after{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M7.99807 3.42387C6.66514 1.8656 4.44244 1.44643 2.7724 2.87334C1.10236 4.30025 0.867251 6.686 2.17874 8.3736C3.26915 9.77673 6.56912 12.7361 7.65067 13.6939C7.77167 13.8011 7.8322 13.8546 7.90274 13.8757C7.96434 13.8941 8.03174 13.8941 8.09334 13.8757C8.16387 13.8546 8.2244 13.8011 8.3454 13.6939C9.42694 12.7361 12.7269 9.77673 13.8173 8.3736C15.1288 6.686 14.9224 4.28525 13.2237 2.87334C11.5249 1.46144 9.33094 1.8656 7.99807 3.42387Z' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;width:16px;height:16px;}
+.fixed_header.home-index header.section-header .header-icons .wishlist #swym-advanced-header-icon:after{background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M7.99807 3.42387C6.66514 1.8656 4.44244 1.44643 2.7724 2.87334C1.10236 4.30025 0.867251 6.686 2.17874 8.3736C3.26915 9.77673 6.56912 12.7361 7.65067 13.6939C7.77167 13.8011 7.8322 13.8546 7.90274 13.8757C7.96434 13.8941 8.03174 13.8941 8.09334 13.8757C8.16387 13.8546 8.2244 13.8011 8.3454 13.6939C9.42694 12.7361 12.7269 9.77673 13.8173 8.3736C15.1288 6.686 14.9224 4.28525 13.2237 2.87334C11.5249 1.46144 9.33094 1.8656 7.99807 3.42387Z' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");}
 
 .home-index header.section-header:hover,.fixed_header.home-index header.section-header{background:var(--primary-white);}
 .home-index header.section-header:hover .header-menu *,.fixed_header.home-index header.section-header .header-menu *{color:var(--primary-black);}
@@ -122,7 +125,8 @@ body.scroll-down .header_announcement{transform:translateY(-100%)}
 .mega-main-grid .mega-right .row:has(.total-grid-3) .total-grid-3 .mega-image{padding-bottom:123%}
 .searchlist.active .snippet-search-bar input[type="text"]{background:var(--primary-white);}
 body:has(.active-search) .searchlist.active .snippet-search-bar input[type="text"]{background:var(--secondary-grey)!important;border-bottom:none!important;}
-.custom-search-btn{padding:16px;border-bottom:1px solid var(--secondary-grey);color:var(--primary-black);font-size:14px;font-weight:350;line-height:22.40px;cursor:pointer;}
+.custom-search-btn{padding:16px;border-bottom:1px solid var(--secondary-grey);color:var(--primary-black);cursor:pointer;}
+.custom-search-btn::placeholder{color:var(--secondary-dark-grey);}
 .custom-search-btn div{display:flex;align-items:center;gap:20px;}
 span.line:nth-child(1){margin-top: 0;}
 .search_recommended_wrap .grid-variant-outer{z-index:1;}
@@ -133,7 +137,7 @@ span.line:nth-child(1){margin-top: 0;}
 .search_recommended_inr .product_description .desc_right{text-align:left;}
 .search_recommended_inr .snippet-product-grid:hover p.pro_title.last{display:none;}
 .custom-search-btn svg{margin-top:2px;}
-.cart-count{font-size:10px;font-weight:700;line-height:150%;letter-spacing:0.4px;text-transform:lowercase;}
+.cart-count{font-size:10px;font-weight:700;line-height:150%;letter-spacing:0.4px;text-transform:lowercase;color:var(--primary-black);}
 
 .menu-main-parent{height:100%;overflow:auto;-ms-overflow-style:none;scrollbar-width:none;display:flex;flex-direction: column;}
 .menu-main-parent::-webkit-scrollbar{display:none;}
