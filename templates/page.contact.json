@@ -13,7 +13,7 @@
     "6ffb7bcc-b79b-47ee-b977-b5d7183ee953": {
       "type": "header-submenu",
       "settings": {
-        "menu": ""
+        "menu": "service-menu"
       }
     },
     "form": {
