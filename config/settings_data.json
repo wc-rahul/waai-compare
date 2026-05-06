@@ -92,6 +92,7 @@
     "badge_background_7": "#d1cac0",
     "badge_alpha_7": 8,
     "customer_menu": "customer-menu",
+    "policy_menu": "legal-navigation",
     "enable_cart_drawer": true,
     "free_zones": "NL,BE,LU,FR,DE,ES,PT,IT,AT,DK,HU,MT,PL,SK,CZ",
     "free_shipping": "Gratis verzending",
@@ -301,7 +302,6 @@
           "search_placeholder": "What are you looking for?",
           "cart_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewbox=\"0 0 20 20\" fill=\"none\">\n<path d=\"M6.66667 5.83326V4.99993C6.66667 3.15898 8.15905 2.49985 10 2.49985C11.8409 2.49985 13.3333 3.15898 13.3333 4.99993V5.83326M3.42048 18.4998H16.5795C17.5 18.4998 17.5 18.3333 17.5 16.6666V7.49993C17.5 5.83326 17.5 5.83326 15.8333 5.83326H4.16667C2.5 5.83326 2.5 5.83326 2.5 7.49993V16.6666C2.5 18.3333 2.5 18.4998 3.42048 18.4998Z\" stroke=\"black\" stroke-width=\"1.5\" stroke-linecap=\"square\"></path>\n</svg>",
           "account_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewbox=\"0 0 16 16\" fill=\"none\">\n<path d=\"M2.66797 14V11.3333C2.66797 10.5969 3.26492 10 4.0013 10H12.0013C12.7377 10 13.3346 10.5969 13.3346 11.3333V14M10.668 4.66667C10.668 6.13943 9.47404 7.33333 8.0013 7.33333C6.52854 7.33333 5.33464 6.13943 5.33464 4.66667C5.33464 3.19391 6.52854 2 8.0013 2C9.47404 2 10.668 3.19391 10.668 4.66667Z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\" stroke-linejoin=\"round\"></path>\n</svg>",
-          "wishlist_icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewbox=\"0 0 16 16\" fill=\"none\">\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M7.99416 3.42387C6.66123 1.8656 4.43853 1.44643 2.76849 2.87334C1.09846 4.30025 0.863345 6.686 2.17483 8.3736C3.26524 9.77673 6.56521 12.7361 7.64676 13.6939C7.76776 13.8011 7.8283 13.8546 7.89883 13.8757C7.96043 13.8941 8.02783 13.8941 8.08943 13.8757C8.15996 13.8546 8.2205 13.8011 8.3415 13.6939C9.42303 12.7361 12.723 9.77673 13.8134 8.3736C15.1249 6.686 14.9185 4.28525 13.2198 2.87334C11.521 1.46144 9.32703 1.8656 7.99416 3.42387Z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n</svg>",
           "mobile_menu_direction": "left",
           "mobile_second_nav": "mobile-bottom-menu"
         }
