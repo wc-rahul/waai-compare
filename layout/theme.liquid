@@ -235,7 +235,14 @@ i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)
     <main
       id="MainContent"
       role="main"
-      tabindex="-1">{{ content_for_layout }}
+      tabindex="-1">
+      
+      {% if request.path contains '/policies/' %}
+        {% render 'policy-header-submenu' %}
+      {% endif %}
+
+      {{ content_for_layout }}
+
       {% if template == 'index' and settings.enable_snow_effect %}
         {% render 'snow-effect' %}
       {% endif %}

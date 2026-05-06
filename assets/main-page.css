@@ -4,7 +4,7 @@
 .section-main-page .page-content h3:first-child{margin-top:0;}
 .section-main-page .page-content h6:not(.accordian-title){font-style:italic;margin:50px 0 15px;}
 .section-main-page .page-content p:not(:last-child){margin-bottom:40px;}
-.page-privacy-cookie .section-main-page .page-content p:not(:last-child){margin-bottom:16px;}
+.template--privacy-cookie-statement .section-main-page .page-content p:not(:last-child){margin-bottom:16px;}
 .template--shipping .section-main-page .page-content .accordian-wrap:last-child p{margin-bottom:0;}
 .template--shipping .section-main-page .page-content .accordian-wrap.active:last-child p{margin-bottom:16px;}
 .template--returns .section-main-page .page-content .accordian-wrap p{margin-bottom:16px;}
@@ -13,7 +13,7 @@
 .section-main-page .page-content ul li{position:relative;}
 .section-main-page .page-content ul li:after{content:'';position:absolute;top:7px;left:-10px;width:4px;height:4px;background-color:var(--primary-black);border-radius:4px;}
 .section-main-page .page-content p+ul{margin-top:-40px;margin-bottom:28px;}
-.page-privacy-cookie .section-main-page .page-content p+ul{margin-top:-16px;}
+.template--privacy-cookie-statement .section-main-page .page-content p+ul{margin-top:-16px;}
 .section-main-page .page-content .page-inform h6 a:after{bottom:0;}
 .section-main-page .page-content .btn{padding:8px 32px;background-color:var(--secondary-light-beige);margin-bottom:40px;margin-top:16px;width:fit-content;}
 body.page-retourneren .section-main-page{padding-bottom:96px;}
@@ -52,7 +52,9 @@ body.page-retourneren .section-main-page{padding-bottom:72px;}
 .page-inform .content-wrap{margin-bottom:40px;}
 .accordian-wrap.active .accordian-content p{margin-bottom:40px;}
 .section-main-page .text-left h1{margin-bottom:40px;}
-.page-warranty .section-main-page .text-left h1{margin-bottom:0;}
-.page-warranty .section-main-page .page-content p:not(:last-child){margin-bottom:0;}
+.template--warranty-policy-waai-silver .section-main-page .text-left h1{margin-bottom:40px;}
+.template--warranty-policy-waai-silver .section-main-page .page-content p:not(:last-child){margin-bottom:0;}
 .section-main-page .page-content h3:first-child{margin-top:40px;}
+.template--warranty-policy-waai-silver .section-main-page .text-left h1{margin-top:0px;}
+.template--warranty-policy-waai-silver .section-main-page .page-content h3:first-child{margin-top:0px;}
 }

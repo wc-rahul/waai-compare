@@ -844,6 +844,16 @@
     ]
   },
   {
+    "name": "t:settings_schema.sub-menu.name",
+    "settings": [
+      {
+        "type": "link_list",
+        "id": "policy_menu",
+        "label": "Select menu"
+      }
+    ],
+  },
+  {
     "name": "t:settings_schema.cart_drawer.name",
     "settings": [
       {

@@ -292,6 +292,14 @@
         }
       }
     },
+    "sub-menu": {
+      "name": "Policy Sub Menu",
+      "settings": {
+        "left_sidebar": {
+          "label": "Policy SubMenu"
+        }
+      }
+    },
     "serach": {
       "name": "Search Suggestion",
       "settings": {

@@ -1,4 +1,4 @@
-.shopify-policy__container{max-width:100%;margin:0;padding:30px 15px;background:var(--color-lcreme);}
+.shopify-policy__container{max-width:100%;margin:0;padding:30px 15px;background: var(--secondary-light-grey);}
 .shopify-policy__container a{text-decoration:underline;}
 .shopify-policy__title{text-align:left;}
 .shopify-policy__title>h1{max-width:325px;width:100%;}
