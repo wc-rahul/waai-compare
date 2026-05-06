@@ -232,7 +232,7 @@
                                   </a>
                                   {%- endif -%}
                                   {%- if mega_title != blank -%}
-                                  <p class="mega_img_title">{{mega_title}}</p>
+                                  <p class="mega_img_title bold">{{mega_title}}</p>
                                   {%- endif -%}
                                 </div>
                               </div>
@@ -264,7 +264,7 @@
     {% endcomment %}
       <div class="mobile-nav second-mobile-nav">
         {%- for link in linklists[section.settings.mobile_second_nav].links -%}
-        <div class="main-m-li">
+        <div class="main-m-li{% unless forloop.last %} main-m-li-list{% endunless %}">
           <a href="{{link.url}}" class="mn-title bold">{{link.title}}</a>
           <ul class="main-m-ul"> 
             {%- for child in link.links -%}
@@ -283,10 +283,7 @@
         Acount
         {{- section.settings.account_icon -}}
       </a>
-      <a href="/pages/verlanglijstje" class="btn btn_filled mb_wishlist">
-        wishlist
-              {{- section.settings.wishlist_icon -}}
-            </a>
+      <a href="/pages/verlanglijstje" class="btn btn_filled mb_wishlist"></a>
     </div>
   </div>
 </div>
