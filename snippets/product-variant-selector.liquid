@@ -27,19 +27,19 @@
                   {%- if block.settings.display_variant_label -%}
                     <div class="var-label-main">
                       <div class="row">
-                        <label class="var-label">{{- option.name -}}</label>
+                        <label class="var-label h5">{{- option.name -}}</label>
                         <p id="less-qty-text">{{ 'products.product.left_size' | t }}</p>
                       </div>
 
                       {% if option.name == 'Size' %}
                         {% if section.settings.sizechart == 'pop-up' %}
-                          <div class="size_chart sizechart-pop-up block_991">
-                            <p>{{ 'products.product.size_chart' | t }}</p>
+                          <div class="size_chart sizechart-pop-up">
+                            <p class="body_medium_bold">{{ 'products.product.size_chart' | t }}</p>
                           </div>
                         {% elsif section.settings.sizechart == 'link' %}
-                          <div class="size_chart sizechart-link block_991">
+                          <div class="size_chart sizechart-link">
                             <a href="{{ section.settings.size_link }}" target="_blank">
-                              <p>{{ 'products.product.size_chart' | t }}</p>
+                              <p class="body_medium_bold">{{ 'products.product.size_chart' | t }}</p>
                             </a>
                           </div>
                         {% endif %}
@@ -93,9 +93,7 @@
                             {%- endif -%}
                             test="{{choose_selector}}-{{pageQuerystring}}">
                           <label
-                            {% if option_disabled %}
-                            class="disabled"
-                            {% endif %}
+                            class="btn_medium{% if option_disabled %} disabled{% endif %}"
                             for="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}">
                             {{ value }}
                           </label>
@@ -117,9 +115,7 @@
                             {%- endif -%}
                             test="{{choose_selector}}-{{pageQuerystring}}">
                           <label
-                            {% if option_disabled %}
-                            class="disabled"
-                            {% endif %}
+                            class="btn_medium{% if option_disabled %} disabled{% endif %}"
                             for="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}">
                             {{ value }}
                           </label>
@@ -191,7 +187,7 @@
         </div>
 
         {% comment %} the enclosing if checks if the product has different sizes or if it has a anotehr type of variant that does not require a sizechart {% endcomment %}
-        {% if product.options_with_values[0].name == 'Size' or product.options_with_values[0].name == 'Taille' or product.options_with_values[0].name == 'Größe' %}
+        {% comment %} {% if product.options_with_values[0].name == 'Size' or product.options_with_values[0].name == 'Taille' or product.options_with_values[0].name == 'Größe' %}
           {% if section.settings.sizechart == 'pop-up' %}
             <div class="size_chart sizechart-pop-up none_991">
               <p>{{ 'products.product.size_chart' | t }}</p>
@@ -203,7 +199,7 @@
               </a>
             </div>
           {% endif %}
-        {% endif %}
+        {% endif %} {% endcomment %}
 
       </div>
     {%- endunless -%}

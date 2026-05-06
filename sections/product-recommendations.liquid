@@ -6,7 +6,7 @@
     {% if recommendations.performed and recommendations.products_count > 0 %}
       {%- if section.settings.title != blank -%}
       <div class="text-{{section.settings.text_alignment}} rec-top">
-      <{{section.settings.heading_selector}}>{{section.settings.title}}</{{section.settings.heading_selector}}>
+      <{{section.settings.heading_selector}} class="product-recommendations-heading h4_bold">{{section.settings.title}}</{{section.settings.heading_selector}}>
       </div>
       {%- endif -%}
       {%- liquid   

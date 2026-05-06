@@ -1,0 +1,10 @@
+<div class="snippet-product-icon-with-text product-icon-with-text">
+  <div class="icon-with-text-inner">
+    {% if block.settings.icon != blank %}
+      <div class="icon">{{ block.settings.icon }}</div>
+    {% endif %}
+    {% if block.settings.text != blank %}
+      <div class="text btn_medium">{{ block.settings.text }}</div>
+    {% endif %}
+  </div>
+</div> 

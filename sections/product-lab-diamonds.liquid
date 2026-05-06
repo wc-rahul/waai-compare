@@ -1,90 +1,132 @@
-{%- if product.vendor == 'Blush Lab Diamonds'  -%}
-{{ 'product-lab-diamonds.css' | asset_url | stylesheet_tag }}
-<section class="section-product-lab-diamonds section-id-{{ section.id }}" id="prod-labgrown-section">
-  <div class="product-lab-diamonds">
-    <div class="pld-media">
-      {%- assign no_mb_img = 'd-none d-lg-block' -%}
-      {%- if section.settings.mb-image == blank -%}
-        {%- assign no_mb_img = '' -%}
-      {%- endif -%}
-      {%- if section.settings.image != blank -%}{{- section.settings.image | image_url:width:2200 | image_tag:loading:'lazy', class: no_mb_img -}}{%- endif -%}
-      {%- if section.settings.mb-image != blank -%}{{- section.settings.mb-image | image_url:width:1080 | image_tag:loading:'lazy', class:'d-lg-none' -}}{%- endif -%}
-    </div>
-    {%- if section.settings.title != blank or section.settings.btn-label != blank or section.settings.btn-link != blank or section.settings.text != blank -%}
-    <div class="pld-cont">
-      <div class="pld-cont-inr">
-        {%- if section.settings.title != blank or section.settings.btn-label != blank or section.settings.btn-link != blank -%}
-        <div class="pld-cont-left">
-          {%- if section.settings.title != blank -%}<h2 class="pld-cont-title">{{ section.settings.title }}</h2>{%- endif -%}
-          {%- if section.settings.btn-label != blank or section.settings.btn-link != blank -%}<div class="pld-btn d-none d-lg-block"><a href="{{ section.settings.btn-link }}" class="btn btn_outline_white">{{ section.settings.btn-label }}</a></div>{%- endif -%}
-        </div>
+{%- if product.vendor == 'Blush Lab Diamonds' -%}
+  {{ 'product-lab-diamonds.css' | asset_url | stylesheet_tag }}
+  <section class="section-product-lab-diamonds section-id-{{ section.id }}" id="prod-labgrown-section">
+    <div class="product-lab-diamonds">
+      <div class="pld-media">
+        {%- assign no_mb_img = 'd-none d-lg-block' -%}
+        {%- if section.settings['mb-image'] == blank -%}
+          {%- assign no_mb_img = '' -%}
         {%- endif -%}
-        {%- if section.settings.text != blank -%}<div class="pld-cont-right"><div class="pld-cont-text">{{ section.settings.text }}</div></div>{%- endif -%}
+        {%- if section.settings.image != blank -%}
+          {{- section.settings.image | image_url: width: 2200 | image_tag: loading: 'lazy', class: no_mb_img -}}
+        {%- endif -%}
+        {%- if section.settings['mb-image'] != blank -%}
+          {{- section.settings['mb-image'] | image_url: width: 1080 | image_tag: loading: 'lazy', class: 'd-lg-none' -}}
+        {%- endif -%}
       </div>
+      {%- if section.settings.title != blank
+        or section.settings['btn-label'] != blank
+        or section.settings['btn-link'] != blank
+        or section.settings.text != blank
+      -%}
+        <div class="pld-cont">
+          <div class="pld-cont-inr">
+            {%- if section.settings.title != blank
+              or section.settings['btn-label'] != blank
+              or section.settings['btn-link'] != blank
+            -%}
+              <div class="pld-cont-left">
+                {%- if section.settings.title != blank -%}
+                  <h2 class="pld-cont-title h3_bold none_991">{{ section.settings.title }}</h2>
+                {%- endif -%}
+                {%- if section.settings.title != blank -%}
+                  <h2 class="pld-cont-title h4_bold block_991">{{ section.settings.title }}</h2>
+                {%- endif -%}
+                {%- if section.settings['btn-label'] != blank or section.settings['btn-link'] != blank -%}
+                  <div class="pld-btn d-none d-lg-block">
+                    <a
+                      href="{{ section.settings.btn-link }}"
+                      class="btn btn_p_outline btn_large pld-cont-btn"
+                      style="line-height: 150%;"
+                    >
+                      {{- section.settings['btn-label'] -}}
+                    </a>
+                  </div>
+                {%- endif -%}
+              </div>
+            {%- endif -%}
+            {%- if section.settings.text != blank -%}
+              <div class="pld-cont-right">
+                <div class="pld-cont-text">{{ section.settings.text }}</div>
+              </div>
+            {%- endif -%}
+          </div>
+        </div>
+      {%- endif -%}
     </div>
+    {%- if section.settings['btn-label'] != blank or section.settings['btn-link'] != blank -%}
+      <div class="pld-btn d-lg-none">
+        <a
+          href="{{ section.settings.btn-link }}"
+          class="btn btn_s_outline btn_large pld-cont-btn"
+          style="line-height: 150%;"
+        >
+          {{- section.settings['btn-label'] -}}
+        </a>
+      </div>
     {%- endif -%}
-  </div>
-  {%- if section.settings.btn-label != blank or section.settings.btn-link != blank -%}<div class="pld-btn d-lg-none"><a href="{{ section.settings.btn-link }}" class="btn btn_outline">{{ section.settings.btn-label }}</a></div>{%- endif -%}
-</section>
-<script>
-  document.querySelector('.prod-labgrown-btn a').addEventListener('click', function(e){
-    e.preventDefault();
-    let targetSection = document.querySelector('#prod-labgrown-section');
-    let headerHeight = document.querySelector('header')?.offsetHeight + document.querySelector('.section-announcement-bar')?.offsetHeight || 103;
-    if (targetSection) {
-      let sectionTop = targetSection.getBoundingClientRect().top + window.scrollY;
-      window.scrollTo({
-        top: sectionTop - headerHeight - 10,
-        behavior: 'smooth'
-      });
-    }
-  });
-</script>
+  </section>
+  <script>
+    document.querySelector('.prod-labgrown-btn a').addEventListener('click', function (e) {
+      e.preventDefault();
+      let targetSection = document.querySelector('#prod-labgrown-section');
+      let headerHeight =
+        document.querySelector('header')?.offsetHeight +
+          document.querySelector('.section-announcement-bar')?.offsetHeight || 103;
+      if (targetSection) {
+        let sectionTop = targetSection.getBoundingClientRect().top + window.scrollY;
+        window.scrollTo({
+          top: sectionTop - headerHeight - 10,
+          behavior: 'smooth',
+        });
+      }
+    });
+  </script>
 {%- endif -%}
 {% schema %}
-  {
-    "name": "Product Lab Diamonds",
-    "settings": [
-      {
-        "type": "header",
-        "content": "Note:",
-        "info": "This section is visible only for products with Product Vendor = Blush Lab Diamonds"
-      },
-      {
-        "type": "image_picker",
-        "id":"image",
-        "label": "Image"
-      },
-      {
-        "type": "image_picker",
-        "id":"mb-image",
-        "label": "Mobile Image"
-      },
-      {
-        "type": "inline_richtext",
-        "id": "title",
-        "label": "Heading"
-      },
-      {
-        "type": "richtext",
-        "id": "text",
-        "label": "Text"
-      },
-      {
-        "type": "text",
-        "id":"btn-label",
-        "label": "Button Label"
-      },
-      {
-        "type":"url",
-        "id": "btn-link",
-        "label": "Button Link"
-      }
-    ],
-    "presets": [
-      {
-        "name": "Product Lab Diamonds"
-      }
-    ]
-  }
+{
+  "name": "Product Lab Diamonds",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Note:",
+      "info": "This section is visible only for products with Product Vendor = Blush Lab Diamonds"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "mb-image",
+      "label": "Mobile Image"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "text",
+      "id": "btn-label",
+      "label": "Button Label"
+    },
+    {
+      "type": "url",
+      "id": "btn-link",
+      "label": "Button Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Lab Diamonds"
+    }
+  ]
+}
 {% endschema %}

@@ -38,7 +38,7 @@ h5,.h5{letter-spacing:calc(var(--heading_5) * 0.04);font-weight:700;}
 
 button{border: inherit;background: inherit;cursor:pointer;padding:0;font-size:var(--body_medium);line-height:1.6;letter-spacing:calc(var(--body_medium) * 0.04);font-weight:300;}
 
-.btn{padding:8px 32px;transition:.33s ease-in;font-family:var(--font-gt-cinetype-family);font-size:var(--button_large);line-height:1.5;letter-spacing:calc(var(--button_large) * 0.04);font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;text-transform:lowercase;}
+.btn{padding:8px 32px 9px;transition:.33s ease-in;font-family:var(--font-gt-cinetype-family);font-size:var(--button_large);line-height:1.5;letter-spacing:calc(var(--button_large) * 0.04);font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;text-transform:lowercase;}
 .btn>svg{width:20px;height:20px;}
 .btn_medium{font-size:var(--button_medium);letter-spacing:calc(var(--button_medium) * 0.04);}
 .btn_small{font-size:var(--button_small);letter-spacing:calc(var(--button_small) * 0.04);}
@@ -54,6 +54,12 @@ button{border: inherit;background: inherit;cursor:pointer;padding:0;font-size:va
 
 .btn.btn_outline_white{border:2px solid var(--primary-white);color:var(--primary-white);}
 .btn.btn_outline_white:hover{background:var(--primary-white);color:var(--primary-black)}
+
+.btn.btn_red{background: var(--secondary-red);color: var(--primary-white);padding: 16px 20px;border: 2px solid var(--secondary-red);}
+.btn.btn_red svg path{transition: .33s ease-in;}
+.btn.btn_red:hover{background: var(--primary-white) !important;color: var(--secondary-red) !important; border-color: var(--secondary-red) !important;}
+.btn.btn_red:hover span{color: var(--secondary-red) !important;}
+.btn.btn_red:hover svg path{stroke: var(--secondary-red) !important;fill: unset !important;}
 
 .btn.btn_grey{background:var(--color-cgrey);padding:13px 40px;color:var(--primary-black)}
 .btn.btn_grey:hover{background:var(--primary-black);color:var(--color-lcreme)}

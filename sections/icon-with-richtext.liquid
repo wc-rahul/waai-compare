@@ -2,40 +2,45 @@
 
 <section class="section-icon-with-text section-id-{{section.id}} container">
   <div class="main-icon-with-text offset-1">
-    <p class="title">{{ section.settings.title }}</p>
-    <h3 class="desc">{{ section.settings.desc }}</h3>
-    <span class="icon">{{ section.settings.svg }}</span>
+    {% if section.settings.title != blank %}
+      <p class="title h4_bold">{{ section.settings.title }}</p>
+    {% endif %}
+    {% if section.settings.desc != blank %}
+      <h3 class="desc none_991">{{ section.settings.desc }}</h3>
+      <h4 class="desc block_991">{{ section.settings.desc }}</h4>
+    {% endif %}
+    {% if section.settings.svg != blank %}
+      <span class="icon">{{ section.settings.svg }}</span>
+    {% endif %}
   </div>
 </section>
 
-
-
 {% schema %}
-  {
-    "name": "icon with text",
-    "settings": [
-      {
-        "type":"text",
-        "id":"title",
-        "label":"title"
-      },
-      {
-        "type":"richtext",
-        "id":"desc",
-        "label":"Description"
-      },
-      {
-        "type":"html",
-        "id":"svg",
-        "label":"svg icon code"
-      }
-    ],
-    "presets":[
-      {
-        "name":"icon with text"
-      }
-    ]
-  }
+{
+  "name": "icon with text",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "title"
+    },
+    {
+      "type": "richtext",
+      "id": "desc",
+      "label": "Description"
+    },
+    {
+      "type": "html",
+      "id": "svg",
+      "label": "svg icon code"
+    }
+  ],
+  "presets": [
+    {
+      "name": "icon with text"
+    }
+  ]
+}
 {% endschema %}
 
 {% stylesheet %}

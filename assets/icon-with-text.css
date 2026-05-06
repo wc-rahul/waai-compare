@@ -1,16 +1,13 @@
-.main-icon-with-text{width:75%}
-.main-icon-with-text .title{line-height:180%;font-style:italic}
-.main-icon-with-text .desc{margin-top:10px}
-.main-icon-with-text .icon{margin-top:30px}
-.main-icon-with-text{padding-top:120px;padding-bottom:120px}
-
-
-@media(max-width:1199px){
-  .main-icon-with-text{padding-top:60px;padding-bottom:60px}
+.main-icon-with-text{width: 75%;}
+.main-icon-with-text .title{line-height: 140%;position: relative;padding-left: 16px;}
+.main-icon-with-text .title:after{content: '';position: absolute;top: 50%;left: 0;width: 8px;height: 8px;transform: translateY(-50%);background-color: var(--secondary-deep-blue);}
+.main-icon-with-text .desc{margin-top: 32px;line-height: 140%;}
+.main-icon-with-text .icon{margin-top: 32px;display: flex;}
+.main-icon-with-text{padding-top: 96px;padding-bottom: 96px;}
+@media(max-width:1199px) {
+  .main-icon-with-text{padding-top: 60px;padding-bottom: 60px;}
 }
-
-@media(max-width:991px){
-  .main-icon-with-text{padding:40px 12px 40px 0;width:100%}
+@media(max-width:991px) {
+  .main-icon-with-text{padding: 72px 0px;width: 100%;}
+  .main-icon-with-text .desc, .main-icon-with-text .icon{margin-top: 20px;}
 }
-
-

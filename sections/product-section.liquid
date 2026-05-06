@@ -34,10 +34,10 @@
 
   <div class="breadcrumb-wrapper">
     <nav class="breadcrumb" role="navigation" aria-label="breadcrumbs">
-      <a href="{{ routes.root_url }}">Home</a>
-      <span class="breadcrumb__separator">/</span>
+      <a class="btn_medium" href="{{ routes.root_url }}">Home</a>
+      <span class="breadcrumb__separator btn_medium">/</span>
       {% comment %} collection title injected here - see product.js {% endcomment %}
-      <span class="breadcrumb__current">{{ product.title }}</span>
+      <span class="breadcrumb__current btn_medium">{{ product.title }}</span>
     </nav>
   </div>
 
@@ -114,6 +114,8 @@
                 variant_type: variant_type,
                 pageQuerystring: pageQuerystring
               -%}
+            {%- when 'icon-with-text' -%}
+              {%- render 'product-icon-with-text', block: block, forloop: forloop -%}
             {%- when 'add-cart' -%}
               {%- render 'product-add-to-cart',
                 block: block,
@@ -126,70 +128,70 @@
               </div>
               </div>
 
-                <div class="usps-text-wrapper">
-  {%- for block in section.blocks -%}
-    {%- case block.type -%}
-      {%- when 'USPs' -%}
-        {% case block.settings.zone_restriction %}
-          {% when 'none' %}
-            {% assign show_content = true %}
-          {% when 'exclude' %}
-            {% assign show_content = true %}
-            {% assign zones = block.settings.zones | split: "," %}
-            {% for zone in zones %}
-              {% if zone == localization.country.iso_code %}
-                {% assign show_content = false %}
-                {% break %}
-              {% endif %}
-            {% endfor %}
-          {% when 'include' %}
-            {% assign show_content = false %}
-            {% assign zones = block.settings.zones | split: "," %}
-            {% for zone in zones %}
-              {% if zone == localization.country.iso_code %}
-                {% assign show_content = true %}
-                {% break %}
-              {% endif %}
-            {% endfor %}
-        {% endcase %}
+            <div class="usps-text-wrapper" style="margin: 0px;">
+              {%- for block in section.blocks -%}
+                {%- case block.type -%}
+                  {%- when 'USPs' -%}
+                    {% case block.settings.zone_restriction %}
+                      {% when 'none' %}
+                        {% assign show_content = true %}
+                      {% when 'exclude' %}
+                        {% assign show_content = true %}
+                        {% assign zones = block.settings.zones | split: "," %}
+                        {% for zone in zones %}
+                          {% if zone == localization.country.iso_code %}
+                            {% assign show_content = false %}
+                            {% break %}
+                          {% endif %}
+                        {% endfor %}
+                      {% when 'include' %}
+                        {% assign show_content = false %}
+                        {% assign zones = block.settings.zones | split: "," %}
+                        {% for zone in zones %}
+                          {% if zone == localization.country.iso_code %}
+                            {% assign show_content = true %}
+                            {% break %}
+                          {% endif %}
+                        {% endfor %}
+                    {% endcase %}
 
-        {% if show_content %}
-          {% if block.settings.svg != blank or block.settings.usp != blank %}
-            {% if block.settings.link != blank %}
-              {% if block.settings.ring %}
-                {% if product.type == "Ringen" %}
-                <a href="{{ block.settings.link }}" class="usp-text">
-                  {{ block.settings.svg }}
-                  {{ block.settings.usp }}
-                </a>
-                {% endif %}
-              {% else %}
-                <a href="{{ block.settings.link }}" class="usp-text">
-                  {{ block.settings.svg }}
-                  {{ block.settings.usp }}
-                </a>
-              {% endif %}
-            {% else %}
-              {% if block.settings.ring %}
-                {% if product.type == "Ringen" %}
-                <div class="usp-text">
-                  {{ block.settings.svg }}
-                  {{ block.settings.usp }}
-                </div>
-                {% endif %}
-              {% else %}
-              <div class="usp-text">
-                {{ block.settings.svg }}
-                {{ block.settings.usp }}
-              </div>
-              {% endif %}
-            {% endif %}
-          {% endif %}
-        {% endif %}
+                    {% if show_content %}
+                      {% if block.settings.svg != blank or block.settings.usp != blank %}
+                        {% if block.settings.link != blank %}
+                          {% if block.settings.ring %}
+                            {% if product.type == "Ringen" %}
+                            <a href="{{ block.settings.link }}" class="usp-text">
+                              {{ block.settings.svg }}
+                              {{ block.settings.usp }}
+                            </a>
+                            {% endif %}
+                          {% else %}
+                            <a href="{{ block.settings.link }}" class="usp-text">
+                              {{ block.settings.svg }}
+                              {{ block.settings.usp }}
+                            </a>
+                          {% endif %}
+                        {% else %}
+                          {% if block.settings.ring %}
+                            {% if product.type == "Ringen" %}
+                            <div class="usp-text">
+                              {{ block.settings.svg }}
+                              {{ block.settings.usp }}
+                            </div>
+                            {% endif %}
+                          {% else %}
+                          <div class="usp-text">
+                            {{ block.settings.svg }}
+                            {{ block.settings.usp }}
+                          </div>
+                          {% endif %}
+                        {% endif %}
+                      {% endif %}
+                    {% endif %}
 
-    {%- endcase -%}
-  {% endfor %}
-  </div>
+                {%- endcase -%}
+              {% endfor %}
+            </div>
             {%- when 'simple-content' -%}
               {%- render 'simple-content-product', block: block -%}
             {%- when 'html' -%}
@@ -1302,6 +1304,22 @@
          "type": "color_variant",
          "name": "color variant",
          "limit": 1
+       },
+       {
+        "type": "icon-with-text",
+        "name": "Icon with text",
+        "settings":[
+          {
+            "type": "html",
+            "id": "icon",
+            "label": "Icon"
+          },
+          {
+            "type": "text",
+            "id": "text",
+            "label": "Text"
+          }
+        ]
        },
 	{
 		"type":"simple-content",

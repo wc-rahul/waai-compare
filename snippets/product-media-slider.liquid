@@ -100,7 +100,7 @@
 
     <div class="product-tag grid-badge">
 
-      {%- for i in (1..7) -%}
+      {%- for i in (1..8) -%}
         {%- capture temp_tag -%}tag_{{i}}{%- endcapture -%}
         {%- assign badgetag = settings[temp_tag] | handle -%}
 
@@ -121,7 +121,7 @@
           {%- assign current_tag = tag | handle -%}
           {%- if badgetag == current_tag -%}
             {% comment %} <span class="tag-badge" style="color:{{badge_text}};fill:{{badge_text}} !important;background:{{badge_background}}{{ hex_alpha_array[badge_bg_alpha] }}; padding:5px; line-height:150%; font-size:10px"> {% endcomment %}
-            <span class="tag-badge" style="color:{{badge_text}};fill:{{badge_text}} !important;background:{{badge_background}}{{ hex_alpha_array[badge_bg_alpha] }}">
+            <span class="tag-badge badge_medium" style="color:{{badge_text}};fill:{{badge_text}} !important;background:{{badge_background}}{{ hex_alpha_array[badge_bg_alpha] }}">
               {{- badgetitle -}}
               {% if tag == 'Personaliseer' or tag == 'personaliseer' %}
                 {% render 'personaliseer' %}

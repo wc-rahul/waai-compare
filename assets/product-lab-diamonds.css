@@ -1,22 +1,22 @@
-.product-lab-diamonds{position:relative;}
-.product-lab-diamonds:after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(0deg, rgba(0, 0, 0, 0.20) 0%, rgba(0, 0, 0, 0.20) 100%)}
-.pld-media{line-height:0;}
-.pld-media img{object-fit:cover;}
-.pld-cont{position:absolute;top:0;left:0;width:100%;height:100%;z-index:1;color:var(--primary-white);height:100%;}
-.pld-cont-title{font-size:18px;line-height:130%;}
-.pld-cont-text{display:grid;gap:15px;}
-.prod-labgrown-btn{padding-top:15px;}
-.prod-labgrown-btn a{display:inline-flex;gap:5px;}
-@media(min-width:992px){
-  .pld-media img{aspect-ratio:12/5;}
-  .pld-cont-inr{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px;padding-left:40px;padding-right:40px;height:100%;}
-  .pld-cont-left{grid-column:2/span 4;display:flex;flex-direction:column;gap:30px;justify-content:center;padding-bottom:64px;}
-  .pld-cont-right{grid-column:7/span 4;display:flex;align-items:flex-end;padding-bottom:50px;}
+.product-lab-diamonds{position: relative;}
+.product-lab-diamonds:after{content: '';position: absolute;top: 0;left: 0;width: 100%;height: 100%;background: linear-gradient(0deg, rgba(0, 0, 0, 0.20) 0%, rgba(0, 0, 0, 0.20) 100%)}
+.pld-media{line-height: 0;}
+.pld-media img{object-fit: cover;}
+.pld-cont{position: absolute;top: 0;left: 0;width: 100%;height: 100%;z-index: 1;color: var(--primary-white);height: 100%;}
+.pld-cont-text{display: grid;gap: 20px;}
+.pld-cont-btn{padding: 8px 32px 9px;width: fit-content;border-width: 2px !important;}
+.pld-cont-text p a{font-size: var(--body_medium_bold);letter-spacing: calc(var(--body_medium_bold) * 0.04);}
+@media(min-width:992px) {
+  .pld-media img{aspect-ratio: 12/5;}
+  .pld-cont-inr{display: grid;grid-template-columns: repeat(12, minmax(0, 1fr));gap: 40px;padding-left: 40px;padding-right: 40px;height: 100%;}
+  .pld-cont-left{grid-column: 2/span 4;display: flex;flex-direction: column;gap: 20px;justify-content: center;}
+  .pld-cont-right{grid-column: 8/span 4;display: flex;align-items: flex-end;padding-bottom: 40px;}
 }
-@media(max-width:991px){
-  .section-product-lab-diamonds{padding:20px 15px 40px;}
-  .pld-media img{aspect-ratio:9/11;}
-  .pld-cont-inr{height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:30px 20px;}
-  .pld-btn{padding-top:20px;}
-  .pld-btn a{width:100%;}
+@media(max-width:991px) {
+  .section-product-lab-diamonds{padding: 20px 15px 40px;}
+  .pld-media img{aspect-ratio: 9/11;}
+  .pld-cont-inr{height: 100%;display: flex;flex-direction: column;justify-content: space-between;padding: 32px 16px;}
+  .pld-cont-text{gap: 16px;}
+  .pld-btn{padding-top: 16px;}
+  .pld-btn a{width: 100%;}
 }

@@ -562,6 +562,29 @@
         "name": "list.product_reference",
         "category": "REFERENCE"
       }
+<<<<<<< HEAD
+=======
+    },
+    {
+      "key": "type_steen_multi",
+      "namespace": "custom",
+      "name": "Type Steen Multi",
+      "description": "",
+      "type": {
+        "name": "single_line_text_field",
+        "category": "TEXT"
+      }
+    },
+    {
+      "key": "maand",
+      "namespace": "custom",
+      "name": "Maand",
+      "description": "",
+      "type": {
+        "name": "single_line_text_field",
+        "category": "TEXT"
+      }
+>>>>>>> ac0d8eb (Done - product page)
     }
   ],
   "variant": [],

@@ -1,6 +1,6 @@
 {% comment %} product.metafields.custom.selecteer_uw_kleurenafbeelding.value == selPro.metafields.custom.selecteer_uw_kleurenafbeelding.value {% endcomment %}
 
-{% unless template contains 'product.01052024_product_template' or template contains 'product.price_product_template' %}
+{% comment %} {% unless template contains 'product.01052024_product_template' or template contains 'product.price_product_template' %}
 <div class="mobile-top-section block_991">
   <div class="row space_between align_center">
     {% assign pro_first = product.title | split: '-' | first %}
@@ -16,7 +16,7 @@
     </h5>
   </div>
 </div>
-{% endunless %}
+{% endunless %} {% endcomment %}
 
 {% assign available_products = 0 %}
 {% for product_color in product.metafields.custom.selecteer_uw_kleurproducten.value %}
@@ -32,7 +32,7 @@
     {% comment %}{% if template contains 'product.01052024_product_template' or template contains 'product.05082024_product_template' %}<p class="var-label block_991 d-none">{{ 'products.product.color_label' | t }}</p>{% endif %}{% endcomment %}
 
     {% if product.metafields.custom.kleurenproductlabel.value != blank %}
-      <span class="color-var-label">{{ product.metafields.custom.kleurenproductlabel.value }}</span>
+      <span class="color-var-label h5">{{ product.metafields.custom.kleurenproductlabel.value }}</span>
     {% endif %}
     <ul class="color-select-img row">
         {% comment %}

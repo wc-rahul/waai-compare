@@ -830,6 +830,39 @@
         "step": 1,
         "label": "Background opacity",
         "default": 10
+      },
+      {
+        "type": "header",
+        "content": "Badge 8"
+      },
+      {
+        "type": "text",
+        "id": "tag_8",
+        "label": "Corresponding tag"
+      },
+      {
+        "type": "text",
+        "id": "badge_8",
+        "label": "t:settings_schema.products-badge.settings.badge_title.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_text_8",
+        "label": "t:settings_schema.products-badge.settings.badge_color.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_background_8",
+        "label": "t:settings_schema.products-badge.settings.badge_background.label"
+      },
+      {
+        "type": "range",
+        "id": "badge_alpha_8",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "label": "Background opacity",
+        "default": 10
       }
     ]
   },

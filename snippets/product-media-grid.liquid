@@ -119,7 +119,7 @@
 
         {% assign hex_alpha_array = '00,1A,33,4D,66,80,99,B3,CC,E6,FF' | split: ',' %}
 
-        {%- for i in (1..7) -%}
+        {%- for i in (1..8) -%}
           {%- capture temp_tag -%}tag_{{i}}{%- endcapture -%}
           {%- assign badgetag = settings[temp_tag] | handle -%}
 
@@ -139,7 +139,7 @@
           {%- for tag in product.tags -%}
             {%- assign current_tag = tag | handle -%}
             {%- if badgetag == current_tag -%}
-              <span class="" style="color:{{badge_text}};fill:{{badge_text}} !important;background:{{badge_background}}{{ hex_alpha_array[badge_bg_alpha] }}">
+              <span class="badge_large" style="color:{{badge_text}};fill:{{badge_text}} !important;background:{{badge_background}}{{ hex_alpha_array[badge_bg_alpha] }}">
                 {{- badgetitle -}}
                 {% if tag == 'Personaliseer' or tag == 'personaliseer' %}
                   {% render 'personaliseer' %}

@@ -2,32 +2,42 @@
   <div class="title_left">
     {% comment %} {% assign pro_first = product.title | split: '-' | first %} {% endcomment %}
     {% comment %} {% assign pro_last = product.title | split: '-' | last %} {% endcomment %}
-      <h1 class="h3">{{ product.title }}</h1>
+    <h1 class="h3 none_991">{{ product.title }}</h1>
+    <h1 class="h4 block_991">{{ product.title }}</h1>
   </div>
   <div class="title_right">
-  <!-- Swym button on product pages -->
+    <!-- Swym button on product pages -->
     <div class="pro-page-wishlist">
       <div class="swym-wishlist-button-bar"></div>
     </div>
-  <!-- Swym button on product pages -->
+    <!-- Swym button on product pages -->
   </div>
 </div>
-{% if template.suffix == "price_product_template" or template.suffix == "more-variant-product" %}
-<div class="sku">
+{% if template.suffix == 'price_product_template' or template.suffix == 'more-variant-product' %}
+  <div class="sku">
     {% if product.metafields.custom.sku_frontend != blank %}
       <p>{{ product.metafields.custom.sku_frontend.value }}</p>
     {% else %}
-      <p>{{ product.variants[0].sku | split: "/" | first }}</p>
+      <p>{{ product.variants[0].sku | split: '/' | first }}</p>
     {% endif %}
   </div>
 {% endif %}
-{%- if product.vendor == 'Blush Lab Diamonds'  -%}
+{%- if product.vendor == 'Waai Silver Lab Diamonds' -%}
   {%- if section.settings.labgrown != blank -%}
-  <div class="prod-labgrown-btn">
-    <a href="#prod-labgrown-section">
-      <span>{{ section.settings.labgrown }}</span>
-      <svg xmlns="http://www.w3.org/2000/svg" width="11" height="14" viewBox="0 0 11 14" fill="none"><path d="M5.808 5.48C5.65867 5.48 5.53067 5.42933 5.424 5.328C5.32267 5.22133 5.272 5.096 5.272 4.952C5.272 4.808 5.32267 4.68533 5.424 4.584C5.53067 4.47733 5.65867 4.424 5.808 4.424C5.95733 4.424 6.08267 4.47733 6.184 4.584C6.29067 4.68533 6.344 4.808 6.344 4.952C6.344 5.096 6.29067 5.22133 6.184 5.328C6.08267 5.42933 5.95733 5.48 5.808 5.48ZM4.776 10.096C4.648 10.096 4.544 10.0613 4.464 9.992C4.38933 9.92267 4.352 9.816 4.352 9.672C4.352 9.58667 4.368 9.488 4.4 9.376L5.112 6.856C5.128 6.792 5.136 6.73867 5.136 6.696C5.136 6.61067 5.10667 6.552 5.048 6.52C4.98933 6.48267 4.896 6.464 4.768 6.464H4.552L4.592 6.272L5.824 5.984L5.984 6.152L5.12 9.232C5.10933 9.27467 5.104 9.304 5.104 9.32C5.104 9.368 5.11733 9.408 5.144 9.44C5.176 9.472 5.216 9.488 5.264 9.488C5.344 9.488 5.456 9.432 5.6 9.32C5.744 9.20267 5.896 9.032 6.056 8.808L6.232 8.928C5.98667 9.30133 5.728 9.58933 5.456 9.792C5.18933 9.99467 4.96267 10.096 4.776 10.096Z" fill="#C0B8AD"/><circle cx="5.5" cy="7.5" r="5" stroke="#C0B8AD"/></svg>
-    </a>
-  </div>
+    <div class="prod-labgrown-btn">
+      <a href="#prod-labgrown-section">
+        <span class="btn_large">{{ section.settings.labgrown }}</span>
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g clip-path="url(#clip0_15203_11517)">
+          <path d="M6 8V6M6 4H6.005M1 4.26137V7.73865C1 7.8609 1 7.92205 1.01382 7.9796C1.02607 8.03065 1.04627 8.0794 1.07368 8.12415C1.1046 8.1746 1.14784 8.21785 1.23432 8.3043L3.69568 10.7657C3.78216 10.8522 3.8254 10.8954 3.87586 10.9263C3.92059 10.9538 3.96936 10.974 4.02038 10.9862C4.07793 11 4.13908 11 4.26137 11H7.73865C7.8609 11 7.92205 11 7.9796 10.9862C8.03065 10.974 8.0794 10.9538 8.12415 10.9263C8.1746 10.8954 8.21785 10.8522 8.3043 10.7657L10.7657 8.3043C10.8522 8.21785 10.8954 8.1746 10.9263 8.12415C10.9538 8.0794 10.974 8.03065 10.9862 7.9796C11 7.92205 11 7.8609 11 7.73865V4.26137C11 4.13908 11 4.07793 10.9862 4.02038C10.974 3.96936 10.9538 3.92059 10.9263 3.87586C10.8954 3.8254 10.8522 3.78216 10.7657 3.69568L8.3043 1.23432C8.21785 1.14784 8.1746 1.1046 8.12415 1.07368C8.0794 1.04627 8.03065 1.02607 7.9796 1.01382C7.92205 1 7.8609 1 7.73865 1H4.26137C4.13908 1 4.07793 1 4.02038 1.01382C3.96936 1.02607 3.92059 1.04627 3.87586 1.07368C3.8254 1.1046 3.78216 1.14784 3.69568 1.23432L1.23432 3.69568C1.14784 3.78216 1.1046 3.8254 1.07368 3.87586C1.04627 3.92059 1.02607 3.96936 1.01382 4.02038C1 4.07793 1 4.13908 1 4.26137Z" stroke="#84C1D6" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="round"/>
+          </g>
+          <defs>
+          <clipPath id="clip0_15203_11517">
+          <rect width="12" height="12" fill="white"/>
+          </clipPath>
+          </defs>
+        </svg>
+      </a>
+    </div>
   {%- endif -%}
 {%- endif -%}

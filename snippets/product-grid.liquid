@@ -7,7 +7,7 @@
       {%- assign badge = false -%}
       {%- assign price = product.selected_or_first_available_variant.price -%}
       {%- assign compare_price = product.selected_or_first_available_variant.compare_at_price -%}
-      {%- for i in (1..7) -%}
+      {%- for i in (1..8) -%}
         {%- capture temp_tag -%}tag_{{i}}{%- endcapture -%}
         {%- assign badgetag = settings[temp_tag] | handle -%}
 
@@ -36,7 +36,7 @@
 
           {% assign hex_alpha_array = '00,1A,33,4D,66,80,99,B3,CC,E6,FF' | split: ',' %}
 
-          {%- for i in (1..7) -%}
+          {%- for i in (1..8) -%}
             {%- capture temp_tag -%}tag_{{i}}{%- endcapture -%}
             {%- assign badgetag = settings[temp_tag] | handle -%}
 

@@ -92,8 +92,9 @@
     <section class="section-collection-highlight section-id-{{section.id}} container">
       <div class="main-collection-highlight ">
         <div class="collection-top">
-          {% if block.settings.title != blank %}<p class="sub-title italic">{{ block.settings.title }}</p>{% endif %}
-          {% if block.settings.description != blank %}<h3 class="title">{{ block.settings.description }}</h3>{% endif %}
+          {% if block.settings.title != blank %}<p class="sub-title h5_bold">{{ block.settings.title }}</p>{% endif %}
+          {% if block.settings.description != blank %}<h3 class="title h2 none_991">{{ block.settings.description }}</h3>{% endif %}
+          {% if block.settings.description != blank %}<h3 class="title h3 block_991">{{ block.settings.description }}</h3>{% endif %}
         </div>
         <div class="bottom-image">
           {% if block.settings.img != blank %}
@@ -119,8 +120,9 @@
   <section class="section-collection-highlight section-id-{{section.id}} container">
     <div class="main-collection-highlight ">
       <div class="collection-top">
-        {% if default_block.settings.title != blank %}<p class="sub-title italic">{{ default_block.settings.title }}</p>{% endif %}
-        {% if default_block.settings.description != blank %}<h3 class="title">{{ default_block.settings.description }}</h3>{% endif %}
+        {% if default_block.settings.title != blank %}<p class="sub-title h5_bold">{{ default_block.settings.title }}</p>{% endif %}
+        {% if default_block.settings.description != blank %}<h3 class="title h2 none_991">{{ default_block.settings.description }}</h3>{% endif %}
+        {% if default_block.settings.description != blank %}<h3 class="title h3 block_991">{{ default_block.settings.description }}</h3>{% endif %}
       </div>
       <div class="bottom-image">
         {% if default_block.settings.img != blank %}
@@ -130,7 +132,7 @@
           {{ default_block.settings.mob_img | image_url: width: 2000 | image_tag:loading: lazy_load,class:'block_767',width: auto,height: auto,sizes: '100vw',widths: '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840',alt: default_block.settings.slide_image.alt| escape}}
         {% endif %}
         <div class="banner-text">
-          <a href="{{ default_block.settings.btn_url }}" class="btn btn_outline_white">{{ default_block.settings.btn_text }}</a>
+          <a href="{{ default_block.settings.btn_url }}" class="btn btn_p_outline collection-highlight-btn">{{ default_block.settings.btn_text }}</a>
         </div>
       </div>
     </div>
