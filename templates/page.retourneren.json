@@ -71,14 +71,14 @@
           "type": "faq",
           "settings": {
             "question": "Can I exercise the right of withdrawal?",
-            "answer": "<p>If you exercise your right of withdrawal, the product will be returned to us in its original condition and packaging (if reasonably possible). You are only liable for any diminished value of the goods resulting from use of the goods that goes beyond what is necessary to establish the nature, characteristics and functioning of the goods. We will also charge a depreciation if accessories are missing.</p><p>You can <a href=\"https://cdn.shopify.com/s/files/1/0036/5805/5791/files/Modelformulier_voor_herroeping.doc?2911\"><em><strong>hier</strong></em></a> print the European model withdrawal from here.</p>"
+            "answer": "<p>If you exercise your right of withdrawal, the product will be returned to us in its original condition and packaging (if reasonably possible).</p><p>You are only liable for the decrease in value of the goods resulting from the use of the goods that goes beyond what is necessary to establish the nature, characteristics, and functioning of the goods. We will also charge for a decrease in value if accessories are missing.</p><p>You can <a href=\"https://cdn.shopify.com/s/files/1/0036/5805/5791/files/Modelformulier_voor_herroeping.doc?2911\"><em><strong>here</strong></em></a> Print the European model withdrawal form.</p>"
           }
         },
         "faq_FfxnQU": {
           "type": "faq",
           "settings": {
             "question": "What is the return address?",
-            "answer": "<p>Elements Logistics Bv. Lemelerbergweg 42, 1101 AM Amsterdam, The Netherlands</p>",
+            "answer": "<p>Elements Logistics Bv.<br/>Lemelerbergweg 42,<br/>1101 AM Amsterdam</p>",
             "image": "shopify://shop_images/story.png"
           }
         },
@@ -86,7 +86,7 @@
           "type": "faq",
           "settings": {
             "question": "Where can I go with a complaint?",
-            "answer": "<p>If you have a complaint about our products or our service, you can contact us via the <a href=\"https://blush-jewels.com/en/pages/contactus\">contactform</a>. You will receive a substantive response from us within 14 days of receiving your complaint. If you are not satisfied with the handling of your complaint, you can also submit it to the Disputes Committee for Home Shopping (www.sgc.nl).</p>"
+            "answer": "<p>If you have a complaint about our products or our service, you can contact us via the <a href=\"https://blush-jewels.com/pages/neem-contact-op\">contact form</a> You will receive a substantive response from us within 14 days of receipt of your complaint. If you are not satisfied with the handling of your complaint, you can also submit it to the Thuiswinkel Disputes Committee (www.sgc.nl).</p>"
           }
         }
       },
