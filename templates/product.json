@@ -56,6 +56,10 @@
             "zone_restriction": "none",
             "zones": ""
           }
+        },
+        "wishlist_plus_advanced_pdp_button_rge9wY": {
+          "type": "shopify://apps/wishlist-plus/blocks/advanced-pdp-button/80c3b1fc-3a8f-407e-8367-ffdeebb8b612",
+          "settings": {}
         }
       },
       "block_order": [
@@ -65,7 +69,8 @@
         "8b614f20-50d6-4a14-b749-a744e4eb4480",
         "fd489f67-8d07-4029-a872-75d047ade77e",
         "b73b8792-f5e2-4d7b-a21e-d7bb3889fb85",
-        "7f07fea8-a5b9-4983-815a-869d1abb9b05"
+        "7f07fea8-a5b9-4983-815a-869d1abb9b05",
+        "wishlist_plus_advanced_pdp_button_rge9wY"
       ],
       "settings": {
         "enable_zoom": false,
