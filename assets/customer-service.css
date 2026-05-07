@@ -1,14 +1,14 @@
 .ser_title {margin-bottom: 20px;}
 .ser_cnt {margin-bottom: 20px;}
-.btn_block .btn {padding: 8px 32px;color: var(--primary-white);background-color: var(--secondary-deep-green);width: fit-content;}
-.service_main {background-color: var(--primary-white);;padding-top: 96px;padding-bottom: 96px;}
+.btn_block .btn {padding: 8px 32px;width: fit-content;}
+.service_main {background-color: var(--primary-white);padding-top: 96px;padding-bottom: 96px;}
 .btn_block {margin-bottom: 20px;}
 .ser_detail {display: flex;align-items: center;}
 .inf_title {color: var(--color-sgrey);}
 .inf_title,.inf_txt {line-height: 21.6px;}
 .ser_detail:not(:last-child) {margin-bottom: 20px;}
 .ser_cls {max-width: 555px;}
-.inf_title {width: 21%;margin-right: 5px;}
+.inf_title {width: 21%;margin-right: 5px;color: var(--secondary-dark-grey);}
 
 .service_main.border-bottom{border-bottom:1px solid var(--color-creme)}
 

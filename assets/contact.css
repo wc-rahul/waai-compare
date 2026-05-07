@@ -14,8 +14,8 @@
 .contact-main p a[href^="tel:"]:after{content:none;}
 #ContactForm{padding: 40px;background-color: var(--primary-white);;}
 /* .form-fields-list > div {margin-bottom: 20px;} */
-.form-fields-list .btn[disabled="disabled"]{ background: var(--primary-white);pointer-events: none;border: 2px solid var(--secondary-light-beige);color: var(--secondary-light-beige);}
-.form-fields-list .btn {background: var(--primary-white);padding: 8px 32px;border: 2px solid var(--secondary-light-beige);color: var(--secondary-light-beige);}
+.form-fields-list .btn[disabled="disabled"]{ background: var(--primary-white);padding: 8px 32px;border: 2px solid var(--secondary-light-beige);color: var(--secondary-light-beige);}
+.form-fields-list .btn {background: var(--secondary-deep-green);pointer-events: none;border: 2px solid var(--secondary-deep-green);color: var(--primary-white);}
 .contact-form .form-status,.contact-form .form-status li a,.form-success.form-message{margin-bottom: 10px;font-family: var(--font-secondary);}
 .contact-form .form-status{font-size: 12px;}
 .suber_block {display: flex;align-items: center;justify-content: space-between;margin-top: 40px;}
@@ -23,9 +23,10 @@
 input[type="text"],input[type="password"],input[type="number"],input[type="email"],input[type="tel"],input[type="search"],input[type="phone"],select,textarea{color:var(--secondary-dark-grey);width:100%;border:0px;border-bottom:1px solid var(--secondary-light-blue);border-radius: 0;padding:16px 0;background:transparent; margin-bottom: 8px;font-size: var(--body_medium);line-height:1.6;}
 input:focus,textarea:focus {border-color: var(--primary-black);color: var(--primary-black);}
 .contact-form input:not(:placeholder-shown),.contact-form textarea:not(:placeholder-shown),.contact-form textarea:valid {color: var(--primary-black);}
-.form-fields-list #ContactForm-your-message {margin-bottom: 0px;min-height: 98px;height: 100%;max-height: 98px;}
+.form-fields-list #ContactForm-your-message {margin-bottom: 0px;min-height: 98px;height: 100%;max-height: 98px;resize: none;}
 .contact_textarea{display: flex;}
 .cn-desc p a {text-decoration: underline;}
+.contact-main .cn-form-inner .cn-desc p a{display: inline;}
 /* .suber_block button[disabled="disabled"] + .err_msg {display: block;} */
 .err_msg.field_active{display: block;}
 /* media query */
