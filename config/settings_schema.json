@@ -595,6 +595,29 @@
         "default": 10
       },
       {
+        "type": "header",
+        "content": "Badge Soldout"
+      },
+      {
+        "type": "color",
+        "id": "badge_text_soldout",
+        "label": "t:settings_schema.products-badge.settings.badge_color_soldout.label"
+      },
+      {
+        "type": "color",
+        "id": "badge_background_soldout",
+        "label": "t:settings_schema.products-badge.settings.badge_background_soldout.label"
+      },
+      {
+        "type": "range",
+        "id": "badge_alpha_soldout",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "label": "Background opacity",
+        "default": 10
+      },
+      {
         "type": "paragraph",
         "content": "t:settings_schema.products-badge.settings.paragraph.label"
       },

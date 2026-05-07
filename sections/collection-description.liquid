@@ -1,157 +1,193 @@
 {% style %}
-
-.main-collection-desc{padding:80px 0 80px 32px;line-height:180%; position:relative}
-.main-collection-desc .collection-desc{margin-top:15px;max-width:90vw}
-
-
-    .seo-text {
-        text-align: {{section.settings.desktop_alignment}};
+  #shopify-section-{{ section.id }} .section-collection-description {
+    background-color: {{ section.settings.background }};
+  }
+  .main-collection-desc{padding:96px 0;position:relative}
+  .main-collection-desc .collection-desc{display: grid;
+    gap: 40px; }
+  .main-collection-desc .collection-desc strong {
+    font-weight: 700;
+  }
+  .main-collection-desc .collection-desc p:has(strong) {
+    margin-bottom: 12px;
+  }
+  @media (min-width: 991px) {
+    .main-collection-desc .collection-desc.grid-3 {
+      grid-template-columns: repeat(3, 1fr);
     }
-    .seo-text h1 {
-        font-size:{{section.settings.heading-1}}px;
-      margin-top:15px;
-      margin-bottom:15px
+    .main-collection-desc .collection-desc.grid-2 {
+      grid-template-columns: repeat(2, 1fr);
     }
-     .seo-text h2 {
-        font-size:{{section.settings.heading-2}}px;
-       margin-top:30px;
-       margin-bottom:10px
-    }
-    .seo-text h3 {
-      font-size:{{section.settings.heading-3}}px;
-      margin-top:30px;
-      margin-bottom:10px
-    }
-     .seo-text h4 {
-        font-size:{{section.settings.heading-4}}px;
-       margin-top:15px;
-       margin-bottom:15px
-    }
-    .seo-text h5 {
-        font-size:{{section.settings.heading-5}}px;
-      margin-top:15px;
-      margin-bottom:15px
-    }
-     .seo-text h6 {
-        font-size:{{section.settings.heading-6}}px;
-       margin-top:15px;
-       margin-bottom:15px
-    }
-     .seo-text a {
-        text-decoration:underline;
-    }
-  
-@media(min-width:992px){
-  .main-collection-desc::before{content: ''; border-left: 1px solid var(--color-cgrey); height: calc(100% - 160px); display: inline-block; position: absolute; left: 0;}
-}
-@media(max-width:991px){
-  .main-collection-desc{padding:40px 0 70px 0}
-  .main-collection-desc .collection-desc{max-width:100%}
-
-}
-@media(max-width:767px){
-  .main-collection-desc .collection-desc{max-width:100%}
-}
+  }
 
 
-  
+      .seo-text {
+          text-align: {{section.settings.desktop_alignment}};
+      }
+      .seo-text h1 {
+          font-size:{{section.settings.heading-1}}px;
+        margin-top:15px;
+        margin-bottom:15px
+      }
+       .seo-text h2 {
+          font-size:{{section.settings.heading-2}}px;
+         margin-top:30px;
+         margin-bottom:10px
+      }
+      .seo-text h3 {
+        font-size:{{section.settings.heading-3}}px;
+        margin-top:30px;
+        margin-bottom:10px
+      }
+       .seo-text h4 {
+          font-size:{{section.settings.heading-4}}px;
+         margin-top:15px;
+         margin-bottom:15px
+      }
+      .seo-text h5 {
+          font-size:{{section.settings.heading-5}}px;
+        margin-top:15px;
+        margin-bottom:15px
+      }
+       .seo-text h6 {
+          font-size:{{section.settings.heading-6}}px;
+         margin-top:15px;
+         margin-bottom:15px
+      }
+       .seo-text a {
+          text-decoration:underline;
+      }
+
+  @media(min-width:992px){
+    .main-collection-desc::before{content: ''; border-left: 1px solid var(--color-cgrey); height: calc(100% - 160px); display: inline-block; position: absolute; left: 0;}
+  }
+  @media(max-width:991px){
+    .main-collection-desc{padding:72px 0;}
+    .main-collection-desc .collection-desc{max-width:100%}
+
+  }
+  @media(max-width:767px){
+    .main-collection-desc .collection-desc{max-width:100%}
+  }
 {% endstyle %}
 
-{% if collection.description != blank %}
-<section class="section-collection-description section-id-{{section.id}} container">
-  <div class="main-collection-desc">
-    <h3 class="collection-title">{{ collection.title }}</h3>
-    <div class="collection-desc">
-      {{ collection.description }}
+{% if collection.metafields.custom.seo_text_column_1 != blank
+  or collection.metafields.custom.seo_text_column_2 != blank
+  or collection.metafields.custom.seo_text_column_3 != blank
+%}
+  <section class="section-collection-description section-id-{{section.id}} container">
+    <div class="main-collection-desc">
+      {% comment %} <h3 class="collection-title">{{ collection.title }}</h3> {% endcomment %}
+      <div class="collection-desc{% if collection.metafields.custom.seo_text_column_3 != blank %} grid-3{% elsif collection.metafields.custom.seo_text_column_2 != blank %} grid-2{% else %} grid-1{% endif %}">
+        {% comment %} {{ collection.description }} {% endcomment %}
 
-      {% if collection.metafields.custom.seo_text_field != blank %}
-        <div class="seo-text">
-          {{collection.metafields.custom.seo_text_field | metafield_tag }}
-        </div>
-      {% endif %}
-  
+        {% if collection.metafields.custom.seo_text_column_1 != blank %}
+          <div class="seo-text">
+            {{ collection.metafields.custom.seo_text_column_1 | metafield_tag }}
+          </div>
+        {% endif %}
+
+        {% if collection.metafields.custom.seo_text_column_2 != blank %}
+          <div class="seo-text">
+            {{ collection.metafields.custom.seo_text_column_2 | metafield_tag }}
+          </div>
+        {% endif %}
+
+        {% if collection.metafields.custom.seo_text_column_3 != blank %}
+          <div class="seo-text">
+            {{ collection.metafields.custom.seo_text_column_3 | metafield_tag }}
+          </div>
+        {% endif %}
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 {% endif %}
 
-
-
 {% schema %}
-  {
-    "name": "collection description",
-    "settings": [
-      {
-                "type": "header",
-                "content": "SEO Metafield Text Sizes"
-            },
-            {
-                "type": "range",
-                "id": "heading-1",
-                "min": 10,
-                "max": 30,
-                "step": 1,
-                "unit": "px",
-                "label": "SEO Heading 1",
-                "default": 25
-            },
-             {
-                "type": "range",
-                "id": "heading-2",
-                "min": 10,
-                "max": 30,
-                "step": 1,
-                "unit": "px",
-                "label": "SEO Heading 2",
-                "default": 20
-            },
-             {
-                "type": "range",
-                "id": "heading-3",
-                "min": 10,
-                "max": 30,
-                "step": 1,
-                "unit": "px",
-                "label": "SEO Heading 3",
-                "default": 18
-            },
-             {
-                "type": "range",
-                "id": "heading-4",
-                "min": 10,
-                "max": 30,
-                "step": 1,
-                "unit": "px",
-                "label": "SEO Heading 4",
-                "default": 16
-            },
-             {
-                "type": "range",
-                "id": "heading-5",
-                "min": 10,
-                "max": 30,
-                "step": 1,
-                "unit": "px",
-                "label": "SEO Heading 5",
-                "default": 15
-            },
-             {
-                "type": "range",
-                "id": "heading-6",
-                "min": 10,
-                "max": 30,
-                "step": 1,
-                "unit": "px",
-                "label": "SEO Heading 6",
-                "default": 14
-            }
-    ],
-    "presets":[
-      {
-        "name":"collection description"
-      }
-    ]
-  }
+{
+  "name": "collection description",
+  "settings": [
+    {
+      "type": "header",
+      "content": "SEO Metafield Text Sizes"
+    },
+    {
+      "type": "range",
+      "id": "heading-1",
+      "min": 10,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "label": "SEO Heading 1",
+      "default": 25
+    },
+    {
+      "type": "range",
+      "id": "heading-2",
+      "min": 10,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "label": "SEO Heading 2",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "heading-3",
+      "min": 10,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "label": "SEO Heading 3",
+      "default": 18
+    },
+    {
+      "type": "range",
+      "id": "heading-4",
+      "min": 10,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "label": "SEO Heading 4",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "heading-5",
+      "min": 10,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "label": "SEO Heading 5",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "heading-6",
+      "min": 10,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "label": "SEO Heading 6",
+      "default": 14
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "default": "#FAFAF9",
+      "label": "Background"
+    }
+  ],
+  "presets": [
+    {
+      "name": "collection description"
+    }
+  ]
+}
 {% endschema %}
 
 {% stylesheet %}

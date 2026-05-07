@@ -189,16 +189,16 @@
   <div class="grid-meta product_description row space_between">
     <div class="desc_left">
       {% assign month = product.metafields.custom.maand %}
-      {% assign stone = product.metafields.custom.type_steen_multi | remove: '[' | remove: ']' | remove: '"' %}
+      {% assign stone = product.metafields.custom.stone_type | remove: '[' | remove: ']' | remove: '"' %}
       {% assign description = product.description | remove: 'Ontdek alle geboortestenen hier &gt;' | remove: 'Discover all birthstones here &gt;' | remove: 'Découvrez toutes les pierres de naissance ici &gt;' | remove: 'Entdecken Sie hier alle Geburtssteine &gt;' | remove: '<br>' | strip %}
       {% assign pro_first = product.title | split: '-' | first %}
       {% assign pro_last = product.title | split: '-' | last %}
       <p class="pro_title first">
-        <a href="{{ product.url }}">{{ month }} - {{ stone }}</a>
+        <a href="{{ product.url }}" class="h5_bold">{{ month }} - {{ stone }}</a>
       </p>
-      <p class="pro_description">
+      <div class="pro_description">
         {{- description -}}
-      </p>
+      </div>
       {% comment %} <p class="pro_title last">{{- pro_last -}}</p> {% endcomment %}
     </div>
     {%- comment -%}<!----------------Color List---------------------->{%- endcomment -%}

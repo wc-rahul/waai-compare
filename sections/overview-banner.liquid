@@ -34,10 +34,10 @@
     <div class="ovr_content desktop">
       <div class="ovr_cls">
         {% if section.settings.title != blank %}
-          <h1 class="ovr_title">{{ section.settings.title }}</h1>
+          <h1 class="ovr_title h1 bold">{{ section.settings.title }}</h1>
         {% endif %}
         {% if section.settings.cnt != blank %}
-          <div class="ovr_cnt">{{ section.settings.cnt }}</div>
+          <div class="ovr_cnt body_large">{{ section.settings.cnt }}</div>
         {% endif %}
       </div>
     </div>
@@ -47,7 +47,7 @@
     <div class="ovr_content mobile">
       <div class="ovr_cls">
         {% if section.settings.title != blank %}
-          <p class="ovr_title h1">{{ section.settings.title }}</p>
+          <p class="ovr_title h2 bold">{{ section.settings.title }}</p>
         {% endif %}
         {% if section.settings.cnt != blank %}
           <div class="ovr_cnt">{{ section.settings.cnt }}</div>

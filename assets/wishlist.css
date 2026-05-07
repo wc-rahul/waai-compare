@@ -1,22 +1,24 @@
-.wishlist-header{padding:115px 0 50px 0}
-.customer_signin_message a{font-style:italic;text-decoration:underline}
+.wishlist-header{padding:96px 0 40px 0}
+.customer_signin_message a{text-decoration:underline}
 
-.wishlist-content .swym-ui-component *{font-family:var(--font-secondary)!important}
+.wishlist-content .swym-ui-component *{font-family:var(--font-gt-cinetype-family)!important}
 button#swym-remove-productBtn{opacity:0;visibility:hidden;transition:.33s}
 .wishlist-content #product-grid .snippet-product-grid:hover button#swym-remove-productBtn{opacity:1;visibility:visible}
-.wishlist-content .grid-size-variants li{font-family: var(--font-tertiary)!important;}
-.wishlist-content{padding-bottom:100px}
+.wishlist-content .grid-size-variants li{font-family: var(--font-gt-cinetype-family)!important;min-width: 34px; min-height: 34px; height: 34px;}
+.wishlist-content{padding-bottom:160px}
+#wishlist-items-container .modal-guts ul {justify-content: space-between;}
 .empty-wishlist.active{display:none}
 
 @media(max-width:991px){
-  .wishlist-header{padding:90px 0 45px 0}
+  .wishlist-header{padding:72px 0 40px 0}
     button#swym-remove-productBtn{opacity:1;visibility:visible}
-  .wishlist-content{padding-bottom:50px}
+  .wishlist-content{padding-bottom:72px}
 }
 @media(max-width:767px){
   .wishlist-header{display:block}
   .wishlist-header .customer_signin_message{margin-top:20px}
-  .wishlist-header h1{font-size:18px}
   .wishlist-content #product-grid{grid-template-columns: repeat(1, minmax(0, 1fr));}
   .wishlist-content .product_description .desc_left,.wishlist-content .product_description.desc_right {width: auto;}
+  #wishlist-items-container .add-to-cart {position: absolute;bottom: 0px; left: 0; width: 100%;}
+  #wishlist-items-container .add-to-cart .btn {display: flex;justify-content: center;align-items: center;padding: 8px 32px 9px;font-size: var(--body_medium);line-height: 1.6;letter-spacing: calc(var(--body_medium) * .04);font-weight: 700;}
 }

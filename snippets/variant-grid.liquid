@@ -1,127 +1,137 @@
 <div class="snippet-product-grid custom">
   {%- assign first_variant = product -%}
   <div class="grid-imagebox">
-  <a href="{{ product.url}}" class="product-link">
-    {%- comment -%}<!---------Product Image--------------------->{%- endcomment -%}
-    <div class="product-images">
-      {%- assign video_img = false -%}
-      {%- for media in product.media limit:1 -%}
-        {%- if media.media_type == 'video' or media.media_type == 'external_video' or  media.media_type == 'model' -%}
-        	{%- assign video_img = true -%}
-      	{%- endif -%}
-      {%- endfor -%}
-    {%- if video_img -%}
-      	{%- for media in product.media limit:1 -%}
-      	{%- liquid
-          case media.media_type
-          when 'external_video'
-            assign video_class = 'js-' | append: media.host
-            if media.host == 'youtube'
-              echo media | external_video_url: autoplay: true, loop: loop, playlist: media.external_id | external_video_tag: class: video_class, loading: "lazy"
-            else
-              echo media | external_video_url: autoplay: true, loop: loop | external_video_tag: class: video_class, loading: "lazy"
-            endif
-          when 'video'
-            echo media | media_tag: image_size: "2048x", autoplay: true, loop: true, controls: false, preload: "none", autoplay: true, muted: true
-          when 'model'
-            echo media | media_tag: image_size: "2048x", toggleable: true
-          endcase
-        -%}
-      	{%- endfor -%}
-      	{%- if settings.enable_image_hover and product.media[1] -%}
-          {{- product.media[1] | image_url:width:400 | image_tag:loading:'lazy',class:'second-image' -}}
-        {%- endif -%}
-    {%- elsif product.featured_media != blank -%}
-
-      {% if template contains 'collection' %}
-        {% if product.metafields.custom.functieafbeelding_collectiepagina != blank %}
-          {{- product.metafields.custom.functieafbeelding_collectiepagina.value | image_url:width:400 | image_tag:loading:'lazy' -}}
-        {% else %}
-          {{- product.featured_media | image_url: width:400 | image_tag:loading:'lazy' -}}
-        {% endif %}
-      {% else %}
-      
-        {{- product.featured_media | image_url: width:400 | image_tag: loading:'lazy' -}}
-        {% assign variant_title = 'variant_' | append: product.title | downcase %}
-        {%- assign counter = 0 -%}
-        {%- for media_item in product.product.media -%}
-          {%- if media_item.alt contains variant_title and counter < 2 -%}
-            {{ media_item | image_url: width:400 | image_tag: loading:'lazy', class: 'second-image' }}
-            {%- assign counter = counter | plus: 1 -%}
+    <a href="{{ product.url}}" class="product-link">
+      {%- comment -%}<!---------Product Image--------------------->{%- endcomment -%}
+      <div class="product-images">
+        {%- assign video_img = false -%}
+        {%- for media in product.media limit: 1 -%}
+          {%- if media.media_type == 'video' or media.media_type == 'external_video' or media.media_type == 'model' -%}
+            {%- assign video_img = true -%}
           {%- endif -%}
         {%- endfor -%}
+        {%- if video_img -%}
+          {%- for media in product.media limit: 1 -%}
+            {%- liquid
+              case media.media_type
+                when 'external_video'
+                  assign video_class = 'js-' | append: media.host
+                  if media.host == 'youtube'
+                    echo media | external_video_url: autoplay: true, loop: loop, playlist: media.external_id | external_video_tag: class: video_class, loading: 'lazy'
+                  else
+                    echo media | external_video_url: autoplay: true, loop: loop | external_video_tag: class: video_class, loading: 'lazy'
+                  endif
+                when 'video'
+                  echo media | media_tag: image_size: '2048x', autoplay: true, loop: true, controls: false, preload: 'none', autoplay: true, muted: true
+                when 'model'
+                  echo media | media_tag: image_size: '2048x', toggleable: true
+              endcase
+            -%}
+          {%- endfor -%}
+          {%- if settings.enable_image_hover and product.media[1] -%}
+            {{- product.media[1] | image_url: width: 400 | image_tag: loading: 'lazy', class: 'second-image' -}}
+          {%- endif -%}
+        {%- elsif product.featured_media != blank -%}
+          {% if template contains 'collection' %}
+            {% if product.metafields.custom.functieafbeelding_collectiepagina != blank %}
+              {{-
+                product.metafields.custom.functieafbeelding_collectiepagina.value
+                | image_url: width: 400
+                | image_tag: loading: 'lazy'
+              -}}
+            {% else %}
+              {{- product.featured_media | image_url: width: 400 | image_tag: loading: 'lazy' -}}
+            {% endif %}
+          {% else %}
+            {{- product.featured_media | image_url: width: 400 | image_tag: loading: 'lazy' -}}
+            {% assign variant_title = 'variant_' | append: product.title | downcase %}
+            {%- assign counter = 0 -%}
+            {%- for media_item in product.product.media -%}
+              {%- if media_item.alt contains variant_title and counter < 2 -%}
+                {{ media_item | image_url: width: 400 | image_tag: loading: 'lazy', class: 'second-image' }}
+                {%- assign counter = counter | plus: 1 -%}
+              {%- endif -%}
+            {%- endfor -%}
+          {% endif %}
 
-      {% endif %}
-      
-      {%- if settings.enable_image_hover and product.media[1] -%}
-        
-        {{- product.media[1] | image_url:width:400 | image_tag:loading:'lazy',class:'second-image' -}}
-      
-      {%- endif -%}
-    {%- else -%}
-    {{- 'image' | placeholder_svg_tag: 'placeholder-svg' -}}
-    {%- endif -%}    
-    </div>    
-  </a>
-  {%- comment -%}<!---------Product Size Variants--------------------->{%- endcomment -%}
-  {%- if settings.show_size_Selector -%}
-    {%- if product.available and product.variants.size > 1 -%}      
-      {%- assign detail_selector = false -%}
-      {%- if settings.size_selector == 'go_to_detail' -%}
-    	{%- assign detail_selector = true -%}    
+          {%- if settings.enable_image_hover and product.media[1] -%}
+            {{- product.media[1] | image_url: width: 400 | image_tag: loading: 'lazy', class: 'second-image' -}}
+          {%- endif -%}
+        {%- else -%}
+          {{- 'image' | placeholder_svg_tag: 'placeholder-svg' -}}
+        {%- endif -%}
+      </div>
+    </a>
+    {%- comment -%}<!---------Product Size Variants--------------------->{%- endcomment -%}
+    {%- if settings.show_size_Selector -%}
+      {%- if product.available and product.variants.size > 1 -%}
+        {%- assign detail_selector = false -%}
+        {%- if settings.size_selector == 'go_to_detail' -%}
+          {%- assign detail_selector = true -%}
+        {%- endif -%}
+        {%- for option in product.options -%}
+          {%- assign optionname = option | downcase -%}
+          {%- if optionname contains 'size'
+            or optionname contains 'Size'
+            or optionname contains 'größe'
+            or optionname contains 'Größe'
+            or optionname contains 'taille'
+            or optionname contains 'Taille'
+          -%}
+            <div class="grid-variant-outer {% unless settings.show_quickbuy_mobile %}hide-variant-mobile{% endunless %}">
+              {% comment %}<div class="grid-error"></div>{% endcomment %}
+              <ul class="grid-size-variants list--inline {% unless detail_selector %}direct-cart-list{% endunless %}">
+                {%- assign optionindex = forloop.index0 -%}
+                {%- assign values = '' -%}
+                {%- for variant in product.variants -%}
+                  {%- assign value = variant.options[optionindex] -%}
+                  {%- unless values contains value -%}
+                    {%- assign values = values | join: ',' -%}
+                    {%- assign values = values | append: ',' | append: value -%}
+                    {%- assign values = values | split: ',' -%}
+                    <li
+                      data-id="{{product.id}}"
+                      class="variant-grid {% unless product.available %} sold-out {% endunless %}"
+                    >
+                      {%- if detail_selector -%}
+                        <a href="{{ product.url }}" data-id="{{variant | json}}">{{- value -}}</a>
+                      {%- else -%}
+                        {{- value -}}
+                      {%- endif -%}
+                    </li>
+                  {%- endunless -%}
+                {%- endfor -%}
+              </ul>
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
+      {%- else -%}
+        <div class="grid-variant-outer {% unless settings.show_quickbuy_mobile %}hide-variant-mobile{% endunless %}">
+          {% comment %}<div class="grid-error"></div>{% endcomment %}
+          {% if product.available %}
+            <a href="javascript:void(0)" data-id="{{first_variant.id}}" class="variant-grid quick-add btn w-100">
+              {{- 'products.product.add' | t -}}
+            </a>
+          {% else %}
+            <p class="sold-out-btn btn w-100">{{ 'products.product.sold_out' | t }}</p>
+          {% endif %}
+        </div>
       {%- endif -%}
       {%- for option in product.options -%}
         {%- assign optionname = option | downcase -%}
-        {%- if optionname contains 'size' or optionname contains 'Size' or optionname contains 'größe' or optionname contains 'Größe' or optionname contains 'taille' or optionname contains 'Taille'  -%}
+        {% if optionname contains 'Choose your letter' or optionname contains 'choose your letter' %}
           <div class="grid-variant-outer {% unless settings.show_quickbuy_mobile %}hide-variant-mobile{% endunless %}">
-            {% comment %}<div class="grid-error"></div>{% endcomment %}
-            <ul class="grid-size-variants list--inline {% unless detail_selector %}direct-cart-list{% endunless %}">
-            {%- assign optionindex = forloop.index0 -%}
-            {%- assign values = '' -%}
-            {%- for variant in product.variants -%}
-              {%- assign value = variant.options[optionindex] -%}
-              {%- unless values contains value  -%}
-                
-                  {%- assign values = values | join:',' -%}
-                  {%- assign values = values | append:',' | append:value -%}
-                  {%- assign values = values | split:',' -%}
-                  <li data-id="{{product.id}}" class="variant-grid {% unless product.available %} sold-out {% endunless %}">
-                    {%- if detail_selector -%}
-                    <a href="{{ product.url }}" data-id="{{variant | json}}">{{- value -}}</a>
-                    {%- else -%}
-                    {{- value -}}
-              		{%- endif -%}
-              	  </li>
-              
-              {%- endunless -%}
-            {%- endfor -%}
-            </ul>
+            <a href="{{ product.url }}" class="variant-grid quick-add btn w-100">Kies letter</a>
           </div>
-        {%- endif -%}
-      {%- endfor -%}
-    {%- else -%}
-    <div class="grid-variant-outer {% unless settings.show_quickbuy_mobile %}hide-variant-mobile{% endunless %}">
-      {% comment %}<div class="grid-error"></div>{% endcomment %}
-      {% if product.available %}
-        <a href="javascript:void(0)" data-id="{{first_variant.id}}" class="variant-grid quick-add btn w-100 btn_light_beige">{{ 'products.product.add' | t }}</a> 
-      {% else %}
-        <p class="sold-out-btn btn w-100">{{ 'products.product.sold_out' | t }}</p>
-      {% endif %}
-    </div>
+        {% endif %}
+      {% endfor %}
     {%- endif -%}
-    {%- for option in product.options -%}
-      {%- assign optionname = option | downcase -%}
-      {% if optionname contains 'Choose your letter' or optionname contains 'choose your letter' %}
-        <div class="grid-variant-outer {% unless settings.show_quickbuy_mobile %}hide-variant-mobile{% endunless %}">
-          <a href="{{ product.url }}" class="variant-grid quick-add btn w-100 btn_light_beige">Kies letter</a>   
-        </div>
-      {% endif %}
-    {% endfor %}
-  {%- endif -%}
   </div>
   <div class="grid-meta product_description row space_between">
     <div class="desc_left">
-      <p class="pro_title first"><a href="{{ product.url }}">{{ product.title }}</a></p>
+      <p class="pro_title first">
+        <a href="{{ product.url }}">{{ product.title }}</a>
+      </p>
     </div>
     <div class="desc_right">
       <p class="pro_price">
@@ -142,30 +152,30 @@
     {%- comment -%}<!----------------Color List---------------------->{%- endcomment -%}
     {%- assign colorlist = false -%}
     {%- for i in (1..10) -%}
-    	{%- capture temp_c_title -%}color_name_{{i}}{%- endcapture -%}
-    		{%- assign c_title = product.metafields.my_fields[temp_c_title] -%}
-    	{%- capture temp_c_code -%}color_code_{{i}}{%- endcapture -%}
-    		{%- assign c_code = product.metafields.my_fields[temp_c_code] -%}
-    	{%- capture temp_c_product -%}color_product_{{i}}{%- endcapture -%}
-    		{%- assign c_product = product.metafields.my_fields[temp_c_product] -%}
-    	{%- if c_title != blank or c_code != blank or c_product != blank -%}
-    		{%- assign colorlist = true -%}
-    	{%- endif -%}
+      {%- capture temp_c_title -%}color_name_{{i}}{%- endcapture -%}
+      {%- assign c_title = product.metafields.my_fields[temp_c_title] -%}
+      {%- capture temp_c_code -%}color_code_{{i}}{%- endcapture -%}
+      {%- assign c_code = product.metafields.my_fields[temp_c_code] -%}
+      {%- capture temp_c_product -%}color_product_{{i}}{%- endcapture -%}
+      {%- assign c_product = product.metafields.my_fields[temp_c_product] -%}
+      {%- if c_title != blank or c_code != blank or c_product != blank -%}
+        {%- assign colorlist = true -%}
+      {%- endif -%}
     {%- endfor -%}
     {%- if colorlist -%}
-    <ul class="list--inline metafield-colors">
-    {%- for i in (1..10) -%}
-    	{%- capture temp_c_title -%}color_name_{{i}}{%- endcapture -%}
-    		{%- assign c_title = product.metafields.my_fields[temp_c_title] -%}
-    	{%- capture temp_c_code -%}color_code_{{i}}{%- endcapture -%}
-    		{%- assign c_code = product.metafields.my_fields[temp_c_code] -%}
-    	{%- capture temp_c_product -%}color_product_{{i}}{%- endcapture -%}
-    		{%- assign c_product = product.metafields.my_fields[temp_c_product] -%}
-    	{%- if c_title != blank or c_code != blank or c_product != blank -%}
-    		<li><a href="/products/{{c_product}}" style="background:{{c_code}}"></a></li>
-    	{%- endif -%}
-    {%- endfor -%}
-    </ul>
+      <ul class="list--inline metafield-colors">
+        {%- for i in (1..10) -%}
+          {%- capture temp_c_title -%}color_name_{{i}}{%- endcapture -%}
+          {%- assign c_title = product.metafields.my_fields[temp_c_title] -%}
+          {%- capture temp_c_code -%}color_code_{{i}}{%- endcapture -%}
+          {%- assign c_code = product.metafields.my_fields[temp_c_code] -%}
+          {%- capture temp_c_product -%}color_product_{{i}}{%- endcapture -%}
+          {%- assign c_product = product.metafields.my_fields[temp_c_product] -%}
+          {%- if c_title != blank or c_code != blank or c_product != blank -%}
+            <li><a href="/products/{{c_product}}" style="background:{{c_code}}"></a></li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
     {%- endif -%}
   </div>
 </div>

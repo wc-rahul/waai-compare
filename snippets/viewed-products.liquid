@@ -6,13 +6,12 @@
 </div>
 
 <script>
-  
-function getRecentlyViewedProducts() {
-  const productData = JSON.parse(localStorage.getItem("RecentlyViewedProduct"));
-  const recentlyViewedHtml = [];
-  if(productData){
-    productData.map(item => {
-    recentlyViewedHtml.unshift(`
+  function getRecentlyViewedProducts() {
+    const productData = JSON.parse(localStorage.getItem('RecentlyViewedProduct'));
+    const recentlyViewedHtml = [];
+    if (productData) {
+      productData.map((item) => {
+        recentlyViewedHtml.unshift(`
 	<div class="swiper-slide col col-md-3 col-6">
  
       <div class="snippet-product-grid">
@@ -48,19 +47,18 @@ function getRecentlyViewedProducts() {
       </div>
     </div>
    `);
-  });
-  }  
-  const newProductData = `${recentlyViewedHtml.join("")}`;
-  const fullContent = document.getElementsByClassName("recently-viewed-grid");
-  fullContent[0].innerHTML = newProductData;
-
-}
-
-document.addEventListener("DOMContentLoaded", function (event) {
-  getRecentlyViewedProducts();
-  if(typeof quickAddButton == 'function'){
-    quickAddButton();
+      });
+    }
+    const newProductData = `${recentlyViewedHtml.join('')}`;
+    const fullContent = document.getElementsByClassName('recently-viewed-grid');
+    fullContent[0].innerHTML = newProductData;
   }
-  productcarousel();
-});
+
+  document.addEventListener('DOMContentLoaded', function (event) {
+    getRecentlyViewedProducts();
+    if (typeof quickAddButton == 'function') {
+      quickAddButton();
+    }
+    productcarousel();
+  });
 </script>

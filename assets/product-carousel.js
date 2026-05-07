@@ -5,7 +5,26 @@ function productcarousel(){
     let outer_carousel = Element.closest('.carousel-rowouter');
     let swiperObject={
       loop:eval(Element.dataset.loop),
-      slidesPerView: "auto",
+      slidesPerView: 4.1,
+      spaceBetween: 20,
+      breakpoints: {
+        0: {
+          slidesPerView: 1.63,
+          spaceBetween: 1,
+        },
+        576: {
+          slidesPerView: 2.5,
+          spaceBetween: 5,
+        },
+        768: {
+          slidesPerView: 3.5,
+          spaceBetween: 10,
+        },
+        992: {
+          slidesPerView: 4.1,
+          spaceBetween: 20,
+        }
+      },
       mousewheel: {
         releaseOnEdges: true,
       },

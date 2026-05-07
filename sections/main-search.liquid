@@ -13,9 +13,11 @@
   <div class="search_top_cls">
     <div class="text-{{section.settings.text_alignment}}">
       {%- if search.performed -%}
-      <h1>{{ 'templates.search.search_for' | t:terms: search.terms }}</h1>
+      <h1 class="none_991">{{ 'templates.search.search_for' | t:terms: search.terms }}</h1>
+      <h2 class="block_991">{{ 'templates.search.search_for' | t:terms: search.terms }}</h2>
       {%- else -%}
-      <h1>{{ 'templates.search.title' | t:count: search.results_count }}</h1>
+      <h1 class="none_991">{{ 'templates.search.title' | t:count: search.results_count }}</h1>
+      <h2 class="block_991">{{ 'templates.search.title' | t:count: search.results_count }}</h2>
       {%- endif -%} 
     </div>
     <div class="top-result">
@@ -71,7 +73,7 @@
           </div>{% endcomment %}
           {%- if section.settings.enable_filter or section.settings.enable_sort -%}
           <div class="collection-mobile-bottom">
-            <div class="collection-filter-btn btn btn_grey mobile block_767">
+            <div class="collection-filter-btn btn btn_light_beige mobile block_767">
               <span class="filter-btn">filter</span>
             </div>
           </div>

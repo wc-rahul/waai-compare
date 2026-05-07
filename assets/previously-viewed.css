@@ -1,8 +1,8 @@
 .prev_viewed:has(> .container .recently-viewed-grid.collection-grid:empty){display: none;}
-.prev_viewed{border-top: 1px solid var(--color-creme);padding-top: 96px;padding-bottom: 96px;}
-.rc_title {margin-bottom: 20px; position: relative; padding-left: 16px;}
-.rc_title:after {content: ''; position: absolute; top: 50%; left: 0px; width: 8px; height: 8px; transform: translateY(-50%); background-color: var(--secondary-deep-blue);}
-.collection .prev_viewed{padding-bottom:5px}
+.prev_viewed{border-top: 1px solid var(--secondary-light-blue);padding-top: 40px;padding-bottom: 96px;}
+.rc_title {margin-bottom: 20px; display: flex; align-items: center;}
+
+/* .collection .prev_viewed{padding-bottom:96px} */
+
 /* media query */
-@media screen and (max-width:767px){ .prev_viewed{border-top:none}}
 @media screen and (max-width:575px){.prev_viewed {padding-top: 40px;padding-bottom: 72px;}}

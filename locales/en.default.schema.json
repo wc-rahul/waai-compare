@@ -281,6 +281,12 @@
         },
         "badge_background": {
           "label": "Badge Background"
+        },
+        "badge_color_soldout": {
+          "label": "Badge Text"
+        },
+        "badge_background_soldout": {
+          "label": "Badge Background"
         }
       }
     },

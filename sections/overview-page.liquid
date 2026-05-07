@@ -1,9 +1,9 @@
 {{ 'overview-page.css' | asset_url | stylesheet_tag }}
 <div class="ow_wraper" style="text-align:{{ section.settings.alignment }}">
   <div class="container">
-    <div class="row gap-40">
+    <div class="row ow_wraper_row">
       {% for block in section.blocks %}
-        <div class="ow_item col col-4 col-md-6 col-xsm-12">
+        <div class="ow_item">
           {%- liquid
             assign media_image = block.settings.image
             assign media_iframe = block.settings.video
@@ -51,7 +51,7 @@
           </div>
           <div class="ow_desc">
             {% if block.settings.title != blank %}
-              <h5 class="ow_title">{{ block.settings.title }}</h5>
+              <h5 class="ow_title h5 bold">{{ block.settings.title }}</h5>
             {% endif %}
             {% if block.settings.cnt != blank %}
               <div class="ow_cnt">{{ block.settings.cnt }}</div>

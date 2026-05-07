@@ -1,27 +1,26 @@
-.page-birthstone .imclg_wraper{
-  padding-bottom: 0
-}
 .birthstone-grid-inr:not(:last-child){border:1px solid var(--color-creme);}
 .birthstone-grid-coll{display:grid;}
 .birthstone-grid-head{text-align:center;}
-.birthstone-grid-head span{font-style:italic;font-weight:350;display:block;margin-bottom:10px;}
-.birthstone-grid-text{font-weight:350;line-height:150%;margin-top:20px;}
+.birthstone-grid-head span{display:block;margin-bottom:8px;}
 .birthstone-grid-inr .product_description .desc_left {width: 100%;}
 .birthstone-grid-inr .pro_description {font-weight: 350; line-height: 150%;}
-.birthstone-grid-inr .pro_title.first {font-size: 12px; font-style: italic; font-weight: 350; line-height: 180%; padding: 5px 0 20px 0;}
+.birthstone-grid-inr .pro_title.first {padding-bottom: 16px;}
+.birthstone-grid-coll .birthstone-grid-product .grid-meta.product_description {padding-top: 24px;}
+.birthstone-grid-coll .birthstone-grid-product .btn_explore {padding-top: 32px;}
+.birthstone-grid-coll .birthstone-grid-product .btn_explore .btn {width: fit-content; padding: 8px 32px 9px;}
 @media(min-width:992px){
   .birthstone-grid-inr{padding:80px 40px;}
-  .birthstone-grid-inr:last-child{padding:80px 40px 60px 40px;}
+  .birthstone-grid-inr:last-child{padding:96px 40px;}
   .birthstone-grid-head{margin:0 20px 80px;}
-  .birthstone-grid-coll{grid-template-columns:repeat(3, minmax(0, 1fr));gap:100px 41px;}
+  .birthstone-grid-coll{grid-template-columns:repeat(3, minmax(0, 1fr));gap:80px 40px;}
 }
 @media(max-width:991px){
   .section-birthstone-grid {margin-bottom: 5rem;}
   .birthstone-grid .btn_explore {margin-left:15px}
-  .birthstone-grid-inr{padding:50px 0;}
+  .birthstone-grid-inr{padding:72px 0;}
   .birthstone-grid-inr .product-images{margin:0 15px; width: auto;}
-  .birthstone-grid-inr:last-child{padding:50px 0 0;}
-  .birthstone-grid-head{margin:0 15px 50px;}
+  /* .birthstone-grid-inr:last-child{padding:50px 0 0;} */
+  .birthstone-grid-head{margin:0 15px 72px;}
   .birthstone-grid-coll{grid-template-columns:repeat(1, minmax(0, 1fr));gap:60px 5px;}
   .birthstone-grid .grid-meta.product_description{padding:15px!important;}
 }

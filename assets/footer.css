@@ -37,7 +37,7 @@
   .footer-bottom{padding:0 40px}
   .footer-newsletter span.subtext{max-width:345px;}
   .footer-usp{gap:8px;padding:40px 0;}
-  .footer-usp-wrap:not(:last-child):after{top:50%;right:-8px;transform:translateY(-50%);padding:6px 0;}
+  .footer-usp-wrap:not(:last-child):after{top:50%;right:-8px;transform:translateY(-50%);}
 }
 @media(min-width:1200px){
   .footer-nav-wrap,.footer-newsletter-wrap{padding:40px;}

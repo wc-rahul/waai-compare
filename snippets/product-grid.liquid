@@ -1,7 +1,6 @@
 <div class="snippet-product-grid {{ search_class }}">
   {%- assign first_variant = product.selected_or_first_available_variant -%}
-    <div class="grid-imagebox">
-
+  <div class="grid-imagebox">
     <a href="{{ product.url }}" class="product-link">
       {%- comment -%}<!---------Product Badge--------------------->{%- endcomment -%}
       {%- assign badge = false -%}
@@ -26,14 +25,12 @@
             {%- assign badge = true -%}
           {%- endif -%}
         {%- endfor -%}
-
       {%- endfor -%}
       {%- if compare_price > price -%}
         {%- assign badge = true -%}
       {%- endif -%}
       <div class="grid-badge">
         {%- if badge -%}
-
           {% assign hex_alpha_array = '00,1A,33,4D,66,80,99,B3,CC,E6,FF' | split: ',' %}
 
           {%- for i in (1..8) -%}
@@ -49,16 +46,21 @@
             {%- capture temp_badge_background -%}badge_background_{{i}}{%- endcapture -%}
             {%- assign badge_background = settings[temp_badge_background] -%}
 
-
             {%- capture temp_badge_alpha -%}badge_alpha_{{i}}{%- endcapture -%}
             {% assign badge_bg_alpha = settings[temp_badge_alpha] %}
 
             {%- for tag in product.tags -%}
               {%- assign current_tag = tag | handle -%}
               {%- if badgetag == current_tag -%}
-                <span class="tag-badge" style="color:{{badge_text}};fill:{{badge_text}} !important;background:{{badge_background}}{{ hex_alpha_array[badge_bg_alpha] }}">
+                <span
+                  class="tag-badge body_small"
+                  style="
+                    color:{{badge_text}};fill:{{badge_text}} !important;
+                    background: rgba({{ badge_background.red }}, {{ badge_background.green }}, {{ badge_background.blue }}, {{ badge_bg_alpha }});
+                  "
+                >
                   {{- badgetitle -}}
-                  {% if tag == 'Personaliseer' or tag == 'personaliseer' %}
+                  {% if tag == 'Personalize' or tag == 'personalize' %}
                     {% render 'personaliseer' %}
                   {% endif %}
                 </span>
@@ -67,25 +69,46 @@
           {%- endfor -%}
         {%- endif -%}
 
-
         {%- if compare_price > price -%}
-          {% assign saving = 100 | times: product.price | divided_by: product.compare_at_price | minus: 100 | abs | times: 2 | round: -1 | divided_by: 2 %}
+          {% assign saving = 100
+            | times: product.price
+            | divided_by: product.compare_at_price
+            | minus: 100
+            | abs
+            | times: 2
+            | round: -1
+            | divided_by: 2
+          %}
           {% assign percentage = saving | at_least: percentage %}
-          <span class="sale-badge" style="color:{{settings.badge_text_outlet}};background:{{settings.badge_background_outlet}}{{ hex_alpha_array[settings.badge_alpha_outlet] }}">
+          <span
+            class="sale-badge body_small"
+            style="
+              color:{{settings.badge_text_outlet}};
+              background: rgba({{ settings.badge_background_outlet.red }}, {{ settings.badge_background_outlet.green }}, {{ settings.badge_background_outlet.blue }}, {{ settings.badge_alpha_outlet }});
+            "
+          >
             {{ 'sections.collection_template.sale' | t }} -{{ percentage }}%
           </span>
         {% endif %}
-
-
+        {%- unless product.available -%}
+          <span
+            class="sold-out-badge body_small"
+            style="
+              color: {{ settings.badge_text_soldout }};
+              background: rgba({{ settings.badge_background_soldout.red }}, {{ settings.badge_background_soldout.green }}, {{ settings.badge_background_soldout.blue }}, {{ settings.badge_alpha_soldout }});
+            "
+          >
+            {{ 'products.product.sold_out' | t }}
+          </span>
+        {%- endunless -%}
       </div>
       {%- comment -%}<!---------Product Image--------------------->{%- endcomment -%}
-          {% if product.metafields.custom.functieafbeelding_collectiepagina.value != blank %}
-            {% assign first_media = product.metafields.custom.functieafbeelding_collectiepagina.value %}
-          {% else %}
-            {% assign first_media = product.featured_media %}
-          {% endif %}
+      {% if product.metafields.custom.functieafbeelding_collectiepagina.value != blank %}
+        {% assign first_media = product.metafields.custom.functieafbeelding_collectiepagina.value %}
+      {% else %}
+        {% assign first_media = product.featured_media %}
+      {% endif %}
       <div class="product-images {% unless first_media.media_type == 'video' or first_media.media_type == 'external_video' or first_media.media_type == 'model' %}swiper{% endunless %}">
-
         <div class="swiper-wrapper">
           {% if product.metafields.custom.functieafbeelding_collectiepagina.value != blank %}
             {% assign first_media = product.metafields.custom.functieafbeelding_collectiepagina.value %}
@@ -93,7 +116,10 @@
             {% assign first_media = product.featured_media %}
           {% endif %}
           {%- assign video_img = false -%}
-          {%- if first_media.media_type == 'video' or first_media.media_type == 'external_video' or first_media.media_type == 'model' -%}
+          {%- if first_media.media_type == 'video'
+            or first_media.media_type == 'external_video'
+            or first_media.media_type == 'model'
+          -%}
             {%- assign video_img = true -%}
           {%- endif -%}
           {%- if video_img -%}
@@ -102,23 +128,31 @@
                 when 'external_video'
                   assign video_class = 'js-' | append: first_media.host
                   if first_media.host == 'youtube'
-                    echo first_media | external_video_url: autoplay: true, loop: loop, playlist: first_media.external_id | external_video_tag: class: video_class, loading: "lazy"
+                    echo first_media | external_video_url: autoplay: true, loop: loop, playlist: first_media.external_id | external_video_tag: class: video_class, loading: 'lazy'
                   else
-                    echo first_media | external_video_url: autoplay: true, loop: loop | external_video_tag: class: video_class, loading: "lazy"
+                    echo first_media | external_video_url: autoplay: true, loop: loop | external_video_tag: class: video_class, loading: 'lazy'
                   endif
                 when 'video'
-                  echo first_media | media_tag: image_size: "2048x", autoplay: true, loop: true, controls: false, preload: "none", autoplay: true, muted: true
+                  echo first_media | media_tag: image_size: '2048x', autoplay: true, loop: true, controls: false, preload: 'none', autoplay: true, muted: true
                 when 'model'
-                  echo first_media | media_tag: image_size: "2048x", toggleable: true
+                  echo first_media | media_tag: image_size: '2048x', toggleable: true
               endcase
             -%}
             {%- if settings.enable_image_hover and product.media[1] -%}
-              {{- product.media[1] | image_url: width: 400 | image_tag: loading: 'lazy', class: 'swiper-slide second-image' -}}
+              {{-
+                product.media[1]
+                | image_url: width: 400
+                | image_tag: loading: 'lazy', class: 'swiper-slide second-image'
+              -}}
             {%- endif -%}
           {%- elsif product.featured_media != blank -%}
             {{- product.featured_media | image_url: width: 400 | image_tag: loading: 'lazy', class: 'swiper-slide' -}}
             {%- if settings.enable_image_hover and product.media[1] -%}
-              {{- product.media[1] | image_url: width: 400 | image_tag: loading: 'lazy', class: 'swiper-slide second-image' -}}
+              {{-
+                product.media[1]
+                | image_url: width: 400
+                | image_tag: loading: 'lazy', class: 'swiper-slide second-image'
+              -}}
             {%- endif -%}
           {%- else -%}
             {{- 'image' | placeholder_svg_tag: 'placeholder-svg' -}}
@@ -135,7 +169,13 @@
         {%- endif -%}
         {%- for option in product.options -%}
           {%- assign optionname = option | downcase -%}
-          {%- if optionname contains 'size' or optionname contains 'Size' or optionname contains 'größe' or optionname contains 'Größe' or optionname contains 'taille' or optionname contains 'Taille' -%}
+          {%- if optionname contains 'size'
+            or optionname contains 'Size'
+            or optionname contains 'größe'
+            or optionname contains 'Größe'
+            or optionname contains 'taille'
+            or optionname contains 'Taille'
+          -%}
             <div class="grid-variant-outer {% unless settings.show_quickbuy_mobile %}hide-variant-mobile{% endunless %}">
               {% comment %}<div class="grid-error"></div>{% endcomment %}
               <ul class="grid-size-variants list--inline {% unless detail_selector %}direct-cart-list{% endunless %}">
@@ -147,7 +187,10 @@
                     {%- assign values = values | join: ',' -%}
                     {%- assign values = values | append: ',' | append: value -%}
                     {%- assign values = values | split: ',' -%}
-                    <li data-id="{{variant.id}}" class="variant-grid {% unless variant.available %} sold-out {% endunless %}">
+                    <li
+                      data-id="{{variant.id}}"
+                      class="variant-grid body_small{% unless variant.available %} sold-out {% endunless %}"
+                    >
                       {%- if detail_selector -%}
                         <a href="{{ variant.url }}" data-id="{{variant | json}}">{{- value -}}</a>
                       {%- else -%}
@@ -167,7 +210,10 @@
             <a
               href="javascript:void(0)"
               data-id="{{first_variant.id}}"
-              class="variant-grid quick-add btn btn_light_beige w-100">{{ 'products.product.add' | t }}</a>
+              class="variant-grid quick-add btn btn_light_beige w-100"
+            >
+              {{- 'products.product.add' | t -}}
+            </a>
           {% else %}
             <p class="sold-out-btn btn w-100">{{ 'products.product.sold_out' | t }}</p>
           {% endif %}
@@ -185,10 +231,12 @@
   </div>
   <div class="grid-meta product_description row space_between">
     <div class="desc_left">
-      {% comment %} {% assign pro_first = product.title | split: '-' | first %}
-      {% assign pro_last = product.title | split: '-' | last %} {% endcomment %}
+      {% comment %}
+        {% assign pro_first = product.title | split: '-' | first %}
+        {% assign pro_last = product.title | split: '-' | last %}
+      {% endcomment %}
       <p class="pro_title first">
-        <a href="{{ product.url }}">{{- product.title-}}</a>
+        <a href="{{ product.url }}">{{- product.title -}}</a>
       </p>
       {% if product.metafields.custom.sku_frontend != blank %}
         <p class="pro_title last">{{- product.metafields.custom.sku_frontend.value -}}</p>
@@ -199,13 +247,19 @@
     <div class="desc_right">
       <p class="pro_price">
         {%- if product.compare_at_price > product.price -%}
-          {% if shop.currency == 'EUR' and localization.country.iso_code != "DE" and localization.country.iso_code != "AT" %}
+          {% if shop.currency == 'EUR'
+            and localization.country.iso_code != 'DE'
+            and localization.country.iso_code != 'AT'
+          %}
             <span class="compare-price">{{- product.compare_at_price | money_without_currency -}}</span>
           {% else %}
             <span class="compare-price">{{- product.compare_at_price | money -}}</span>
           {% endif %}
         {%- endif -%}
-        {% if shop.currency == 'EUR' and localization.country.iso_code != "DE" and localization.country.iso_code != "AT" %}
+        {% if shop.currency == 'EUR'
+          and localization.country.iso_code != 'DE'
+          and localization.country.iso_code != 'AT'
+        %}
           {{- product.price | money_without_currency -}}
         {% else %}
           {{- product.price | money -}}

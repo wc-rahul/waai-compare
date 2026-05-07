@@ -18,25 +18,32 @@ var productCardMarkup =
       <div class="grid-variant-outer hide-variant-mobile">
         <div class="variants_options_main" data-product-id="{{empi}}" data-url="{{du}}" data-variant-id="{{epi}}" data-variant-name="{{vi}}"></div>
          <div class="btn_action">
-       
         <button id="swym-custom-add-toCartBtn {{available}}" data-state-cart="{{#isInCart}}swym-added{{/isInCart}}" data-product-url="{{du}}" data-variant-id="{{epi}}" data-product-id="{{empi}}" class="btn product-addcart swym-add-to-cart-btn swym-button swym-button-1 swym-is-button center_align variant-grid quick-add btn w-100" {{^available}}style="pointer-events:none;opacity:0.5{{/available}}">
     {{#available}}  bestel nu {{/available}}{{^available}}Uitverkocht {{/available}}
         </button>
-       
-      
       </div>
       </div>
+
+      <div class="add-to-cart block_767">
+        <button 
+          data-product-url="{{du}}" 
+          data-variant-id="{{epi}}" 
+          data-product-id="{{empi}}" 
+          class="btn btn_light_beige w-100 btn_large swym-mobile-add-to-cart {{#isDefaultTitle}}not-var{{/isDefaultTitle}}{{^isDefaultTitle}}var{{/isDefaultTitle}}"
+          {{^available}}style="pointer-events:none;opacity:0.5"{{/available}}>
+          {{#available}}add to cart{{/available}}{{^available}}Uitverkocht{{/available}}
+        </button>
+      </div>
+
     </div>
     <div class="grid-meta product_description row space_between">
       <div class="desc_left">
         <p class="pro_title first"><a href="{{du}}">{{dt}}</a></p>
+        <p class="pro_price">{{cu}}{{pr}}</p>
+        </div>
+        <div class="desc_right">
         <p class="pro_title last">{{dt1}}</p>
       </div>
-      <div class="desc_right">
-        <p class="pro_price">{{cu}}{{pr}}</p>
-      </div>
-      
-     
     </div>
   </div>
   {{/products}}
@@ -146,19 +153,20 @@ function swymRenderWishlist(swat) {
           }
         }
         if(i == (WishlistedProducts.length -1 )){
-            const editSchoolName = (jsonData) => {
-              return jsonData.map(item => {
+          const editSchoolName = (jsonData) => {
+            return jsonData.map(item => {
               var temp = Object.assign({}, item);
               var newDT = temp.dt.split("-")[0];
               var newDT1 = temp.dt.split("-")[1];
-              
-                var datavailable = fullProductDetails.available;
+              var datavailable = fullProductDetails.available;
               temp.dt = newDT;
               temp.dt1 = newDT1;
-                temp.datavailable = datavailable;
+              temp.datavailable = datavailable;
+              // Add this flag for the mobile button conditional
+              temp.isDefaultTitle = (temp.vi === 'Default Title');
               return temp;
-              });
-            }
+            });
+          }
             var updatedSchools = editSchoolName(WishlistedProducts);
             console.log('updatedSchools',updatedSchools)
             var wishlistContentsContainer = document.getElementById("wishlist-items-container");
@@ -188,21 +196,23 @@ function swymRenderWishlist(swat) {
 }
 function attachClickListeners() {
   var AddVariants = document.querySelectorAll(".variants_options_main");
-  // document.querySelectorAll(".sywm-radio input").addEventListener("change",function(evtt){
-  //   console.log("parent",evtt)
-  // })
   for (var i = 0; i < AddVariants.length; i++) {
     ShowVariants(AddVariants[i])
   }
   var removeBtns = document.querySelectorAll(".removewishlist");
-    for (var k = 0; k < removeBtns.length; k++) {
-      removeBtns[k].addEventListener('click', onRemoveBtnClick, false);
+  for (var k = 0; k < removeBtns.length; k++) {
+    removeBtns[k].addEventListener('click', onRemoveBtnClick, false);
   }
   var addToCartButtons = document.querySelectorAll(".swym-add-to-cart-btn");
-	//   Add to cart Btns
-	for (var i = 0; i < addToCartButtons.length; i++) {
-		addToCartButtons[i].addEventListener('click', onAddToCartClick, false);
-	}
+  for (var i = 0; i < addToCartButtons.length; i++) {
+    addToCartButtons[i].addEventListener('click', onAddToCartClick, false);
+  }
+
+  // Mobile add to cart buttons
+  var mobileAddToCartButtons = document.querySelectorAll(".swym-mobile-add-to-cart");
+  for (var m = 0; m < mobileAddToCartButtons.length; m++) {
+    mobileAddToCartButtons[m].addEventListener('click', onMobileAddToCartClick, false);
+  }
 }
 function onRemoveBtnClick(e) {
   e.preventDefault();
@@ -463,6 +473,39 @@ function onAddToCartClick(e) {
 	}, function(e) {
 		console.log(e);
 	});
+}
+function onMobileAddToCartClick(e) {
+  e.preventDefault();
+  var btn = e.currentTarget;
+  var productId = btn.getAttribute("data-product-id");
+  var du = btn.getAttribute("data-product-url");
+
+  var card = btn.closest('.snippet-product-grid');
+  var checkedRadio = card ? card.querySelector('.modal-guts input[type="radio"]:checked') : null;
+  var variantId;
+
+  if (checkedRadio) {
+    var selectedLi = checkedRadio.closest('.sywm-radio');
+    variantId = selectedLi ? selectedLi.getAttribute('data-id') : btn.getAttribute("data-variant-id");
+  } else {
+    variantId = btn.getAttribute("data-variant-id");
+  }
+
+  window._swat.replayAddToCart({
+    empi: productId,
+    du: du
+  }, variantId, function(c) {
+    if (typeof load_cart == 'function') {
+      load_cart();
+      setTimeout(function() {
+        document.querySelector('body').classList.add('open-drawer');
+      }, 500);
+    } else {
+      window.location.href = "/cart";
+    }
+  }, function(err) {
+    console.log(err);
+  });
 }
 function countWishlist(){
   window._swat.fetch( function(r) {

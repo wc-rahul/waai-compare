@@ -45,8 +45,7 @@
 
   .section-ear-charms-media-next-coll-combined .section-media-row {position: relative;}
   .section-ear-charms-media-next-coll-combined .ear-charms-next-coll {position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white;}
-  .section-ear-charms-media-next-coll-combined .ear-charms-next-coll .btn.btn_outline {border: 1px solid white}
-  .section-ear-charms-media-next-coll-combined .ear-charms-next-coll .btn.btn_outline:hover {background: var(--primary-white); color: var(--primary-black); transition: .33s ease-in;}
+  .section-ear-charms-media-next-coll-combined .ear-charms-next-coll .btn {width: fit-content;margin: 0px auto;}
 
   @media(max-width:575px){
     .section-ear-charms-media-next-coll-combined .ear-charms-next-coll {width: 100%; padding: 0 35px;}
@@ -70,9 +69,14 @@
         {%- endfor -%}
         </div>
         <div class="ear-charms-next-coll">
-            {%- if section.settings.title != blank -%}<span>{{ section.settings.title }}</span>{%- endif -%}
+            {%- if section.settings.title != blank -%}<span class="h3 bold none_991">{{ section.settings.title }}</span>{%- endif -%}
+            {%- if section.settings.title != blank -%}<span class="h4 bold block_991">{{ section.settings.title }}</span>{%- endif -%}
             {%- if section.settings.button-label != blank or section.settings.button-link != blank -%}
+<<<<<<< HEAD
             <a href="{{ section.settings.button-link }}" class="btn btn_outline"><span>{{ section.settings.button-label }}</span></a>
+=======
+            <a href="{{ section.settings.button-link }}" class="btn btn_outline_white"><span>{{ section.settings.button-label }}</span></a>
+>>>>>>> 1ab8eb6 (Done - Collection all templates, cart drawer and cart page)
             {%- endif -%}
         </div>
     </div>

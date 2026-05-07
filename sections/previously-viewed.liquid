@@ -6,7 +6,7 @@
 <div class="prev_viewed">
   <div class="container">
     {% if section.settings.title != blank %}
-      <h3 class="rc_title h4 bold">{{ section.settings.title }}</h3>
+      <h3 class="rc_title h4 bold"><span class="title-dot"></span>{{ section.settings.title }}</h3>
     {% endif %}
     {% render 'viewed-products' %}
   </div>

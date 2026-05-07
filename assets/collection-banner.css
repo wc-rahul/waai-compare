@@ -6,9 +6,9 @@
 /* ======= Changes ========= */
 
 .section-collection-banner{position:relative}
-.section-collection-banner .collection-banner-text{position:absolute;left:0;bottom:50px;width:100%;color:var(--primary-white);;column-gap:40px;align-items:flex-end;}
-.section-collection-banner .collection-description{max-width:358px;width:100%;}
-.section-collection-banner .collection-description{line-height:180%;}
+.section-collection-banner .collection-banner-text{position:absolute;left:0;bottom:40px;width:100%;color:var(--primary-white);column-gap:40px;align-items:flex-end;justify-content: space-between;}
+.section-collection-banner .collection-description{max-width:440px;width:100%;}
+/* .section-collection-banner .collection-description{line-height:180%;} */
 
 .section-collection-banner .collection-banner-text.only-text{
   position:unset;

@@ -17,136 +17,173 @@
 
 {% if block.settings.enable_custom_button_design and block.settings.design_options == 'hover' %}
   <style>
-    .btn.btn_outline_white {
-      border: 2px solid {{ block.settings.custom_button_hover_text_color }}; 
+    .btn.btn_p_outline {
+      border: 1px solid {{ block.settings.custom_button_hover_text_color }}; 
       color: {{ block.settings.custom_button_hover_text_color }};
     }
-    .btn.btn_outline_white:hover {
+    .btn.btn_p_outline:hover {
       color: {{ block.settings.custom_button_hover_text_color_after }}!important; 
       background: {{ block.settings.custom_button_hover_color_after }}!important; 
-      border: 2px solid {{ block.settings.custom_button_hover_color_after }}!important; 
+      border: 1px solid {{ block.settings.custom_button_hover_color_after }}!important; 
     }
   </style>
 {% endif %}
 
-<div class="swiper-slide snippet-media-slider snippet-media{{block.id}} {% if media_type == 'video' %}snippet-video{% endif %}" data-number="{{forloop}}" {{ block.shopify_attributes }} {% if unmute_video %}data-unmute-video="true"{% endif %}>
+<div
+  class="swiper-slide snippet-media-slider snippet-media{{block.id}} {% if media_type == 'video' %}snippet-video{% endif %}"
+  data-number="{{forloop}}"
+  {{ block.shopify_attributes }}
+  {% if unmute_video %}
+    data-unmute-video="true"
+  {% endif %}
+>
   {%- if block.settings.caption_color != blank or block.settings.ovarlay != blank -%}
-  <style>
-    {%- if block.settings.caption_color != blank -%}
-      {%- unless block.settings.caption_color == 'rgba(0,0,0,0)' -%}
-      .snippet-media{{block.id}}{color:{{block.settings.caption_color}};}
-      {%- endunless -%}
-    {%- endif -%}
-    {%- if block.settings.ovarlay != blank -%}
-    .snippet-media{{block.id}} .media-list:after{background:{{block.settings.ovarlay}};}
-    {%- endif -%}
-  </style>
+    <style>
+      {%- if block.settings.caption_color != blank -%}
+        {%- unless block.settings.caption_color == 'rgba(0,0,0,0)' -%}
+        .snippet-media{{block.id}}{color:{{block.settings.caption_color}};}
+        {%- endunless -%}
+      {%- endif -%}
+      {%- if block.settings.ovarlay != blank -%}
+      .snippet-media{{block.id}} .media-list:after{background:{{block.settings.ovarlay}};}
+      {%- endif -%}
+    </style>
   {%- endif -%}
   {%- if block.settings.button_url != blank -%}
     <div class="media-list">
-    {%- else -%}
+  {%- else -%}
     <div class="media-list">
-    {%- endif -%}
-    <div class="snippet-media-box">
-      {%- if media_type == 'image' -%}
-        {%- if media_image != blank or mob_media_image != blank -%}
-          {%- assign img_loading = 'lazy' -%}
-          {%- assign fetch_priority = 'auto' -%}
-          {%- if section.index == 1 -%}
-            {%- assign img_loading = 'eager' -%}
-            {%- assign fetch_priority = 'high' -%}
-          {%- endif -%}
+  {%- endif -%}
+  <div class="snippet-media-box">
+    {%- if media_type == 'image' -%}
+      {%- if media_image != blank or mob_media_image != blank -%}
+        {%- assign img_loading = 'lazy' -%}
+        {%- assign fetch_priority = 'auto' -%}
+        {%- if section.index == 1 -%}
+          {%- assign img_loading = 'eager' -%}
+          {%- assign fetch_priority = 'high' -%}
+        {%- endif -%}
 
-          <picture class="snippet-media-picture">
-            {%- if mob_media_image != blank -%}
-              <source
-                media="(max-width: 767px)"
-                srcset="
-                  {{ mob_media_image | image_url: width: 352 }} 352w,
-                  {{ mob_media_image | image_url: width: 832 }} 832w,
-                  {{ mob_media_image | image_url: width: 1200 }} 1200w,
-                  {{ mob_media_image | image_url: width: 1920 }} 1920w
-                "
-                sizes="100vw"
-              >
-            {%- endif -%}
-
-            {%- assign fallback_image = media_image | default: mob_media_image -%}
-
-            <img
-              src="{{ fallback_image | image_url: width: 1920 }}"
+        <picture class="snippet-media-picture">
+          {%- if mob_media_image != blank -%}
+            <source
+              media="(max-width: 767px)"
               srcset="
-                {{ fallback_image | image_url: width: 352 }} 352w,
-                {{ fallback_image | image_url: width: 832 }} 832w,
-                {{ fallback_image | image_url: width: 1200 }} 1200w,
-                {{ fallback_image | image_url: width: 1920 }} 1920w
+                {{ mob_media_image | image_url: width: 352 }} 352w,
+                {{ mob_media_image | image_url: width: 832 }} 832w,
+                {{ mob_media_image | image_url: width: 1200 }} 1200w,
+                {{ mob_media_image | image_url: width: 1920 }} 1920w
               "
               sizes="100vw"
-              alt="{{ fallback_image.alt | escape }}"
-              loading="{{ img_loading }}"
-              fetchpriority="{{ fetch_priority }}"
-              class="full-image"
-              width="{{ fallback_image.width }}"
-              height="{{ fallback_image.height }}"
             >
-          </picture>
-        {%- else -%}
-          {{- 'image' | placeholder_svg_tag: 'svg-full placeholder-svg' -}}
-        {%- endif -%}
-      {%- elsif media_type == 'iframe' -%}
-        {%- if media_iframe != blank or mobile_iframe != blank -%}
-          {%- if media_iframe.type == 'youtube' or mobile_iframe.type == 'youtube' -%}
-            <iframe class="fulliframe {% if media_iframe != blank %}d-none d-md-block{% endif %} {% if mobile_iframe != blank %}d-block d-md-none{% endif %}" src="https://www.youtube.com/embed/{{media_iframe.id | default: mobile_iframe.id}}?mute=1&autoplay=1&loop=1&playlist={{media_iframe.id | default: mobile_iframe.id}}" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-          {%- else -%}
-            <iframe class="fulliframe {% if media_iframe != blank %}d-none d-md-block{% endif %} {% if mobile_iframe != blank %}d-block d-md-none{% endif %}" src="https://player.vimeo.com/video/{{media_iframe.id | default: mobile_iframe.id}}?muted=1&autoplay=1&autopause=0&loop=1&background=1&playlist={{media_iframe.id | default: mobile_iframe.id}}" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           {%- endif -%}
-        {%- endif -%}
-      {%- else -%}
-        {%- if media_video != blank or mobile_video != blank -%}
 
-          {%- assign video_preload = 'metadata' -%}
-          {%- assign is_about_page = false -%}
-          {%- if page.handle contains 'over-ons' or page.handle contains 'about-us' or page.handle contains 'a-propos-de-nous' or page.handle contains 'uber-uns' -%}
-            {%- assign is_about_page = true -%}
-          {%- endif -%}
-          {%- unless is_about_page -%}
-            {%- if section.index == 1 -%}
-              {%- assign video_preload = 'auto' -%}
-            {%- endif -%}
-          {%- endunless -%}
-          
-          <video
-            {% unless is_about_page %}muted loop autoplay playsinline{% endunless %}
-            {% if is_about_page %}controls{% endif %}
-            preload="{{ video_preload }}"
-            class="fullvideo"
+          {%- assign fallback_image = media_image | default: mob_media_image -%}
+
+          <img
+            src="{{ fallback_image | image_url: width: 1920 }}"
+            srcset="
+              {{ fallback_image | image_url: width: 352 }} 352w,
+              {{ fallback_image | image_url: width: 832 }} 832w,
+              {{ fallback_image | image_url: width: 1200 }} 1200w,
+              {{ fallback_image | image_url: width: 1920 }} 1920w
+            "
+            sizes="100vw"
+            alt="{{ fallback_image.alt | escape }}"
+            loading="{{ img_loading }}"
+            fetchpriority="{{ fetch_priority }}"
+            class="full-image"
+            width="{{ fallback_image.width }}"
+            height="{{ fallback_image.height }}"
           >
-            {%- if mobile_video != blank -%}
-              <source src="{{ mobile_video }}{% if is_about_page %}#t=0.1{% endif %}" media="(max-width: 767.98px)" type="video/mp4">
-            {%- endif -%}
-
-            {%- assign fallback_video = media_video | default: mobile_video -%}
-            <source src="{{ fallback_video }}{% if is_about_page and media_video == blank %}#t=0.1{% endif %}" type="video/mp4">
-          </video>
+        </picture>
+      {%- else -%}
+        {{- 'image' | placeholder_svg_tag: 'svg-full placeholder-svg' -}}
+      {%- endif -%}
+    {%- elsif media_type == 'iframe' -%}
+      {%- if media_iframe != blank or mobile_iframe != blank -%}
+        {%- if media_iframe.type == 'youtube' or mobile_iframe.type == 'youtube' -%}
+          <iframe
+            class="fulliframe {% if media_iframe != blank %}d-none d-md-block{% endif %} {% if mobile_iframe != blank %}d-block d-md-none{% endif %}"
+            src="https://www.youtube.com/embed/{{media_iframe.id | default: mobile_iframe.id}}?mute=1&autoplay=1&loop=1&playlist={{media_iframe.id | default: mobile_iframe.id}}"
+            frameborder="0"
+            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        {%- else -%}
+          <iframe
+            class="fulliframe {% if media_iframe != blank %}d-none d-md-block{% endif %} {% if mobile_iframe != blank %}d-block d-md-none{% endif %}"
+            src="https://player.vimeo.com/video/{{media_iframe.id | default: mobile_iframe.id}}?muted=1&autoplay=1&autopause=0&loop=1&background=1&playlist={{media_iframe.id | default: mobile_iframe.id}}"
+            frameborder="0"
+            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
         {%- endif -%}
       {%- endif -%}
-    </div>
-    <div class="media-caption vertical-{{vertical}} mobile-vertical-{{mob_vertical}}">
-      <div class="media-caption-inner mediatext-{{text-alignment}} mobile-mediatext-{{mob_text_alignment}} horizontal-{{horizontal}} mobile-horizontal-{{mob_horizontal}}">
+    {%- else -%}
+      {%- if media_video != blank or mobile_video != blank -%}
+        {%- assign video_preload = 'metadata' -%}
+        {%- assign is_about_page = false -%}
+        {%- if page.handle contains 'over-ons'
+          or page.handle contains 'about-us'
+          or page.handle contains 'a-propos-de-nous'
+          or page.handle contains 'uber-uns'
+        -%}
+          {%- assign is_about_page = true -%}
+        {%- endif -%}
+        {%- unless is_about_page -%}
+          {%- if section.index == 1 -%}
+            {%- assign video_preload = 'auto' -%}
+          {%- endif -%}
+        {%- endunless -%}
+
+        <video
+          {% unless is_about_page %}
+            muted loop autoplay playsinline
+          {% endunless %}
+          {% if is_about_page %}
+            controls
+          {% endif %}
+          preload="{{ video_preload }}"
+          class="fullvideo"
+        >
+          {%- if mobile_video != blank -%}
+            <source
+              src="{{ mobile_video }}{% if is_about_page %}#t=0.1{% endif %}"
+              media="(max-width: 767.98px)"
+              type="video/mp4"
+            >
+          {%- endif -%}
+
+          {%- assign fallback_video = media_video | default: mobile_video -%}
+          <source
+            src="{{ fallback_video }}{% if is_about_page and media_video == blank %}#t=0.1{% endif %}"
+            type="video/mp4"
+          >
+        </video>
+      {%- endif -%}
+    {%- endif -%}
+  </div>
+  <div class="media-caption vertical-{{vertical}} mobile-vertical-{{mob_vertical}}">
+    <div class="media-caption-inner mediatext-{{text-alignment}} mobile-mediatext-{{mob_text_alignment}} horizontal-{{horizontal}} mobile-horizontal-{{mob_horizontal}}">
       {%- if block.settings.content != blank -%}
-        <div class="sub_text"><h5 class="bold">{{- block.settings.content |  strip_html -}}</h5></div>
+        <div class="sub_text"><h5 class="h5_bold">{{- block.settings.content |  strip_html -}}</h5></div>
       {%- endif -%}
       {%- if block.settings.title != blank -%}
-        <div class="banner_title"><{{section.settings.heading_selector}} class="bold">{{- block.settings.title | strip_html -}}</{{section.settings.heading_selector}}></div>
+        <div class="banner_title">
+          <{{ section.settings.heading_selector }} class="bold">
+            {{- block.settings.title | strip_html -}}
+          </{{ section.settings.heading_selector }}>
+        </div>
       {%- endif -%}
       {%- if block.settings.button_url != blank and block.settings.button_label != blank -%}
         <div class="banner_btn">
           <a 
           href="{{block.settings.button_url}}" 
-          class="btn{% unless block.settings.enable_custom_button_design and block.settings.design_options == 'no-hover' %} btn_outline_white{% endunless %}"
+          class="btn{% unless block.settings.enable_custom_button_design and block.settings.design_options == 'no-hover' %} btn_p_outline{% endunless %}"
           {% if block.settings.enable_custom_button_design %} 
             {% if block.settings.design_options == 'no-hover' %}
-              style="border: 2px solid {{ block.settings.custom_button_color }}!important; color: {{ block.settings.custom_button_color }}!important;"
+              style="border: 1px solid {{ block.settings.custom_button_color }}!important; color: {{ block.settings.custom_button_color }}!important;"
             {% endif %}
           {% endif %}
           >
@@ -154,11 +191,11 @@
           </a>
         </div>
       {%- endif -%}
-      </div>
     </div>
-    {%- if block.settings.button_url == blank -%}
+  </div>
+  {%- if block.settings.button_url == blank -%}
     </div>
   {%- else -%}
-  </div>
+    </div>
   {%- endif -%}
 </div>
