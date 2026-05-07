@@ -91,7 +91,7 @@
         "labgrown": "",
         "enable_drop_hint": true,
         "drop_hint_title": "drop a hint",
-        "drop_hint_desc": "",
+        "drop_hint_desc": "<p>Let someone know you really like this with a little hint. Share this product using one of the links below.</p>",
         "email_subject": "Check out this product:",
         "custom_message": "I thought you might like this:"
       }
