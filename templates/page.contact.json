@@ -23,7 +23,7 @@
           "type": "address",
           "settings": {
             "title": "Contact",
-            "desc": "<p><strong>Customer service hours</strong></p><p>Monday to Friday 09:00 - 17:30<br/><br/></p><p><strong>Company data</strong></p><p>Venson Amsterdam B.V. <br/>B.V Klaprozenweg 75E <br/>1033NN Amsterdam<br/><br/></p><p>Phone / Whatsapp: +31 (0)20 342 80 40                         <br/>Chamber of Commerce number: 34205938 <br/>VAT number: NL813075713B01</p>"
+            "desc": "<p><strong>Customer service hours</strong></p><p>Monday to Friday 09:00 - 17:30<br/><br/></p><p><strong>Company data</strong></p><p>Venson Amsterdam B.V. <br/>B.V Klaprozenweg 75E <br/>1033NN Amsterdam<br/><br/></p><p>Phone / Whatsapp: <a href=\"tel:310203428040\" title=\"+31 (0)20 342 80 40\">+31 (0)20 342 80 40</a>                         <br/>Chamber of Commerce number: 34205938 <br/>VAT number: NL813075713B01</p>"
           }
         },
         "e6c463d3-eb4c-4114-814a-9662d9c18c4d": {
