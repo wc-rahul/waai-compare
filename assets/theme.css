@@ -18,7 +18,7 @@ h1,.h1{letter-spacing:calc(var(--heading_1) * 0.04);}
 h2,.h2{letter-spacing:calc(var(--heading_2) * 0.04);}
 h3,.h3{letter-spacing:calc(var(--heading_3) * 0.04);}
 h4,.h4{letter-spacing:calc(var(--heading_4) * 0.04);}
-h5,.h5{letter-spacing:calc(var(--heading_5) * 0.04);font-weight:700;}
+h5,.h5{letter-spacing:calc(var(--heading_5) * 0.04);}
 
 .dot-title{position:relative;padding-left:16px;}
 .dot-title:before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:8px;height:8px;background:var(--secondary-deep-blue);}

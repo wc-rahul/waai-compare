@@ -34,12 +34,12 @@
                       {% if option.name == 'Size' %}
                         {% if section.settings.sizechart == 'pop-up' %}
                           <div class="size_chart sizechart-pop-up">
-                            <p class="body_medium_bold">{{ 'products.product.size_chart' | t }}</p>
+                            <p class="bold">{{ 'products.product.size_chart' | t }}</p>
                           </div>
                         {% elsif section.settings.sizechart == 'link' %}
                           <div class="size_chart sizechart-link">
                             <a href="{{ section.settings.size_link }}" target="_blank">
-                              <p class="body_medium_bold">{{ 'products.product.size_chart' | t }}</p>
+                              <p class="bold">{{ 'products.product.size_chart' | t }}</p>
                             </a>
                           </div>
                         {% endif %}

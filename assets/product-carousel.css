@@ -8,7 +8,7 @@
 .product-recommendations-heading:after {content: '';position: absolute;top: 50%;left: 0;width: 8px;height: 8px;transform: translateY(-50%);background-color: var(--secondary-deep-blue);}
 .section-product-carousel.product-recommendations{display:block;padding-top:40px;padding-bottom:96px}
 .product-recommendations .rec-top{margin-bottom:20px}
-.product_description .desc_left{width:calc(70% - 7.5px)}
+.product_description .desc_left{width:calc(70% - 7.5px); align-items: flex-start;}
 .product_description .desc_right{width:calc(30% - 7.5px);text-align:right}
 .product_description .desc_right .compare-price {margin-right: 0px;}
 @media(max-width:1199px){

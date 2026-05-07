@@ -170,7 +170,7 @@
             <a
               href="javascript:void(0)"
               data-id="{{first_variant.id}}"
-              class="variant-grid quick-add btn w-100">{{ 'products.product.add' | t }}</a>
+              class="variant-grid quick-add btn w-100 btn_light_beige">{{ 'products.product.add' | t }}</a>
           {% else %}
             <p class="sold-out-btn btn w-100">{{ 'products.product.sold_out' | t }}</p>
           {% endif %}
@@ -180,7 +180,7 @@
         {%- assign optionname = option | downcase -%}
         {% if optionname contains 'Choose your letter' or optionname contains 'choose your letter' %}
           <div class="grid-variant-outer {% unless settings.show_quickbuy_mobile %}hide-variant-mobile{% endunless %}">
-            <a href="{{ product.url }}" class="variant-grid quick-add btn w-100">Kies letter</a>
+            <a href="{{ product.url }}" class="variant-grid quick-add btn w-100 btn_light_beige">Kies letter</a>
           </div>
         {% endif %}
       {% endfor %}

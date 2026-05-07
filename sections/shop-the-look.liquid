@@ -5,7 +5,7 @@
     <div class="main-shop-the-look row align_center {% if product.metafields.custom.shop_de_look_selecteer_producten.value > 2 %}sticky{% endif %}">
       <div class="left-side col-6 col-md-12 offset-1">
         {% if section.settings.title != blank %}
-          <h3 class="main-tilte block_991 h4_bold">{{ section.settings.title }}</h3>
+          <h3 class="main-tilte block_991 h4 bold">{{ section.settings.title }}</h3>
         {% endif %}
         {{
           product.metafields.custom.shop_de_look_bannerafbeelding.value
@@ -15,7 +15,7 @@
       </div>
       <div class="right-side col-6 col-md-12 offset-1 offset-r-1">
         {% if section.settings.title != blank %}
-          <h3 class="main-tilte none_991 h4_bold">{{ section.settings.title }}</h3>
+          <h3 class="main-tilte none_991 h4 bold">{{ section.settings.title }}</h3>
         {% endif %}
         <ul class="product-list row">
           {% assign product_meta = product.metafields.custom.shop_de_look_selecteer_producten.value %}

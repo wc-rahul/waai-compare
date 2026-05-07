@@ -37,12 +37,12 @@ p.pro_title.last { display: block; opacity: 1; visibility: visible; color: var(-
 /* ========= Changes ============= */
 @media(min-width:992px) {
   .grid-imagebox { overflow: hidden; }
-  .grid-meta.product_description { padding-top: 12px; gap: 4px 24px; }
+  .grid-meta.product_description { padding-top: 12px; gap: 4px 24px;flex-wrap: nowrap; }
 }
 @media(max-width:991px) {
   .grid-variant-outer { bottom: 0; }
   .hide-variant-mobile { display: none !important; }
-  .grid-meta.product_description { padding: 8px 8px 0 0; }
+  .grid-meta.product_description { padding: 8px 8px 0 0; flex-wrap: wrap;}
 }
 @media(max-width:767px) {
   .product_description .desc_left,

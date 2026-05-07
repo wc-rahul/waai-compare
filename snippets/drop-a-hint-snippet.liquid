@@ -1,4 +1,4 @@
-{{ 'drop-a-hint.css ' | asset_url | stylesheet_tag }}
+{{ 'drop-a-hint.css' | asset_url | stylesheet_tag }}
 {%- assign product_name = product.title -%}
 {%- assign product_url = shop.url | append: product.url -%}
 {%- assign product_price = product.selected_or_first_available_variant.price | money -%}
@@ -28,7 +28,7 @@
         </svg>
       </button>
       <div class="drop-hint-modal-body">
-        <h3 class="drop-hint-modal-title h4_bold">{{ section.settings.drop_hint_title }}</h3>
+        <h3 class="drop-hint-modal-title h4 bold">{{ section.settings.drop_hint_title }}</h3>
       <p class="drop-hint-modal-description">
         {{ section.settings.drop_hint_desc | strip_html }}
       </p>
@@ -37,7 +37,7 @@
         <button 
           type="button"
           onclick="shareViaWhatsApp('{{ whatsapp_text | url_encode }}')" 
-          class="btn drop-hint-share-btn btn_s_outline"
+          class="btn drop-hint-share-btn btn_outline"
           aria-label="Share via WhatsApp"
         >
           WhatsApp
@@ -47,7 +47,7 @@
         <button 
           type="button"
           onclick="shareViaEmail('{{ email_subject | url_encode }}', '{{ email_body | url_encode }}')" 
-          class="btn drop-hint-share-btn btn_s_outline"
+          class="btn drop-hint-share-btn btn_outline"
           aria-label="Share via Email"
         >
           Email
