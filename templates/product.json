@@ -110,6 +110,12 @@
         "title": "Shop the look"
       }
     },
+    "d77980e5-7f96-42ad-8455-e4d67b044463": {
+      "type": "previously-viewed",
+      "settings": {
+        "title": "Previously viewed"
+      }
+    },
     "product-recommendations": {
       "type": "product-recommendations",
       "settings": {
@@ -193,13 +199,6 @@
       ],
       "settings": {}
     },
-    "d77980e5-7f96-42ad-8455-e4d67b044463": {
-      "type": "previously-viewed",
-      "disabled": true,
-      "settings": {
-        "title": ""
-      }
-    },
     "3386b724-a501-4b97-b1ab-256b0d515fb4": {
       "type": "collection-description",
       "disabled": true,
@@ -217,11 +216,11 @@
     "main",
     "e0cf10d1-51d0-42e4-9e19-15f37ecd1773",
     "2900b32f-3aea-4020-8a27-beceabede331",
+    "d77980e5-7f96-42ad-8455-e4d67b044463",
     "product-recommendations",
     "d9c7460e-c0cd-40f7-83f8-7a67255eec0e",
     "1698650740760fb67d",
     "251856f3-956f-429f-84c6-8612149c5266",
-    "d77980e5-7f96-42ad-8455-e4d67b044463",
     "3386b724-a501-4b97-b1ab-256b0d515fb4"
   ]
 }
