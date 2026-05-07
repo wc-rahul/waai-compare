@@ -116,21 +116,21 @@
         "title": "Previously viewed"
       }
     },
+    "d9c7460e-c0cd-40f7-83f8-7a67255eec0e": {
+      "type": "collection-highlight",
+      "settings": {}
+    },
     "product-recommendations": {
       "type": "product-recommendations",
       "settings": {
-        "title": "Aanbevolen",
+        "title": "Recommended",
         "text_alignment": "left",
-        "heading_selector": "h3",
+        "heading_selector": "h4",
         "loop_infinite": false,
         "products_to_show": 4,
         "desktop_grid": 4,
         "mob_grid": "one_column"
       }
-    },
-    "d9c7460e-c0cd-40f7-83f8-7a67255eec0e": {
-      "type": "collection-highlight",
-      "settings": {}
     },
     "1698650740760fb67d": {
       "type": "apps",
@@ -217,8 +217,8 @@
     "e0cf10d1-51d0-42e4-9e19-15f37ecd1773",
     "2900b32f-3aea-4020-8a27-beceabede331",
     "d77980e5-7f96-42ad-8455-e4d67b044463",
-    "product-recommendations",
     "d9c7460e-c0cd-40f7-83f8-7a67255eec0e",
+    "product-recommendations",
     "1698650740760fb67d",
     "251856f3-956f-429f-84c6-8612149c5266",
     "3386b724-a501-4b97-b1ab-256b0d515fb4"
