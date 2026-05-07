@@ -17,10 +17,6 @@
           "type": "title",
           "settings": {}
         },
-        "8b614f20-50d6-4a14-b749-a744e4eb4480": {
-          "type": "price",
-          "settings": {}
-        },
         "2e90cee3-0ac9-427a-9877-cb176ea96942": {
           "type": "color_variant",
           "settings": {}
@@ -30,6 +26,10 @@
           "settings": {
             "display_variant_label": true
           }
+        },
+        "8b614f20-50d6-4a14-b749-a744e4eb4480": {
+          "type": "price",
+          "settings": {}
         },
         "fd489f67-8d07-4029-a872-75d047ade77e": {
           "type": "add-cart",
@@ -56,352 +56,16 @@
             "zone_restriction": "none",
             "zones": ""
           }
-        },
-        "7b081c4c-6750-4ed4-8b13-703d9a291119": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Onderhoud",
-            "tab-desc": "<p>Als je op onderzoek gaat naar wat de beste manieren zijn om je sieraden lang mooi te houden, dan stuit je op een overvloed van informatie van wat je<em>niet</em>moet doen. Weet je wat het is, sieraden zijn gewoon kwetsbaar en kunnen beschadigd raken en dof worden. Graag delen we onze tips om zo lang mogelijk van je stralende sieraden te genieten. Alhoewel gouden sieraden nooit echt verkleuren, kunnen geelgouden en roségouden sieraden langzaamaan toch steeds donkerder worden, terwijl witgouden sieraden een gele gloed kunnen krijgen. Dit wil je natuurlijk voorkomen. We beginnen met wat algemene tips voor elk type sieraad van elk soort materiaal. </p>",
-            "zone_restriction": "none",
-            "zones": ""
-          }
-        },
-        "d12cfaa5-1695-4eae-a7f7-a6c67d05b943": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": true,
-            "tab-title": "Bezorging in Nederland",
-            "tab-desc": "<p>In Nederland bezorgen wij overdag met PostNL. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "NL"
-          }
-        },
-        "08e58046-e324-48f2-b2c3-a8fa51f1522e": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in België",
-            "tab-desc": "<p>In België bezorgen wij binnen 1 a 2 werkdagen. Bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "BE"
-          }
-        },
-        "product_tab_MwYKzN": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Bulgarije",
-            "tab-desc": "<p>In Bulgarije bezorgen wij binnen 4 tot 6 werkdagen met lokale vervoerder. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis. <br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "BG"
-          }
-        },
-        "product_tab_Ug9VqD": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Cyprus",
-            "tab-desc": "<p>In Cyprus bezorgen wij binnen 4 tot 6 werkdagen met lokale vervoerder. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis. <br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "CY"
-          }
-        },
-        "product_tab_cEhKtV": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Denemarken",
-            "tab-desc": "<p>In Denemarken bezorgen wij binnen 2 tot 3 werkdagen met lokale vervoerder. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "DK"
-          }
-        },
-        "product_tab_mdwDra": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": true,
-            "tab-title": "Bezorging in Duitsland",
-            "tab-desc": "<p>In Duitsland bezorgen wij binnen 2 tot 3 werkdagen met UPS. De bezorging is gratis. <br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "DE"
-          }
-        },
-        "product_tab_xxaBhB": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Estland",
-            "tab-desc": "<p>In Estland bezorgen wij binnen 4 tot 6 werkdagen met lokale vervoerder. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "EE"
-          }
-        },
-        "product_tab_9JkBqP": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Finland",
-            "tab-desc": "<p>In Finland bezorgen wij binnen 3 tot 6 werkdagen met lokale vervoerder. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "FI"
-          }
-        },
-        "product_tab_TYzgz4": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": true,
-            "tab-title": "Bezorging in Frankrijk",
-            "tab-desc": "<p>In Frankrijk bezorgen wij binnen 2 tot 4 werkdagen met lokale vervoerder. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "FR"
-          }
-        },
-        "product_tab_Ybnz4Y": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Griekenland",
-            "tab-desc": "<p>In Griekenland bezorgen wij binnen 3 tot 6 werkdagen met lokale vervoerder. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "GR"
-          }
-        },
-        "product_tab_jcbi9N": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Hongarije",
-            "tab-desc": "<p>In Hongarije bezorgen wij binnen 3 tot 6 werkdagen met lokale vervoerder. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "HU"
-          }
-        },
-        "product_tab_m4qDz6": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Ierland",
-            "tab-desc": "<p>In Ierland bezorgen wij binnen 2 tot 3 werkdagen met UPS. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "IE"
-          }
-        },
-        "product_tab_MyBpkt": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Italië",
-            "tab-desc": "<p>In Italië bezorgen wij binnen 2 tot 5 werkdagen met lokale vervoerder. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "IT"
-          }
-        },
-        "product_tab_dcfVke": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Kroatië",
-            "tab-desc": "<p>In Kroatië bezorgen wij binnen 5 tot 8 werkdagen met lokale vervoerder. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "HR"
-          }
-        },
-        "product_tab_kMCpEW": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Letland",
-            "tab-desc": "<p>In Letland bezorgen wij binnen 3 tot 6 werkdagen met lokale vervoerder. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "LV"
-          }
-        },
-        "product_tab_CfTchd": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Litouwen",
-            "tab-desc": "<p>In Litouwen bezorgen wij binnen 4 tot 6 werkdagen met lokale vervoerder. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "LT"
-          }
-        },
-        "product_tab_NEF7B7": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Luxemburg",
-            "tab-desc": "<p>In Luxemburg bezorgen wij binnen 1 a 2 werkdagen. De bezorging is gratis. <br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "LU"
-          }
-        },
-        "product_tab_rY9jFj": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Malta",
-            "tab-desc": "<p>In Malta bezorgen wij binnen 3 tot 6 werkdagen met lokale vervoerder. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "MT"
-          }
-        },
-        "product_tab_kkJJeq": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Oostenrijk",
-            "tab-desc": "<p>In Oostenrijk bezorgen wij binnen 3 tot 5 werkdagen met UPS. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "AT"
-          }
-        },
-        "product_tab_mQehdp": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Polen",
-            "tab-desc": "<p>In Polen bezorgen wij binnen 2 tot 4 werkdagen met lokale vervoerder. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "PL"
-          }
-        },
-        "product_tab_6TjqYJ": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Portugal",
-            "tab-desc": "<p>In Portugal bezorgen wij binnen 3 tot 5 werkdagen met lokale vervoerder. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "PT"
-          }
-        },
-        "product_tab_dNWMrM": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Roemenië",
-            "tab-desc": "<p>In Roemenië bezorgen wij binnen 3 tot 6 werkdagen met lokale vervoerder. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "RO"
-          }
-        },
-        "product_tab_jgzKn7": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Slovenië",
-            "tab-desc": "<p>In Slovenië bezorgen wij binnen 2 tot 4 werkdagen met lokale vervoerder. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "SI"
-          }
-        },
-        "product_tab_afTbnE": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Slowakije",
-            "tab-desc": "<p>In Slowakije bezorgen wij binnen 3 tot 6 werkdagen met lokale vervoerder. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "SK"
-          }
-        },
-        "product_tab_6tVMUx": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Spanje",
-            "tab-desc": "<p>In Spanje bezorgen wij binnen 3 tot 5 werkdagen met lokale vervoerder. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "ES"
-          }
-        },
-        "product_tab_hiYGbw": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Tsjechische Republiek",
-            "tab-desc": "<p>In de Tsjechische Republiek bezorgen wij binnen 3 tot 6 werkdagen met lokale vervoerder. De bezorging is gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "CZ"
-          }
-        },
-        "product_tab_EQKJpJ": {
-          "type": "product-tab",
-          "settings": {
-            "activeTab": false,
-            "localization_tab": false,
-            "tab-title": "Bezorging in Zweden",
-            "tab-desc": "<p>In Zweden bezorgen wij binnen 2 tot 5 werkdagen met lokale vervoerder. Bezorging tot €100,- bestelwaarde kost €14,95 en boven €100,- is de bezorging gratis.<br/><br/>Onze sieraden worden standaard geleverd in een geschenkverpakking. In dit doosje zit een houder van foam om ervoor te zorgen dat de sieraden goed beschermt blijven; niet alleen tijdens de verzending maar daarna als u de sieraden thuis veilig op wilt bergen.</p>",
-            "zone_restriction": "include",
-            "zones": "SE"
-          }
         }
       },
       "block_order": [
         "a2404e6d-d50a-46d9-9814-38397449c97b",
-        "8b614f20-50d6-4a14-b749-a744e4eb4480",
         "2e90cee3-0ac9-427a-9877-cb176ea96942",
         "c8a8e9d0-fed2-470e-b1db-0a182a605f05",
+        "8b614f20-50d6-4a14-b749-a744e4eb4480",
         "fd489f67-8d07-4029-a872-75d047ade77e",
         "b73b8792-f5e2-4d7b-a21e-d7bb3889fb85",
-        "7f07fea8-a5b9-4983-815a-869d1abb9b05",
-        "7b081c4c-6750-4ed4-8b13-703d9a291119",
-        "d12cfaa5-1695-4eae-a7f7-a6c67d05b943",
-        "08e58046-e324-48f2-b2c3-a8fa51f1522e",
-        "product_tab_MwYKzN",
-        "product_tab_Ug9VqD",
-        "product_tab_cEhKtV",
-        "product_tab_mdwDra",
-        "product_tab_xxaBhB",
-        "product_tab_9JkBqP",
-        "product_tab_TYzgz4",
-        "product_tab_Ybnz4Y",
-        "product_tab_jcbi9N",
-        "product_tab_m4qDz6",
-        "product_tab_MyBpkt",
-        "product_tab_dcfVke",
-        "product_tab_kMCpEW",
-        "product_tab_CfTchd",
-        "product_tab_NEF7B7",
-        "product_tab_rY9jFj",
-        "product_tab_kkJJeq",
-        "product_tab_mQehdp",
-        "product_tab_6TjqYJ",
-        "product_tab_dNWMrM",
-        "product_tab_jgzKn7",
-        "product_tab_afTbnE",
-        "product_tab_6tVMUx",
-        "product_tab_hiYGbw",
-        "product_tab_EQKJpJ"
+        "7f07fea8-a5b9-4983-815a-869d1abb9b05"
       ],
       "settings": {
         "enable_zoom": false,
@@ -417,11 +81,11 @@
         "size_chart_title": "Maat tabel",
         "size_bottom": "<p>Kom je er niet uit? <a href=\"https://blush-jewels.com/pages/whats-my-blush-size\" target=\"_blank\" title=\"https://blush-jewels.com/pages/whats-my-blush-size\"><em>Print onze maathulp </em></a> en vind jouw maat.</p>",
         "sticky_info": true,
-        "choose_size_selector": true,
+        "choose_size_selector": false,
         "variant_type": "row",
         "labgrown": "",
         "enable_drop_hint": true,
-        "drop_hint_title": "Drop a hint",
+        "drop_hint_title": "drop a hint",
         "drop_hint_desc": "",
         "email_subject": "Check out this product:",
         "custom_message": "I thought you might like this:"
