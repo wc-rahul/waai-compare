@@ -1,23 +1,51 @@
 {{ 'media-text.css' | asset_url | stylesheet_tag }}
-<div class="medtext_wraper">
+
+<style>
+  {% if section.settings.media_height == 'custom' %}
+    .section-id-{{ section.id }} .medtxt_media img,
+    .section-id-{{ section.id }} .medtxt_media video,
+    .section-id-{{ section.id }} .medtxt_media iframe {
+      height: auto;
+      aspect-ratio: calc(1 / var(--desktop-media));
+    }
+    @media (max-width: 767px) {
+      .section-id-{{ section.id }} .medtxt_media img,
+      .section-id-{{ section.id }} .medtxt_media video,
+      .section-id-{{ section.id }} .medtxt_media iframe {
+        height: auto;
+        aspect-ratio: calc(1 / var(--mobile-media));
+      }
+    }
+  {% endif %}
+
+  .medtxt_description { color: {{ section.settings.txt_clr }}; }
+</style>
+
+<div
+  class="medtext_wraper section-id-{{ section.id }}"
+  id="medtext-{{ section.id }}"
+  data-blur-section
+>
   {%- liquid
     assign media_image = section.settings.image
     assign media_iframe = section.settings.video
     assign media_video = section.settings.mp4
     assign media_type = section.settings.media_type
   -%}
+
   <div
-    class="medtxt_media"
+    class="medtxt_media {% if section.settings.media_height == 'custom' %}media__custom__height{% endif %}"
+    {% if section.settings.media_height == 'custom' %}
+      style="--desktop-media:{{ section.settings.desktop_height }};--mobile-media:{{ section.settings.mobile_height }};"
+    {% endif %}
   >
     {%- if media_type == 'image' -%}
       {%- if media_image != blank -%}
-        {%- if media_image != blank -%}
-          {{-
-            media_image
-            | image_url: width: 1920
-            | image_tag: loading: 'lazy', width: media_image.width, height: media_image.height
-          -}}
-        {%- endif -%}
+        {{-
+          media_image
+          | image_url: width: 1920
+          | image_tag: loading: 'lazy', width: media_image.width, height: media_image.height
+        -}}
       {%- endif -%}
     {%- elsif media_type == 'iframe' -%}
       {%- if media_iframe != blank -%}
@@ -26,7 +54,7 @@
             width="100%"
             height="100%"
             class="fulliframes"
-            src="https://www.youtube.com/embed/{{media_iframe.id}}?mute=1&autoplay=1&loop=1&playlist={{media_iframe.id}}"
+            src="https://www.youtube.com/embed/{{ media_iframe.id }}?mute=1&autoplay=1&loop=1&playlist={{ media_iframe.id }}"
             frameborder="0"
             allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
             allowfullscreen
@@ -36,7 +64,7 @@
             width="100%"
             height="100%"
             class="fulliframes"
-            src="https://player.vimeo.com/video/{{media_iframe.id }}?muted=1&autoplay=1&autopause=0&loop=1&background=1&playlist={{media_iframe.id }}"
+            src="https://player.vimeo.com/video/{{ media_iframe.id }}?muted=1&autoplay=1&autopause=0&loop=1&background=1&playlist={{ media_iframe.id }}"
             frameborder="0"
             allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
             allowfullscreen
@@ -48,7 +76,6 @@
         {{-
           media_video
           | video_tag:
-            controls: video_control,
             autoplay: true,
             muted: true,
             loop: true,
@@ -58,87 +85,242 @@
         -}}
       {%- endif -%}
     {%- endif -%}
+
+    {%- comment -%} Blur overlay – sits between video and text (z-index 1) {%- endcomment -%}
+    <div class="medtxt_blur_overlay" aria-hidden="true"></div>
+
+    {%- comment -%} Text – sits on top (z-index 2), no blur applied here {%- endcomment -%}
     <div class="medtxt_description">
       <div class="container">
-          <div class="row gap-40">
-            <div class="medtxt_col col col-3 col-md-12">
-              {% if section.settings.title != blank %}
-                <div class="mt_title">{{ section.settings.title }}</div>
-              {% endif %}
-            </div>
-            <div class="medtxt_col col col-9 col-md-12">
-              {% if section.settings.cnt != blank %}
-                <div class="mt_desc">{{ section.settings.cnt }}</div>
-              {% endif %}
-            </div>
+        <div class="row gap_crust">
+          <div class="medtxt_col col col-md-12 body_medium_bold">
+            {% if section.settings.title != blank %}
+              <div class="mt_title">{{ section.settings.title }}</div>
+            {% endif %}
           </div>
+          <div class="medtxt_col col col-md-12">
+            {% if section.settings.cnt != blank %}
+              <div class="mt_desc">{{ section.settings.cnt }}</div>
+            {% endif %}
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </div>
 
-<style>
-    .medtxt_description{color:{{ section.settings.txt_clr }}}
-</style>
-  
+<script>
+  (function () {
+    'use strict';
+
+    /* ─── Config ──────────────────────────────────────────────────────── */
+    var MAX_BLUR = 50; // px – maximum blur on the video overlay
+    var SECTION_ID = '{{ section.id }}';
+
+    /* ─── Elements ────────────────────────────────────────────────────── */
+    var wrapper = document.getElementById('medtext-' + SECTION_ID);
+    if (!wrapper) return;
+
+    var stickyEl = wrapper.querySelector('.medtxt_media');
+    var blurEl = wrapper.querySelector('.medtxt_blur_overlay');
+    var textEl = wrapper.querySelector('.medtxt_description');
+
+    /* ─── Resize-safe values ──────────────────────────────────────────── */
+    var stickyH, wrapperH, extraH, halfH, headerOffset;
+
+    function getHeaderOffset() {
+      var annBar = document.getElementById('shopify-section-announcement-bar');
+      var header = document.getElementById('shopify-section-header');
+      return (annBar ? annBar.offsetHeight : 0) + (header ? header.offsetHeight : 0);
+    }
+
+    function measure() {
+      headerOffset = getHeaderOffset();
+
+      /* Pin the sticky element just below the announcement bar + header */
+      stickyEl.style.top = headerOffset + 'px';
+
+      /* In default mode: fill the remaining viewport below the header.
+         In custom mode: the CSS aspect-ratio controls the height — do NOT
+         override it, just read whatever height CSS produces. */
+      var isCustomHeight = stickyEl.classList.contains('media__custom__height');
+      if (!isCustomHeight) {
+        stickyEl.style.height = window.innerHeight - headerOffset + 'px';
+      } else {
+        stickyEl.style.height = ''; // let CSS aspect-ratio take over
+      }
+
+      stickyH = stickyEl.offsetHeight; // height of the pinned video frame (CSS or JS)
+      /*
+       * Wrapper gets 2 extra sticky-frame heights of scroll travel
+       * (phase 1 + phase 2), on top of the natural 1× height.
+       */
+      wrapperH = stickyH * 3; // 1 natural + 2 travel
+      wrapper.style.height = wrapperH + 'px';
+      extraH = wrapperH - stickyH; // total travel = 2 × stickyH
+      halfH = extraH / 2; // mid-point   = 1 × stickyH
+    }
+
+    /* ─── Frame state ─────────────────────────────────────────────────── */
+    var rafPending = false;
+
+    function applyFrame() {
+      rafPending = false;
+
+      var rect = wrapper.getBoundingClientRect();
+      /*
+       * scrolled = px past the point where video FULLY fills viewport below the header.
+       * rect.top = headerOffset → sticky engages, animation starts (scrolled = 0)
+       * scrolled in (0 … halfH]      → Phase 1: text rises, blur 0 → max
+       * scrolled in (halfH … extraH] → Phase 2: text exits, blur max → 0
+       * scrolled > extraH            → video naturally scrolls away
+       */
+      var scrolled = headerOffset - rect.top; // 0 when wrapper top = header bottom
+
+      var blur, textY;
+
+      if (scrolled <= 0) {
+        /* Before animation: text below, no blur */
+        blur = 0;
+        textY = 100; // % – fully below
+      } else if (scrolled <= halfH) {
+        /* Phase 1: 0 → halfH */
+        var p1 = scrolled / halfH; // 0 → 1
+        blur = p1 * MAX_BLUR; // 0 → MAX_BLUR
+        textY = (1 - p1) * 100; // 100% → 0% (enters from bottom, reaches centre)
+      } else if (scrolled <= extraH) {
+        /* Phase 2: halfH → extraH */
+        var p2 = (scrolled - halfH) / halfH; // 0 → 1
+        blur = (1 - p2) * MAX_BLUR; // MAX_BLUR → 0
+        textY = -(p2 * 100); // 0% → -100% (exits upward)
+      } else {
+        /* After animation: video clear, text gone */
+        blur = 0;
+        textY = -100; // % – fully above
+      }
+
+      /* Apply — use % so it scales automatically on resize */
+      blurEl.style.webkitBackdropFilter = 'blur(' + blur.toFixed(2) + 'px)';
+      blurEl.style.backdropFilter = 'blur(' + blur.toFixed(2) + 'px)';
+      /* Optionally darken the overlay slightly as it blurs */
+      var alpha = (blur / MAX_BLUR) * 0.25;
+      blurEl.style.background = 'rgba(30,30,30,' + alpha.toFixed(3) + ')';
+
+      textEl.style.transform = 'translateY(' + textY.toFixed(2) + '%)';
+    }
+
+    function onScroll() {
+      if (!rafPending) {
+        rafPending = true;
+        requestAnimationFrame(applyFrame);
+      }
+    }
+
+    /* ─── Init ────────────────────────────────────────────────────────── */
+    measure();
+    applyFrame(); // set correct initial state without waiting for scroll
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', function () {
+      measure();
+      applyFrame();
+    });
+  })();
+</script>
+
 {% schema %}
 {
   "name": "Media with text",
   "class": "index_video_block",
   "settings": [
     {
-        "type":"select",
-        "id":"media_type",
-        "label":"t:sections.all.media.media_type.name",
-        "options":[
-            {
-                "label":"t:sections.all.media.media_type.option__1.label",
-                "value":"image"
-            },
-            {
-                "label":"t:sections.all.media.media_type.option__2.label",
-                "value":"iframe"
-            },
-            {
-                "label":"t:sections.all.media.media_type.option__3.label",
-                "value":"mp4"
-            }
-        ]
+      "type": "select",
+      "id": "media_type",
+      "label": "t:sections.all.media.media_type.name",
+      "options": [
+        {
+          "label": "t:sections.all.media.media_type.option__1.label",
+          "value": "image"
+        },
+        {
+          "label": "t:sections.all.media.media_type.option__2.label",
+          "value": "iframe"
+        },
+        {
+          "label": "t:sections.all.media.media_type.option__3.label",
+          "value": "mp4"
+        }
+      ]
     },
     {
-        "type":"image_picker",
-        "id":"image",
-        "label":"t:sections.all.media.desktop_image.label",
-        "info":"image-size(3000 x 2000px)"
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.all.media.desktop_image.label",
+      "info": "image-size(3000 x 2000px)",
+      "visible_if": "{{ section.settings.media_type == 'image' }}"
     },
     {
-        "type":"video_url",
-        "id":"video",
-        "label":"t:sections.all.media.video_iframe.label",
-        "accept":["youtube","vimeo"]
+      "type": "video_url",
+      "id": "video",
+      "label": "t:sections.all.media.video_iframe.label",
+      "accept": ["youtube", "vimeo"],
+      "visible_if": "{{ section.settings.media_type == 'iframe' }}"
     },
     {
-        "type":"video",
-        "id":"mp4",
-        "label":"t:sections.all.media.video_mp4.label"
+      "type": "video",
+      "id": "mp4",
+      "label": "t:sections.all.media.video_mp4.label",
+      "visible_if": "{{ section.settings.media_type == 'mp4' }}"
     },
     {
-        "type":"color",
-        "id":"txt_clr",
-        "label":"Text color"
+      "type": "color",
+      "id": "txt_clr",
+      "label": "Text color"
     },
     {
-        "type":"text",
-        "id":"title",
-        "label":"Title"
+      "type": "text",
+      "id": "title",
+      "label": "Title"
     },
     {
-        "type":"richtext",
-        "id":"cnt",
-        "label":"Content"
+      "type": "richtext",
+      "id": "cnt",
+      "label": "Content"
+    },
+    {
+      "type": "select",
+      "id": "media_height",
+      "label": "Media Hegiht",
+      "options": [
+        {
+          "label": "Default",
+          "value": "default"
+        },
+        {
+          "label": "Custom",
+          "value": "custom"
+        }
+      ],
+      "default": "default"
+    },
+    {
+      "type": "text",
+      "id": "desktop_height",
+      "label": "Desktop Ratio",
+      "default": "0.694444",
+      "info": "height / width",
+      "visible_if": "{{ section.settings.media_height == 'custom' }}"
+    },
+    {
+      "type": "text",
+      "id": "mobile_height",
+      "label": "Mobile Ratio",
+      "default": "1.86666",
+      "info": "height / width",
+      "visible_if": "{{ section.settings.media_height == 'custom' }}"
     }
   ],
-  "presets":[
+  "presets": [
     {
       "name": "Media with text"
     }

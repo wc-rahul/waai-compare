@@ -4,10 +4,14 @@
     {%- for block in section.blocks -%}
       {%- if block.type == 'usp' -%}
         {%- if block.settings.usp_subtitle != blank or block.settings.usp_title != blank -%}
-        <div class="footer-usp-wrap">
-          {%- if block.settings.usp_subtitle != blank -%}<p>{{ block.settings.usp_subtitle }}</p>{%- endif -%}
-          {%- if block.settings.usp_title != blank -%}<p class="bold">{{ block.settings.usp_title }}</p>{%- endif -%}
-        </div>
+          <div class="footer-usp-wrap">
+            {%- if block.settings.usp_subtitle != blank -%}
+              <p>{{ block.settings.usp_subtitle }}</p>
+            {%- endif -%}
+            {%- if block.settings.usp_title != blank -%}
+              <p class="bold">{{ block.settings.usp_title }}</p>
+            {%- endif -%}
+          </div>
         {%- endif -%}
       {%- endif -%}
     {%- endfor -%}
@@ -19,27 +23,49 @@
           {%- for block in section.blocks -%}
             {%- if block.type == 'navigation' -%}
               {%- if block.settings.title != blank or block.settings.menu != blank -%}
-              <div class="column-navigation{% if block.settings.hide_mobile %} hide-footer-nav{% endif %}">
-                <div class="footer-navigation">
-                  {%- if block.settings.title != blank -%}
-                  <p class="ftr-inr-title bold">{{- block.settings.title -}}</p>
-                  {%- else -%}
-                  <p class="ftr-inr-title bold">{{- block.settings.menu.title -}}</p>
-                  {%- endif -%}
-                  {%- if block.settings.menu != blank -%}
-                  <ul role="list">
-                    {%- for link in block.settings.menu.links -%}
-                    <li><a href="{{link.url}}" aria-label="{{ link.title }}"{% if link.url contains 'returnista' %} rel="nofollow"{% endif %}>{{- link.title -}}</a></li>
-                    {%- endfor -%}
-                  </ul>
-                  {%- endif -%}
+                <div class="column-navigation{% if block.settings.hide_mobile %} hide-footer-nav{% endif %}">
+                  <div class="footer-navigation">
+                    {%- if block.settings.title != blank -%}
+                      <p class="ftr-inr-title bold">{{- block.settings.title -}}</p>
+                    {%- else -%}
+                      <p class="ftr-inr-title bold">{{- block.settings.menu.title -}}</p>
+                    {%- endif -%}
+                    {%- if block.settings.menu != blank -%}
+                      <ul role="list">
+                        {%- for link in block.settings.menu.links -%}
+                          <li>
+                            <a
+                              href="{{link.url}}"
+                              aria-label="{{ link.title }}"
+                              {% if link.url contains 'returnista' %}
+                                rel="nofollow"
+                              {% endif %}
+                            >
+                              {{- link.title -}}
+                            </a>
+                          </li>
+                        {%- endfor -%}
+                      </ul>
+                    {%- endif -%}
+                  </div>
                 </div>
-              </div>
               {%- endif -%}
             {%- endif -%}
           {%- endfor -%}
         </div>
-        {% if section.settings.bottom_image %}<a href="{{ section.settings.bottom_image_url }}" aria-label="{{ section.settings.bottom_image.alt }}" rel="nofollow"><img src="{{ section.settings.bottom_image_picker | image_url: width: 184 }}"  alt="{{ section.settings.bottom_image_picker.alt }}" height="{{ section.settings.bottom_image_picker.height }}" width="{{ section.settings.bottom_image_picker.width }}"></a>{% endif %}
+        {% if section.settings.bottom_image -%}
+          <a
+            class="footer-bottom-image"
+            href="{{ section.settings.bottom_image_url }}"
+            aria-label="{{ section.settings.bottom_image.alt }}"
+            rel="nofollow"
+            ><img
+              src="{{ section.settings.bottom_image_picker | image_url }}"
+              alt="{{ section.settings.bottom_image_picker.alt }}"
+              height="{{ section.settings.bottom_image_picker.height }}"
+              width="{{ section.settings.bottom_image_picker.width }}"
+          ></a>
+        {%- endif %}
       </div>
       <div class="footer-newsletter-wrap">
         {%- for block in section.blocks -%}
@@ -66,14 +92,18 @@
     </div>
     <div class="footer-bottom">
       <div class="footer-bottom-inner">
-        {%- if section.settings.logo != blank -%}<div class="footer-bottom-top text-center">{{ section.settings.logo }}</div>{%- endif -%}
+        {%- if section.settings.logo != blank -%}
+          <div class="footer-bottom-top text-center">{{ section.settings.logo }}</div>
+        {%- endif -%}
         <div class="footer-bottom-bottom row">
           <div class="col-4 col-md-12 footer_copyright">
             {%- if section.settings.copyright != blank or section.settings.enable_payment -%}
               <div class="footer-copyright body_small bold">
                 <div class="copyright-row">
                   {%- if section.settings.copyright != blank -%}
-                  <div><p class="copyright">{{section.settings.copyright}}</p></div>
+                    <div>
+                      <p class="copyright">{{ section.settings.copyright }}</p>
+                    </div>
                   {%- endif -%}
                   {%- if section.settings.enable_payment -%}
                     {%- render 'payments' -%}
@@ -84,14 +114,56 @@
           </div>
           <div class="col-4 col-md-12 footer-social-icon">
             <ul class="row">
-              {% if section.settings.instagram %}<li><a href="{{ section.settings.instagram_url }}" aria-label="{{ section.settings.instagram.alt }}" rel="nofollow">{% render 'instagram' %}</a></li>{% endif %}
-              {% if section.settings.facebook %}<li><a href="{{ section.settings.facebook_url }}" aria-label="{{ section.settings.facebook.alt }}" rel="nofollow">{% render 'facebook' %}</a></li>{% endif %}
-              {% if section.settings.tiktok %}<li><a href="{{ section.settings.tiktok_url }}" aria-label="{{ section.settings.tiktok.alt }}" rel="nofollow">{% render 'tiktok' %}</a></li>{% endif %}
-              {% if section.settings.pintrest %}<li><a href="{{ section.settings.pintrest_url }}" aria-label="{{ section.settings.pintrest.alt }}" rel="nofollow">{% render 'pintrest' %}</a></li>{% endif %}
+              {% if section.settings.instagram %}
+                <li>
+                  <a
+                    href="{{ section.settings.instagram_url }}"
+                    aria-label="{{ section.settings.instagram.alt }}"
+                    rel="nofollow"
+                  >
+                    {%- render 'instagram' -%}
+                  </a>
+                </li>
+              {% endif %}
+              {% if section.settings.facebook %}
+                <li>
+                  <a
+                    href="{{ section.settings.facebook_url }}"
+                    aria-label="{{ section.settings.facebook.alt }}"
+                    rel="nofollow"
+                  >
+                    {%- render 'facebook' -%}
+                  </a>
+                </li>
+              {% endif %}
+              {% if section.settings.tiktok %}
+                <li>
+                  <a
+                    href="{{ section.settings.tiktok_url }}"
+                    aria-label="{{ section.settings.tiktok.alt }}"
+                    rel="nofollow"
+                  >
+                    {%- render 'tiktok' -%}
+                  </a>
+                </li>
+              {% endif %}
+              {% if section.settings.pintrest %}
+                <li>
+                  <a
+                    href="{{ section.settings.pintrest_url }}"
+                    aria-label="{{ section.settings.pintrest.alt }}"
+                    rel="nofollow"
+                  >
+                    {%- render 'pintrest' -%}
+                  </a>
+                </li>
+              {% endif %}
             </ul>
           </div>
           {%- if section.settings.bottom_text != blank -%}
-            <div class="col-4 col-md-12 body_small-wrap"><div class="body_small bottom_text">{{ section.settings.bottom_text }}</div></div>
+            <div class="col-4 col-md-12 body_small-wrap">
+              <div class="body_small bottom_text">{{ section.settings.bottom_text }}</div>
+            </div>
           {%- endif -%}
         </div>
       </div>
@@ -103,35 +175,35 @@
   "name": "t:sections.footer.name",
   "settings": [
     {
-      "type":"text",
-      "id":"copyright",
-      "label":"t:sections.footer.settings.copyright.label"
+      "type": "text",
+      "id": "copyright",
+      "label": "t:sections.footer.settings.copyright.label"
     },
     {
-      "type":"checkbox",
-      "id":"enable_payment",
-      "label":"t:sections.footer.settings.enable_payment.label",
-      "default":true
+      "type": "checkbox",
+      "id": "enable_payment",
+      "label": "t:sections.footer.settings.enable_payment.label",
+      "default": true
     },
     {
-      "type":"html",
-      "id":"logo",
-      "label":"footer logo svg code"
+      "type": "html",
+      "id": "logo",
+      "label": "footer logo svg code"
     },
     {
-      "type":"richtext",
-      "id":"bottom_text",
-      "label":"footer bottom right text"
+      "type": "richtext",
+      "id": "bottom_text",
+      "label": "footer bottom right text"
     },
     {
       "type": "image_picker",
-      "id":"bottom_image_picker",
-      "label":"image"
+      "id": "bottom_image_picker",
+      "label": "image"
     },
     {
       "type": "url",
-      "id":"bottom_image_url",
-      "label":"image url"
+      "id": "bottom_image_url",
+      "label": "image url"
     },
     {
       "type": "checkbox",
@@ -164,103 +236,103 @@
       "default": true
     },
     {
-      "type":"url",
-      "id":"instagram_url",
-      "label":"instagram url"
+      "type": "url",
+      "id": "instagram_url",
+      "label": "instagram url"
     },
     {
-      "type":"url",
-      "id":"facebook_url",
-      "label":"facebook url"
+      "type": "url",
+      "id": "facebook_url",
+      "label": "facebook url"
     },
     {
-      "type":"url",
-      "id":"tiktok_url",
-      "label":"tiktok url"
+      "type": "url",
+      "id": "tiktok_url",
+      "label": "tiktok url"
     },
     {
-      "type":"url",
-      "id":"pintrest_url",
-      "label":"pintrest url"
+      "type": "url",
+      "id": "pintrest_url",
+      "label": "pintrest url"
     }
   ],
-  "blocks":[
+  "blocks": [
     {
-      "name":"t:sections.footer.blocks.navigation.name",
-      "type":"navigation",
-      "settings":[
+      "name": "t:sections.footer.blocks.navigation.name",
+      "type": "navigation",
+      "settings": [
         {
-          "type":"text",
-          "id":"title",
-          "label":"t:sections.footer.blocks.navigation.settings.title.label"
+          "type": "text",
+          "id": "title",
+          "label": "t:sections.footer.blocks.navigation.settings.title.label"
         },
         {
-          "type":"link_list",
-          "id":"menu",
-          "label":"t:sections.footer.blocks.navigation.settings.menu.label"
+          "type": "link_list",
+          "id": "menu",
+          "label": "t:sections.footer.blocks.navigation.settings.menu.label"
         },
         {
-          "type":"checkbox",
-          "id":"hide_mobile",
-          "label":"t:sections.footer.blocks.navigation.settings.hide_mobile.label"
+          "type": "checkbox",
+          "id": "hide_mobile",
+          "label": "t:sections.footer.blocks.navigation.settings.hide_mobile.label"
         }
       ]
     },
     {
-      "name":"t:sections.footer.blocks.newsletter.name",
-      "type":"newsletter",
-      "settings":[
+      "name": "t:sections.footer.blocks.newsletter.name",
+      "type": "newsletter",
+      "settings": [
         {
-          "type":"text",
-          "id":"news_title",
-          "label":"Newsletter title"
+          "type": "text",
+          "id": "news_title",
+          "label": "Newsletter title"
         },
         {
-          "type":"text",
-          "id":"sub_title",
-          "label":"Newsletter sub title"
+          "type": "text",
+          "id": "sub_title",
+          "label": "Newsletter sub title"
         },
         {
-          "type":"textarea",
-          "id":"desc",
-          "label":"Newsletter Description"
+          "type": "textarea",
+          "id": "desc",
+          "label": "Newsletter Description"
         },
         {
-          "type":"html",
-          "id":"klaviyo_nl",
-          "label":"klaviyo NL"
+          "type": "html",
+          "id": "klaviyo_nl",
+          "label": "klaviyo NL"
         },
         {
-          "type":"html",
-          "id":"klaviyo_en",
-          "label":"klaviyo EN"
+          "type": "html",
+          "id": "klaviyo_en",
+          "label": "klaviyo EN"
         },
         {
-          "type":"html",
-          "id":"klaviyo_fr",
-          "label":"klaviyo FR"
-        },			
+          "type": "html",
+          "id": "klaviyo_fr",
+          "label": "klaviyo FR"
+        },
         {
-          "type":"html",
-          "id":"klaviyo_de",
-          "label":"klaviyo DE"
-        }          
+          "type": "html",
+          "id": "klaviyo_de",
+          "label": "klaviyo DE"
+        }
       ]
     },
     {
-      "type":"usp",
-      "name":"USP",
-      "settings":[
+      "type": "usp",
+      "name": "USP",
+      "settings": [
         {
-          "type":"text",
-          "id":"usp_subtitle",
-          "label":"Subtitle"
+          "type": "text",
+          "id": "usp_subtitle",
+          "label": "Subtitle"
         },
         {
-          "type":"text",
-          "id":"usp_title",
-          "label":"Title"
-        },
+          "type": "text",
+          "id": "usp_title",
+          "label": "Title"
+        }
       ]
     }
   ]

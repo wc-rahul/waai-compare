@@ -1,263 +1,288 @@
-{% comment %} <div class="snippet-header-nav">
-  <ul class="list-menu list--inline" role="list">
-  {%- for link in section.settings.menu.links -%}
-    <li class="{% if link.active %}active {% endif %}{% if link.levels == 2 %}mega-list{% elsif link.levels == 1 %}dropdown-list{% endif %}">
-      <a href="{{link.url}}">{{link.title}}</a>
-      {%- if link.levels == 2 -%}
-      <div class="megamenu">
-        <div class="megamenu-inner">
-          <div class="container">
-            <div class="mega-main-grid row offset-1">
-              <div class="mega-left col-6 row">
-                <div class="mega-left-left col-4">
-                  {%- for child in link.links -%}
-                  {% if child.links.size == 0 %}
-                  <div class="mega-nav">
-                      <p class="mega-title"><a href="{{child.url}}">{{child.title}}</a></p>
+{% comment %}
+  <div class="snippet-header-nav">
+    <ul class="list-menu list--inline" role="list">
+    {%- for link in section.settings.menu.links -%}
+      <li class="{% if link.active %}active {% endif %}{% if link.levels == 2 %}mega-list{% elsif link.levels == 1 %}dropdown-list{% endif %}">
+        <a href="{{link.url}}">{{link.title}}</a>
+        {%- if link.levels == 2 -%}
+        <div class="megamenu">
+          <div class="megamenu-inner">
+            <div class="container">
+              <div class="mega-main-grid row offset-1">
+                <div class="mega-left col-6 row">
+                  <div class="mega-left-left col-4">
+                    {%- for child in link.links -%}
+                    {% if child.links.size == 0 %}
+                    <div class="mega-nav">
+                        <p class="mega-title"><a href="{{child.url}}">{{child.title}}</a></p>
+                    </div>
+                    {% endif %}
+                    {%- endfor -%}
                   </div>
-                  {% endif %}
-                  {%- endfor -%}   
-                </div>
-                <div class="mega-right-right col-8">
-                  {%- for child in link.links -%}
-                  {% if child.links.size > 0 %}
-                  <div class="mega-nav">
-                   <p class="mega-title"><a href="{{child.url}}">{{child.title}}</a></p>=============comment
-                    <p class="mega-title">{{child.title}}</p>
-                    <ul class="mega-listmenu" role="list">
-                      {%- for grand in child.links -%}
-                      <li><a href="{{grand.url}}">{{grand.title}}</a></li>
-                      {%- endfor -%}
-                    </ul>
-                  </div>
-                  {% endif %}
-                  {%- endfor -%}
-                </div>
-              </div>
-              {%- assign megacount = 0 -%}
-              {%- assign lnktitle = link.title | handle -%}                  
-              {%- for block in section.blocks -%}
-              	{%- if block.type == 'mega-images' -%}
-              		{%- assign mega_maintitle = block.settings.title | handle -%}                            
-                  	{%- if lnktitle == mega_maintitle -%}
-              		{%- for i in (1..3) -%}
-                      {%- capture temp_image -%}image_{{i}}{%- endcapture -%}
-                      	{%- assign mega_image = block.settings[temp_image] -%}
-                      {%- capture temp_title -%}title_{{i}}{%- endcapture -%}
-                      	{%- assign mega_title = block.settings[temp_title] -%}
-                      {%- capture temp_url -%}url_{{i}}{%- endcapture -%}
-                      	{%- assign mega_url = block.settings[temp_url] -%}              
-                      {%- if mega_image != blank or mega_title != blank or mega_url != blank -%}
-              			{%- assign megacount = megacount | plus:1 -%}
-              		  {%- endif -%}
-              		{%- endfor -%}
-              		{%- endif -%}              		
-              	{%- endif -%}
-              {%- endfor -%}
-              {%- if megacount > 0 -%}                
-              <div class="mega-right col-6" >                
-                <div class="row">
-
-                  {%- for block in section.blocks -%}
-                  	{%- if block.type == 'mega-images' -%}
-                  	  {%- assign mega_maintitle = block.settings.title | handle -%}
-                  	  {%- if lnktitle == mega_maintitle -%}
-                        {%- for i in (1..3) -%}
-                          {%- capture temp_image -%}image_{{i}}{%- endcapture -%}
-                              {%- assign mega_image = block.settings[temp_image] -%}
-                          {%- capture temp_video -%}mp_{{i}}{%- endcapture -%}
-                              {%- assign mega_mp = block.settings[temp_video] -%}
-                          {%- capture temp_title -%}title_{{i}}{%- endcapture -%}
-                              {%- assign mega_title = block.settings[temp_title] -%}
-                          {%- capture temp_url -%}url_{{i}}{%- endcapture -%}
-                              {%- assign mega_url = block.settings[temp_url] -%}
-                          {%- if mega_image != blank or mega_title != blank or mega_url != blank or mega_mp != blank -%}
-                          {%- if mega_image != blank or mega_mp != blank -%}
-                
-                            <div class="mega-image-grid col-6 total-grid-{{ i }} left{{ i }}">
-                              <div class="mega-image-box">
-                                {%- if mega_url != blank -%}
-                                <a href="{{mega_url}}" class="mega-image">
-                                {%- else -%}
-                                <div class="mega-image">
-                                {%- endif -%}
-                                  {%- if mega_image != blank -%}
-                                    {{mega_image | image_url:width:300 | image_tag : loading:'lazy' , class:'full-image'}}
-                                  {%- else -%}
-                                 ============== comment
-                                  <video muted loop autoplay playsinline  class="lazy">
-                                    <source src="{{- mega_mp -}}" type="video/mp4">
-                                  </video>
-                                 ============
-                                  {{- mega_mp | video_tag: controls: video_control, autoplay:true ,muted: true, loop: true, playsinline: true, preload: 'metadata', class:'' -}}
-                                  {% endif %}
-                                {%- if mega_url == blank -%}
-                                </div>
-                                {%- else -%}
-                                </a>
-                                {%- endif -%}
-                                {%- if mega_title != blank -%}
-                                <p class="mega_img_title">{{mega_title}}</p>
-                                {%- endif -%}
-                              </div>
-                            </div>
-
-                
-                          {% endif %}
-                          {%- endif -%}
+                  <div class="mega-right-right col-8">
+                    {%- for child in link.links -%}
+                    {% if child.links.size > 0 %}
+                    <div class="mega-nav">
+                     <p class="mega-title"><a href="{{child.url}}">{{child.title}}</a></p>=============comment
+                      <p class="mega-title">{{child.title}}</p>
+                      <ul class="mega-listmenu" role="list">
+                        {%- for grand in child.links -%}
+                        <li><a href="{{grand.url}}">{{grand.title}}</a></li>
                         {%- endfor -%}
-                  	  {%- endif -%}
-                  	{%- endif -%}
-                  {%- endfor -%}  
-                  
-                </div>             
+                      </ul>
+                    </div>
+                    {% endif %}
+                    {%- endfor -%}
+                  </div>
+                </div>
+                {%- assign megacount = 0 -%}
+                {%- assign lnktitle = link.title | handle -%}
+                {%- for block in section.blocks -%}
+                	{%- if block.type == 'mega-images' -%}
+                		{%- assign mega_maintitle = block.settings.title | handle -%}
+                    	{%- if lnktitle == mega_maintitle -%}
+                		{%- for i in (1..3) -%}
+                        {%- capture temp_image -%}image_{{i}}{%- endcapture -%}
+                        	{%- assign mega_image = block.settings[temp_image] -%}
+                        {%- capture temp_title -%}title_{{i}}{%- endcapture -%}
+                        	{%- assign mega_title = block.settings[temp_title] -%}
+                        {%- capture temp_url -%}url_{{i}}{%- endcapture -%}
+                        	{%- assign mega_url = block.settings[temp_url] -%}
+                        {%- if mega_image != blank or mega_title != blank or mega_url != blank -%}
+                			{%- assign megacount = megacount | plus:1 -%}
+                		  {%- endif -%}
+                		{%- endfor -%}
+                		{%- endif -%}
+                	{%- endif -%}
+                {%- endfor -%}
+                {%- if megacount > 0 -%}
+                <div class="mega-right col-6" >
+                  <div class="row">
+
+                    {%- for block in section.blocks -%}
+                    	{%- if block.type == 'mega-images' -%}
+                    	  {%- assign mega_maintitle = block.settings.title | handle -%}
+                    	  {%- if lnktitle == mega_maintitle -%}
+                          {%- for i in (1..3) -%}
+                            {%- capture temp_image -%}image_{{i}}{%- endcapture -%}
+                                {%- assign mega_image = block.settings[temp_image] -%}
+                            {%- capture temp_video -%}mp_{{i}}{%- endcapture -%}
+                                {%- assign mega_mp = block.settings[temp_video] -%}
+                            {%- capture temp_title -%}title_{{i}}{%- endcapture -%}
+                                {%- assign mega_title = block.settings[temp_title] -%}
+                            {%- capture temp_url -%}url_{{i}}{%- endcapture -%}
+                                {%- assign mega_url = block.settings[temp_url] -%}
+                            {%- if mega_image != blank or mega_title != blank or mega_url != blank or mega_mp != blank -%}
+                            {%- if mega_image != blank or mega_mp != blank -%}
+
+                              <div class="mega-image-grid col-6 total-grid-{{ i }} left{{ i }}">
+                                <div class="mega-image-box">
+                                  {%- if mega_url != blank -%}
+                                  <a href="{{mega_url}}" class="mega-image">
+                                  {%- else -%}
+                                  <div class="mega-image">
+                                  {%- endif -%}
+                                    {%- if mega_image != blank -%}
+                                      {{mega_image | image_url:width:300 | image_tag : loading:'lazy' , class:'full-image'}}
+                                    {%- else -%}
+                                   ============== comment
+                                    <video muted loop autoplay playsinline  class="lazy">
+                                      <source src="{{- mega_mp -}}" type="video/mp4">
+                                    </video>
+                                   ============
+                                    {{- mega_mp | video_tag: controls: video_control, autoplay:true ,muted: true, loop: true, playsinline: true, preload: 'metadata', class:'' -}}
+                                    {% endif %}
+                                  {%- if mega_url == blank -%}
+                                  </div>
+                                  {%- else -%}
+                                  </a>
+                                  {%- endif -%}
+                                  {%- if mega_title != blank -%}
+                                  <p class="mega_img_title">{{mega_title}}</p>
+                                  {%- endif -%}
+                                </div>
+                              </div>
+
+
+                            {% endif %}
+                            {%- endif -%}
+                          {%- endfor -%}
+                    	  {%- endif -%}
+                    	{%- endif -%}
+                    {%- endfor -%}
+
+                  </div>
+                </div>
+                {%- endif -%}
               </div>
-              {%- endif -%}
             </div>
           </div>
         </div>
-      </div>
-      {%- elsif link.levels == 1 -%}
-      <div class="dropdown-menu">
-        <ul role="list">
-        {%- for child in link.links -%}
-          <li><a href="{{child.url}}">{{child.title}}</a></li>
-        {%- endfor -%}
-        </ul>
-      </div>
-      {%- endif -%}
-    </li>
-  {%- endfor -%}
-  </ul>
-</div> {% endcomment %}
+        {%- elsif link.levels == 1 -%}
+        <div class="dropdown-menu">
+          <ul role="list">
+          {%- for child in link.links -%}
+            <li><a href="{{child.url}}">{{child.title}}</a></li>
+          {%- endfor -%}
+          </ul>
+        </div>
+        {%- endif -%}
+      </li>
+    {%- endfor -%}
+    </ul>
+  </div>
+{% endcomment %}
 
 <div class="snippet-header-nav bold">
   <ul class="list-menu list--inline" role="list">
-  {%- for link in section.settings.menu.links -%}
-    <li class="{% if link.active %}active {% endif %}{% if link.levels == 2 %}mega-list{% elsif link.levels == 1 %}dropdown-list{% endif %}">
-      <a href="{{link.url}}">{{link.title}}</a>
-     {% comment %}
-        {%- if link.levels == 2 -%}
-     {% endcomment %}
-      <div class="megamenu">
-        <div class="megamenu-inner">
-          <div class="container">
-            <div class="mega-main-grid row">
+    {%- for link in section.settings.menu.links -%}
+      <li class="{% if link.active %}active {% endif %}{% if link.levels == 2 %}mega-list{% elsif link.levels == 1 %}dropdown-list{% endif %}">
+        <a href="{{link.url}}">{{ link.title }}</a>
+        {% comment %}
+          {%- if link.levels == 2 -%}
+        {% endcomment %}
+        <div class="megamenu">
+          <div class="megamenu-inner">
+            <div class="container">
+              <div class="mega-main-grid row">
                 {%- assign megacount = 0 -%}
-              {%- assign lnktitle = link.title | handle -%}                  
-              {%- for block in section.blocks -%}
-              	{%- if block.type == 'mega-images' -%}
-              		{%- assign mega_maintitle = block.settings.title | handle -%}                            
-                  	{%- if lnktitle == mega_maintitle -%}
-              		{%- for i in (1..3) -%}
-                      {%- capture temp_image -%}image_{{i}}{%- endcapture -%}
-                      	{%- assign mega_image = block.settings[temp_image] -%}
-                      {%- capture temp_title -%}title_{{i}}{%- endcapture -%}
-                      	{%- assign mega_title = block.settings[temp_title] -%}
-                      {%- capture temp_url -%}url_{{i}}{%- endcapture -%}
-                      	{%- assign mega_url = block.settings[temp_url] -%}              
-                      {%- if mega_image != blank or mega_title != blank or mega_url != blank -%}
-              			{%- assign megacount = megacount | plus:1 -%}
-              		  {%- endif -%}
-              		{%- endfor -%}
-              		{%- endif -%}              		
-              	{%- endif -%}
-              {%- endfor -%}
-              
-              <div class="mega-left  row {% if megacount == 1 or megacount < 0 %}one-mega {% elsif megacount == 2  %} two-mega {% elsif megacount == 3 %}two-mega {% else %} normal-grid {% endif %}">
-                <div class="mega-item-wrap">
-                   {%- for child in link.links -%}
+                {%- assign lnktitle = link.title | handle -%}
+                {%- for block in section.blocks -%}
+                  {%- if block.type == 'mega-images' -%}
+                    {%- assign mega_maintitle = block.settings.title | handle -%}
+                    {%- if lnktitle == mega_maintitle -%}
+                      {%- for i in (1..3) -%}
+                        {%- capture temp_image -%}image_{{i}}{%- endcapture -%}
+                        {%- assign mega_image = block.settings[temp_image] -%}
+                        {%- capture temp_title -%}title_{{i}}{%- endcapture -%}
+                        {%- assign mega_title = block.settings[temp_title] -%}
+                        {%- capture temp_url -%}url_{{i}}{%- endcapture -%}
+                        {%- assign mega_url = block.settings[temp_url] -%}
+                        {%- if mega_image != blank or mega_title != blank or mega_url != blank -%}
+                          {%- assign megacount = megacount | plus: 1 -%}
+                        {%- endif -%}
+                      {%- endfor -%}
+                    {%- endif -%}
+                  {%- endif -%}
+                {%- endfor -%}
+
+                <div class="mega-left  row {% if megacount == 1 or megacount < 0 %}one-mega {% elsif megacount == 2  %} two-mega {% elsif megacount == 3 %}two-mega {% else %} normal-grid {% endif %}">
+                  <div class="mega-item-wrap">
+                    {%- for child in link.links -%}
                       {% if child.links.size == 0 %}
-                          <div class="mega-nav">
-                           <p class="mega-title">{{child.title}}</p>
-                          </div>
+                        <div class="mega-nav">
+                          <p class="mega-title">{{ child.title }}</p>
+                        </div>
                       {% endif %}
-                  {%- endfor -%}
-                  {%- for child in link.links -%}
-                    {% if child.links.size > 0 %} 
-                      <div class="mega-nav">
-                        <p class="mega-title">{{child.title}}</p>
+                    {%- endfor -%}
+                    {%- for child in link.links -%}
+                      {% if child.links.size > 0 %}
+                        <div class="mega-nav">
+                          <p class="mega-title">{{ child.title }}</p>
                           <ul class="mega-listmenu" role="list">
                             {%- for grand in child.links -%}
-                            <li><a href="{{grand.url}}">{{grand.title}}</a></li>
+                              <li>
+                                <a href="{{grand.url}}">{{ grand.title }}</a>
+                              </li>
                             {%- endfor -%}
                           </ul>
-                      </div>
-                     {% endif %}
-                  {%- endfor -%}
+                        </div>
+                      {% endif %}
+                    {%- endfor -%}
+                  </div>
                 </div>
-              </div>
-              {%- if megacount > 0 -%}                
-              <div class="mega-right {% if megacount == 1 %}one-mega {% elsif megacount == 2 %}two-mega {% elsif megacount == 3 %} two-mega{% endif %}" >                
-                <div class="row">
-
-                  {%- for block in section.blocks -%}
-                  	{%- if block.type == 'mega-images' -%}
-                  	  {%- assign mega_maintitle = block.settings.title | handle -%}
-                  	  {%- if lnktitle == mega_maintitle -%}
-                        {%- for i in (1..3) -%}
-                          {%- capture temp_image -%}image_{{i}}{%- endcapture -%}
+                {%- if megacount > 0 -%}
+                  <div class="mega-right {% if megacount == 1 %}one-mega {% elsif megacount == 2 %}two-mega {% elsif megacount == 3 %} two-mega{% endif %}">
+                    <div class="row">
+                      {%- for block in section.blocks -%}
+                        {%- if block.type == 'mega-images' -%}
+                          {%- assign mega_maintitle = block.settings.title | handle -%}
+                          {%- assign mega_media_type = block.settings.media_type -%}
+                          {%- if lnktitle == mega_maintitle -%}
+                            {%- for i in (1..3) -%}
+                              {%- capture temp_image -%}image_{{i}}{%- endcapture -%}
                               {%- assign mega_image = block.settings[temp_image] -%}
-                          {%- capture temp_video -%}mp_{{i}}{%- endcapture -%}
+                              {%- capture temp_video -%}mp_{{i}}{%- endcapture -%}
                               {%- assign mega_mp = block.settings[temp_video] -%}
-                          {%- capture temp_title -%}title_{{i}}{%- endcapture -%}
+                              {%- capture temp_title -%}title_{{i}}{%- endcapture -%}
                               {%- assign mega_title = block.settings[temp_title] -%}
-                          {%- capture temp_url -%}url_{{i}}{%- endcapture -%}
+                              {%- capture temp_url -%}url_{{i}}{%- endcapture -%}
                               {%- assign mega_url = block.settings[temp_url] -%}
-                          {%- if mega_image != blank or mega_title != blank or mega_url != blank or mega_mp != blank -%}
-                          {%- if mega_image != blank or mega_mp != blank -%}
-                
-                            <div class="mega-image-grid  total-grid-{{ i }} left{{ i }}">
-                              <div class="mega-image-box">
-                                {%- if mega_url != blank -%}
-                                  <a href="{{mega_url}}" class="mega-image">
-                                {%- else -%}
-                                  <div class="mega-image">
-                                {%- endif -%}
-                                  {%- if mega_image != blank -%}
-                                    {{mega_image | image_url:width:300 | image_tag : loading:'lazy' , class:'full-image'}}
-                                  {%- else -%}
-                                    {{- mega_mp | video_tag: controls: video_control, autoplay:true ,muted: true, loop: true, playsinline: true, preload: 'metadata', class:'' -}}
-                                  {% endif %}
-                                  {%- if mega_url == blank -%}
+                              {%- if mega_image != blank
+                                or mega_title != blank
+                                or mega_url != blank
+                                or mega_mp != blank
+                              -%}
+                                {%- if mega_image != blank or mega_mp != blank -%}
+                                  <div class="mega-image-grid  total-grid-{{ i }} left{{ i }}">
+                                    <div class="mega-image-box">
+                                      {%- if mega_url != blank -%}
+                                        <a href="{{mega_url}}" class="mega-image">
+                                      {%- else -%}
+                                        <div class="mega-image">
+                                      {%- endif -%}
+                                      {%- if mega_media_type == 'image' -%}
+                                        {%- if mega_image != blank -%}
+                                          {{
+                                            mega_image
+                                            | image_url: width: 300
+                                            | image_tag: loading: 'lazy', class: 'full-image'
+                                          }}
+                                        {%- else -%}
+                                          {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                                        {%- endif -%}
+                                      {%- elsif mega_media_type == 'mp4' -%}
+                                        {%- if mega_mp != blank -%}
+                                          {{-
+                                            mega_mp
+                                            | video_tag:
+                                              controls: video_control,
+                                              autoplay: true,
+                                              muted: true,
+                                              loop: true,
+                                              playsinline: true,
+                                              preload: 'metadata',
+                                              class: ''
+                                          -}}
+                                        {%- else -%}
+                                          {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+                                        {% endif %}
+                                      {%- endif -%}
+                                      {%- if mega_url == blank -%}
+                                        </div>
+                                      {%- else -%}
+                                        </a>
+                                      {%- endif -%}
+                                      {%- if mega_title != blank -%}
+                                        <p class="mega_img_title bold">{{ mega_title }}</p>
+                                      {%- endif -%}
                                     </div>
-                                  {%- else -%}
-                                </a>
-                                {%- endif -%}
-                                {%- if mega_title != blank -%}
-                                <p class="mega_img_title bold">{{mega_title}}</p>
-                                {%- endif -%}
-                              </div>
-                            </div>
-
-                
-                          {% endif %}
+                                  </div>
+                                {% endif %}
+                              {%- endif -%}
+                            {%- endfor -%}
                           {%- endif -%}
-                        {%- endfor -%}
-                  	  {%- endif -%}
-                  	{%- endif -%}
-                  {%- endfor -%}  
-                  
-                </div>             
+                        {%- endif -%}
+                      {%- endfor -%}
+                    </div>
+                  </div>
+                {%- endif -%}
               </div>
-              {%- endif -%}
             </div>
           </div>
         </div>
-      </div>
-    {% comment %}
-       {%- elsif link.levels == 1 -%}
-      <div class="dropdown-menu">
-        <ul role="list">
-        {%- for child in link.links -%}
-          <li><a href="{{child.url}}">{{child.title}}</a></li>
-        {%- endfor -%}
-        </ul>
-      </div>
-      {%- endif -%}
-    {% endcomment %}
-     
-    </li>
-  {%- endfor -%}
+        {% comment %}
+           {%- elsif link.levels == 1 -%}
+          <div class="dropdown-menu">
+            <ul role="list">
+            {%- for child in link.links -%}
+              <li><a href="{{child.url}}">{{child.title}}</a></li>
+            {%- endfor -%}
+            </ul>
+          </div>
+          {%- endif -%}
+        {% endcomment %}
+      </li>
+    {%- endfor -%}
   </ul>
 </div>

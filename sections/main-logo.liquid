@@ -2,51 +2,52 @@
 
 <section class="section-main-logo section-id-{{section.id}}">
   <div class="top_title">
-    <p class="italic">{{ section.settings.title }}</p>
+    <h4 class="bold dot-title">{{ section.settings.title }}</h4>
   </div>
   <div class="main_logo">
     {% for block in section.blocks %}
       <div class="sinagl_logo">
         <a href="{{ block.settings.url }}" target="_blank">
           {% if block.settings.svg != blank %}
-          {{ block.settings.svg }}
-        {% elsif block.settings.png %}
-          {% assign img = block.settings.png %}
-          {% assign intrinsic_w = img.width | default: 300 %}
-          {% assign intrinsic_h = img.height | default: 30 %}
-          {% assign desired_h = 30 %}
-          {% assign display_w = intrinsic_w | times: desired_h | divided_by: intrinsic_h | round | times: 2 %}
-          <img src="{{ img | image_url: width: display_w }}" alt="logo" width="{{ display_w }}" height="{{ desired_h }}" style="height: {{ desired_h }}px; width: auto;">
-        {% endif %}
+            {{ block.settings.svg }}
+          {% elsif block.settings.png %}
+            {% assign img = block.settings.png %}
+            {% assign intrinsic_w = img.width | default: 300 %}
+            {% assign intrinsic_h = img.height | default: 30 %}
+            {% assign desired_h = 30 %}
+            {% assign display_w = intrinsic_w | times: desired_h | divided_by: intrinsic_h | round | times: 2 %}
+            <img
+              src="{{ img | image_url: width: display_w }}"
+              alt="logo"
+              width="{{ display_w }}"
+              height="{{ desired_h }}"
+              style="height: {{ desired_h }}px; width: auto;"
+            >
+          {% endif %}
         </a>
       </div>
     {% endfor %}
   </div>
 </section>
 
-
 <script>
-
-  $(document).ready(function(){
-
+  $(document).ready(function () {
     var width = $(window).width() - 300;
     var section = $('.main_logo').width();
-    console.log("Window width: " + width);
-    console.log("Section width: " + section);
+    console.log('Window width: ' + width);
+    console.log('Section width: ' + section);
 
-    if(section > width){
-      $(function(){
+    if (section > width) {
+      $(function () {
         $('.main_logo').infiniteslide({
-          'speed': 50,
-          'direction': 'left',
-          'pauseonhover': true,
-          'responsive': false,
-          'clone': 3
+          speed: 50,
+          direction: 'left',
+          pauseonhover: true,
+          responsive: false,
+          clone: 3,
         });
       });
     }
-
-    
 
     // var length = $('.sinagl_logo').length
     // if(length > 9){
@@ -58,53 +59,50 @@
     //       'responsive': false,
     //       'clone': 3
     //     });
-    //   }); 
+    //   });
     // }
-    
   });
-  
 </script>
 
-
 {% schema %}
-  {
-    "name": "main logo section",
-    "settings": [
-      {
-        "type":"text",
-        "id":"title",
-        "label":"Title"
-      }
-    ],
-    "blocks":[
-      {
-        "name":"Add logo",
-        "type":"svg",
-        "settings":[
-          {
-            "type":"html",
-            "id":"svg",
-            "label":"svg logo code"
-          },
-          {
-            "type":"image_picker",
-            "id":"png",
-            "label":"png logo"
-          },
-          {
-            "type":"url",
-            "id":"url",
-            "label":"logo link"
-          }
-        ]
-      }
-    ],
-    "presets":[
-      {
-        "name":"main logo section"
-      }
-    ]
-  }
+{
+  "name": "main logo section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Add logo",
+      "type": "svg",
+      "settings": [
+        {
+          "type": "html",
+          "id": "svg",
+          "label": "svg logo code"
+        },
+        {
+          "type": "image_picker",
+          "id": "png",
+          "label": "png logo"
+        },
+        {
+          "type": "url",
+          "id": "url",
+          "label": "logo link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "main logo section"
+    }
+  ]
+}
 {% endschema %}
 
 {% stylesheet %}

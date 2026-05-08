@@ -2,10 +2,10 @@
 .sb_list{display:flex;overflow-x:auto;white-space:nowrap;}
 .sb_list li{margin-right:20px;}
 .sb_list li.active a{color:var(--secondary-deep-blue);font-weight:700;}
-.sb_list a{padding:20px 0;line-height:21.6px;color:var(--color-sgrey);}
+.sb_list a{padding:20px 0;color:var(--primary-black);}
 .sb_list::-webkit-scrollbar{height:1px;}
-.sb_list::-webkit-scrollbar-thumb{background:var(--color-sgrey);}
-.sb_list::-webkit-scrollbar-track{background:var(--color-cgrey);}
+.sb_list::-webkit-scrollbar-thumb{background:var(--secondary-light-blue,#84C1D6);}
+.sb_list::-webkit-scrollbar-track{background:transparent;}
 
 @media screen and (max-width:767px){
 .submenu_main{padding-left:16px;margin-bottom:16px;position:relative;}

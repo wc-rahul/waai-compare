@@ -2,7 +2,7 @@
 .accordian-wrap.active .accordian-content{opacity:1;}
 .section-faq {background-color: var(--color-lcreme);padding-top: 60px;padding-bottom: 91px;}
 .faq-main .text-left h1{font-size: 18px;}
-.faq-cat-title {font-style: italic;margin-bottom: 15px;line-height: 21.6px;}
+.faq-cat-title {font-style: italic;margin-bottom: 15px;}
 .faq-cat-title,.section-main-page .page-content h6:not(.accordian-title){font-family:var(--font-secondary);font-size:12px;}
 .accordian-title{display:flex;align-items:center;justify-content:space-between;cursor:pointer;}
 .snippet-faq-block{margin-bottom:60px;}

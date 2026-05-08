@@ -198,7 +198,7 @@ input:focus,textarea:focus {border-color: var(--primary-black);color: var(--prim
   .snippet-product-grid:not(.custom) .product_description .desc_right {width:unset;text-align: unset;}
   .snippet-product-grid:not(.custom) .product_description .desc_left {width:unset;text-align: unset;}
   .snippet-product-grid:not(.custom) .pro_title a, .snippet-product-grid:not(.custom) .pro_price, .snippet-product-grid:not(.custom) p.pro_title.last {line-height:160%}
-  .snippet-product-grid:not(.custom) .pro_price, .snippet-product-grid:not(.custom) p.pro_title.last {margin-top:4px!important}
+  /* .snippet-product-grid:not(.custom) .pro_price, .snippet-product-grid:not(.custom) p.pro_title.last {margin-top:4px!important} */
 }
 .llm-accessible {position: absolute; clip: rect(1px, 1px, 1px, 1px); clip-path: inset(50%); height: 1px; width: 1px; overflow: hidden; white-space: nowrap;}
 /* Global Mobile Scrollbar */

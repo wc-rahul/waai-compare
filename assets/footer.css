@@ -1,10 +1,11 @@
 #shopify-section-footer{margin-top:auto;}
 .footer-navigation ul li a{padding:4px 0px;}
+.footer-navigation ul li a:hover {color: var(--secondary-deep-blue); font-weight: 700; }
 .footer-navigation ul li:first-child a{padding-top:0px}
 .footer-navigation ul li:last-child a{padding-bottom:0px}
 .copyright-row{display:flex;justify-content:space-between;align-items:center;}
 .footer-payment{display:flex;}
-.ftr-inr-title{margin-bottom:16px;}
+.ftr-inr-title{margin-bottom:20px;}
 .footer-bottom{background:var(--secondary-deep-blue);color:var(--primary-white);position:absolute;z-index:-1;width:100%}
 .section-footer{position:relative;z-index:-1}
 .footer_fixed .section-footer{z-index:0}
@@ -23,6 +24,7 @@
 .footer-newsletter-wrap{background:var(--secondary-red);color:var(--primary-white);}
 
 .footer-usp{display:flex;border-bottom:1px solid var(--secondary-red);}
+body.home-index .footer-usp { display: none; }
 .footer-usp-wrap{flex:1;display:flex;gap:4px;flex-direction:column;position:relative;}
 .footer-usp-wrap:not(:last-child):after{content:"";position:absolute;width:8px;height:8px;background:var(--primary-black);}
 @media(min-width:992px){
@@ -37,7 +39,7 @@
   .footer-bottom{padding:0 40px}
   .footer-newsletter span.subtext{max-width:345px;}
   .footer-usp{gap:8px;padding:40px 0;}
-  .footer-usp-wrap:not(:last-child):after{top:50%;right:-8px;transform:translateY(-50%);}
+  .footer-usp-wrap:not(:last-child):after{top:50%;right:-8px;transform:translateY(-50%);padding:6px 0;}
 }
 @media(min-width:1200px){
   .footer-nav-wrap,.footer-newsletter-wrap{padding:40px;}

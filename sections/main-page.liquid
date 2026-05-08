@@ -39,8 +39,7 @@
       {% if section.blocks.size > 0 %}
         <div class="faq_main">
           {% if section.settings.faq_title != blank %}
-            <h3 class="h3 cm-title none_991">{{ section.settings.faq_title }}</h3>
-            <h3 class="h4 cm-title block_991">{{ section.settings.faq_title }}</h3>
+            <h3 class="cm-title">{{ section.settings.faq_title }}</h3>
           {% endif %}
           <div class="faq-wrap">
             {%- render 'faq-page-block', block: block -%}

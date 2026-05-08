@@ -2,17 +2,20 @@ body.page-bezorging .ship_faq{margin-top: 80px;}
 .ship_faq .accordian-wrap{border-top: 1px solid var(--secondary-light-blue);padding: 16px 0;margin:0;}
 .ship_faq .accordian-wrap:last-child {border-bottom: 1px solid var(--secondary-light-blue);}
 .section-main-page .page-content .ship_faq .ship-wrap .accordian-title{margin-bottom:0;}
-.ac-title {font-family: var(--font-secondary);margin-bottom: 15px;}
+.ac-title{margin-bottom:20px;}
 .ac-cnt {display: flex;margin-bottom: 8px;}
-.ac-cnt .time-txt {color: var(--secondary-dark-grey);width: 21%;margin-right: 5px;word-wrap: break-word;}
-.ac-cnt + .ac-cnt {margin-bottom: 0;}
-.ac-btn .btn{padding: 13px 39px;background-color: var(--color-cgrey);margin-bottom: 50px;}
+.ac-cnt .time-txt{color:var(--secondary-dark-grey);width:21%;min-width:95px;margin-right:20px;word-wrap:break-word;}
+.ac-cnt + .ac-cnt {margin-bottom:32px;}
+.cost-txt a::after{display:none;}
+.ac-btn .btn{padding: 13px 39px;background-color: var(--color-cgrey);margin-bottom:20px;}
+.accordian-content .btn{width:fit-content;}
 @media screen and (min-width:768px){
 .section-main-page .page-content .ship_faq{max-width:555px;}
 }
 
 @media screen and (max-width:767px){
-body.page-bezorging .ship_faq {margin-top:72px;}
-.ac-cnt .time-txt {width: 28%;}
-.ac-btn .btn {margin-bottom: 30px;}
+body.page-bezorging .ship_faq {margin-top:0;}
+  body.page-bezorging .ship_faq{margin-top:50px;}
+  .ac-cnt .time-txt{width:28%;min-width:95px;}
+  .ac-btn .btn{margin-bottom:30px;}
 }

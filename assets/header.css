@@ -165,14 +165,20 @@ li.inner-menu.level-2.active ~ .mega-right-mobile{display:none;}
 .mega-nav:nth-child(6){grid-area:sixth;}
 
 .mega-nav{height:fit-content;display:flex;flex-direction:column;gap:12px;}
-.mega-image-grid{width:100%;}
+.mega-image-grid{min-width: 190px; width: 100%;}
+@media(min-width:1024px){
+  .mega-image-grid{min-width: 300px; width: 100%;}
+}
 .mega-listmenu a{transition:opacity 0.3s ease;font-weight:300;padding:4px 0;}
 .home-index header.section-header .mega-listmenu a:hover{color:var(--secondary-deep-blue);font-weight:700;}
 a.mega-image:before{content:'';position: absolute;width: 100%;height: 100%;left: 0;right: 0;z-index: 1;top: 0;bottom: 0;background:var(--overlay-overlay-8);}
 .mega-main-grid{display:flex;gap:40px;flex-wrap:nowrap;}
 .mega-left.one-mega,.normal-grid{grid-column:span 9;}
-.mega-left.two-mega,.mega-left{flex:1;}
-.mega-right.one-mega{flex:0 0 22.059%;max-width:22.059%;}
+.mega-left.two-mega,.mega-left{flex:auto;}
+.mega-right.one-mega{
+  /* flex:0 0 22.059%;max-width:22.059%; */
+  flex: 1;
+}
 .mega-right.two-mega{grid-column:span 5;}
 .sub-nav-title{padding:4px 20px;}
 .menu-drawer-inner{display: flex;flex-direction: column;flex:1}
@@ -236,8 +242,8 @@ body:has(.active-search) .main-search-result{top:calc(100% + 54px)!important;}
   .mega-image-grid .mega-image-box .mega-image{padding-bottom:120.67%;}
   .search_recommended{display:flex;gap:20px;padding:20px 40px 40px;}
   .search_suggestion ul{gap:8px;}
-  .search_recommended_wrap{flex:0 0 calc(calc(76.1026% - 20px) - 20px);max-width:calc(calc(76.1026% - 20px) - 20px);}
-  .search_suggestion,.active-search:has(.no_result_status){flex:0 0 23.8974%;max-width:23.8974%;}
+  .search_recommended_wrap{flex:0 0 calc(calc(75.36700% - 10px));max-width:calc(calc(75.36700% - 10px));}
+  .search_suggestion,.active-search:has(.no_result_status){flex:0 0 calc(24.633% - 10px);max-width:calc(24.633% - 10px);}
   .search_recommended .no_result_status{padding:0;}
   .search_recommended_head{padding-bottom:20px;}
   .main-search-result{top:calc(100% + 55px);overflow-x:hidden;max-height: calc(80vh - 49px);}

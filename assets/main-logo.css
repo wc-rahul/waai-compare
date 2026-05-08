@@ -1,8 +1,7 @@
-.section-main-logo{padding:60px 0;text-align:center;background:var(--color-lcreme);overflow:hidden;}
-.section-main-logo .top_title p{line-height:150%}
-.main_logo{display:flex; gap:45px; align-items:center;justify-content:center;flex-wrap:wrap;width:max-content;margin:0 auto;margin-top:30px;flex-wrap:wrap}
-
-
+.section-main-logo{padding:40px 0;text-align:center;background:var(--color-lcreme);overflow:hidden;border-bottom: 1px solid var(--secondary-red);}
+.section-main-logo .top_title h4{display: inline;}
+.main_logo{display:flex; gap:45px; align-items:center;justify-content:center;flex-wrap:wrap;width:max-content;margin:0 auto;margin-top:20px;flex-wrap:wrap}
+.main_logo .sinagl_logo a{min-width: 158px;min-height: 68px;display: flex;align-items: center;justify-content: center;}
 @media(max-width:991px){
-  .section-main-logo{padding:48px 0 72px 0; position: relative; z-index: 1;}
+  .section-main-logo{padding:40px 0 40px 0; position: relative; z-index: 1;}
 }

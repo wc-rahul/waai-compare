@@ -1,39 +1,46 @@
 {%- liquid
-	if block.reposnsive_option == 'show_mobile'
-    	assign responsive = 'd-block d-lg-none'
-    elsif block.reposnsive_option == 'show_desktop'
-    	assign responsive = 'd-none d-lg-block'
-    else
-    endif
+  if block.reposnsive_option == 'show_mobile'
+    assign responsive = 'd-block d-lg-none'
+  elsif block.reposnsive_option == 'show_desktop'
+    assign responsive = 'd-none d-lg-block'
+  else
+
+  endif
 -%}
-<div class="parallax-element  media-row_{{ loop_index }} {{responsive}} snippet-media-row snippet-media{{block.id}} {% if block.type == 'video' %}snippet-video{% endif %}" {%- if block.advanced -%}style="grid-column: span {{block.column_count}};"{%- endif -%}
- data-mobile-y="{{ data-mobile-y }}" data-mobile-from-y="{{ data-mobile-from-y }}" data-y="{{ data-y }}" data-from-y="{{ data-from-y }}"
-  
-  >
+<div
+  class="parallax-element  media-row_{{ loop_index }} {{responsive}} snippet-media-row snippet-media{{block.id}} {% if block.type == 'video' %}snippet-video{% endif %}"
+  {%- if block.advanced -%}
+    style="grid-column: span {{block.column_count}};"
+  {%- endif -%}
+  data-mobile-y="{{ data-mobile-y }}"
+  data-mobile-from-y="{{ data-mobile-from-y }}"
+  data-y="{{ data-y }}"
+  data-from-y="{{ data-from-y }}"
+>
   {%- if block.url != blank -%}
-  <a href="{{block.url}}" class="snippet-media-inner">
+    <a href="{{block.url}}" class="snippet-media-inner">
   {%- else -%}
-  <div class="snippet-media-inner">
+    <div class="snippet-media-inner">
   {%- endif -%}
   {%- liquid
-  	assign media_image = block.image
-  	assign mob_media_image = block.mobile_image
-  	assign caption_layout = false
+    assign media_image = block.image
+    assign mob_media_image = block.mobile_image
+    assign caption_layout = false
     if block.title != blank or block.paragraph != blank or block.button_label != blank
-  		assign caption_layout = true
-  	endif
+      assign caption_layout = true
+    endif
   -%}
   {%- if block.caption_color != blank or block.overlay != blank -%}
-  <style>
-    {%- if block.caption_color != blank -%}
-    {%- unless block.caption_color == 'rgba(0,0,0,0)' -%}
-    .snippet-media{{block.id}}{color:{{block.caption_color}};}
-    {%- endunless -%}
-    {%- endif -%}
-    {%- if block.overlay != blank -%}
-    .snippet-media{{block.id}} .snippet-media-inner:after{background:{{block.overlay}};}
-    {%- endif -%}
-  </style>
+    <style>
+      {%- if block.caption_color != blank -%}
+      {%- unless block.caption_color == 'rgba(0,0,0,0)' -%}
+      .snippet-media{{block.id}}{color:{{block.caption_color}};}
+      {%- endunless -%}
+      {%- endif -%}
+      {%- if block.overlay != blank -%}
+      .snippet-media{{block.id}} .snippet-media-inner:after{background:{{block.overlay}};}
+      {%- endif -%}
+    </style>
   {%- endif -%}
   {%- capture captionpart -%}
   <div class="media-caption vertical-middle mobile-vertical-top">
@@ -41,7 +48,7 @@
       {%- if block.title != blank -%}
       <div class="rte desc"><p>{{ block.title }}</p></div>
       {%- endif -%}
-       {%- if block.title != blank -%}
+      {%- if block.paragraph != blank -%}
       <h3>{{ block.paragraph }}</h3>
       {%- endif -%}
       {%- if block.url != blank and block.button_label != blank -%}
@@ -51,79 +58,79 @@
   </div>
   {%- endcapture -%}
   {%- comment -%}<!------------------------Image---------------------------->{%- endcomment -%}
-      <div class="snippet-media-box parallax-element">
-          {%- if media_image != blank or mob_media_image != blank -%}
-            {%- assign fallback_image = media_image | default: mob_media_image -%}
+  <div class="snippet-media-box parallax-element">
+    {%- if media_image != blank or mob_media_image != blank -%}
+      {%- assign fallback_image = media_image | default: mob_media_image -%}
 
-{%- liquid
-  if loop_index == 2
-    assign image_sizes = '(max-width: 575px) 58vw, 300px'
-    assign fallback_src_width = 300
-  else
-    assign image_sizes = '(max-width: 575px) 86vw, 356px'
-    assign fallback_src_width = 356
-  endif
--%}
+      {%- liquid
+        if loop_index == 2
+          assign image_sizes = '(max-width: 575px) 58vw, 300px'
+          assign fallback_src_width = 300
+        else
+          assign image_sizes = '(max-width: 575px) 86vw, 356px'
+          assign fallback_src_width = 356
+        endif
+      -%}
 
-<picture class="snippet-media-picture">
-  {%- if mob_media_image != blank -%}
-    <source
-      media="(max-width: 575px)"
-      srcset="
-        {%- if loop_index == 2 -%}
-          {{ mob_media_image | image_url: width: 240 }} 240w,
-          {{ mob_media_image | image_url: width: 300 }} 300w,
-          {{ mob_media_image | image_url: width: 360 }} 360w,
-          {{ mob_media_image | image_url: width: 414 }} 414w,
-          {{ mob_media_image | image_url: width: 480 }} 480w
-        {%- else -%}
-          {{ mob_media_image | image_url: width: 320 }} 320w,
-          {{ mob_media_image | image_url: width: 356 }} 356w,
-          {{ mob_media_image | image_url: width: 414 }} 414w,
-          {{ mob_media_image | image_url: width: 480 }} 480w,
-          {{ mob_media_image | image_url: width: 640 }} 640w
+      <picture class="snippet-media-picture">
+        {%- if mob_media_image != blank -%}
+          <source
+            media="(max-width: 575px)"
+            srcset="
+              {%- if loop_index == 2 -%}
+                {{ mob_media_image | image_url: width: 240 }} 240w,
+                {{ mob_media_image | image_url: width: 300 }} 300w,
+                {{ mob_media_image | image_url: width: 360 }} 360w,
+                {{ mob_media_image | image_url: width: 414 }} 414w,
+                {{ mob_media_image | image_url: width: 480 }} 480w
+              {%- else -%}
+                {{ mob_media_image | image_url: width: 320 }} 320w,
+                {{ mob_media_image | image_url: width: 356 }} 356w,
+                {{ mob_media_image | image_url: width: 414 }} 414w,
+                {{ mob_media_image | image_url: width: 480 }} 480w,
+                {{ mob_media_image | image_url: width: 640 }} 640w
+              {%- endif -%}
+            "
+            sizes="{{ image_sizes }}"
+          >
         {%- endif -%}
-      "
-      sizes="{{ image_sizes }}"
-    >
-  {%- endif -%}
 
-  <img
-    src="{{ fallback_image | image_url: width: fallback_src_width }}"
-    srcset="
-      {%- if loop_index == 2 -%}
-        {{ fallback_image | image_url: width: 240 }} 240w,
-        {{ fallback_image | image_url: width: 300 }} 300w,
-        {{ fallback_image | image_url: width: 360 }} 360w,
-        {{ fallback_image | image_url: width: 414 }} 414w,
-        {{ fallback_image | image_url: width: 480 }} 480w
-      {%- else -%}
-        {{ fallback_image | image_url: width: 320 }} 320w,
-        {{ fallback_image | image_url: width: 356 }} 356w,
-        {{ fallback_image | image_url: width: 414 }} 414w,
-        {{ fallback_image | image_url: width: 480 }} 480w,
-        {{ fallback_image | image_url: width: 640 }} 640w
-      {%- endif -%}
-    "
-    sizes="{{ image_sizes }}"
-    alt="{{ fallback_image.alt | escape }}"
-    loading="lazy"
-    data-scroll-zoom
-    class="full-row-media"
-    width="{{ fallback_image.width }}"
-    height="{{ fallback_image.height }}"
-  >
-</picture>
-          {%- else -%}
-            {{ 'image' | placeholder_svg_tag: 'full-row-media placeholder-svg' }}
-          {%- endif -%}
-      </div>
-      {%- if caption_layout -%}
-      {{captionpart}}
-      {%- endif -%}
-  {%- if block.url == blank -%}
+        <img
+          src="{{ fallback_image | image_url: width: fallback_src_width }}"
+          srcset="
+            {%- if loop_index == 2 -%}
+              {{ fallback_image | image_url: width: 240 }} 240w,
+              {{ fallback_image | image_url: width: 300 }} 300w,
+              {{ fallback_image | image_url: width: 360 }} 360w,
+              {{ fallback_image | image_url: width: 414 }} 414w,
+              {{ fallback_image | image_url: width: 480 }} 480w
+            {%- else -%}
+              {{ fallback_image | image_url: width: 320 }} 320w,
+              {{ fallback_image | image_url: width: 356 }} 356w,
+              {{ fallback_image | image_url: width: 414 }} 414w,
+              {{ fallback_image | image_url: width: 480 }} 480w,
+              {{ fallback_image | image_url: width: 640 }} 640w
+            {%- endif -%}
+          "
+          sizes="{{ image_sizes }}"
+          alt="{{ fallback_image.alt | escape }}"
+          loading="lazy"
+          data-scroll-zoom
+          class="full-row-media"
+          width="{{ fallback_image.width }}"
+          height="{{ fallback_image.height }}"
+        >
+      </picture>
+    {%- else -%}
+      {{ 'image' | placeholder_svg_tag: 'full-row-media placeholder-svg' }}
+    {%- endif -%}
   </div>
+  {%- if caption_layout -%}
+    {{ captionpart }}
+  {%- endif -%}
+  {%- if block.url == blank -%}
+    </div>
   {%- else -%}
-  </a>
+    </a>
   {%- endif -%}
 </div>
