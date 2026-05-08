@@ -23,7 +23,7 @@
     "mob_heading_4": 18,
     "mob_heading_5": 14,
     "suggestion": "Lab diamonds\nEar charms\nParels",
-    "search_recommended_title": "Ear charms",
+    "search_recommended_title": "Suggested",
     "search_recommended_products": [
       "stud-earrings-7639ydi-14k-gold-diamond",
       "letter-collier-3155ygo-14k-geelgoud",
@@ -183,7 +183,7 @@
     "enable_snow_effect": false,
     "swym_advanced_collections_wishlist_enabled": true,
     "swym_header_icon_enabled": true,
-    "swym_header_icon_show_count": true,
+    "swym_header_icon_show_count": false,
     "swym_header_icon_custom_html": "",
     "swym_header_icon_count_bubble_html": "",
     "swym_header_icon_custom_css": "",
