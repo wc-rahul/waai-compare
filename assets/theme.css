@@ -131,7 +131,7 @@ input:focus,textarea:focus {border-color: var(--primary-black);color: var(--prim
 .media-caption{position:absolute;left:0;right:0;z-index:1;padding:31px 40px}
 .media-caption-inner{width:100%;max-width:440px;}
 .media-caption-inner{position:relative;z-index:1;}
-.media-caption-inner h1{font-size:24px;}
+/* .media-caption-inner h1{font-size:24px;} */
 .swiper-button-next:after, .swiper-button-prev:after{color:var(--text-color);}
 .grid-badge{color:var(--badge-text);background:var(--badge-background);}
 .grid-size-variants{background-color:var(--primary-white);;color:var(--primary-black);}

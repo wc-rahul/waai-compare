@@ -16,9 +16,9 @@ body:has(.blog_post.container) .menu-burdger span {
   background: var(--primary-black);
 }
 
-.blog_post {
+.blog-post-new .blog_post {
   padding-top: 100px;
-  padding-bottom: 80px;
+  padding-bottom: 96px;
   background: var(--primary-white, #fafaf5);
 }
 .blog_post_header {
@@ -30,7 +30,9 @@ body:has(.blog_post.container) .menu-burdger span {
   display: grid;
   flex-wrap: wrap;
 }
-.blog_post_title{margin-bottom:16px;}
+.blog_post_title {
+  margin-bottom: 16px;
+}
 .blog-article-item {
   overflow: hidden;
   transition: box-shadow 0.2s;
@@ -42,8 +44,11 @@ body:has(.blog_post.container) .menu-burdger span {
   display: flex;
   flex-direction: column;
 }
-@keyframes fadeInUp{
-  to{opacity:1;transform:none;}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 .blog-article-link {
   display: flex;
@@ -62,7 +67,7 @@ body:has(.blog_post.container) .menu-burdger span {
   object-fit: cover;
   transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
   display: block;
-  aspect-ratio: 1.36 / 1;
+  aspect-ratio: 1.29 / 1;
 }
 .blog-article-item:hover .blog-article-image {
   transform: scale(1.06);
@@ -72,10 +77,17 @@ body:has(.blog_post.container) .menu-burdger span {
   margin-top: 15px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   flex: 1;
 }
-.blog-article-date{margin: 5px 0 10px 0;}
+.blog-article-date {
+  margin: 5px 0 12px 0;
+}
+
+.blog-article-more.body_medium {
+  font-weight: 700;
+  margin-top: auto;
+}
 
 .blog-article-excerpt {
   overflow: hidden;
@@ -87,8 +99,8 @@ body:has(.blog_post.container) .menu-burdger span {
 
 .blog-tags-filter {
   display: flex;
-  gap: 30px;
-  margin-bottom: 24px;
+  gap: 20px;
+  margin-bottom: 16px;
   flex-wrap: nowrap;
   justify-content: center;
   white-space: nowrap;
@@ -117,14 +129,19 @@ body:has(.blog_post.container) .menu-burdger span {
   transition: color 0.2s;
   text-align: center;
 }
-.blog-tag-btn.active{font-weight:700;}
-.blog-tag-btn.active,.blog-tag-btn:hover{color:var(--secondary-deep-blue);}
+.blog-tag-btn.active {
+  font-weight: 700;
+}
+.blog-tag-btn.active,
+.blog-tag-btn:hover {
+  color: var(--secondary-deep-blue);
+}
 
 /* 25% layout */
 .blog-article-item.one-block .blog-article-date,
 .blog-article-item.one-block .blog-article-title,
 .blog-article-item.one-block .blog-article-more {
-  color: var(--backgroundtext, #fefefc);
+  color: var(--primary-white);
 }
 .blog-article-item.one-block .blog-article-image-wrap {
   /* position: absolute; */
@@ -158,7 +175,9 @@ body:has(.blog_post.container) .menu-burdger span {
   gap: 0;
 }
 @media (min-width: 992px) {
-  .blog_post_header{padding:96px 0;}
+  .blog_post_header {
+    padding: 96px 0;
+  }
   .blog-articles-list {
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
@@ -179,17 +198,25 @@ body:has(.blog_post.container) .menu-burdger span {
     max-width: 50%;
   }
 }
-@media(min-width:1200px){
-    .blog-articles-list{gap:40px;}
+@media (min-width: 1200px) {
+  .blog-articles-list {
+    gap: 40px;
+  }
 }
-@media (max-width:991px) {
+@media (max-width: 991px) {
+  .blog-post-new .blog_post {
+    padding-bottom: 72px;
+  }
   .blog-articles-list {
     row-gap: 40px;
   }
   .blog_post {
-    padding-inline: 20px;
+    padding-inline: 16px;
+    padding-bottom: 72px;
   }
-  .blog_post_header{padding:72px 0;}
+  .blog_post_header {
+    padding: 72px 0;
+  }
   .blog_post_title {
     font-size: var(--heading_2);
   }
@@ -221,7 +248,7 @@ body:has(.blog_post.container) .menu-burdger span {
     left: 0;
     right: 0;
     height: 1px;
-    background: var(--color-cgrey);
+    background: var(--secondary-grey);
     pointer-events: none;
   }
   .blog-tags-filter-wrap::before {
@@ -232,7 +259,7 @@ body:has(.blog_post.container) .menu-burdger span {
     left: 0;
     width: var(--scrollbar-width, 20%);
     height: 1px;
-    background: var(--color-sgrey);
+    background: var(--secondary-light-blue);
     transform: translateX(var(--scrollbar-position, 0));
     will-change: transform;
     pointer-events: none;
@@ -252,8 +279,7 @@ body:has(.blog_post.container) .menu-burdger span {
   .blog-article-item.one-block {
     height: 460px;
   }
-
   .blog-article-image {
-    aspect-ratio: 1.52 / 1;
+    aspect-ratio: 1.43 / 1;
   }
 }

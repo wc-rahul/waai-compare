@@ -5,7 +5,7 @@ body.page-bezorging .ship_faq{margin-top: 80px;}
 .ac-title{margin-bottom:20px;}
 .ac-cnt {display: flex;margin-bottom: 8px;}
 .ac-cnt .time-txt{color:var(--secondary-dark-grey);width:21%;min-width:95px;margin-right:20px;word-wrap:break-word;}
-.ac-cnt + .ac-cnt {margin-bottom:32px;}
+.ac-cnt + .ac-cnt {margin-bottom:0;}
 .cost-txt a::after{display:none;}
 .ac-btn .btn{padding: 13px 39px;background-color: var(--color-cgrey);margin-bottom:20px;}
 .accordian-content .btn{width:fit-content;}

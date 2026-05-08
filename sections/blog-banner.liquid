@@ -1,5 +1,5 @@
 {%- if section.settings.enable_section -%}
-  {{ 'blog-banner.css ' | asset_url | stylesheet_tag }}
+  {{ 'blog-banner.css' | asset_url | stylesheet_tag }}
   <div class="section-blog-banner section-id-{{section.id}}">
     {%- liquid
       if section.settings.desktop_fix_height

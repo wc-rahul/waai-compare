@@ -7,7 +7,6 @@
 .template--privacy-cookie-statement .section-main-page .page-content p:not(:last-child){margin-bottom:16px;}
 .template--shipping .section-main-page .page-content .accordian-wrap:last-child p{margin-bottom:0;}
 .template--shipping .section-main-page .page-content .accordian-wrap.active:last-child p{margin-bottom:16px;}
-.template--returns .section-main-page .page-content .accordian-wrap p{margin-bottom:16px;}
 .section-main-page .page-content ul{padding-left:20px;}
 .section-main-page .page-content ol{padding-left:18px;margin-bottom:96px;}
 .section-main-page .page-content ul li{position:relative;}
@@ -33,6 +32,7 @@ strong{font-weight:700;}
 .section-main-page .page-content .page-inform,.section-main-page .page-content .faq_main{max-width:555px;}
 .section-main-page .page-content .faq_main{margin-bottom:96px;margin-top:40px;}
 .template--returns .section-main-page .page-content .faq_main{margin-bottom:0;margin-top:96px;}
+.template--returns .section-main-page .page-content .accordian-wrap p{margin-bottom:16px;}
 }
 
 @media screen and (max-width:991px){
@@ -57,4 +57,6 @@ body.page-retourneren .section-main-page{padding-bottom:72px;}
 .section-main-page .page-content h3:first-child{margin-top:40px;}
 .template--warranty-policy-waai-silver .section-main-page .text-left h1{margin-top:0px;}
 .template--warranty-policy-waai-silver .section-main-page .page-content h3:first-child{margin-top:0px;}
+.template--privacy-cookie-statement .section-main-page .page-inform h3{font-size: var(--mob_heading_4);letter-spacing: calc(var(--heading_4) * .04);font-weight: var(--font-gt-cinetype-weight);line-height: 1.4;}
+.template--returns .section-main-page .page-content .accordian-wrap p{margin-bottom:20px;}
 }

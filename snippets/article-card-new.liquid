@@ -10,10 +10,10 @@
           </div>
         {% endif %}
       </div>
-      <h2 class="ar_ttle">{{ article.title }}</h2>
+      <h2 class="ar_ttle h3">{{ article.title }}</h2>
       <div class="ar_detail">
         <p class="ar_excerpt">{{ article.excerpt | strip_html | truncate: 140 }}</p>
-        <div class="read_btn body_small bold">{{ 'blogs.article.read_more' | t }}</div>
+        <div class="read_btn body_medium bold">{{ 'blogs.article.read_more' | t }}</div>
       </div>
     </a>
   </div>

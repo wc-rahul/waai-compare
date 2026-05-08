@@ -6,7 +6,7 @@
       {{ section.settings.description }}
     </div>
   </div>
-  {%- assign journal_blog = blogs['journal'] -%}
+  {%- assign journal_blog = blogs.journal -%}
   {%- if journal_blog.articles_count > 0 -%}
     {%- assign all_tags = '' -%}
     {%- for article in journal_blog.articles -%}
@@ -35,8 +35,12 @@
       {%- for article in journal_articles -%}
         {% assign visual_class = article.metafields.custom.visual_article_cards | remove: '%' %}
         {% if visual_class == '25' %}
-          <li class="blog-article-item one-block" data-tag="{{ article.tags | join: ',' }}" >
-            <a href="{% if article.metafields.custom.visual_article_card_url != blank %}{{ article.metafields.custom.visual_article_card_url }}{% else %}{{ article.url }}{% endif %}" class="blog-article-link" data-url="{{  article.metafields.custom.visual_article_card_url }}">
+          <li class="blog-article-item one-block" data-tag="{{ article.tags | join: ',' }}">
+            <a
+              href="{% if article.metafields.custom.visual_article_card_url != blank %}{{ article.metafields.custom.visual_article_card_url }}{% else %}{{ article.url }}{% endif %}"
+              class="blog-article-link"
+              data-url="{{  article.metafields.custom.visual_article_card_url }}"
+            >
               <div class="blog-article-image-wrap">
                 {%- if article.image -%}
                   <img
@@ -52,17 +56,20 @@
                 {%- endif -%}
               </div>
               <div class="blog-article-content">
-                <div class="blog-article-date">
+                <div class="blog-article-date badge_large">
                   {{ article.published_at | date: '%d/%m/%y' }}
                 </div>
-                <div class="blog-article-title">{{ article.title }}</div>
-                <span class="blog-article-more">{{ 'blogs.article.read_more' | t }}</span>
+                <div class="blog-article-title h4">{{ article.title }}</div>
+                <span class="blog-article-more body_medium">{{ 'blogs.article.read_more' | t }}</span>
               </div>
             </a>
           </li>
         {% elsif visual_class == '50' %}
-          <li class="blog-article-item one-block two-block" data-tag="{{ article.tags | join: ',' }}" >
-            <a href="{% if article.metafields.custom.visual_article_card_url != blank %}{{ article.metafields.custom.visual_article_card_url }}{% else %}{{ article.url }}{% endif %}" class="blog-article-link">
+          <li class="blog-article-item one-block two-block" data-tag="{{ article.tags | join: ',' }}">
+            <a
+              href="{% if article.metafields.custom.visual_article_card_url != blank %}{{ article.metafields.custom.visual_article_card_url }}{% else %}{{ article.url }}{% endif %}"
+              class="blog-article-link"
+            >
               <div class="blog-article-image-wrap">
                 {%- if article.image -%}
                   <img
@@ -78,59 +85,62 @@
                 {%- endif -%}
               </div>
               <div class="blog-article-content">
-                <div class="blog-article-date">
-                  {{ article.published_at | date: "%d/%m/%y" }}
+                <div class="blog-article-date badge_large">
+                  {{ article.published_at | date: '%d/%m/%y' }}
                 </div>
-                <div class="blog-article-title">{{ article.title }}</div>
-                <span class="blog-article-more">{{ 'blogs.article.read_more' | t }}</span>
+                <div class="blog-article-title h4">{{ article.title }}</div>
+                <span class="blog-article-more body_medium">{{ 'blogs.article.read_more' | t }}</span>
               </div>
             </a>
           </li>
         {% else %}
-        <li class="blog-article-item{% if visual_class != blank %} {{ visual_class }}{% endif %}" data-tag="{{ article.tags | join: ',' }}" >
-          <a href="{{ article.url }}" class="blog-article-link">
-            <div class="blog-article-image-wrap">
-              {%- if article.image -%}
-                {% comment %} {{-  article.image | image_url: height: 220 | image_tag: loading: 'lazy', alt: article.image.alt -}}                           {% endcomment %}
-              <img
-                class="blog-article-image"
-                src="{{ article.image | img_url: '800x600_crop_center' }}"
-                alt="{{ article.title | escape }}"
-                width="400"
-                height="300"
-                loading="lazy"
-              />
-              {%- else -%}
-                <div style="width:100%;height:220px;background:transparent;"></div>
-              {%- endif -%}
-            </div>
-            <div class="blog-article-content">
-              <div class="blog-article-date">
-                {{ article.published_at | date: "%d/%m/%y" }}
+          <li
+            class="blog-article-item{% if visual_class != blank %} {{ visual_class }}{% endif %}"
+            data-tag="{{ article.tags | join: ',' }}"
+          >
+            <a href="{{ article.url }}" class="blog-article-link">
+              <div class="blog-article-image-wrap">
+                {%- if article.image -%}
+                  {% comment %} {{-  article.image | image_url: height: 220 | image_tag: loading: 'lazy', alt: article.image.alt -}}                           {% endcomment %}
+                  <img
+                    class="blog-article-image"
+                    src="{{ article.image | img_url: '800x600_crop_center' }}"
+                    alt="{{ article.title | escape }}"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  >
+                {%- else -%}
+                  <div style="width:100%;height:220px;background:transparent;"></div>
+                {%- endif -%}
               </div>
-              <div class="blog-article-title">{{ article.title }}</div>
-              <div class="blog-article-excerpt">
-                {{ article.excerpt_or_content | strip_html | truncate: 105 }}
+              <div class="blog-article-content">
+                <div class="blog-article-date badge_large">
+                  {{ article.published_at | date: '%d/%m/%y' }}
+                </div>
+                <div class="blog-article-title h4">{{ article.title }}</div>
+                <div class="blog-article-excerpt">
+                  {{ article.excerpt_or_content | strip_html | truncate: 105 }}
+                </div>
+                <span class="blog-article-more body_medium">{{ 'blogs.article.read_more' | t }}</span>
               </div>
-              <span class="blog-article-more">Lees meer</span>
-            </div>
-          </a>
-        </li>
+            </a>
+          </li>
         {% endif %}
       {%- endfor -%}
     </ul>
   {%- endif -%}
 </div>
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  document.addEventListener('DOMContentLoaded', function () {
     const tagBtns = document.querySelectorAll('.blog-tag-btn');
     const articles = document.querySelectorAll('.blog-article-item');
-    tagBtns.forEach(btn => {
-      btn.addEventListener('click', function() {
-        tagBtns.forEach(b => b.classList.remove('active'));
+    tagBtns.forEach((btn) => {
+      btn.addEventListener('click', function () {
+        tagBtns.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
         const tag = btn.getAttribute('data-tag');
-        articles.forEach(article => {
+        articles.forEach((article) => {
           if (tag === 'all') {
             article.style.display = '';
           } else {
@@ -146,17 +156,18 @@
 {% schema %}
 {
   "name": "Blog post new",
+  "class": "blog-post-new",
   "settings": [
     {
-      "type":"text",
-      "id":"title",
-      "label":"Title",
+      "type": "text",
+      "id": "title",
+      "label": "Title",
       "default": "Blush Journal"
     },
     {
-      "type":"richtext",
-      "id":"description",
-      "label":"Subtitle"
+      "type": "richtext",
+      "id": "description",
+      "label": "Subtitle"
     },
     {
       "type": "text",
@@ -166,7 +177,7 @@
     },
     {
       "type": "paragraph",
-      "content":"To apply a visual style to an article, add a metafield custom.visual_article_cards value 25% or 50%. If no metafield or the Default value is set, the default style will be applied."
+      "content": "To apply a visual style to an article, add a metafield custom.visual_article_cards value 25% or 50%. If no metafield or the Default value is set, the default style will be applied."
     }
   ],
   "presets": [
