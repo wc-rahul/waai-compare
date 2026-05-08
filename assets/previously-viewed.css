@@ -1,8 +1,5 @@
 .prev_viewed:has(> .container .recently-viewed-grid.collection-grid:empty){display: none;}
 .prev_viewed{border-top: 1px solid var(--secondary-light-blue);padding-top: 40px;padding-bottom: 96px;}
+.prev_viewed.product_prev_viewed {padding-top: 96px;;}
 .rc_title {margin-bottom: 20px; display: flex; align-items: center;}
-
-/* .collection .prev_viewed{padding-bottom:96px} */
-
-/* media query */
-@media screen and (max-width:575px){.prev_viewed {padding-top: 40px;padding-bottom: 72px;}}
+@media screen and (max-width:575px){.prev_viewed, .prev_viewed.product_prev_viewed {padding-top: 40px;padding-bottom: 72px;}}

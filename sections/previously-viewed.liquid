@@ -3,7 +3,7 @@
 {{ 'product-carousel.css' | asset_url | stylesheet_tag }}
 <script src="{{ 'product-carousel.js' | asset_url  }}"></script>
 
-<div class="prev_viewed">
+<div class="prev_viewed {% if template.name == 'product' %} product_prev_viewed{% endif %}" style="{% if section.settings.enable_border_top == false %}border-top: none;{% endif %}">
   <div class="container">
     {% if section.settings.title != blank %}
       <h3 class="rc_title h4 bold"><span class="title-dot"></span>{{ section.settings.title }}</h3>
@@ -20,6 +20,12 @@
       "type": "text",
       "id": "title",
       "label": "Title"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_border_top",
+      "label": "Enable border top",
+      "default": true
     }
   ],
   "presets": [

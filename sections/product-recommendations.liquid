@@ -82,28 +82,9 @@
                 let outer_carousel = Element.closest('.carousel-rowouter');
                 let swiperObject={
                   loop:eval(Element.dataset.loop),
-                  spaceBetween: 20,
+                  slidesPerView: "auto",
                   enabled:true,
                   freeMode: true,
-                  breakpoints: {
-                    0: {
-                      slidesPerView: 2,
-                      spaceBetween: 5,
-                      slidesOffsetAfter: 16,
-                      slidesOffsetBefore: 16,
-                    },
-                    576: {
-                      slidesPerView: 2,
-                      slidesOffsetAfter: 16,
-                      slidesOffsetBefore: 16,
-                    },
-                    768: {
-                      slidesPerView: 3,
-                    },
-                    992: {
-                      slidesPerView: 4,
-                    }
-                  },
                   scrollbar: {
                     el: ".swiper-scrollbar",
                   }

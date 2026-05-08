@@ -234,9 +234,9 @@ function product_slider(){
     //  slidesPerView: 'auto'
     });
     swiper2 = new Swiper(".media-nav", {
-      slidesPerView:1.04,
+      slidesPerView:1,
       loop: false,
-      spaceBetween: 5,
+      spaceBetween: 8,
       navigation: {
         nextEl: ".swiper-button-next",
         prevEl: ".swiper-button-prev",

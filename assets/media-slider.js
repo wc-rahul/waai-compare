@@ -6,6 +6,8 @@ function mediaslider() {
     var isSingle = Element.dataset.single === 'true';
     let swiperObject = {
       loop: !isSingle,
+      observeParents: true,
+      observer: true,
       simulateTouch: eval(Element.dataset.draggable),
       navigation: {
         nextEl: ".swiper-button-next",

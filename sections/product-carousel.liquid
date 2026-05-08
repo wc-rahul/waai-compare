@@ -30,7 +30,7 @@
     <div class="carousel-row product-carousel swiper" data-id="{{section.id}}" data-loop="{{loopslide}}">
       <div class="swiper-wrapper">
         {%- for product in section.settings.collection.products limit:section.settings.amount_of_products -%}
-        <div class="carousel-inr swiper-slide">
+        <div class="carousel-inr prev_viewed_product swiper-slide">
           {%- render 'product-grid', product:product -%}
         </div>
         {%- else -%}
