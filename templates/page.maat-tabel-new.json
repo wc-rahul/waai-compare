@@ -13,7 +13,7 @@
     "1a547266-992c-4d90-a747-75412ef9d869": {
       "type": "header-submenu",
       "settings": {
-        "menu": "header-submenu"
+        "menu": "upperheadre-menu-shipping"
       }
     },
     "banner": {
@@ -21,8 +21,8 @@
       "settings": {
         "enable_section": true,
         "enable_banner": true,
-        "image": "shopify://shop_images/2025.11.17_Blush_Banners_Website-maattabel_desktop.jpg",
-        "mobile_image": "shopify://shop_images/2025.11.17_Blush_Banners_Website-maattabel_mobile.jpg",
+        "image": "shopify://shop_images/Frame_4682_fb46754a-d39e-4791-a56e-1f03ccd49396.png",
+        "mobile_image": "shopify://shop_images/Frame_4682.png",
         "desktop_fix_height": true,
         "desktop_height": 400,
         "mobile_fix_height": true,
@@ -45,6 +45,7 @@
       "type": "main-page",
       "settings": {
         "hide_page_title": true,
+        "hide_page_content": false,
         "text_alignment": "left",
         "question_title_select": "h5",
         "faq_title": "",
