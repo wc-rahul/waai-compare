@@ -1,28 +1,42 @@
 {{ 'header-submenu.css' | asset_url | stylesheet_tag }}
-<div class="submenu_main">
+<style>
+  .page-over .header-logo a svg path {
+    fill: var(--primary-black);
+  }
+  .page-vacatures .header-logo a svg path {
+    fill: var(--primary-black);
+  }
+</style>
+<div class="submenu_main container">
   <ul class="sb_list mobile-scroll">
     {%- for link in section.settings.menu.links -%}
-      <li {% if request.path contains link.url %}class="active"{% endif %}>
-        <a href="{{link.url}}">{{link.title}}</a>
+      <li
+        {% if request.path contains link.url %}
+          class="active"
+        {% endif %}
+      >
+        <a href="{{link.url}}" class="{% if request.path contains link.url %}body_medium_bold{% endif %}">
+          {{- link.title -}}
+        </a>
       </li>
     {% endfor %}
   </ul>
 </div>
 
 {% schema %}
-  {
-    "name": "Header submenu",
-    "settings": [
-      {
-        "type": "link_list",
-        "id": "menu",
-        "label": "Select menu"
-      }
-    ],
-    "presets": [
-      {
-        "name": "Header submenu"
-      }
-    ]
-  }
+{
+  "name": "Header submenu",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Select menu"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Header submenu"
+    }
+  ]
+}
 {% endschema %}

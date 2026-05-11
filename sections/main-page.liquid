@@ -3,23 +3,40 @@
 {{ 'accordion.css' | asset_url | stylesheet_tag }}
 {{ 'ship-faq.css ' | asset_url | stylesheet_tag }}
 <script src="{{ 'accordion.js' | asset_url }}" defer="defer"></script>
+<style>
+  .section-{{ section.id }} {
+    padding-top: {{ section.settings.padding_top_desktop }}px;
+    padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+  }
+
+  @media screen and (max-width: 749px) {
+    .section-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top_mobile }}px;
+      padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+  }
+</style>
 <div class="section-main-page section-{{section.id}} container">
-  <div class="row gap-40">
-    <div class="text-{{section.settings.text_alignment}} col col-4 col-sm-12">
-    {% unless section.settings.hide_page_title %}<h1>{{- page.title | escape -}}</h1>{% endunless %}
+  <div class="row mobile_column">
+    <div class="text-{{section.settings.text_alignment}} page_left_head_content">
+      {% unless section.settings.hide_page_title -%}
+        <{{ section.settings.question_title_select }}>
+          {{- page.title | escape -}}
+        </{{ section.settings.question_title_select }}>
+      {%- endunless %}
     </div>
-    <div class="page-content col col-8 col-sm-12">
+    <div class="page-content page_right_body_content">
       <div class="page-inform">
         {{ page.content }}
-{% comment %}
-        {% if page.url contains 'whats-my-blush-size' %}
-          {% if request.path contains '/en/' %}
-            <a href="https://cdn.shopify.com/s/files/1/0036/5805/5791/files/Blush_Gold_Jewels_Ring_size_guide.pdf?v=1657837539" class="custom-button en-file">Print or save as PDF</a>
-          {% else %}
-            <a href="https://cdn.shopify.com/s/files/1/0036/5805/5791/files/Blush_Gold_Jewels_Ringmaat_gids_1.pdf?v=1664456738" class="custom-button nl-file">Print of sla op als PDF</a>
+        {% comment %}
+          {% if page.url contains 'whats-my-blush-size' %}
+            {% if request.path contains '/en/' %}
+              <a href="https://cdn.shopify.com/s/files/1/0036/5805/5791/files/Blush_Gold_Jewels_Ring_size_guide.pdf?v=1657837539" class="custom-button en-file">Print or save as PDF</a>
+            {% else %}
+              <a href="https://cdn.shopify.com/s/files/1/0036/5805/5791/files/Blush_Gold_Jewels_Ringmaat_gids_1.pdf?v=1664456738" class="custom-button nl-file">Print of sla op als PDF</a>
+            {% endif %}
           {% endif %}
-        {% endif %}
-{% endcomment %}
+        {% endcomment %}
       </div>
       {% if section.blocks.size > 0 %}
         <div class="faq_main">
@@ -45,173 +62,217 @@
 
 {% schema %}
 {
-    "name": "t:sections.main-page.name",
+  "name": "t:sections.main-page.name",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "hide_page_title",
+      "label": "Hide page title",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": "t:sections.all.text_alignment.name",
+      "options": [
+        {
+          "label": "t:sections.all.text_alignment.left.label",
+          "value": "left"
+        },
+        {
+          "label": "t:sections.all.text_alignment.center.label",
+          "value": "center"
+        },
+        {
+          "label": "t:sections.all.text_alignment.right.label",
+          "value": "right"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "question_title_select",
+      "label": "t:sections.faq-section.settings.question_title_selection.label",
+      "options": [
+        {
+          "label": "t:sections.faq-section.settings.question_title_selection.option__1.label",
+          "value": "h1"
+        },
+        {
+          "label": "t:sections.faq-section.settings.question_title_selection.option__2.label",
+          "value": "h2"
+        },
+        {
+          "label": "t:sections.faq-section.settings.question_title_selection.option__3.label",
+          "value": "h3"
+        },
+        {
+          "label": "t:sections.faq-section.settings.question_title_selection.option__4.label",
+          "value": "h4"
+        },
+        {
+          "label": "t:sections.faq-section.settings.question_title_selection.option__5.label",
+          "value": "h5"
+        },
+        {
+          "label": "t:sections.faq-section.settings.question_title_selection.option__6.label",
+          "value": "h6"
+        },
+        {
+          "label": "t:sections.faq-section.settings.question_title_selection.option__7.label",
+          "value": "p"
+        }
+      ],
+      "default": "h5"
+    },
+    {
+      "type": "text",
+      "id": "faq_title",
+      "label": "FAQ title"
+    },
+    {
+      "type": "text",
+      "id": "ship_title",
+      "label": "Shipping title"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "label": "Padding Top (Desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 60,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "label": "Padding Bottom (Desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 60,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding Top (Mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 30,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding Bottom (Mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 30,
+      "unit": "px"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "FAQ",
+      "type": "faq",
       "settings": [
-      {
-        "type": "checkbox",
-        "id": "hide_page_title",
-        "label": "Hide page title",
-        "default": false
-      },
-      {
-        "type":"select",
-        "id":"text_alignment",
-        "label":"t:sections.all.text_alignment.name",
-        "options":[
-          {
-            "label":"t:sections.all.text_alignment.left.label",
-            "value":"left"
-          },
-          {
-            "label":"t:sections.all.text_alignment.center.label",
-            "value":"center"
-          },
-          {
-            "label":"t:sections.all.text_alignment.right.label",
-            "value":"right"
-          }
-        ]
-      },
-      {
-          "type":"select",
-          "id":"question_title_select",
-          "label":"t:sections.faq-section.settings.question_title_selection.label",
-          "options":[
-              {
-                  "label":"t:sections.faq-section.settings.question_title_selection.option__1.label",
-                  "value":"h1"
-              },
-              {
-                  "label":"t:sections.faq-section.settings.question_title_selection.option__2.label",
-                  "value":"h2"
-              },
-              {
-                  "label":"t:sections.faq-section.settings.question_title_selection.option__3.label",
-                  "value":"h3"
-              },
-              {
-                  "label":"t:sections.faq-section.settings.question_title_selection.option__4.label",
-                  "value":"h4"
-              },
-              {
-                  "label":"t:sections.faq-section.settings.question_title_selection.option__5.label",
-                  "value":"h5"
-              },
-              {
-                  "label":"t:sections.faq-section.settings.question_title_selection.option__6.label",
-                  "value":"h6"
-              },
-              {
-                  "label":"t:sections.faq-section.settings.question_title_selection.option__7.label",
-                  "value":"p"
-              }
-          ],
-          "default":"h5"
-      },
-      {
-         "type" : "text",
-         "id" : "faq_title",
-         "label" : "FAQ title"
-      },
-      {
-         "type" : "text",
-         "id" : "ship_title",
-         "label" : "Shipping title"
-      }
-    ],
-    "blocks":[
-      {
-        "name":"FAQ",
-        "type":"faq",
-        "settings": [
-          {
-            "type": "text",
-            "id": "question",
-            "label": "Question"
-          },
-          {
-            "type": "richtext",
-            "id": "answer",
-            "label": "Answer"
-          },
-          {
-            "type": "image_picker",
-            "id": "image",
-            "label": "Image"
-          }
-        ]
-      },
-      {
-        "name":"Shipping",
-        "type":"shipping",
-        "settings": [
-          {
-            "type": "text",
-            "id": "question",
-            "label": "Question"
-          },
-          {
-            "type": "text",
-            "id": "title1",
-            "label": "Title"
-          },
-          {
-            "type": "richtext",
-            "id": "first_txt1",
-            "label": "Text"
-          },
-          {
-            "type": "richtext",
-            "id": "sec_txt1",
-            "label": "Text"
-          },
-          {
-            "type": "text",
-            "id": "title2",
-            "label": "Title"
-          },
-          {
-            "type": "richtext",
-            "id": "first_txt2",
-            "label": "Text"
-          },
-          {
-            "type": "richtext",
-            "id": "sec_txt2",
-            "label": "Text"
-          },
-          {
-            "type": "text",
-            "id": "title3",
-            "label": "Title"
-          },
-          {
-            "type": "richtext",
-            "id": "first_txt3",
-            "label": "Text"
-          },
-          {
-            "type": "richtext",
-            "id": "sec_txt3",
-            "label": "Text"
-          },
-          {
-            "type": "text",
-            "id": "title4",
-            "label": "Title"
-          },
-          {
-            "type": "richtext",
-            "id": "first_txt4",
-            "label": "Text"
-          },
-          {
-            "type": "richtext",
-            "id": "sec_txt4",
-            "label": "Text"
-          }
-        ]
-      }
-    ]
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question"
+        },
+        {
+          "type": "richtext",
+          "id": "answer",
+          "label": "Answer"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        }
+      ]
+    },
+    {
+      "name": "Shipping",
+      "type": "shipping",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question"
+        },
+        {
+          "type": "text",
+          "id": "title1",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "first_txt1",
+          "label": "Text"
+        },
+        {
+          "type": "richtext",
+          "id": "sec_txt1",
+          "label": "Text"
+        },
+        {
+          "type": "text",
+          "id": "title2",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "first_txt2",
+          "label": "Text"
+        },
+        {
+          "type": "richtext",
+          "id": "sec_txt2",
+          "label": "Text"
+        },
+        {
+          "type": "text",
+          "id": "title3",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "first_txt3",
+          "label": "Text"
+        },
+        {
+          "type": "richtext",
+          "id": "sec_txt3",
+          "label": "Text"
+        },
+        {
+          "type": "text",
+          "id": "title4",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "first_txt4",
+          "label": "Text"
+        },
+        {
+          "type": "richtext",
+          "id": "sec_txt4",
+          "label": "Text"
+        }
+      ]
+    }
+  ]
 }
 {% endschema %}

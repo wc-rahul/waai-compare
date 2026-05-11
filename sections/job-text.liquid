@@ -1,22 +1,46 @@
 {{ 'link-underline.css' | asset_url | stylesheet_tag }}
 {{ 'job-text.css' | asset_url | stylesheet_tag }}
 {{ 'ship-faq.css' | asset_url | stylesheet_tag }}
+<div class="container">
+  <div class="job_txt_main section-{{ section.id }}">
+    <div class="page_right_body_content">
+      <div class="job_wrap">
+        {% if section.settings.title != blank %}
+          <h3 class="jt_ttle mobile_h4">{{ section.settings.title }}</h3>
+        {% endif %}
 
-<div class="job_txt_main container offset-4 offset-r-3">
-  <div class="job_wrap">
-  {% if section.settings.title != blank %}
-    <h3 class="jt_ttle">{{ section.settings.title }}</h3>
-  {% endif %}
-  {% if section.settings.txt != blank %}
-    <div class="jt_cnt">{{ section.settings.txt }}</div>
-  {% endif %}
-  {% render 'country-zone' %}
+        {% if section.settings.txt != blank %}
+          <div class="jt_cnt">{{ section.settings.txt }}</div>
+        {% endif %}
+
+        {% render 'country-zone' %}
+      </div>
+    </div>
   </div>
 </div>
+
+<style>
+  .section-{{ section.id }} {
+    padding-top: {{ section.settings.padding_top }}px;
+    padding-bottom: {{ section.settings.padding_bottom }}px;
+  }
+
+  @media screen and (max-width: 767px) {
+    .section-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top_mobile }}px;
+      padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+    }
+  }
+</style>
+
 {% schema %}
 {
   "name": "Job text",
   "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
     {
       "type": "text",
       "id": "title",
@@ -31,6 +55,51 @@
       "type": "richtext",
       "id": "email",
       "label": "Email"
+    },
+
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 48,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 48,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding Top (Mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding Bottom (Mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 20,
+      "unit": "px"
     }
   ],
   "presets": [

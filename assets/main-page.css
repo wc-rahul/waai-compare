@@ -1,30 +1,145 @@
-.section-main-page {padding-top: 60px;padding-bottom: 100px;background-color:var(--color-lcreme);}
-.section-main-page .text-left h1 {font-size: 18px;margin-bottom: 30px;}
-.section-main-page .page-content h3 {margin-bottom: 15px;margin-top: 50px;}
-.section-main-page .page-content h6:not(.accordian-title){font-style: italic;margin: 50px 0 15px;}
-.section-main-page .page-content p:not(:last-child){margin-bottom: 30px;}
-.section-main-page .page-content ul{padding-left:20px;}
-.section-main-page .page-content ol {padding-left:15px;margin-bottom:80px;}
-.section-main-page .page-content ul li {position: relative;}
-.section-main-page .page-content p, .section-main-page .page-content li {line-height: 21.6px;}
-.section-main-page .page-content ul li:after {content: '';position: absolute;top:7px;left: -10px;width: 4px;height: 4px;background-color: var(--primary-black);border-radius: 4px;}
-.section-main-page .page-content p + ul {margin-top: -15px;margin-bottom:28px;}
-.section-main-page .page-content .page-inform h6 a:after{bottom:0;}
-.section-main-page .page-content .btn {padding: 13px 39px;background-color: var(--color-cgrey);margin-bottom: 50px;}
-body.page-retourneren .section-main-page{padding-bottom: 50px;}
-.section-main-page .page-content .cm-title {margin: 0 0 30px;}
-.section-main-page .page-content .ship_title {margin: 0 0 20px;}
-body.page-bezorging .faq_main {margin-top: 50px;}
-body.page-bezorging .section-main-page .text-left h1{margin-bottom: 40px;}
-.page-content .faq_main{margin-top:20px;}
-strong{font-weight:700;}
-.custom-button{display: inline-block;padding: 10px 20px;background-color: #454545;color: #FEFEFC;text-decoration: none;border: none;border-radius: 0;}
-/* media query */
-@media screen and (min-width:768px){.section-main-page .page-content .page-inform,.section-main-page .page-content .faq_main{max-width: 539px;}}
-@media screen and (max-width:991px){
-  body.page-garantie-new .section-main-page .text-left{display:none;}
-  body.page-garantie-new .section-main-page .row{justify-content: center;}
-  .section-main-page .page-content .page-inform table{width:100%!important;}
+.section-main-page {
+  padding-top: 60px;
+  padding-bottom: 100px;
+  background-color: var(--color-lcreme);
 }
-@media screen and (max-width:767px){.section-main-page .page-content p + ul {margin-top:0;padding-top:9px;}.section-main-page {padding-top: 30px;}.section-main-page .page-content ol {margin-bottom: 72px;}.section-main-page .page-content h6:not(.accordian-title){margin-top:28px;}.section-main-page .page-content p:not(:last-child){margin-bottom:28px;}}
+
+.section-main-page .page-content h3 {
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+.section-main-page .page-content h6:not(.accordian-title) {
+  font-style: italic;
+  margin: 50px 0 15px;
+}
+
+/* .section-main-page .page-content p:not(:last-child) {
+  margin-bottom: 30px;
+} */
+
+.section-main-page .page-content ul {
+  padding-left: 20px;
+}
+
+.section-main-page .page-content ol {
+  padding-left: 15px;
+  margin-bottom: 80px;
+}
+
+.section-main-page .page-content ul li {
+  position: relative;
+}
+
+
+.section-main-page .page-content ul li:after {
+  content: '';
+  position: absolute;
+  top: 7px;
+  left: -10px;
+  width: 4px;
+  height: 4px;
+  background-color: var(--primary-black);
+  border-radius: 4px;
+}
+
+.section-main-page .page-content p+ul {
+  margin-top: -15px;
+  margin-bottom: 28px;
+}
+
+.section-main-page .page-content .page-inform h6 a:after {
+  bottom: 0;
+}
+
+.section-main-page .page-content .btn {
+  margin-bottom: 0;
+  width: fit-content;
+}
+
+body.page-retourneren .section-main-page {
+  padding-bottom: 50px;
+}
+.section-main-page .page-content .cm-title {
+  margin: 0 0 30px;
+}
+
+.section-main-page .page-content .ship_title {
+  margin: 0 0 20px;
+}
+
+body.page-bezorging .faq_main {
+  margin-top: 50px;
+}
+
+body.page-bezorging .section-main-page .text-left h1 {
+  margin-bottom: 40px;
+}
+
+.page-content .faq_main {
+  margin-top: 20px;
+}
+
+strong {
+  font-weight: 700;
+}
+
+.page_left_head_content{width:34.79167%;padding-right: 68px;}
+.page_right_body_content{width:65.208333%;padding-left: 68px;margin: auto;}
+.size_table_para{margin-bottom: 40px;}
+.size_table_conty{margin-bottom: 16px;}
+.size_actual_table{margin-bottom: 40px;}
+.size_table_para2{margin-bottom: 16px;}
+.page_right_body_content td{padding-right: 20px;}
+.page_right_body_content tr td:last-child {padding-right: 0;}
+/* media query */
+@media screen and (min-width:768px) {
+
+  .section-main-page .page-content .page-inform,
+  .section-main-page .page-content .faq_main {
+    max-width: 555px;
+  }
+}
+
+@media screen and (max-width:991px) {
+  body.page-garantie-new .section-main-page .text-left {
+    display: none;
+  }
+
+  body.page-garantie-new .section-main-page .row {
+    justify-content: center; 
+  }
+
+  .section-main-page .page-content .page-inform table {
+    width: 100% !important;
+  }
+}
+
+@media screen and (max-width:767px) {
+  .mobile_column{flex-direction: column;}
+  .page_left_head_content{width: 100%;padding: 0;margin-bottom: 40px;}
+  .page_right_body_content{width: 100%;padding: 0;}
+  .section-main-page .page-content p+ul {
+    margin-top: 0;
+    padding-top: 9px; 
+  }
+
+  .section-main-page {
+    padding-top: 30px;
+  }
+
+  .section-main-page .page-content ol {
+    margin-bottom: 72px;
+  }
+
+  .section-main-page .page-content h6:not(.accordian-title) {
+    margin-top: 28px;
+  }
+
+  /* .section-main-page .page-content p:not(:last-child) {
+    margin-bottom: 28px;
+  } */
+   .mobile_h4 {font-size: var(--heading_4);line-height: 1.4; letter-spacing: calc(var(--heading_4) * .04); font-weight: 300;}
+}
+
 /* @media screen and (max-width:400px){.section-main-page .page-content .page-inform{max-width: 320px;}} */

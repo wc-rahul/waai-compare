@@ -56,7 +56,11 @@
       ],
       "disabled": true,
       "settings": {
-        "title": "Shopmanagers Blush, Ti Sento en Guess (m/v) Bijenkorf Maastricht"
+        "title": "Shopmanagers Blush, Ti Sento en Guess (m/v) Bijenkorf Maastricht",
+        "padding_top_desktop": 40,
+        "padding_bottom_desktop": 40,
+        "padding_top_mobile": 20,
+        "padding_bottom_mobile": 20
       }
     },
     "33643d96-f68d-475d-881a-864e9fa23b0a": {
@@ -65,20 +69,20 @@
         "435f2bd9-b73d-4264-a199-7e047b82f2c7": {
           "type": "time_place",
           "settings": {
-            "text": "<p>Locations |<em> </em>Bijenkorf Amsterdam</p>"
+            "text": "<p>Locations |<em> </em>Bijenkorf Amsterdam & Bijenkorf Den Haag</p>"
           }
         },
         "6f9b51ea-8289-4d32-8643-b24a4c5e3687": {
           "type": "time_place",
           "settings": {
-            "text": "<p>Uren | 16 – 24 uur</p>"
+            "text": "<p>Hours | 32 - 40 hours</p>"
           }
         },
         "e1663806-8505-4304-b4a9-a70d83c374fc": {
           "type": "content",
           "settings": {
             "title": "",
-            "txt": "<p>Wij zijn op zoek naar verkoopmedewerkers voor onze shop in shop in de Bijenkorf Amsterdam. </p><p>In onze shop in shops verkopen wij Blush Jewels, Blush Diamonds, Ti Sento, 24Kae, Guess, Guess Jewellery en GC.</p><p>Als verkoopmederwerk(st)er van luxe producten sieraden en horloges, ben je de ultieme gastvrouw/-heer. Je zorgt voor een open, uitnodigende sfeer en ontvangt klanten met een glimlach en behulpzame aanpak.</p><p>Jij staat bekend om jouw oog voor detail, hoge standaarden en professionaliteit. Je bent representatief en begrijpt het belang van een positieve merkbeleving, ongeacht of een bezoek tot een verkoop leidt. Je stelt daarom altijd alles in werking om klanten de best mogelijke service te bieden. Je denkt mee en waarborgt dat zij zich geholpen en gewaardeerd voelen. Iedere klant die jij hebt geholpen verlaat de shop met een blij gevoel, uitkijkend naar het volgende bezoek.</p><p>Vanuit persoonlijke interesse ben je op de hoogte van trends in mode en accessoires. Met een natuurlijk gevoel voor stijl adviseer je met zelfvertrouwen en smaak.</p><p>Passend bij onze merken, is het essentieel dat de etalages perfect onderhouden worden. Je begint en eindigt de dag door dat te controleren en indien nodig te verzorgen. En gedurende de dag hou je dit bij. Schone, stralende vitrines gevuld met glanzende sieraden en horloges die met zorg zijn neergezet, eventueel ondersteund door marketing materialen.  </p><p>Informatie die klanten met jou delen is waardevol om onze merken en shop te blijven optimaliseren. Van een vaak voorkomende reactie op een bepaald product over bijvoorbeeld het ontwerp of draagcomfort, tot een type product waar veel naar gevraagd wordt maar er niet is. Wij hebben een open cultuur waarin we nauw met elkaar samenwerken en het delen van ideeën, feedback en input aanmoedigen.</p><p>Je bent iemand die houdt van aanpakken en energie krijgt van contact met mensen. Jij wordt blij als je een ander een fijne dag kunt bezorgen. Daarnaast ben/heb jij:</p><ul><li>Minimaal 2 jaar werkervaring in retail – bij voorkeur in luxe producten</li><li>Resultaat- en omzetgericht</li><li>Goede communicatieve en sociale vaardigheden</li><li>Ondernemend, initiatiefrijk en oplossingsgericht</li><li>Flexibel, representatief en enthousiast</li><li>Gevoel voor mode</li><li>Affiniteit met onze producten</li><li>Kennis van sieraden en horloges is een pre</li></ul>"
+            "txt": "<p><strong>What we expect from you?</strong></p><p>Het goudmerk Waai Silver, exclusieve zilvermerk Ti Sento, en de trendy merken Guess Watches, Gc en Guess Jewelry hebben een shop-in- shop in de Bijenkorf in Amsterdam en Den Haag. Hiervoor zijn wij op zoek naar enthousiaste, representatieve en verantwoordelijke shopmanagers. Als shopmanager ben je de perfecte gastheer/-vrouw van de shop. Daarbij ben je medeverantwoordelijk voor het winkelbeeld, voorraden, omzet en de medewerkers van de betreffende shop. Je zorgt ervoor dat klanten altijd de best mogelijke service krijgen. Als shopmanager creëer je een goede sfeer op de winkelvloer en ben je in staat het team te motiveren tot goede prestaties. Werkuren worden in overleg bepaald (min. 32 uur – max. 40 uur) en vallen gedurende de openingstijden van de Bijenkorf.<br/></p><p><strong>What should be your skillset?</strong></p><p>Coördination shop</p><ul><li>Zorg dragen voor een juiste uitvoering van de jaarlijkse Sales- en Marketingkalender;</li><li>Coördineren en uitvoeren van promotionele acties in de shop;</li><li>Verantwoordelijk voor het bijbestellen van artikelen met als doel een perfecte assortimentsopbouw en uitstekende voorraad;</li><li>Onderhouden van het contact met de Bijenkorf enerzijds en het hoofdkantoor van Venson anderzijds.</li></ul><p></p><p>Sales advice and customer support</p><ul><li>Het voeren van verkoopgesprekken en het geven van persoonlijk advies aan onze klanten;</li><li>Zorg dragen voor een positieve lange termijn relatie met onze klanten;</li></ul><p></p><p><strong>Your profile</strong></p><ul><li>Goed ontwikkeld op commercieel vlak: omzet- en resultaatgericht;</li><li>Goede communicatieve en sociale vaardigheden;</li><li>Ondernemend en initiatiefrijk;</li><li>Oplossingsgericht;</li><li>Flexibel;</li><li>Representatief en enthousiast;</li><li>Een gevoel voor mode;</li><li>Je hebt affiniteit met onze producten.</li></ul>"
           }
         }
       },
@@ -87,17 +91,24 @@
         "6f9b51ea-8289-4d32-8643-b24a4c5e3687",
         "e1663806-8505-4304-b4a9-a70d83c374fc"
       ],
-      "disabled": true,
       "settings": {
-        "title": "Verkoopmedewerk(st)er shop-in-shop Bijenkorf"
+        "title": "Shopmanagers Waai Silver (m/v)",
+        "padding_top_desktop": 96,
+        "padding_bottom_desktop": 0,
+        "padding_top_mobile": 72,
+        "padding_bottom_mobile": 0
       }
     },
     "8002ad6d-f72f-46bd-9299-5097bd07e093": {
       "type": "job-text",
       "settings": {
-        "title": "Meer weten?",
-        "txt": "<p>Wil jij een leuke en zelfstandige baan in een modern bedrijf met een open werksfeer in een collegiaal team? Stuur dan een sollicitatiebrief, voorzien van Curriculum Vitae en beschikbaarheid, naar Linda Oudendijk via <a href=\"mailto:jobs@vensonamsterdam.com\" target=\"_blank\" title=\"jobs@vensonamsterdam.com\">jobs@vensonamsterdam.com</a>.<br/><br/>Mocht je vragen hebben over deze vacature, stel deze dan bij voorkeur per mail – dit aangezien de Retailmanager weinig op ons hoofd- kantoor aanwezig is.<br/><br/>Een Verklaring Omtrent Gedrag en toestemming Bijenkorf store approval zijn vereist.<br/><br/>Acquisitie naar aanleiding van deze advertentie wordt niet op prijs gesteld.</p>",
-        "email": "<p>Email | <a href=\"mailto:jobs@vensonamsterdam.com\" target=\"_blank\" title=\"jobs@vensonamsterdam.com\">jobs@vensonamsterdam.com</a></p>"
+        "title": "Is this the job for you? Apply here.",
+        "txt": "<p>Wil jij een leuke en zelfstandige baan in een modern bedrijf met een open werksfeer in een collegiaal team? Stuur dan een sollicitatiebrief, voorzien van Curriculum Vitae en beschikbaarheid, naar Linda Oudendijk via <a href=\"mailto:jobs@vensonamsterdam.com\" title=\"jobs@vensonamsterdam.com\">jobs@vensonamsterdam.com</a>.</p><p>Mocht je vragen hebben over deze vacature, stel deze dan bij voorkeur per mail – dit aangezien de Retailmanager weinig op ons hoofd- kantoor aanwezig is.</p><p>Een Verklaring Omtrent Gedrag en toestemming Bijenkorf store approval zijn vereist.</p><p>Acquisitie naar aanleiding van deze advertentie wordt niet op prijs gesteld.</p>",
+        "email": "<p>Email | <a href=\"mailto:jobs@vensonamsterdam.com\" target=\"_blank\" title=\"jobs@vensonamsterdam.com\">jobs@vensonamsterdam.com</a></p>",
+        "padding_top": 42,
+        "padding_bottom": 96,
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 64
       }
     }
   },

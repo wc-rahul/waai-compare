@@ -10,210 +10,173 @@
 {
   "wrapper": ".template-page",
   "sections": {
-    "header_submenu_fFtPaa": {
+    "header_submenu_jPHR3L": {
       "type": "header-submenu",
+      "name": "Header submenu",
       "settings": {
         "menu": "header-about-submenu"
       }
     },
-    "rich_text_jGyzaM": {
+    "rich_text_3V7tN7": {
       "type": "rich-text",
-      "custom_css": [
-        ".section-rich-text .text-left h1 {font-size: 24px; background: none;}"
-      ],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
         "title_format": "h1",
-        "title": "Over Ons",
+        "title": "About Us",
         "paragraph": "",
         "button_label": "",
         "button_url": "",
-        "text_alignment": "left"
+        "text_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 20,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 20
       }
     },
-    "c2254550-487a-490d-a5e7-7728e95a6135": {
+    "media_slider_HkQ6pc": {
       "type": "media-slider",
       "blocks": {
-        "media_slider_dUgge6": {
+        "media_slider_pmcAH8": {
           "type": "media-slider",
           "settings": {
-            "media_type": "mp4",
+            "media_type": "image",
+            "image": "shopify://shop_images/Frame_4552.jpg",
             "video": "",
-            "mp4": "https://cdn.shopify.com/videos/c/o/v/f4906dd53d904db4be2be3a2e2962c76.mp4",
-            "unmute_video": true,
-            "text_alignment": "center",
-            "horizontal_alignment": "center",
-            "vertical_alignment": "middle",
+            "mp4": "",
+            "unmute_video": false,
+            "text_alignment": "left",
+            "horizontal_alignment": "left",
+            "vertical_alignment": "top",
             "title": "",
             "content": "",
             "caption_color": "",
             "button_label": "",
             "button_url": "",
+            "enable_custom_button_design": false,
+            "design_options": "no-hover",
+            "custom_button_color": "",
+            "custom_button_hover_text_color": "",
+            "custom_button_hover_color_after": "",
+            "custom_button_hover_text_color_after": "",
             "ovarlay": "",
+            "mobile_image": "shopify://shop_images/b594b4ddf142a220ded6f59c15c021303478e83b_1_f4bf3855-826e-43e4-8b55-e2ac96e6424e.png",
             "mobile_video": "",
-            "mobile_mp4": "https://cdn.shopify.com/videos/c/o/v/feb18f68c56741b08eb3bd7fccebdde9.mp4",
+            "mobile_mp4": "",
+            "mobile_text_alignment": "left",
+            "mobile_horizontal_alignment": "left",
+            "mobile_vertical_alignment": "top"
+          }
+        }
+      },
+      "block_order": [
+        "media_slider_pmcAH8"
+      ],
+      "name": "t:sections.media-slider.presets.name",
+      "settings": {
+        "draggable_slider": true,
+        "show_arrows": true,
+        "autoplay_time": 0,
+        "heading_selector": "h2",
+        "zone_restriction": "none",
+        "zones": "",
+        "media_height": "custom",
+        "desktop_height": "0.694444",
+        "mobile_height": "1.86666"
+      }
+    },
+    "image_collage_bXNCKF": {
+      "type": "image-collage",
+      "blocks": {
+        "image_cb34Eb": {
+          "type": "image",
+          "settings": {
+            "reposnsive_option": "show_all",
+            "image": "shopify://shop_images/image_6brecelate.jpg",
+            "url": "",
+            "overlay": "",
+            "title": "",
+            "paragraph": "",
+            "caption_color": "",
+            "button_label": "",
+            "text_alignment": "left",
+            "horizontal_alignment": "left",
+            "vertical_alignment": "top",
             "mobile_text_alignment": "left",
             "mobile_horizontal_alignment": "left",
             "mobile_vertical_alignment": "top"
           }
         },
-        "template--20009319104849__c2254550-487a-490d-a5e7-7728e95a6135-media-slider-1": {
-          "type": "media-slider",
-          "settings": {
-            "media_type": "image",
-            "image": "shopify://shop_images/about-banner.png",
-            "video": "",
-            "mp4": "",
-            "unmute_video": false,
-            "text_alignment": "center",
-            "horizontal_alignment": "center",
-            "vertical_alignment": "middle",
-            "title": "<p>We create 14k gold jewellery that is made to last and be <em>loved</em> a lifetime.</p>",
-            "content": "",
-            "caption_color": "var(--primary-white)",
-            "button_label": "",
-            "button_url": "",
-            "ovarlay": "",
-            "mobile_image": "shopify://shop_images/about-banner-mob.png",
-            "mobile_video": "",
-            "mobile_mp4": "",
-            "mobile_text_alignment": "center",
-            "mobile_horizontal_alignment": "center",
-            "mobile_vertical_alignment": "middle"
-          }
-        }
-      },
-      "block_order": [
-        "media_slider_dUgge6",
-        "template--20009319104849__c2254550-487a-490d-a5e7-7728e95a6135-media-slider-1"
-      ],
-      "settings": {
-        "draggable_slider": true,
-        "show_arrows": false,
-        "autoplay_time": 0,
-        "heading_selector": "h2",
-        "zone_restriction": "none",
-        "zones": ""
-      }
-    },
-    "ead98cd1-4aff-4aad-8d2d-93eda1288607": {
-      "type": "image-collage",
-      "blocks": {
-        "504d8c6b-b383-4e97-827c-c36ff2197002": {
+        "image_ixGR4L": {
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "image": "shopify://shop_images/collage-1.png",
+            "image": "shopify://shop_images/image_6.jpg",
             "url": "",
             "overlay": "",
             "title": "",
             "paragraph": "",
             "caption_color": "",
             "button_label": "",
-            "text_alignment": "center",
-            "horizontal_alignment": "center",
-            "vertical_alignment": "middle",
-            "mobile_text_alignment": "center",
-            "mobile_horizontal_alignment": "center",
-            "mobile_vertical_alignment": "middle"
-          }
-        },
-        "6cb9be2e-0209-4878-9b71-1528ae6d9a9e": {
-          "type": "video",
-          "settings": {
-            "reposnsive_option": "show_all",
-            "media_type": "mp4",
-            "video": "",
-            "mp4": "https://cdn.shopify.com/videos/c/o/v/fc980057a57e4e90ab1e319be99eb0bc.mp4",
-            "url": "",
-            "overlay": "",
-            "title": "",
-            "paragraph": "",
-            "caption_color": "",
-            "button_label": "",
-            "text_alignment": "center",
-            "horizontal_alignment": "center",
-            "vertical_alignment": "middle",
-            "mobile_text_alignment": "center",
-            "mobile_horizontal_alignment": "center",
-            "mobile_vertical_alignment": "middle"
+            "text_alignment": "left",
+            "horizontal_alignment": "left",
+            "vertical_alignment": "top",
+            "mobile_text_alignment": "left",
+            "mobile_horizontal_alignment": "left",
+            "mobile_vertical_alignment": "top"
           }
         }
       },
       "block_order": [
-        "504d8c6b-b383-4e97-827c-c36ff2197002",
-        "6cb9be2e-0209-4878-9b71-1528ae6d9a9e"
+        "image_cb34Eb",
+        "image_ixGR4L"
       ],
+      "name": "Image collage",
       "settings": {
-        "heading": "<p>Blush was found on the conviction that <em>well-crafted jewellery</em> has the power to help everyone get in touch with their <em>heart</em> and open up for true connections.</p>",
-        "title": "Blush gold jewels",
-        "txt": "<p>A celebration of blushing and connection To blush - to go pink with joy, to glow. The blush that occurs when we connect with someone on a deep and personal level, when we open up to our feelings, and these are seen and cherished. A beautiful mark of connection. </p>",
-        "heading_selector": "h3"
-      }
-    },
-    "132c9e71-490b-4fc2-84ae-bf19f6bc2671": {
-      "type": "media-with-text",
-      "settings": {
-        "media_type": "mp4",
-        "image": "shopify://shop_images/bg-image.png",
-        "video": "",
-        "mp4": "shopify://files/videos/Blush_homepage_banner_video_SS23.mp4",
-        "txt_clr": "var(--primary-white)",
-        "title": "A symbol of connection",
-        "cnt": "<p>Jewellery is a symbol of love and connection. We wear it on our skin, on our person, it’s very intimate. For too long people only show their perfect selves. We invite you to show the strength of your feelings; to dare to be seen, and therefore to connect on a deeper level.<br/><br/>With great appreciation for detail, wearability and the highest quality standard, we create 14k gold jewellery that is made to last and be loved a lifetime. Simple, beautiful pieces that are not just a symbol of our feelings, but a bridge for connection.<br/><br/>“We believe connection is why we are here. It’s what brings joy and meaning to our lives”.</p>"
-      }
-    },
-    "93dbe17d-9b16-41fb-bb32-d4ad5511b1a7": {
-      "type": "blog-slider",
-      "blocks": {
-        "a2887b64-2b50-446f-bae3-23ae8e866ce6": {
-          "type": "article",
-          "settings": {
-            "article": "journal/stenen-zetten-wat-is-dat-eigenlijk"
-          }
-        },
-        "2bdeeea7-3db5-46e5-b7e9-ad2404c0b7da": {
-          "type": "article",
-          "settings": {
-            "article": "journal/langer-stralen-langer-pronken-onze-tips-voor-het-onderhoud-van-je-sieraden"
-          }
-        }
-      },
-      "block_order": [
-        "a2887b64-2b50-446f-bae3-23ae8e866ce6",
-        "2bdeeea7-3db5-46e5-b7e9-ad2404c0b7da"
-      ],
-      "disabled": true,
-      "settings": {
-        "title": "Golden stories",
-        "title_alignment": "center",
-        "limit": 2,
-        "desktop_grid": 2,
-        "mob_grid": "one_column",
-        "enable_title": true,
+        "heading": "<h2>Waai Silver was found on the conviction that well-crafted jewellery has the power to help everyone get in touch with their heart and open up for true connections.</h2>",
+        "show_different_heading": true,
+        "heading_mob": "<h4>Waai Silver was found on the conviction that well-crafted jewellery has the power to help everyone get in touch with their heart and open up for true connections.</h4>",
+        "title": "Waai Silver",
+        "txt": "<p>A celebration of Waai Silvering and connection To Waai Silver - to go pink with joy, to glow. The Waai Silver that occurs when we connect with someone on a deep and personal level, when we open up to our feelings, and these are seen and cherished. A beautiful mark of connection.</p>",
         "heading_selector": "h2"
       }
     },
-    "blog_post_feed_dB8CQP": {
-      "type": "blog-post-feed",
+    "media_with_text_hjUyGn": {
+      "type": "media-with-text",
+      "name": "Media with text",
       "settings": {
-        "container": true,
-        "title": "Golden Stories",
-        "title_2": "<p>We create 14k gold jewellery that is<em> made to last</em> and be <em>loved </em>a lifetime.</p>",
+        "media_type": "mp4",
+        "image": "shopify://shop_images/de7295a7c0acc73a2d09a3649decf7605e752a98.png",
+        "video": "",
+        "mp4": "shopify://files/videos/e13a43aedc0944edb5e3e917fd7630f9.HD-1080p-7.2Mbps-17041174.mp4",
+        "txt_clr": "#ffffff",
+        "title": "A symbol of connection",
+        "cnt": "<p>Jewellery is a symbol of love and connection. We wear it on our skin, on our person, it’s very intimate. For too long people only show their perfect selves. We invite you to show the strength of your feelings; to dare to be seen, and therefore to connect on a deeper level.With great appreciation for detail, wearability and the highest quality standard, we create 14k silver jewellery that is made to last and be loved a lifetime. Simple, beautiful pieces that are not just a symbol of our feelings, but a bridge for connection.“We believe connection is why we are here. It’s what brings joy and meaning to our lives”.</p>",
+        "media_height": "default",
+        "desktop_height": "0.5555556",
+        "mobile_height": "1.86666666"
+      }
+    },
+    "blog_post_feed_XB7tmV": {
+      "type": "blog-post-feed",
+      "name": "Blog Post Feed",
+      "settings": {
+        "container": false,
+        "title": "Waai Silver",
+        "title_2": "<p>We create pure 925 silver jewellery that is made to last and be loved a lifetime.</p>",
+        "blog": "journal",
         "desktop_height": "adapt_media",
         "mobile_height": "adapt_media",
         "reverse_direction_mobile": true,
-        "heading_selector": "h3"
+        "heading_selector": "h2"
       }
     }
   },
   "order": [
-    "header_submenu_fFtPaa",
-    "rich_text_jGyzaM",
-    "c2254550-487a-490d-a5e7-7728e95a6135",
-    "ead98cd1-4aff-4aad-8d2d-93eda1288607",
-    "132c9e71-490b-4fc2-84ae-bf19f6bc2671",
-    "93dbe17d-9b16-41fb-bb32-d4ad5511b1a7",
-    "blog_post_feed_dB8CQP"
+    "header_submenu_jPHR3L",
+    "rich_text_3V7tN7",
+    "media_slider_HkQ6pc",
+    "image_collage_bXNCKF",
+    "media_with_text_hjUyGn",
+    "blog_post_feed_XB7tmV"
   ]
 }

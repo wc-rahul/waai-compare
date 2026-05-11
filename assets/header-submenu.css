@@ -1,28 +1,68 @@
-.submenu_main{background-color:var(--primary-white);;padding-left: 40px;}
-.sb_list {display: flex;overflow-x: auto;white-space: nowrap;}
-.sb_list li{margin-right: 30px;}
-.sb_list li.active a{color:var(--primary-black);font-style: italic;}
-.sb_list a {padding: 19px 0;line-height: 21.6px;color:var(--color-sgrey);}
-.sb_list::-webkit-scrollbar {height:1px;}
-.sb_list::-webkit-scrollbar-thumb {background: var(--color-sgrey);}
-.sb_list::-webkit-scrollbar-track {background: var(--color-cgrey);}
+.submenu_main {
+  background-color: var(--primary-white);
+}
+
+.sb_list {
+  display: flex;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.sb_list li {
+  margin-right: 24px;
+}
+
+.sb_list li.active a {
+  color: var(--secondary-deep-blue);
+  cursor: default;
+  pointer-events: none;
+}
+
+.sb_list a {
+  padding: 20px 0;
+  line-height: 21.6px;
+  color: var(--primary-black);
+}
+
+.sb_list::-webkit-scrollbar {
+  height: 1px;
+}
+
+.sb_list::-webkit-scrollbar-thumb {
+  background: var(--secondary-light-blue, #84C1D6);
+}
+
+.sb_list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
 /* .sb_list li.active {order: 1;}
 .sb_list li:not(.active) {order: 2;} */
 /* media query */
-@media screen and (max-width:767px){
-  .submenu_main{padding-left: 15px; position: relative;}
-  .sb_list{padding-right: 30px;}
+.submenu_main.container{padding-right: 0;}
+@media screen and (max-width:767px) {
+  .submenu_main {
+    padding-left: 15px;
+    position: relative;
+  }
+  .sb_list a{padding-top: 16px;padding-bottom: 16px;}
+  .sb_list {
+    padding-right: 30px;
+  }
+
   .submenu_main::after {
     content: '';
     position: absolute;
     bottom: 0;
     left: 15px;
     right: 0;
-    height: 1px;
-    background: var(--color-cgrey);
+    height: 1px;  
+    background: transparent;
     pointer-events: none;
   }
-  .submenu_main::before {
+  .submenu_main.container{padding-bottom: 16px;}
+
+  /* .submenu_main::before {
     content: '';
     position: absolute;
     z-index:1;
@@ -30,11 +70,11 @@
     left: 15px;
     width: var(--scrollbar-width, 20%);
     height: 1px;
-    background: var(--color-sgrey);
+    background: var(--primary-black);
     transform: translateX(var(--scrollbar-position, 0));
     will-change: transform;
     pointer-events: none;
-  }
+  } */
   .submenu_main.no-overflow::before,
   .submenu_main.no-overflow::after {
     display: none;

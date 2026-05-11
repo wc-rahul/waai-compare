@@ -1,10 +1,30 @@
 {{ 'ship-faq.css' | asset_url | stylesheet_tag }}
 {{ 'job-detail-page.css' | asset_url | stylesheet_tag }}
-<div class="jd_main container">
-  <div class="row gap-40">
-    <div class="jd_left col col-4 col-sm-12">
+<style>
+    .section-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top_desktop }}px;
+      padding-bottom: {{ section.settings.padding_bottom_desktop }}px;
+    }
+
+    @media screen and (max-width: 767px) {
+      .section-{{ section.id }} {
+        padding-top: {{ section.settings.padding_top_mobile }}px;
+        padding-bottom: {{ section.settings.padding_bottom_mobile }}px;
+      }
+      @media screen and (max-width:767px) {
+      .mobile_h3{line-height: 1.4;
+    letter-spacing: calc(var(--heading_3) * 0.04);
+  font-family: var(--font-gt-cinetype-family);
+    font-style: var(--font-gt-cinetype-style);
+    font-weight: var(--font-gt-cinetype-weight);font-size: var(--heading_3);}
+  }
+    }
+</style>
+<div class="jd_main container section-{{ section.id }}">
+  <div class="row mobile_column">
+    <div class="jd_left col col-4 col-sm-12 page_left_head_content">
       {% if section.settings.title != blank %}
-        <h1 class="jd_ttl">{{ section.settings.title }}</h1>
+        <h1 class="jd_ttl h2 mobile_h3">{{ section.settings.title }}</h1>
       {% endif %}
       {% for block in section.blocks %}
         {% assign first_txt = block.settings.text %}
@@ -19,7 +39,7 @@
         {% endif %}
       {% endfor %}
     </div>
-    <div class="jd_right col col-8 col-sm-12">
+    <div class="jd_right col col-8 col-sm-12 page_right_body_content">
       {% for block in section.blocks %}
         <div class="jd_detail">
           {% if block.settings.title != blank %}
@@ -38,9 +58,49 @@
   "name": "Job details",
   "settings": [
     {
-      "type" : "text",
-      "id" : "title",
-      "label" : "Title"
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "label": "Padding Top (Desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "label": "Padding Bottom (Desktop)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding Top (Mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 20,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding Bottom (Mobile)",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 20,
+      "unit": "px"
     }
   ],
   "blocks": [

@@ -10,19 +10,21 @@
 {
   "wrapper": ".template-page",
   "sections": {
-    "1a547266-992c-4d90-a747-75412ef9d869": {
+    "header_submenu_B3N6an": {
       "type": "header-submenu",
+      "name": "Header submenu",
       "settings": {
-        "menu": "header-submenu"
+        "menu": "upperheadre-menu-shipping"
       }
     },
-    "banner": {
+    "blog_banner_RQ6aN6": {
       "type": "blog-banner",
+      "name": "t:sections.blog-banner.name",
       "settings": {
         "enable_section": true,
         "enable_banner": true,
-        "image": "shopify://shop_images/2025.11.17_Blush_Banners_Website-maattabel_desktop.jpg",
-        "mobile_image": "shopify://shop_images/2025.11.17_Blush_Banners_Website-maattabel_mobile.jpg",
+        "image": "shopify://shop_images/Frame_4682_fb46754a-d39e-4791-a56e-1f03ccd49396.png",
+        "mobile_image": "shopify://shop_images/Frame_4682.png",
         "desktop_fix_height": true,
         "desktop_height": 400,
         "mobile_fix_height": true,
@@ -30,9 +32,9 @@
         "ovarlay": "",
         "margin_bottom": 0,
         "caption_position": "above_image",
-        "title": "Maat tabel",
+        "title": "Size guide",
         "paragraph": "",
-        "caption_color": "var(--primary-white)",
+        "caption_color": "#ffffff",
         "text_alignment": "left",
         "horizontal_alignment": "left",
         "vertical_alignment": "bottom",
@@ -44,17 +46,21 @@
     "main": {
       "type": "main-page",
       "settings": {
-        "hide_page_title": true,
+        "hide_page_title": false,
         "text_alignment": "left",
-        "question_title_select": "h5",
+        "question_title_select": "h2",
         "faq_title": "",
-        "ship_title": ""
+        "ship_title": "",
+        "padding_top_desktop": 96,
+        "padding_bottom_desktop": 96,
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 72
       }
     }
   },
   "order": [
-    "1a547266-992c-4d90-a747-75412ef9d869",
-    "banner",
+    "header_submenu_B3N6an",
+    "blog_banner_RQ6aN6",
     "main"
   ]
 }
