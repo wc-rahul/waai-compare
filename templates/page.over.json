@@ -27,10 +27,10 @@
         "button_label": "",
         "button_url": "",
         "text_alignment": "left",
-        "padding_top": 60,
-        "padding_bottom": 60,
-        "padding_mob_top": 30,
-        "padding_mob_bottom": 30
+        "padding_top": 0,
+        "padding_bottom": 20,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 20
       }
     },
     "c2254550-487a-490d-a5e7-7728e95a6135": {
@@ -78,7 +78,7 @@
         "heading_selector": "h2",
         "zone_restriction": "none",
         "zones": "",
-        "media_height": "default",
+        "media_height": "custom",
         "desktop_height": "0.694444",
         "mobile_height": "1.86666"
       }
