@@ -115,13 +115,39 @@
     },
     "job_details_page_RDB46e": {
       "type": "job-details-page",
+      "blocks": {
+        "time_place_kFzDDn": {
+          "type": "time_place",
+          "settings": {
+            "text": "<p>Locations |<em> </em>Bijenkorf Amsterdam & Bijenkorf Den Haag</p>"
+          }
+        },
+        "time_place_bUWtzc": {
+          "type": "time_place",
+          "settings": {
+            "text": "<p>Hours | 32 - 40 hours</p>"
+          }
+        },
+        "content_YzBwEQ": {
+          "type": "content",
+          "settings": {
+            "title": "",
+            "txt": "<p><strong>What we expect from you?</strong></p><p>Het goudmerk Waai Silver, exclusieve zilvermerk Ti Sento, en de trendy merken Guess Watches, Gc en Guess Jewelry hebben een shop-in- shop in de Bijenkorf in Amsterdam en Den Haag. Hiervoor zijn wij op zoek naar enthousiaste, representatieve en verantwoordelijke shopmanagers. Als shopmanager ben je de perfecte gastheer/-vrouw van de shop. Daarbij ben je medeverantwoordelijk voor het winkelbeeld, voorraden, omzet en de medewerkers van de betreffende shop. Je zorgt ervoor dat klanten altijd de best mogelijke service krijgen. Als shopmanager creëer je een goede sfeer op de winkelvloer en ben je in staat het team te motiveren tot goede prestaties. Werkuren worden in overleg bepaald (min. 32 uur – max. 40 uur) en vallen gedurende de openingstijden van de Bijenkorf.<br/></p><p><strong>What should be your skillset?</strong></p><p>Coördination shop</p><ul><li>Zorg dragen voor een juiste uitvoering van de jaarlijkse Sales- en Marketingkalender;</li><li>Coördineren en uitvoeren van promotionele acties in de shop;</li><li>Verantwoordelijk voor het bijbestellen van artikelen met als doel een perfecte assortimentsopbouw en uitstekende voorraad;</li><li>Onderhouden van het contact met de Bijenkorf enerzijds en het hoofdkantoor van Venson anderzijds.</li></ul><p></p><p>Sales advice and customer support</p><ul><li>Het voeren van verkoopgesprekken en het geven van persoonlijk advies aan onze klanten;</li><li>Zorg dragen voor een positieve lange termijn relatie met onze klanten;</li></ul><p></p><p><strong>Your profile</strong></p><ul><li>Goed ontwikkeld op commercieel vlak: omzet- en resultaatgericht;</li><li>Goede communicatieve en sociale vaardigheden;</li><li>Ondernemend en initiatiefrijk;</li><li>Oplossingsgericht;</li><li>Flexibel;</li><li>Representatief en enthousiast;</li><li>Een gevoel voor mode;</li><li>Je hebt affiniteit met onze producten.</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "time_place_kFzDDn",
+        "time_place_bUWtzc",
+        "content_YzBwEQ"
+      ],
       "name": "Job details",
       "settings": {
         "title": "Shopmanagers Waai Silver (m/v)",
         "padding_top_desktop": 96,
         "padding_bottom_desktop": 0,
         "padding_top_mobile": 72,
-        "padding_bottom_mobile": 20
+        "padding_bottom_mobile": 0
       }
     }
   },
