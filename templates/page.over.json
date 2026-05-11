@@ -28,7 +28,11 @@
         "paragraph": "",
         "button_label": "",
         "button_url": "",
-        "text_alignment": "left"
+        "text_alignment": "left",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_mob_top": 30,
+        "padding_mob_bottom": 30
       }
     },
     "c2254550-487a-490d-a5e7-7728e95a6135": {
@@ -37,7 +41,8 @@
         "media_slider_dUgge6": {
           "type": "media-slider",
           "settings": {
-            "media_type": "mp4",
+            "media_type": "image",
+            "image": "shopify://shop_images/Frame_4552_afb18b5b-7c58-4653-ad90-d88682daa975.png",
             "video": "",
             "mp4": "",
             "unmute_video": true,
@@ -49,7 +54,14 @@
             "caption_color": "",
             "button_label": "",
             "button_url": "",
+            "enable_custom_button_design": false,
+            "design_options": "no-hover",
+            "custom_button_color": "",
+            "custom_button_hover_text_color": "",
+            "custom_button_hover_color_after": "",
+            "custom_button_hover_text_color_after": "",
             "ovarlay": "",
+            "mobile_image": "shopify://shop_images/Frame_4552_afb18b5b-7c58-4653-ad90-d88682daa975.png",
             "mobile_video": "",
             "mobile_mp4": "",
             "mobile_text_alignment": "left",
@@ -61,7 +73,6 @@
           "type": "media-slider",
           "settings": {
             "media_type": "image",
-            "image": "shopify://shop_images/about-banner.png",
             "video": "",
             "mp4": "",
             "unmute_video": false,
@@ -73,8 +84,13 @@
             "caption_color": "#ffffff",
             "button_label": "",
             "button_url": "",
+            "enable_custom_button_design": false,
+            "design_options": "no-hover",
+            "custom_button_color": "",
+            "custom_button_hover_text_color": "",
+            "custom_button_hover_color_after": "",
+            "custom_button_hover_text_color_after": "",
             "ovarlay": "",
-            "mobile_image": "shopify://shop_images/about-banner-mob.png",
             "mobile_video": "",
             "mobile_mp4": "",
             "mobile_text_alignment": "center",
@@ -93,7 +109,10 @@
         "autoplay_time": 0,
         "heading_selector": "h2",
         "zone_restriction": "none",
-        "zones": ""
+        "zones": "",
+        "media_height": "default",
+        "desktop_height": "0.694444",
+        "mobile_height": "1.86666"
       }
     },
     "ead98cd1-4aff-4aad-8d2d-93eda1288607": {
@@ -103,7 +122,6 @@
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "image": "shopify://shop_images/collage-1.png",
             "url": "",
             "overlay": "",
             "title": "",
@@ -146,6 +164,8 @@
       ],
       "settings": {
         "heading": "<p>Blush was found on the conviction that <em>well-crafted jewellery</em> has the power to help everyone get in touch with their <em>heart</em> and open up for true connections.</p>",
+        "show_different_heading": false,
+        "heading_mob": "",
         "title": "Blush gold jewels",
         "txt": "<p>A celebration of blushing and connection To blush - to go pink with joy, to glow. The blush that occurs when we connect with someone on a deep and personal level, when we open up to our feelings, and these are seen and cherished. A beautiful mark of connection. </p>",
         "heading_selector": "h3"
@@ -155,12 +175,13 @@
       "type": "media-with-text",
       "settings": {
         "media_type": "mp4",
-        "image": "shopify://shop_images/bg-image.png",
         "video": "",
-        "mp4": "",
         "txt_clr": "#ffffff",
         "title": "A symbol of connection",
-        "cnt": "<p>Jewellery is a symbol of love and connection. We wear it on our skin, on our person, it’s very intimate. For too long people only show their perfect selves. We invite you to show the strength of your feelings; to dare to be seen, and therefore to connect on a deeper level.<br/><br/>With great appreciation for detail, wearability and the highest quality standard, we create 14k gold jewellery that is made to last and be loved a lifetime. Simple, beautiful pieces that are not just a symbol of our feelings, but a bridge for connection.<br/><br/>“We believe connection is why we are here. It’s what brings joy and meaning to our lives”.</p>"
+        "cnt": "<p>Jewellery is a symbol of love and connection. We wear it on our skin, on our person, it’s very intimate. For too long people only show their perfect selves. We invite you to show the strength of your feelings; to dare to be seen, and therefore to connect on a deeper level.<br/><br/>With great appreciation for detail, wearability and the highest quality standard, we create 14k gold jewellery that is made to last and be loved a lifetime. Simple, beautiful pieces that are not just a symbol of our feelings, but a bridge for connection.<br/><br/>“We believe connection is why we are here. It’s what brings joy and meaning to our lives”.</p>",
+        "media_height": "default",
+        "desktop_height": "0.694444",
+        "mobile_height": "1.86666"
       }
     },
     "93dbe17d-9b16-41fb-bb32-d4ad5511b1a7": {
