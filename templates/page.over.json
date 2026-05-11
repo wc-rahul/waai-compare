@@ -39,7 +39,7 @@
           "settings": {
             "media_type": "mp4",
             "video": "",
-            "mp4": "https://cdn.shopify.com/videos/c/o/v/f4906dd53d904db4be2be3a2e2962c76.mp4",
+            "mp4": "",
             "unmute_video": true,
             "text_alignment": "center",
             "horizontal_alignment": "center",
@@ -51,7 +51,7 @@
             "button_url": "",
             "ovarlay": "",
             "mobile_video": "",
-            "mobile_mp4": "https://cdn.shopify.com/videos/c/o/v/feb18f68c56741b08eb3bd7fccebdde9.mp4",
+            "mobile_mp4": "",
             "mobile_text_alignment": "left",
             "mobile_horizontal_alignment": "left",
             "mobile_vertical_alignment": "top"
@@ -124,7 +124,7 @@
             "reposnsive_option": "show_all",
             "media_type": "mp4",
             "video": "",
-            "mp4": "https://cdn.shopify.com/videos/c/o/v/fc980057a57e4e90ab1e319be99eb0bc.mp4",
+            "mp4": "",
             "url": "",
             "overlay": "",
             "title": "",
@@ -157,7 +157,7 @@
         "media_type": "mp4",
         "image": "shopify://shop_images/bg-image.png",
         "video": "",
-        "mp4": "shopify://files/videos/Blush_homepage_banner_video_SS23.mp4",
+        "mp4": "",
         "txt_clr": "#ffffff",
         "title": "A symbol of connection",
         "cnt": "<p>Jewellery is a symbol of love and connection. We wear it on our skin, on our person, it’s very intimate. For too long people only show their perfect selves. We invite you to show the strength of your feelings; to dare to be seen, and therefore to connect on a deeper level.<br/><br/>With great appreciation for detail, wearability and the highest quality standard, we create 14k gold jewellery that is made to last and be loved a lifetime. Simple, beautiful pieces that are not just a symbol of our feelings, but a bridge for connection.<br/><br/>“We believe connection is why we are here. It’s what brings joy and meaning to our lives”.</p>"
