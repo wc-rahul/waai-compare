@@ -152,43 +152,12 @@
         "mobile_height": "1.86666"
       }
     },
-    "93dbe17d-9b16-41fb-bb32-d4ad5511b1a7": {
-      "type": "blog-slider",
-      "blocks": {
-        "a2887b64-2b50-446f-bae3-23ae8e866ce6": {
-          "type": "article",
-          "settings": {
-            "article": "journal/stenen-zetten-wat-is-dat-eigenlijk"
-          }
-        },
-        "2bdeeea7-3db5-46e5-b7e9-ad2404c0b7da": {
-          "type": "article",
-          "settings": {
-            "article": "journal/langer-stralen-langer-pronken-onze-tips-voor-het-onderhoud-van-je-sieraden"
-          }
-        }
-      },
-      "block_order": [
-        "a2887b64-2b50-446f-bae3-23ae8e866ce6",
-        "2bdeeea7-3db5-46e5-b7e9-ad2404c0b7da"
-      ],
-      "disabled": true,
-      "settings": {
-        "title": "Golden stories",
-        "title_alignment": "center",
-        "limit": 2,
-        "desktop_grid": 2,
-        "mob_grid": "one_column",
-        "enable_title": true,
-        "heading_selector": "h2"
-      }
-    },
     "blog_post_feed_dB8CQP": {
       "type": "blog-post-feed",
       "settings": {
         "container": true,
-        "title": "Golden Stories",
-        "title_2": "<p>We create 14k gold jewellery that is<em> made to last</em> and be <em>loved </em>a lifetime.</p>",
+        "title": "Waai Silver",
+        "title_2": "<p>We create pure 925 silver jewellery that is made to last and be loved a lifetime.</p>",
         "desktop_height": "adapt_media",
         "mobile_height": "adapt_media",
         "reverse_direction_mobile": true,
@@ -202,7 +171,6 @@
     "c2254550-487a-490d-a5e7-7728e95a6135",
     "ead98cd1-4aff-4aad-8d2d-93eda1288607",
     "132c9e71-490b-4fc2-84ae-bf19f6bc2671",
-    "93dbe17d-9b16-41fb-bb32-d4ad5511b1a7",
     "blog_post_feed_dB8CQP"
   ]
 }
