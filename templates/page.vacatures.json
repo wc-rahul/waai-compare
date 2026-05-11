@@ -25,7 +25,11 @@
         "paragraph": "",
         "button_label": "",
         "button_url": "",
-        "text_alignment": "left"
+        "text_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 20,
+        "padding_mob_top": 0,
+        "padding_mob_bottom": 20
       }
     },
     "f43f4013-962b-4c06-977f-0069134ee8fe": {
@@ -146,7 +150,11 @@
         "question_title_select": "h5",
         "title": "",
         "paragraph": "",
-        "email": ""
+        "email": "",
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "padding_top_mobile": 24,
+        "padding_bottom_mobile": 24
       }
     },
     "main": {
@@ -244,7 +252,11 @@
         "question_title_select": "h2",
         "title": "Kom je bij ons werken?",
         "paragraph": "<p>Wij zijn voor Blush altijd op zoek naar nieuwe collega’s voor ons hoofdkantoor en voor onze retail locaties bij de Bijenkorf. Heb je interesse om bij ons aan de slag te gaan, stuur je motivatiebrief en CV naar onderstaand email adres.</p><p>Acquisitie wordt niet op prijs gesteld.</p>",
-        "email": "<p>Email | jobs@vensonamsterdam.com</p>"
+        "email": "<p>Email | jobs@vensonamsterdam.com</p>",
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "padding_top_mobile": 24,
+        "padding_bottom_mobile": 24
       }
     }
   },
