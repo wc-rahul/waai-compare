@@ -253,10 +253,10 @@
         "title": "Kom je bij ons werken?",
         "paragraph": "<p>Wij zijn voor Blush altijd op zoek naar nieuwe collega’s voor ons hoofdkantoor en voor onze retail locaties bij de Bijenkorf. Heb je interesse om bij ons aan de slag te gaan, stuur je motivatiebrief en CV naar onderstaand email adres.</p><p>Acquisitie wordt niet op prijs gesteld.</p>",
         "email": "<p>Email | jobs@vensonamsterdam.com</p>",
-        "padding_top": 40,
-        "padding_bottom": 40,
-        "padding_top_mobile": 24,
-        "padding_bottom_mobile": 24
+        "padding_top": 96,
+        "padding_bottom": 96,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 72
       }
     }
   },
