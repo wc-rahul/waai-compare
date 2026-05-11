@@ -100,19 +100,6 @@
         "padding_bottom_mobile": 20
       }
     },
-    "8002ad6d-f72f-46bd-9299-5097bd07e093": {
-      "type": "job-text",
-      "disabled": true,
-      "settings": {
-        "title": "Meer weten?",
-        "txt": "<p>Wil jij een leuke en zelfstandige baan in een modern bedrijf met een open werksfeer in een collegiaal team? Stuur dan een sollicitatiebrief, voorzien van Curriculum Vitae en beschikbaarheid, naar Linda Oudendijk via <a href=\"mailto:jobs@vensonamsterdam.com\" target=\"_blank\" title=\"jobs@vensonamsterdam.com\">jobs@vensonamsterdam.com</a>.<br/><br/>Mocht je vragen hebben over deze vacature, stel deze dan bij voorkeur per mail – dit aangezien de Retailmanager weinig op ons hoofd- kantoor aanwezig is.<br/><br/>Een Verklaring Omtrent Gedrag en toestemming Bijenkorf store approval zijn vereist.<br/><br/>Acquisitie naar aanleiding van deze advertentie wordt niet op prijs gesteld.</p>",
-        "email": "<p>Email | <a href=\"mailto:jobs@vensonamsterdam.com\" target=\"_blank\" title=\"jobs@vensonamsterdam.com\">jobs@vensonamsterdam.com</a></p>",
-        "padding_top": 48,
-        "padding_bottom": 48,
-        "padding_top_mobile": 20,
-        "padding_bottom_mobile": 20
-      }
-    },
     "job_details_page_RDB46e": {
       "type": "job-details-page",
       "blocks": {
@@ -149,12 +136,25 @@
         "padding_top_mobile": 72,
         "padding_bottom_mobile": 0
       }
+    },
+    "8002ad6d-f72f-46bd-9299-5097bd07e093": {
+      "type": "job-text",
+      "disabled": true,
+      "settings": {
+        "title": "Is this the job for you? Apply here.",
+        "txt": "<p>Wil jij een leuke en zelfstandige baan in een modern bedrijf met een open werksfeer in een collegiaal team? Stuur dan een sollicitatiebrief, voorzien van Curriculum Vitae en beschikbaarheid, naar Linda Oudendijk via <a href=\"mailto:jobs@vensonamsterdam.com\" title=\"jobs@vensonamsterdam.com\">jobs@vensonamsterdam.com</a>.</p><p>Mocht je vragen hebben over deze vacature, stel deze dan bij voorkeur per mail – dit aangezien de Retailmanager weinig op ons hoofd- kantoor aanwezig is.</p><p>Een Verklaring Omtrent Gedrag en toestemming Bijenkorf store approval zijn vereist.</p><p>Acquisitie naar aanleiding van deze advertentie wordt niet op prijs gesteld.</p>",
+        "email": "<p>Email | <a href=\"mailto:jobs@vensonamsterdam.com\" target=\"_blank\" title=\"jobs@vensonamsterdam.com\">jobs@vensonamsterdam.com</a></p>",
+        "padding_top": 42,
+        "padding_bottom": 96,
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 64
+      }
     }
   },
   "order": [
     "main",
     "33643d96-f68d-475d-881a-864e9fa23b0a",
-    "8002ad6d-f72f-46bd-9299-5097bd07e093",
-    "job_details_page_RDB46e"
+    "job_details_page_RDB46e",
+    "8002ad6d-f72f-46bd-9299-5097bd07e093"
   ]
 }
