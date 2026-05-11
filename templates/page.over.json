@@ -68,40 +68,10 @@
             "mobile_horizontal_alignment": "left",
             "mobile_vertical_alignment": "top"
           }
-        },
-        "template--20009319104849__c2254550-487a-490d-a5e7-7728e95a6135-media-slider-1": {
-          "type": "media-slider",
-          "settings": {
-            "media_type": "image",
-            "video": "",
-            "mp4": "",
-            "unmute_video": false,
-            "text_alignment": "center",
-            "horizontal_alignment": "center",
-            "vertical_alignment": "middle",
-            "title": "<p>We create 14k gold jewellery that is made to last and be <em>loved</em> a lifetime.</p>",
-            "content": "",
-            "caption_color": "#ffffff",
-            "button_label": "",
-            "button_url": "",
-            "enable_custom_button_design": false,
-            "design_options": "no-hover",
-            "custom_button_color": "",
-            "custom_button_hover_text_color": "",
-            "custom_button_hover_color_after": "",
-            "custom_button_hover_text_color_after": "",
-            "ovarlay": "",
-            "mobile_video": "",
-            "mobile_mp4": "",
-            "mobile_text_alignment": "center",
-            "mobile_horizontal_alignment": "center",
-            "mobile_vertical_alignment": "middle"
-          }
         }
       },
       "block_order": [
-        "media_slider_dUgge6",
-        "template--20009319104849__c2254550-487a-490d-a5e7-7728e95a6135-media-slider-1"
+        "media_slider_dUgge6"
       ],
       "settings": {
         "draggable_slider": true,
