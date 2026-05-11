@@ -88,31 +88,30 @@
     "ead98cd1-4aff-4aad-8d2d-93eda1288607": {
       "type": "image-collage",
       "blocks": {
-        "504d8c6b-b383-4e97-827c-c36ff2197002": {
+        "image_amdfwy": {
           "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
+            "image": "shopify://shop_images/turn_the_gold_from_the_bracelets_into_silver.png",
             "url": "",
             "overlay": "",
             "title": "",
             "paragraph": "",
             "caption_color": "",
             "button_label": "",
-            "text_alignment": "center",
-            "horizontal_alignment": "center",
-            "vertical_alignment": "middle",
-            "mobile_text_alignment": "center",
-            "mobile_horizontal_alignment": "center",
-            "mobile_vertical_alignment": "middle"
+            "text_alignment": "left",
+            "horizontal_alignment": "left",
+            "vertical_alignment": "top",
+            "mobile_text_alignment": "left",
+            "mobile_horizontal_alignment": "left",
+            "mobile_vertical_alignment": "top"
           }
         },
-        "6cb9be2e-0209-4878-9b71-1528ae6d9a9e": {
-          "type": "video",
+        "504d8c6b-b383-4e97-827c-c36ff2197002": {
+          "type": "image",
           "settings": {
             "reposnsive_option": "show_all",
-            "media_type": "mp4",
-            "video": "",
-            "mp4": "",
+            "image": "shopify://shop_images/image_6.png",
             "url": "",
             "overlay": "",
             "title": "",
@@ -129,8 +128,8 @@
         }
       },
       "block_order": [
-        "504d8c6b-b383-4e97-827c-c36ff2197002",
-        "6cb9be2e-0209-4878-9b71-1528ae6d9a9e"
+        "image_amdfwy",
+        "504d8c6b-b383-4e97-827c-c36ff2197002"
       ],
       "settings": {
         "heading": "<p>Blush was found on the conviction that <em>well-crafted jewellery</em> has the power to help everyone get in touch with their <em>heart</em> and open up for true connections.</p>",
