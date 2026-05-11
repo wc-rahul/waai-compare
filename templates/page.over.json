@@ -18,9 +18,7 @@
     },
     "rich_text_jGyzaM": {
       "type": "rich-text",
-      "custom_css": [
-        ".section-rich-text .text-left h1 {font-size: 24px; background: none;}"
-      ],
+      "custom_css": [],
       "name": "t:sections.rich-text.presets.name",
       "settings": {
         "title_format": "h1",
