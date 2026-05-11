@@ -24,8 +24,8 @@ horizontal scroll
 .horizontal-announcement-bar{display:none;}
 @media(max-width: 991px){
   .horizontal-announcement-bar{display:flex;height:34px;align-items:center;overflow:hidden;width:100%;background:inherit;position:relative;}
-  .marquee-wrapper{display:flex;width:max-content;animation:marquee-scroll linear infinite;gap:24px;}
-  .marquee-content{display:flex;align-items:center;gap:20px;}
+  .marquee-wrapper{display:flex;width:max-content;animation:marquee-scroll linear infinite;}
+  .marquee-content{display:flex;align-items:center;gap:20px;padding-right: 20px;}
   .horizontal-announcement a{display:flex;align-items:center;gap:6px;}
   .horizontal-announcement a span{white-space:nowrap;}
   .rating-block-flex{display: flex; align-items:center;}
@@ -33,6 +33,6 @@ horizontal scroll
 }
 
 @keyframes marquee-scroll {
-  from {transform:translateX(0);}
-  to {transform:translateX(-50%);}
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(-50%, 0, 0); }
 }

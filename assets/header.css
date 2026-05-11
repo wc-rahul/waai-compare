@@ -115,7 +115,7 @@ body.scroll-down .header_announcement{transform:translateY(-100%)}
 #predictive-search-results .bottom-search-button .button {background-color: var(--color-cgrey);padding: 13px 40px;}
 .pre-results{display: flex;align-items: center;justify-content: space-between;}
 .pre-results .rs_txt:first-letter{text-transform: capitalize;}
-.search-row:not(:empty){display: grid;grid-auto-rows: minmax(0,1fr);gap: 20px;grid-template-columns: repeat(4, minmax(0, 1fr));}
+.search-row:not(:empty){display: grid;grid-auto-rows: minmax(0,1fr);gap: 12px;grid-template-columns: repeat(4, minmax(0, 1fr));}
 .mega-main-grid .mega-right .row:has(.total-grid-3){display: grid;grid-template-columns: repeat(2, 1fr);grid-template-rows: repeat(2, 1fr);gap: 10px!important;}
 .mega-main-grid .mega-right .row:has(.total-grid-3) .mega-image-grid{width:100%}
 .mega-main-grid .mega-right .row:has(.total-grid-3) .total-grid-1{grid-area: 1 / 1 / 2 / 2;}

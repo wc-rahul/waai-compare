@@ -27,6 +27,7 @@
 body.home-index .footer-usp { display: none; }
 .footer-usp-wrap{flex:1;display:flex;gap:4px;flex-direction:column;position:relative;}
 .footer-usp-wrap:not(:last-child):after{content:"";position:absolute;width:8px;height:8px;background:var(--primary-black);}
+.footer-top .footer-bottom-image{display: flex;}
 @media(min-width:992px){
   .footer-bottom .footer-bottom-top{padding:96px 0;}
   .footer-bottom-inner{padding:0 24px;}

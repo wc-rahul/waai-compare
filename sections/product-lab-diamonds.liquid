@@ -1,4 +1,4 @@
-{%- if product.vendor == 'Blush Lab Diamonds' -%}
+{%- if product.vendor == 'Waai Silver' -%}
   {{ 'product-lab-diamonds.css' | asset_url | stylesheet_tag }}
   <section class="section-product-lab-diamonds section-id-{{ section.id }}" id="prod-labgrown-section">
     <div class="product-lab-diamonds">
@@ -36,8 +36,8 @@
                   <div class="pld-btn d-none d-lg-block">
                     <a
                       href="{{ section.settings.btn-link }}"
-                      class="btn btn_p_outline btn_large pld-cont-btn"
-                      style="line-height: 150%;"
+                      class="btn btn_outline_white btn_large pld-cont-btn"
+                      style="width: fit-content;"
                     >
                       {{- section.settings['btn-label'] -}}
                     </a>

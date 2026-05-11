@@ -238,11 +238,13 @@
       <p class="pro_title first">
         <a href="{{ product.url }}">{{- product.title -}}</a>
       </p>
-      {% if product.metafields.custom.sku_frontend != blank %}
-        <p class="pro_title last">{{- product.metafields.custom.sku_frontend.value -}}</p>
-      {% else %}
-        <p class="pro_title last">{{- product.variants[0].sku | split: "/" | first -}}</p>
-      {% endif %}
+      {% unless search_drawer %}
+        {% if product.metafields.custom.sku_frontend != blank %}
+          <p class="pro_title last">{{- product.metafields.custom.sku_frontend.value -}}</p>
+        {% else %}
+          <p class="pro_title last">{{- product.variants[0].sku | split: "/" | first -}}</p>
+        {% endif %}
+      {% endunless %}
     </div>
     <div class="desc_right">
       <p class="pro_price">

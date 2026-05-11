@@ -506,7 +506,7 @@ $(document).on('click', '.accordian-top li', function () {
 
   var $toptitle = $('.var-label-main .var-label');
   if ( $toptitle.text() == 'Size' )
-  $toptitle.text('Maat');
+  // $toptitle.text('Maat');
 
   $(document).on('click','.bottom-add-to-cart .product-btn .var',function(){
     $('.section-product').addClass('z-index')

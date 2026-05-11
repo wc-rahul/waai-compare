@@ -19,7 +19,7 @@
   <div class="search-row">
     {%- for product in predictive_search.resources.products limit:settings.desktop_suggestion -%}
     <div class="search-column">
-      {%- render 'product-grid' , product:product -%}      
+      {%- render 'product-grid' , product:product, search_drawer:true -%}      
     </div>
     {%- endfor -%}    
   </div>

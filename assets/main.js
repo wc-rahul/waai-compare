@@ -400,9 +400,12 @@ $(document).on('mouseleave', '.main-service', function(e) {
   });
 
   $("ul.list-menu li.mega-list").hover(function(){
-      $('body').addClass("active_overlay top_40");
-    }, function(){
-      $('body').removeClass("active_overlay top_40");
+    $('body').addClass("active_overlay top_40");
+    $('body').removeClass('open-search');
+    $('.header-icons li.searchlist').removeClass('active');  
+    $('.main-search-result').removeClass('active');
+  }, function(){
+    $('body').removeClass("active_overlay top_40");
   });
 
 

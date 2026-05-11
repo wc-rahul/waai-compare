@@ -6,11 +6,12 @@
 .pld-cont-text{display: grid;gap: 20px;}
 .prod-labgrown-btn{padding-top:15px;}
 .prod-labgrown-btn a{display:inline-flex;gap:5px;}
+.pld-cont-text strong{font-weight: 700;}
 @media(min-width:992px) {
   .pld-media img{aspect-ratio: 12/5;}
   .pld-cont-inr{display: grid;grid-template-columns: repeat(12, minmax(0, 1fr));gap: 40px;padding-left: 40px;padding-right: 40px;height: 100%;}
-  .pld-cont-left{grid-column: 2/span 4;display: flex;flex-direction: column;gap: 30px;justify-content: center;}
-  .pld-cont-right{grid-column: 7/span 4;display: flex;align-items: flex-end;padding-bottom: 50px;}
+  .pld-cont-left{grid-column: 2/span 4;display: flex;flex-direction: column;gap: 20px;justify-content: center;}
+  .pld-cont-right{grid-column: 8/span 4;display: flex;align-items: flex-end;padding-bottom: 40px;}
 }
 @media(max-width:991px) {
   .section-product-lab-diamonds{padding: 20px 15px 40px;}

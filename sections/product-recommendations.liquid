@@ -45,7 +45,7 @@
         <div class="carousel-row product-carousel swiper" data-id="{{section.id}}" data-loop="{{loopslide}}">
           <div class="swiper-wrapper">
             {% for recommendation in recommendations.products %}
-              <div class="swiper-slide col {{grid}} {{mobgrid}}">
+              <div class="swiper-slide prev_viewed_product {{grid}} {{mobgrid}}">
                 {%- render 'product-grid', product:recommendation -%}    
               </div>
             {% endfor %}

@@ -61,8 +61,9 @@ body.top-100 #shopify-section-footer{position:relative;top:100px;} */
 body.overflow{overflow:hidden}
 body.open-drawer{overflow:hidden}
 body.active_overlay{overflow:hidden}
+body.open-search{overflow:hidden}
 .overlay{position: fixed;top: 0;right: 0;left: 0;background: var(--cart-overlay);display: block;bottom: 0;cursor: pointer;opacity: 0;visibility: hidden;z-index: -1;pointer-events: none;}
-body.active_overlay .overlay{z-index: 98!important;visibility: visible;pointer-events: auto;cursor: pointer;opacity: 1;display:block}
+body.active_overlay .overlay,body.open-search .overlay{z-index: 98!important;visibility: visible;pointer-events: auto;cursor: pointer;opacity: 1;display:block}
 body.active_overlay.top_40 .overlay{top:40px}
 body.collection.active_overlay.top_40 .overlay{top:100px;z-index:2}
 body.top-100 main{position:relative;top:100px;}
@@ -144,8 +145,10 @@ body.active_overlay.z-index-100 .overlay{z-index:100}
 .no_result_status{padding:24px 0;text-align:center;}
 .hide-form.block{display:block!important}
 
+#md-app-embed__modal .md-modal__content{max-width:440px;}
 #md-app-embed__modal .md-modal__grid .md-modal__header{padding:20px!important;}
 #md-app-embed__modal .md-modal__header__title span,#md-app-embed__modal .md-modal__header__title h2{font-size:18px;font-weight:700;line-height:140%!important;letter-spacing:0.72px;}
+#md-app-embed__modal .md-modal__body .md-modal__bodyContent{padding:0 20px!important;}
 #md-app-embed__modal .md-modal__bodyContent__helperText{margin-bottom:20px!important;}
 #md-app-embed__modal .md-modal__bodyContent p{font-size:14px!important;font-weight:300;line-height:160%;letter-spacing:0.56px;margin:0 0 10px!important;}
 #md-app-embed__modal .md-modal__bodyContent p:last-child{margin:0!important;}
@@ -169,6 +172,5 @@ body.active_overlay.z-index-100 .overlay{z-index:100}
 #md-app-embed__modal .md-modal__footer .md-modal__footerContent #md-btn__form__onSubmit:hover{background:var(--primary-black)!important;color:var(--primary-white)!important;}
 @media(max-width: 48.0525em){
   #md-app-embed__modal .md-modal__content{width:calc(100% - 32px)!important;}
-  #md-app-embed__modal .md-modal__body .md-modal__bodyContent{padding:0 20px!important;}
   #md-app-embed__modal .md-modal__grid .md-modal__formContent{display:grid!important;}
 }
